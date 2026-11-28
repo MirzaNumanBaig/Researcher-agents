@@ -5,7 +5,7 @@ seo_title: "Wild Horse Nine vs In Bruges: What McDonagh Says"
 seo_description: "Wild Horse Nine vs In Bruges: Martin McDonagh says the echoes were organic, not planned. See how the two odd-couple films compare and what critics say."
 focus_keyword: "Wild Horse Nine vs In Bruges"
 permalink: "wild-horse-nine-vs-in-bruges"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-11-29 10:00"
 celebrity: "Martin McDonagh"
