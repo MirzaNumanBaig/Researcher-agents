@@ -5,7 +5,7 @@ seo_title: "Keira Knightley Black Doves Leads Nielsen Streaming Chart"
 seo_description: "Keira Knightley Black Doves logged over 580 million minutes watched in one week, topping Nielsen's streaming originals. Here is what the numbers mean."
 focus_keyword: "Keira Knightley Black Doves"
 permalink: "keira-knightley-black-doves"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-11-29 10:00"
 celebrity: "Keira Knightley"
