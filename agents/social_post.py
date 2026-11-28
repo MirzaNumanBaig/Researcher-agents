@@ -1,7 +1,7 @@
 """Share newly published posts on social media through Zernio (https://zernio.com), right away (no schedule).
 
 Runs after every WordPress send (publish-wordpress.yml). Needs the GitHub secret ZERNIO_API_KEY; without it nothing happens.
-Settings in config.json "social": {"enabled": false, "platforms": ["pinterest"] (or facebook), "pinterest_board": "" (a board id; empty = the account's first board), "daily_cap": 20, "min_gap_minutes": 10, "per_run": 1, "since": "YYYY-MM-DD"}.
+Settings in config.json "social": {"enabled": false, "platforms": ["pinterest"] (or facebook), "pinterest_board": "" (a board id; empty = the account's first board), "daily_cap": 30, "min_gap_minutes": 2, "per_run": 3, "since": "YYYY-MM-DD"}.
 A post is shared when: it is live on the site with its featured image, it is newer than `since` (set when the switch is turned on, so nothing old is
 shared), nobody blocked is in it, it was not shared before (data/social.json), and the daily cap and the gap since the last share allow it. Newest first.
 """
@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "social.json"
 API = "https://zernio.com/api/v1"
-DEFAULTS = {"enabled": False, "platforms": ["pinterest", "threads"], "pinterest_board": "", "daily_cap": 20, "min_gap_minutes": 10, "per_run": 1, "since": ""}
+DEFAULTS = {"enabled": False, "platforms": ["pinterest", "threads"], "pinterest_board": "", "daily_cap": 30, "min_gap_minutes": 2, "per_run": 3, "since": ""}
 
 
 def split(text):

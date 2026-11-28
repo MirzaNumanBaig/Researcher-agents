@@ -1,6 +1,9 @@
 name: Share new posts on social media (Zernio)
 on:
-  schedule: [{cron: "*/10 * * * *"}]  # every 10 minutes: shares at most one post per run, inside the daily cap and the analyst's best hours
+  schedule: [{cron: "*/10 * * * *"}]  # every 10 minutes: shares up to `per_run` posts per run, inside the daily cap and the analyst's best hours
+  workflow_run:  # right after a post is sent to the site, so the newest post is shared as soon as it is live
+    workflows: ["Send approved articles to WordPress", "Write articles"]
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: write
