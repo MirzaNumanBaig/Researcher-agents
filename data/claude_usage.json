@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-14",
-   "time": "2026-11-14T08:51:07+00:00",
-   "batch": "2026-11-14 19:00",
-   "celebrity": "Nicole Kidman",
-   "article": "2026-11-14-19-00-nicole-kidman.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 865,
-   "cache_read_tokens": 75798,
-   "cache_write_tokens": 19021,
-   "turns": 6,
-   "seconds": 7,
-   "cost_usd": 0.0925
-  },
-  {
-   "date": "2026-11-14",
    "time": "2026-11-14T08:51:50+00:00",
    "batch": "2026-11-14 19:00",
    "celebrity": "Rachel McAdams",
@@ -23999,6 +23983,22 @@
    "turns": 12,
    "seconds": 41,
    "cost_usd": 0.1982
+  },
+  {
+   "date": "2026-11-28",
+   "time": "2026-11-28T20:47:39+00:00",
+   "batch": "2026-11-29 07:00",
+   "celebrity": "Bob Dylan",
+   "article": "2026-11-29-07-00-bob-dylan.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 944,
+   "cache_read_tokens": 115576,
+   "cache_write_tokens": 23364,
+   "turns": 6,
+   "seconds": 9,
+   "cost_usd": 0.1146
   }
  ]
 }
