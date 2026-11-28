@@ -2,7 +2,7 @@
 import json
 import os
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import tracking
@@ -73,6 +73,13 @@ def unquote(v):
     return v
 
 
+def lean(a):
+    """Skipped, removed and rejected articles keep only what their rows show (the page stays small; the files hold everything)."""
+    if a["status"] in ("skipped", "removed", "rejected"):
+        return {k: a[k] for k in ("path", "title", "status", "wp_status", "wp_synced", "batch", "celebrity", "wp_id", "wp_link", "skip_reason") if a.get(k)} | {"image": "", "description": "", "categories": []}
+    return a
+
+
 def cats(v):
     """['Music', 'Celebrities'] from the front matter line categories: ["Music", "Celebrities"]."""
     try:
@@ -137,6 +144,13 @@ def writers():
 usage_file = ROOT / "data" / "usage.json"
 usage = json.loads(usage_file.read_text()) if usage_file.exists() else {}
 stories = group(leads)
+# Only recent stories travel inside the page; older ones (the Archive) are one extra file the browser loads when the Archive is opened.
+_hours = int(cfg.get("dashboard_hours", 48)) + 24
+_cut = (datetime.now(timezone.utc) - timedelta(hours=_hours)).strftime("%Y-%m-%dT%H:%M:%S")
+stories_full = stories
+archive = [x for x in stories if (x.get("published") or "") < _cut]
+stories_all = len(stories)
+stories = [x for x in stories if (x.get("published") or "") >= _cut]
 data = {
     "country": cfg["country"],
     "repo": os.environ.get("GITHUB_REPOSITORY", "MirzaNumanBaig/Researcher-agents"),
@@ -152,7 +166,7 @@ data = {
     "profiles": cfg.get("profiles", {}),
     "runs_this_month": usage.get(datetime.now(timezone.utc).strftime("%Y-%m"), 0),
     "lead_count": len(leads),
-    "articles": read_articles(),
+    "articles": [lean(a) for a in read_articles()],
     "writers": writers(),
     "celebrities": tracking.topics(cfg),          # people + tracked films (a film is followed like a person)
     "movies_tracked": cfg.get("movies", []),
@@ -162,6 +176,7 @@ data = {
     "paused": bool(cfg.get("paused")),
     "updated": datetime.now(timezone.utc).isoformat(),
     "leads": stories,
+    "archive_count": len(archive), "archive_file": "archive.json", "story_count": stories_all,
     "wp": json.loads((ROOT / "data" / "wp_sync.json").read_text()) if (ROOT / "data" / "wp_sync.json").exists() else None,
     "movies": json.loads((ROOT / "data" / "movies.json").read_text()) if (ROOT / "data" / "movies.json").exists() else None,    # Movies view
     "neurons": usage_stats.neuron_summary(ROOT, cfg),       # Usage view: Cloudflare neuron estimates per account
@@ -174,10 +189,13 @@ site_name = data["site"]["name"].strip()
 title = (site_name + " · " if site_name else "") + cfg["country"] + " Celebrity News"
 page = (TEMPLATE.replace("__TITLE__", title).replace("__REPO__", data["repo"])
         .replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
-(ROOT / "data" / "stories.json").write_text(json.dumps(stories, indent=2, ensure_ascii=False))  # read by the MCP server
+(ROOT / "data" / "stories.json").write_text(json.dumps(stories_full, indent=2, ensure_ascii=False))  # read by the MCP server
 # Read live by the dashboard (GitHub API), so it shows new articles and WordPress status without waiting for Pages.
 (ROOT / "data" / "articles.json").write_text(json.dumps(data["articles"], indent=2, ensure_ascii=False) + "\n")
 (ROOT / "docs").mkdir(exist_ok=True)
+_arch = json.dumps(archive, ensure_ascii=False, separators=(",", ":"))
+if not (ROOT / "docs" / "archive.json").exists() or (ROOT / "docs" / "archive.json").read_text() != _arch:
+    (ROOT / "docs" / "archive.json").write_text(_arch)
 out = ROOT / "docs" / "index.html"
 # Skip the write when only the "updated" time changed, so hourly no-op runs do not make a commit.
 STAMP = re.compile(r'"updated": "[^"]*"')
