@@ -37,16 +37,16 @@
     "path": "articles/2026-11-29-10-00-david-walliams.md",
     "title": "David Walliams: HarperCollins Faces Questions Over Complaints",
     "description": "A Guardian and ITV News inquiry says concerns about David Walliams reached HarperCollins years before a review. He denies wrongdoing and police are investigating.",
-    "status": "pending",
+    "status": "sent",
     "wp_status": "publish",
-    "wp_synced": "",
+    "wp_synced": "publish",
     "batch": "2026-11-29 10:00",
     "celebrity": "David Walliams",
-    "wp_link": "",
-    "wp_id": null,
+    "wp_link": "https://moduscarry.com/david-walliams-harpercollins/",
+    "wp_id": 4057,
     "skip_reason": "",
     "rewrite_note": "",
-    "image": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-10-00-david-walliams-768x432.webp",
     "categories": [
       "Celebrities",
       "News"
@@ -69,7 +69,7 @@
     "path": "articles/2026-11-29-10-00-elizabeth-debicki.md",
     "title": "Elizabeth Debicki Steals Cliff Booth, Says Review",
     "description": "A Cult MTL review says Elizabeth Debicki lifts David Fincher's Tarantino-scripted The Further Mis-Adventures of Cliff Booth, now in IMAX.",
-    "status": "pending",
+    "status": "approved",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2026-11-29 10:00",
@@ -113,7 +113,7 @@
     "path": "articles/2026-11-29-10-00-keira-knightley.md",
     "title": "Keira Knightley's Black Doves Tops Nielsen Streaming Chart",
     "description": "Keira Knightley's spy series Black Doves led Nielsen's streaming originals with 580 million minutes watched in the week ending 15 November.",
-    "status": "pending",
+    "status": "approved",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2026-11-29 10:00",
@@ -128,6 +128,57 @@
       "Celebrities"
     ],
     "slug": "keira-knightley-black-doves"
+  },
+  {
+    "path": "articles/2026-11-29-10-00-martin-mcdonagh.md",
+    "title": "Wild Horse Nine vs In Bruges: McDonagh on the Echoes",
+    "description": "Martin McDonagh says Wild Horse Nine echoing In Bruges was organic, not a plan. Here is how the two hitman-style odd couples compare.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-11-29 10:00",
+    "celebrity": "Martin McDonagh",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "wild-horse-nine-vs-in-bruges"
+  },
+  {
+    "path": "articles/2026-11-29-10-00-robert-pattinson.md",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-11-29 10:00",
+    "celebrity": "Robert Pattinson",
+    "skip_reason": "no readable source text; Men's Journal returned 403, IMDb page unreadable, and a web search could not confirm the Q casting or the thriller surge",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-11-29-10-00-ryan-reynolds.md",
+    "title": "Ryan Reynolds Thanks Steve Parkin as Wrexham Assistant Leaves",
+    "description": "Ryan Reynolds paid tribute on Instagram to Steve Parkin, who is leaving Wrexham after five and a half years and three promotions as assistant manager.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-11-29 10:00",
+    "celebrity": "Ryan Reynolds",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "TV & Dramas"
+    ],
+    "slug": "ryan-reynolds-wrexham-steve-parkin"
   },
   {
     "path": "articles/2026-11-29-07-00-bob-dylan.md",
