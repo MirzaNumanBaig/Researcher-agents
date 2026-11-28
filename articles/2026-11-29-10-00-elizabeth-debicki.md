@@ -14,6 +14,9 @@ tags: ["Elizabeth Debicki", "Netflix"]
 image_prompt: "An empty IMAX cinema auditorium with a glowing screen and rows of red seats, warm 1970s mood"
 sources:
   - "https://cultmtl.com/2026/11/the-further-misadventures-of-cliff-booth-david-fincher-and-elizabeth-debicki-bring-a-bit-of-magic-to-tarantinos-sleepy-hangout-movie-review/"
+image: "images/2026-11-29-10-00-elizabeth-debicki.webp"
+image_alt: "Elizabeth Debicki: Elizabeth Debicki Steals Cliff Booth, Says Review"
+image_credit: "Image: <a href=\"https://cultmtl.com/2026/11/the-further-misadventures-of-cliff-booth-david-fincher-and-elizabeth-debicki-bring-a-bit-of-magic-to-tarantinos-sleepy-hangout-movie-review/\" rel=\"nofollow noopener\">cultmtl.com</a> (cropped)"
 ---
 
 **Quick summary**

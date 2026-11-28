@@ -14,6 +14,9 @@ tags: ["Keira Knightley", "Black Doves", "Netflix", "Ben Whishaw"]
 image_prompt: "A dimly lit London street at night with rain-slicked pavements, a black umbrella and glowing windows, moody spy-thriller atmosphere."
 sources:
   - "https://movieweb.com/black-doves-netflix-streaming-success/"
+image: "images/2026-11-29-10-00-keira-knightley.webp"
+image_alt: "Keira Knightley: Keira Knightley smoking 3"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/9355127@N07/35392595510\" rel=\"noopener\">Nicholas R. Andrew</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" rel=\"noopener\">Public domain</a>, via <a href=\"https://www.flickr.com/photos/9355127@N07/35392595510\" rel=\"noopener\">Flickr</a> (cropped)"
 ---
 
 **Quick summary**
