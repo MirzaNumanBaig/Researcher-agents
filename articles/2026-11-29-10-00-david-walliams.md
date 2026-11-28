@@ -5,7 +5,7 @@ seo_title: "David Walliams HarperCollins Claims: What We Know Now"
 seo_description: "David Walliams HarperCollins complaints are under scrutiny after a Guardian and ITV News inquiry. He denies all wrongdoing and police are investigating."
 focus_keyword: "David Walliams HarperCollins"
 permalink: "david-walliams-harpercollins"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-11-29 10:00"
 celebrity: "David Walliams"
