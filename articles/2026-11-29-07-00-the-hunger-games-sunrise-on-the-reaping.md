@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Cast: Reviewers Praise the Echoes"
 seo_description: "The Sunrise on the Reaping cast earns praise for echoing the original Hunger Games characters. Here is what a new review says and how the film is faring."
 focus_keyword: "Sunrise on the Reaping cast"
 permalink: "sunrise-on-the-reaping-cast"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-29 07:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"
@@ -15,6 +15,10 @@ image_prompt: "An empty cinema auditorium glowing in soft light, rows of red sea
 sources:
   - "https://ashabardoneye.substack.com/p/the-hunger-games-sunrise-on-the-reaping"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+wp_id: 4053
+wp_link: "https://moduscarry.com/?p=4053"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

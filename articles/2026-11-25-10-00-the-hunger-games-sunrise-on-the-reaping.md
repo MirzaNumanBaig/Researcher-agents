@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Box Office: Why It Became a Hit"
 seo_description: "Sunrise on the Reaping box office is climbing. See why timing, marketing and casting helped the Hunger Games prequel land one of 2026's best openings."
 focus_keyword: "Sunrise on the Reaping box office"
 permalink: "sunrise-on-the-reaping-box-office"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-25 10:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"
@@ -15,6 +15,15 @@ image_prompt: "An empty cinema auditorium with warm light on rows of red seats a
 sources:
   - "https://screenrant.com/mckenna-grace-hunger-games-sunrise-on-the-reaping-box-office-explained/"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+image: "images/2026-11-25-10-00-the-hunger-games-sunrise-on-the-reaping.webp"
+image_alt: "The Hunger Games: Sunrise on the Reaping: Sunrise on the Reaping: Why the Hunger Games Prequel Won"
+image_credit: "Image: <a href=\"https://screenrant.com/mckenna-grace-hunger-games-sunrise-on-the-reaping-box-office-explained/\" rel=\"nofollow noopener\">screenrant.com</a> (cropped)"
+wp_media_id: 4016
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-25-10-00-the-hunger-games-sunrise-on-the-reaping-768x432.webp"
+wp_id: 4017
+wp_link: "https://moduscarry.com/sunrise-on-the-reaping-box-office-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

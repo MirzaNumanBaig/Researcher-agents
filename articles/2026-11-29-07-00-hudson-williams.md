@@ -5,7 +5,7 @@ seo_title: "Hudson Williams Yaga Season 2: Renewal and Cast Chat"
 seo_description: "Hudson Williams Yaga is renewed for a second season after its first ended on 27 November. See what Clark Backo says about the cast and Jacob Tierney."
 focus_keyword: "Hudson Williams Yaga"
 permalink: "hudson-williams-yaga-season-2"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-29 07:00"
 celebrity: "Hudson Williams"
@@ -15,6 +15,15 @@ image_prompt: "A quiet fishing town harbour at dusk, fog over the water, a lone 
 sources:
   - "https://www.tvinsider.com/1306050/yaga-clark-backo-hudson-williams-jacob-tierney-nadine-bhabha-heated-rivalry-letterkenny/"
   - "https://startefacts.com/news/yaga-gay-characters-heated-rivalry"
+image: "images/2026-11-29-07-00-hudson-williams.webp"
+image_alt: "Hudson Williams: Hudson Williams during Making Waves at TIFF2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(18).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(18).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4029
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-07-00-hudson-williams-768x432.webp"
+wp_id: 4030
+wp_link: "https://moduscarry.com/hudson-williams-yaga-season-2-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

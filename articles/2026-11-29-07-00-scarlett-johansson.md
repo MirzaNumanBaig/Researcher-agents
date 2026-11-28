@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Paper Tiger Expands to 1,322 Theatres"
 seo_description: "Scarlett Johansson Paper Tiger grew from 28 to 1,322 US theatres over Thanksgiving on an 88% critics score. Here is what is next for her."
 focus_keyword: "Scarlett Johansson Paper Tiger"
 permalink: "scarlett-johansson-paper-tiger"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-29 07:00"
 celebrity: "Scarlett Johansson"
@@ -15,6 +15,15 @@ image_prompt: "An empty cinema auditorium at night with warm light on red seats 
 sources:
   - "https://movieweb.com/paper-tiger-theater-expand/"
   - "https://www.aninews.in/news/entertainment/hollywood/scarlett-johansson-reveals-how-motherhood-transformed-her-acting-career20261128161058/"
+image: "images/2026-11-29-07-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson at the 64th annual New York Film Festival at Film at Lincoln Center"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4049
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-07-00-scarlett-johansson-768x432.webp"
+wp_id: 4050
+wp_link: "https://moduscarry.com/scarlett-johansson-paper-tiger-4/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

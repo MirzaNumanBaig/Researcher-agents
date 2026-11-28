@@ -5,7 +5,7 @@ seo_title: "David Walliams Sinitta: BGT Comments Claim Explained"
 seo_description: "David Walliams Sinitta claims: the singer says his Britain's Got Talent comments about her were humiliating. Here is what was said and what he has denied."
 focus_keyword: "David Walliams Sinitta"
 permalink: "david-walliams-sinitta"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-29 07:00"
 celebrity: "David Walliams"
@@ -14,6 +14,15 @@ tags: ["David Walliams", "Sinitta", "Britain's Got Talent", "Simon Cowell"]
 image_prompt: "An empty television talent show stage with four judges' chairs and a long desk under warm spotlights, red curtain behind"
 sources:
   - "https://www.the-independent.com/arts-entertainment/tv/news/david-walliams-sinitta-britains-got-talent-b3093166.html"
+image: "images/2026-11-29-07-00-david-walliams.webp"
+image_alt: "David Walliams: David Walliams, actor, comedian, and writer, at the 2025 Jaipur Literature Festival in Jaipur, India."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_at_the_2025_Jaipur_Literature_Festival.jpg\" rel=\"noopener\">Sriya Sarkar</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_at_the_2025_Jaipur_Literature_Festival.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4020
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-07-00-david-walliams-768x432.webp"
+wp_id: 4021
+wp_link: "https://moduscarry.com/david-walliams-sinitta/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

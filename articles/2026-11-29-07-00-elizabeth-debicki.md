@@ -5,7 +5,7 @@ seo_title: "Elizabeth Debicki Cliff Booth Costume: Lauren Hutton Look"
 seo_description: "Elizabeth Debicki's Cliff Booth costume was inspired by Lauren Hutton, says designer Trish Summerville. See why Karen Crosby wears white and gold."
 focus_keyword: "Elizabeth Debicki Cliff Booth costume"
 permalink: "elizabeth-debicki-cliff-booth-costume"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-29 07:00"
 celebrity: "Elizabeth Debicki"
@@ -14,6 +14,10 @@ tags: ["Elizabeth Debicki", "Cliff Booth", "Brad Pitt", "David Fincher", "Fashio
 image_prompt: "A 1970s costume workshop at golden hour, white silk blouses and flared trousers on a rail beside gold jewellery on a wooden table"
 sources:
   - "https://variety.com/2026/artisans/features/cliff-booth-costumes-elizabeth-debicki-brad-pitt-1236958542/"
+wp_id: 4028
+wp_link: "https://moduscarry.com/?p=4028"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

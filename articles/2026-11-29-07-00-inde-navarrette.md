@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette Obsession 2: A Sequel Centred on Nikki"
 seo_description: "Inde Navarrette and Curry Barker discuss an Obsession 2 that follows Nikki after the One Wish Willow. Here is what each of them said about the sequel idea."
 focus_keyword: "Inde Navarrette Obsession 2"
 permalink: "inde-navarrette-obsession-2-nikki"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-29 07:00"
 celebrity: "Inde Navarrette"
@@ -14,6 +14,15 @@ tags: ["Inde Navarrette", "Obsession", "Curry Barker"]
 image_prompt: "A lone willow tree on a misty hillside at dusk, a single lantern glowing beneath its branches"
 sources:
   - "https://unboxholics.com/en/news/movies/139728-obsession-2-potential-sequel-starring-inde-navarrette"
+image: "images/2026-11-29-07-00-inde-navarrette.webp"
+image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_02.jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_02.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4031
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-07-00-inde-navarrette-768x432.webp"
+wp_id: 4032
+wp_link: "https://moduscarry.com/inde-navarrette-obsession-2-nikki/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

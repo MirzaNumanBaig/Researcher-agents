@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Dune Part Three: Why the Title Changed"
 seo_description: "Denis Villeneuve explains why Dune: Part Three is not called Dune Messiah, and what he says about directing James Bond, in a new Time interview."
 focus_keyword: "Denis Villeneuve Dune Part Three"
 permalink: "denis-villeneuve-dune-part-three-title"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-29 07:00"
 celebrity: "Denis Villeneuve"
@@ -16,6 +16,15 @@ sources:
   - "https://pk.ign.com/dune-part-three/264610/dune-part-3-director-denis-villeneuve-responds-to-book-purists-when-you-adapt-you-kill"
   - "https://www.cinemablend.com/movies/denis-villeneuve-shares-stressful-take-directing-james-bond-movie"
   - "https://screenrant.com/dune-3-title-change-messiah-denis-villeneuve/"
+image: "images/2026-11-29-07-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: _MG_6742.jpg"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Tabercil from Canadian</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4024
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-07-00-denis-villeneuve-768x432.webp"
+wp_id: 4025
+wp_link: "https://moduscarry.com/denis-villeneuve-dune-part-three-title/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Street Fighter 30th Anniversary Collection Review"
 seo_description: "The Street Fighter 30th Anniversary Collection packs 12 arcade games into one release. Here is what a new review says and how it ties to the film."
 focus_keyword: "Street Fighter 30th Anniversary Collection"
 permalink: "street-fighter-30th-anniversary-collection-review"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-29 07:00"
 celebrity: "Street Fighter"
@@ -16,6 +16,15 @@ sources:
   - "https://thecosmiccircus.com/street-fighter-30th-anniversary-collection-game-review/"
   - "https://www.imdb.com/news/ni66131831/?ref_=ttnw_art_perm"
   - "https://en.wikipedia.org/wiki/Street_Fighter_(2026_film)"
+image: "images/2026-11-29-07-00-street-fighter.webp"
+image_alt: "Street Fighter: Street Fighter 30th Anniversary Collection Reviewed"
+image_credit: "Image: <a href=\"https://thecosmiccircus.com/street-fighter-30th-anniversary-collection-game-review/\" rel=\"nofollow noopener\">thecosmiccircus.com</a> (cropped)"
+wp_media_id: 4051
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-07-00-street-fighter-768x432.webp"
+wp_id: 4052
+wp_link: "https://moduscarry.com/street-fighter-30th-anniversary-collection-review/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
