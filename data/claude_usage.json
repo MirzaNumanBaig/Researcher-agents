@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-14",
-   "time": "2026-11-14T21:16:19+00:00",
-   "batch": "2026-11-15 07:00",
-   "celebrity": "Mckenna Grace",
-   "article": "2026-11-15-07-00-mckenna-grace.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 16,
-   "output_tokens": 2015,
-   "cache_read_tokens": 243413,
-   "cache_write_tokens": 27094,
-   "turns": 11,
-   "seconds": 19,
-   "cost_usd": 0.153
-  },
-  {
-   "date": "2026-11-14",
    "time": "2026-11-14T21:17:58+00:00",
    "batch": "2026-11-15 07:00",
    "celebrity": "Michael J. Fox",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 31,
    "cost_usd": 0.1735
+  },
+  {
+   "date": "2026-11-28",
+   "time": "2026-11-28T21:51:26+00:00",
+   "batch": "2026-11-25 10:00",
+   "celebrity": "The Hunger Games: Sunrise on the Reaping",
+   "article": "2026-11-25-10-00-the-hunger-games-sunrise-on-the-reaping.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 4007,
+   "cache_read_tokens": 122173,
+   "cache_write_tokens": 27051,
+   "turns": 7,
+   "seconds": 28,
+   "cost_usd": 0.1608
   }
  ]
 }
