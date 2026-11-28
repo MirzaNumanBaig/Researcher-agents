@@ -204,16 +204,16 @@
     "path": "articles/2026-11-29-10-00-scarlett-johansson.md",
     "title": "Scarlett Johansson Says Motherhood Made Her a Different Artist",
     "description": "Scarlett Johansson tells People that becoming a parent changed her as an actor, as she promotes Netflix's animated film Ray Gunn.",
-    "status": "pending",
+    "status": "sent",
     "wp_status": "publish",
-    "wp_synced": "",
+    "wp_synced": "publish",
     "batch": "2026-11-29 10:00",
     "celebrity": "Scarlett Johansson",
-    "wp_link": "",
-    "wp_id": null,
+    "wp_link": "https://moduscarry.com/scarlett-johansson-motherhood-actor/",
+    "wp_id": 4075,
     "skip_reason": "",
     "rewrite_note": "",
-    "image": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-10-00-scarlett-johansson-768x432.webp",
     "categories": [
       "Celebrities",
       "Movies"
@@ -243,6 +243,26 @@
     "image": "",
     "description": "",
     "categories": []
+  },
+  {
+    "path": "articles/2026-11-29-10-00-tom-hardy.md",
+    "title": "Tom Hardy's The Take Is a Short Wait-for-MobLand Watch",
+    "description": "Tom Hardy's four-part crime drama The Take suits MobLand fans, while bookmakers reportedly list him as a Bond villain favourite.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-11-29 10:00",
+    "celebrity": "Tom Hardy",
+    "wp_link": "https://moduscarry.com/tom-hardy-the-take-mobland/",
+    "wp_id": 4077,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-10-00-tom-hardy-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "TV & Dramas"
+    ],
+    "slug": "tom-hardy-the-take-mobland"
   },
   {
     "path": "articles/2026-11-29-07-00-bob-dylan.md",
@@ -1436,6 +1456,18 @@
     "batch": "2026-11-28 14:00",
     "celebrity": "Ryan Gosling",
     "skip_reason": "no readable source text",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-11-28-14-00-sam-rockwell.md",
+    "title": "Sam Rockwell",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-11-28 14:00",
+    "celebrity": "Sam Rockwell",
+    "skip_reason": "The only story is Scarlett Johansson's motherhood interview; Sam Rockwell appears only as a cast-list mention for Ray Gunn, so the sources hold no news about him.",
     "image": "",
     "description": "",
     "categories": []
