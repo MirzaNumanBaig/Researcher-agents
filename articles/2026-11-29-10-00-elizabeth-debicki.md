@@ -5,7 +5,7 @@ seo_title: "Elizabeth Debicki Cliff Booth Review: Her Scene-Stealing Turn"
 seo_description: "Elizabeth Debicki's Cliff Booth performance wins praise in a new Cult MTL review of David Fincher's Tarantino-scripted film, now playing in IMAX."
 focus_keyword: "Elizabeth Debicki Cliff Booth"
 permalink: "elizabeth-debicki-cliff-booth-review"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-11-29 10:00"
 celebrity: "Elizabeth Debicki"
@@ -17,6 +17,12 @@ sources:
 image: "images/2026-11-29-10-00-elizabeth-debicki.webp"
 image_alt: "Elizabeth Debicki: Elizabeth Debicki Steals Cliff Booth, Says Review"
 image_credit: "Image: <a href=\"https://cultmtl.com/2026/11/the-further-misadventures-of-cliff-booth-david-fincher-and-elizabeth-debicki-bring-a-bit-of-magic-to-tarantinos-sleepy-hangout-movie-review/\" rel=\"nofollow noopener\">cultmtl.com</a> (cropped)"
+wp_media_id: 4058
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-10-00-elizabeth-debicki-768x432.webp"
+wp_id: 4059
+wp_link: "https://moduscarry.com/elizabeth-debicki-cliff-booth-review/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

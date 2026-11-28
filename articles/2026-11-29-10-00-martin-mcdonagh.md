@@ -5,7 +5,7 @@ seo_title: "Wild Horse Nine vs In Bruges: What McDonagh Says"
 seo_description: "Wild Horse Nine vs In Bruges: Martin McDonagh says the echoes were organic, not planned. See how the two odd-couple films compare and what critics say."
 focus_keyword: "Wild Horse Nine vs In Bruges"
 permalink: "wild-horse-nine-vs-in-bruges"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-11-29 10:00"
 celebrity: "Martin McDonagh"
@@ -14,6 +14,15 @@ tags: ["Martin McDonagh", "Wild Horse Nine", "In Bruges", "Sam Rockwell", "John 
 image_prompt: "A windswept grassy coastline with wild horses and tall stone statues under a grey evening sky, empty and quiet."
 sources:
   - "https://startefacts.com/news/wild-horse-nine-vs-in-bruges"
+image: "images/2026-11-29-10-00-martin-mcdonagh.webp"
+image_alt: "Martin McDonagh: Director Martin McDonagh at the premiere of Seven Psychopaths, Toronto Film Festival 2012"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Seven_Psychopaths_29.jpg\" rel=\"noopener\">GabboT</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Seven_Psychopaths_29.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4062
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-10-00-martin-mcdonagh-768x432.webp"
+wp_id: 4063
+wp_link: "https://moduscarry.com/wild-horse-nine-vs-in-bruges/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
