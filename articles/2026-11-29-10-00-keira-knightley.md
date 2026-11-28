@@ -17,10 +17,10 @@ sources:
 image: "images/2026-11-29-10-00-keira-knightley.webp"
 image_alt: "Keira Knightley: Keira Knightley pastel"
 image_credit: "Photo: <a href=\"https://www.flickr.com/photos/89587384@N00/22933591432\" rel=\"noopener\">David in Lisburn</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://www.flickr.com/photos/89587384@N00/22933591432\" rel=\"noopener\">Flickr</a> (cropped)"
-wp_media_id: 4060
-wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-10-00-keira-knightley-768x432.webp"
-wp_id: 4061
-wp_link: "https://moduscarry.com/keira-knightley-black-doves-2/"
+wp_media_id: 4066
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-10-00-keira-knightley-1-768x432.webp"
+wp_id: 4067
+wp_link: "https://moduscarry.com/keira-knightley-black-doves-3/"
 wp_synced: publish
 seo_synced: 1
 ---
