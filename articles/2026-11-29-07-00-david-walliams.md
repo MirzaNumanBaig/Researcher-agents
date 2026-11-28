@@ -23,6 +23,7 @@ wp_id: 4021
 wp_link: "https://moduscarry.com/david-walliams-sinitta/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

@@ -23,6 +23,7 @@ wp_id: 4032
 wp_link: "https://moduscarry.com/inde-navarrette-obsession-2-nikki/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

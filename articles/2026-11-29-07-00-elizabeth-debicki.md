@@ -18,6 +18,7 @@ wp_id: 4028
 wp_link: "https://moduscarry.com/?p=4028"
 wp_synced: pending
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
