@@ -5,7 +5,7 @@ seo_title: "Elizabeth Debicki Cliff Booth Review: Her Scene-Stealing Turn"
 seo_description: "Elizabeth Debicki's Cliff Booth performance wins praise in a new Cult MTL review of David Fincher's Tarantino-scripted film, now playing in IMAX."
 focus_keyword: "Elizabeth Debicki Cliff Booth"
 permalink: "elizabeth-debicki-cliff-booth-review"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-11-29 10:00"
 celebrity: "Elizabeth Debicki"
