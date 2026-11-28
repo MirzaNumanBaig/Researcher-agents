@@ -25,6 +25,7 @@ wp_id: 4052
 wp_link: "https://moduscarry.com/street-fighter-30th-anniversary-collection-review/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

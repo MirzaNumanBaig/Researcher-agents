@@ -5,7 +5,7 @@ seo_title: "David Walliams HarperCollins Claims: What We Know Now"
 seo_description: "David Walliams HarperCollins complaints are under scrutiny after a Guardian and ITV News inquiry. He denies all wrongdoing and police are investigating."
 focus_keyword: "David Walliams HarperCollins"
 permalink: "david-walliams-harpercollins"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-11-29 10:00"
 celebrity: "David Walliams"
@@ -17,6 +17,15 @@ sources:
   - "https://www.gbnews.com/celebrity/david-walliams-sinitta-itv-bgt-britains-got-talent"
   - "https://www.express.co.uk/celebrity-news/2268554/simon-cowell-described-david-walliams-one-word"
   - "https://demokratis.co.id/en/sinitta-walliams-humiliation-allegations"
+image: "images/2026-11-29-10-00-david-walliams.webp"
+image_alt: "David Walliams: David Walliams, actor, comedian, and writer, at the 2025 Jaipur Literature Festival in Jaipur, India."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_at_the_2025_Jaipur_Literature_Festival_(cropped).jpg\" rel=\"noopener\">Sriya Sarkar</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_at_the_2025_Jaipur_Literature_Festival_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4056
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-10-00-david-walliams-768x432.webp"
+wp_id: 4057
+wp_link: "https://moduscarry.com/david-walliams-harpercollins/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
