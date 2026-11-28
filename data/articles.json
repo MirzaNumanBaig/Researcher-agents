@@ -22,6 +22,114 @@
     "categories": []
   },
   {
+    "path": "articles/2026-11-29-10-00-chris-hemsworth.md",
+    "title": "Chris Hemsworth",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-11-29 10:00",
+    "celebrity": "Chris Hemsworth",
+    "skip_reason": "Only one thin local story (a cyclist's chance meeting with Hemsworth on a Northern Rivers track); no news about Hemsworth himself and too little in the sources for an honest article.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-11-29-10-00-david-walliams.md",
+    "title": "David Walliams: HarperCollins Faces Questions Over Complaints",
+    "description": "A Guardian and ITV News inquiry says concerns about David Walliams reached HarperCollins years before a review. He denies wrongdoing and police are investigating.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-11-29 10:00",
+    "celebrity": "David Walliams",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "News"
+    ],
+    "slug": "david-walliams-harpercollins"
+  },
+  {
+    "path": "articles/2026-11-29-10-00-druski.md",
+    "title": "Druski",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-11-29 10:00",
+    "celebrity": "Druski",
+    "skip_reason": "Only a TV-listing note about the 28 November SNL repeat (one readable source, the other unreadable); the site already published the SNL encore story and newer Netflix coverage, with nothing new to add.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-11-29-10-00-elizabeth-debicki.md",
+    "title": "Elizabeth Debicki Steals Cliff Booth, Says Review",
+    "description": "A Cult MTL review says Elizabeth Debicki lifts David Fincher's Tarantino-scripted The Further Mis-Adventures of Cliff Booth, now in IMAX.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-11-29 10:00",
+    "celebrity": "Elizabeth Debicki",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "elizabeth-debicki-cliff-booth-review"
+  },
+  {
+    "path": "articles/2026-11-29-10-00-joseph-zada.md",
+    "title": "Joseph Zada",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-11-29 10:00",
+    "celebrity": "Joseph Zada",
+    "skip_reason": "no readable source text",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-11-29-10-00-keanu-reeves.md",
+    "title": "Keanu Reeves",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-11-29 10:00",
+    "celebrity": "Keanu Reeves",
+    "skip_reason": "no readable source text",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-11-29-10-00-keira-knightley.md",
+    "title": "Keira Knightley's Black Doves Tops Nielsen Streaming Chart",
+    "description": "Keira Knightley's spy series Black Doves led Nielsen's streaming originals with 580 million minutes watched in the week ending 15 November.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-11-29 10:00",
+    "celebrity": "Keira Knightley",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "TV & Dramas",
+      "Celebrities"
+    ],
+    "slug": "keira-knightley-black-doves"
+  },
+  {
     "path": "articles/2026-11-29-07-00-bob-dylan.md",
     "title": "Bob Dylan",
     "status": "skipped",

@@ -7,16 +7,19 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency: {group: social, cancel-in-progress: false}
 jobs:
   share:
     runs-on: ubuntu-latest
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - name: Share (only when switched on in the dashboard and ZERNIO_API_KEY is set)
-        run: python agents/social_post.py
+        id: share
+        run: python agents/social_post.py --drain
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
       - name: Save what was shared and refresh the dashboard
@@ -28,3 +31,8 @@ jobs:
           if git diff --cached --quiet; then echo "nothing new shared"; exit 0; fi
           git commit -m "Update social sharing record" && bash scripts/push_retry.sh
           bash scripts/push_dashboard.sh
+      - name: Keep going while posts are waiting (GitHub's own timer runs only a few times a day)
+        if: always() && steps.share.outputs.more == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run social-share.yml --ref main

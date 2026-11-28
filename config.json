@@ -575,8 +575,8 @@
       "threads"
     ],
     "daily_cap": 30,
-    "min_gap_minutes": 2,
-    "per_run": 3,
+    "min_gap_minutes": 12,
+    "per_run": 5,
     "since": "2026-11-28",
     "pinterest_board": ""
   }

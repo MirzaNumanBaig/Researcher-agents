@@ -1,7 +1,7 @@
 """Share newly published posts on social media through Zernio (https://zernio.com), right away (no schedule).
 
 Runs after every WordPress send (publish-wordpress.yml). Needs the GitHub secret ZERNIO_API_KEY; without it nothing happens.
-Settings in config.json "social": {"enabled": false, "platforms": ["pinterest"] (or facebook), "pinterest_board": "" (a board id; empty = the account's first board), "daily_cap": 30, "min_gap_minutes": 2, "per_run": 3, "since": "YYYY-MM-DD"}.
+Settings in config.json "social": {"enabled": false, "platforms": ["pinterest"] (or facebook), "pinterest_board": "" (a board id; empty = the account's first board), "daily_cap": 30, "min_gap_minutes": 12, "per_run": 5, "since": "YYYY-MM-DD"}.
 A post is shared when: it is live on the site with its featured image, it is newer than `since` (set when the switch is turned on, so nothing old is
 shared), nobody blocked is in it, it was not shared before (data/social.json), and the daily cap and the gap since the last share allow it. Newest first.
 """
@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "social.json"
 API = "https://zernio.com/api/v1"
-DEFAULTS = {"enabled": False, "platforms": ["pinterest", "threads"], "pinterest_board": "", "daily_cap": 30, "min_gap_minutes": 2, "per_run": 3, "since": ""}
+DEFAULTS = {"enabled": False, "platforms": ["pinterest", "threads"], "pinterest_board": "", "daily_cap": 30, "min_gap_minutes": 12, "per_run": 5, "since": ""}
 
 
 def split(text):
@@ -179,7 +179,31 @@ def share(key, accts, s, title, text, link, img, wp_id, desc=""):
     return call("POST", "/posts", key, body, {"Idempotency-Key": f"moduscarry-{wp_id}"})
 
 
+def gap_wait(cfg, state, now):
+    """Seconds still to wait before the next share (0 when the minimum gap since the last one has passed)."""
+    if not state["log"]:
+        return 0
+    last = datetime.fromisoformat(state["log"][-1])
+    return max(0, int(settings(cfg)["min_gap_minutes"] * 60 - (now - last).total_seconds()))
+
+
+def day_room(cfg, state, now):
+    """How many more shares today's cap allows."""
+    return settings(cfg)["daily_cap"] - len([t for t in state["log"] if t[:10] == now.strftime("%Y-%m-%d")])
+
+
+def set_output(**kv):
+    path = os.environ.get("GITHUB_OUTPUT")
+    if path:
+        with open(path, "a") as f:
+            for k, v in kv.items():
+                f.write(f"{k}={v}\n")
+
+
 def main(argv=None):
+    """--drain: stay up to ~80 minutes, sharing the waiting posts one by one `min_gap_minutes` apart (newest first), up to `per_run` and the daily cap.
+    Without it: share what the gap allows right now and stop. Prints more=true to the workflow when posts are still waiting (it then starts itself again)."""
+    import time
     a = sys.argv[1:] if argv is None else argv
     cfg = json.loads((ROOT / "config.json").read_text())
     s = settings(cfg)
@@ -188,41 +212,54 @@ def main(argv=None):
         print("social sharing is off (config.json social.enabled).")
         return 0
     key = os.environ.get("ZERNIO_API_KEY", "")
-    dry = "--dry" in a
+    dry, drain = "--dry" in a, "--drain" in a
     if not key and not dry:
         print("ZERNIO_API_KEY is not set; nothing shared.")
         state["error"] = "ZERNIO_API_KEY is not set in the GitHub secrets"
         STATE.write_text(json.dumps(state, indent=1, ensure_ascii=False))
         return 0
-    now = datetime.now(timezone.utc)
-    if not good_hour(now) and "--any-hour" not in a:
-        print(f"{now:%H}:00 UTC is outside the best posting hours found by the analyst; waiting.")
-        return 0
-    room = allowed_now(cfg, state, now)
-    todo = candidates(cfg, state)
-    print(f"{len(todo)} posts could be shared; room now: {room}")
-    if not room or not todo:
-        return 0
+    started, shared_now, more = time.time(), 0, False
     try:
         accts = [] if dry else accounts(key, s["platforms"])
         if not dry and not accts:
             raise RuntimeError(f"no connected {', '.join(s['platforms'])} account in Zernio")
         if not dry:
-            state["missing"] = [p for p in s["platforms"] if p not in {a for a, _ in accts}]  # configured but not connected in Zernio
+            state["missing"] = [p for p in s["platforms"] if p not in {x for x, _ in accts}]  # configured but not connected in Zernio
         site = (cfg.get("site") or {}).get("url", "")
-        for batch, wp_id, stem, title, desc, link, celeb, media_id, img0 in todo[:room]:
+        while True:
+            now = datetime.now(timezone.utc)
+            todo = candidates(cfg, state)
+            room = day_room(cfg, state, now)
+            if not todo or room <= 0 or (not good_hour(now) and "--any-hour" not in a):
+                print(f"{len(todo)} waiting; room today {room}; best hour: {good_hour(now)}")
+                break
+            if shared_now >= s["per_run"]:
+                more = True
+                break
+            wait = gap_wait(cfg, state, now)
+            if wait:
+                if drain and wait <= 20 * 60 and time.time() - started + wait < 80 * 60:
+                    print(f"waiting {wait // 60} min {wait % 60} s before the next share")
+                    time.sleep(wait)
+                    continue
+                more = drain and wait > 20 * 60 or more
+                print(f"gap not over yet ({wait}s)")
+                break
+            batch, wp_id, stem, title, desc, link, celeb, media_id, img0 = todo[0]
             text = caption(title, desc, link)
-            img = image_url(media_id, img0, site)
             if dry:
                 print(f"--- would share {stem}:\n{text}\n")
-                continue
-            res = share(key, accts, s, title, text, link, img, wp_id, desc)
+                break
+            res = share(key, accts, s, title, text, link, image_url(media_id, img0, site), wp_id, desc)
             post = res.get("post") or {}
             urls = {x.get("platform"): x.get("platformPostUrl", "") for x in post.get("platforms", []) if isinstance(x, dict)}
-            state["shared"][wp_id] = {"at": now.isoformat(timespec="seconds"), "post": post.get("_id", ""), "title": title, "link": link,
+            at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+            state["shared"][wp_id] = {"at": at, "post": post.get("_id", ""), "title": title, "link": link,
                                       "platforms": [{"platform": p, "url": urls.get(p, "")} for p, _ in accts]}
-            state["log"] = (state["log"] + [now.isoformat(timespec="seconds")])[-200:]
+            state["log"] = (state["log"] + [at])[-200:]
             state.pop("error", None)
+            STATE.write_text(json.dumps(state, indent=1, ensure_ascii=False))
+            shared_now += 1
             print(f"shared {stem} -> {', '.join(p for p, _ in accts)}")
     except urllib.error.HTTPError as e:
         state["error"] = f"Zernio HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:200]}"
@@ -232,6 +269,7 @@ def main(argv=None):
         print(f"social sharing failed: {e}", file=sys.stderr)
     if not dry:
         STATE.write_text(json.dumps(state, indent=1, ensure_ascii=False))
+    set_output(more="true" if more and not state.get("error") else "false", shared=shared_now)
     return 0
 
 

@@ -693,10 +693,10 @@ try{await editCfg(c=>c.ai_images=on);D.ai_images=on;say(on?"AI images are on. Ne
 async function syncSite(){try{await dispatch("publish-wordpress.yml");say("Checking the website. The numbers update in about a minute.");watch()}catch(e){say("Failed: "+e.message)}}
 $("wp-sync").onclick=()=>{if(!store.get("gh_token")){askToken(syncSite);return}syncSite()};
 
-function socialInfo(){const S=D.social||{};$("f-social").checked=!!S.enabled;$("f-scap").value=S.daily_cap||30;$("f-sgap").value=S.min_gap_minutes||2;
+function socialInfo(){const S=D.social||{};$("f-social").checked=!!S.enabled;$("f-scap").value=S.daily_cap||30;$("f-sgap").value=S.min_gap_minutes||12;
 $("social-msg").textContent=(S.enabled?"On. ":"Off. ")+"Shared today: "+(S.shared_today||0)+" of "+(S.daily_cap||30)+". Total: "+(S.shared_total||0)+"."+(S.last_title?" Last: "+S.last_title:"")+(S.error?" Problem: "+S.error:"")}
 $("save-social").onclick=async()=>{if(!store.get("gh_token")){askToken(()=>$("save-social").onclick());return}
-const on=$("f-social").checked,cap=Math.max(1,Math.min(50,+$("f-scap").value||30)),gap=Math.max(1,Math.min(240,+$("f-sgap").value||2));
+const on=$("f-social").checked,cap=Math.max(1,Math.min(50,+$("f-scap").value||30)),gap=Math.max(1,Math.min(240,+$("f-sgap").value||12));
 try{await editCfg(c=>{const o=c.social||{};c.social={platforms:["pinterest","threads"],per_run:1,...o,enabled:on,daily_cap:cap,min_gap_minutes:gap,since:on?(o.since||new Date().toISOString().slice(0,10)):(o.since||"")}});
 D.social={...(D.social||{}),enabled:on,daily_cap:cap,min_gap_minutes:gap};socialInfo();say(on?"Social sharing is on. Posts published from now on are shared.":"Social sharing is off.")}catch(e){say("Failed: "+e.message)}};
 $("save-site").onclick=async()=>{const name=$("f-name").value.trim(),url=$("f-url").value.trim(),st=$("f-wps").value,auto=$("f-auto").checked;
