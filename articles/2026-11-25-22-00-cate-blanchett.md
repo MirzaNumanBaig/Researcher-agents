@@ -25,6 +25,7 @@ wp_id: 3995
 wp_link: "https://moduscarry.com/cate-blanchett-praemium-imperiale/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

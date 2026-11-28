@@ -23,6 +23,7 @@ wp_id: 3999
 wp_link: "https://moduscarry.com/chris-hemsworth-stuntnuts/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
