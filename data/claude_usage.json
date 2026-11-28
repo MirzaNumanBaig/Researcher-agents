@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-14",
-   "time": "2026-11-14T15:55:51+00:00",
-   "batch": "2026-11-15 02:00",
-   "celebrity": "Callum Turner",
-   "article": "2026-11-15-02-00-callum-turner.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 799,
-   "cache_read_tokens": 73373,
-   "cache_write_tokens": 20153,
-   "turns": 6,
-   "seconds": 7,
-   "cost_usd": 0.0961
-  },
-  {
-   "date": "2026-11-14",
    "time": "2026-11-14T15:56:33+00:00",
    "batch": "2026-11-15 02:00",
    "celebrity": "Hugh Jackman",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 29,
    "cost_usd": 0.1786
+  },
+  {
+   "date": "2026-11-28",
+   "time": "2026-11-28T21:11:01+00:00",
+   "batch": "2026-11-29 07:00",
+   "celebrity": "Elizabeth Debicki",
+   "article": "2026-11-29-07-00-elizabeth-debicki.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 12,
+   "output_tokens": 3933,
+   "cache_read_tokens": 200044,
+   "cache_write_tokens": 27380,
+   "turns": 9,
+   "seconds": 29,
+   "cost_usd": 0.169
   }
  ]
 }
