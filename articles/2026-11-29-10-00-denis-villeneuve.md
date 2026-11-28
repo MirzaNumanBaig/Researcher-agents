@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Dune Part 3 Adaptation and Bond Plans"
 seo_description: "Denis Villeneuve says Dune: Part 3 is a free adaptation of Messiah and promises a traditional James Bond film in a new TIME interview."
 focus_keyword: "Denis Villeneuve Dune Part 3"
 permalink: "denis-villeneuve-dune-part-3-adaptation"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-29 10:00"
 celebrity: "Denis Villeneuve"
@@ -15,6 +15,15 @@ image_prompt: "An empty cinema auditorium with a glowing desert landscape on the
 sources:
   - "https://www.ign.com/articles/dune-part-3-director-denis-villeneuve-responds-to-book-purists-when-you-adapt-you-kill"
   - "https://www.darkhorizons.com/villeneuves-bond-to-be-a-traditional-take/"
+image: "images/2026-11-29-10-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4080
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-10-00-denis-villeneuve-768x432.webp"
+wp_id: 4081
+wp_link: "https://moduscarry.com/denis-villeneuve-dune-part-3-adaptation/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Hudson Williams Fashion 2026: Globes, Met Gala Looks"
 seo_description: "Hudson Williams fashion in 2026 ran from Armani at the Golden Globes to a Balenciaga Met Gala cape. See the key looks and what he said about them."
 focus_keyword: "Hudson Williams fashion"
 permalink: "hudson-williams-fashion-2026"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-29 10:00"
 celebrity: "Hudson Williams"
@@ -14,6 +14,15 @@ tags: ["Hudson Williams", "Heated Rivalry", "Met Gala", "Balenciaga", "Yaga"]
 image_prompt: "A long red carpet at night lined with camera flashes, a rack of elegant tailored jackets in the foreground, warm light and soft haze."
 sources:
   - "https://socialitelife.com/hudson-williams-best-fashion-moments-2026/"
+image: "images/2026-11-29-10-00-hudson-williams.webp"
+image_alt: "Hudson Williams: Hudson Williams during Making Waves at TIFF2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(19).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(19).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4082
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-10-00-hudson-williams-768x432.webp"
+wp_id: 4083
+wp_link: "https://moduscarry.com/hudson-williams-fashion-2026/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
