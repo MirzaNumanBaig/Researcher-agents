@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-14",
-   "time": "2026-11-14T08:56:36+00:00",
-   "batch": "2026-11-14 19:00",
-   "celebrity": "Russell Brand",
-   "article": "2026-11-14-19-00-russell-brand.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4705,
-   "cache_read_tokens": 142087,
-   "cache_write_tokens": 39519,
-   "turns": 7,
-   "seconds": 32,
-   "cost_usd": 0.2195
-  },
-  {
-   "date": "2026-11-14",
    "time": "2026-11-14T08:58:47+00:00",
    "batch": "2026-11-14 19:00",
    "celebrity": "Russell Crowe",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 9,
    "cost_usd": 0.1165
+  },
+  {
+   "date": "2026-11-28",
+   "time": "2026-11-28T20:54:03+00:00",
+   "batch": "2026-11-29 07:00",
+   "celebrity": "Catherine O'Hara",
+   "article": "2026-11-29-07-00-catherine-o-hara.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 1161,
+   "cache_read_tokens": 81992,
+   "cache_write_tokens": 22634,
+   "turns": 6,
+   "seconds": 9,
+   "cost_usd": 0.1106
   }
  ]
 }
