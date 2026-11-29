@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-15",
-   "time": "2026-11-15T08:19:56+00:00",
-   "batch": "2026-11-15 18:00",
-   "celebrity": "Russell Crowe",
-   "article": "2026-11-15-18-00-russell-crowe.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 14,
-   "output_tokens": 4795,
-   "cache_read_tokens": 254505,
-   "cache_write_tokens": 32767,
-   "turns": 10,
-   "seconds": 38,
-   "cost_usd": 0.2046
-  },
-  {
-   "date": "2026-11-15",
    "time": "2026-11-15T08:23:02+00:00",
    "batch": "2026-11-15 18:00",
    "celebrity": "Sai Pallavi",
@@ -23999,6 +23983,22 @@
    "turns": 6,
    "seconds": 8,
    "cost_usd": 0.1112
+  },
+  {
+   "date": "2026-11-29",
+   "time": "2026-11-29T10:04:53+00:00",
+   "batch": "2026-11-29 20:00",
+   "celebrity": "Guy Pearce",
+   "article": "2026-11-29-20-00-guy-pearce.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 3379,
+   "cache_read_tokens": 123811,
+   "cache_write_tokens": 27166,
+   "turns": 7,
+   "seconds": 23,
+   "cost_usd": 0.155
   }
  ]
 }
