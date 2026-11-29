@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-15",
-   "time": "2026-11-15T10:47:27+00:00",
-   "batch": "2026-11-15 21:00",
-   "celebrity": "Johnny Depp",
-   "article": "2026-11-15-21-00-johnny-depp.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 14,
-   "output_tokens": 1389,
-   "cache_read_tokens": 189780,
-   "cache_write_tokens": 23886,
-   "turns": 9,
-   "seconds": 23,
-   "cost_usd": 0.1414
-  },
-  {
-   "date": "2026-11-15",
    "time": "2026-11-15T10:50:00+00:00",
    "batch": "2026-11-15 21:00",
    "celebrity": "Katy Perry",
@@ -23999,6 +23983,22 @@
    "turns": 6,
    "seconds": 6,
    "cost_usd": 0.0988
+  },
+  {
+   "date": "2026-11-29",
+   "time": "2026-11-29T10:24:12+00:00",
+   "batch": "2026-11-29 20:00",
+   "celebrity": "Nathan Fielder",
+   "article": "2026-11-29-20-00-nathan-fielder.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 12,
+   "output_tokens": 1012,
+   "cache_read_tokens": 156336,
+   "cache_write_tokens": 23608,
+   "turns": 8,
+   "seconds": 13,
+   "cost_usd": 0.132
   }
  ]
 }
