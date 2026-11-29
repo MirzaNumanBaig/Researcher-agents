@@ -1,6 +1,6 @@
 """Share newly published posts on social media through Zernio (https://zernio.com), right away (no schedule).
 
-Runs after every WordPress send (publish-wordpress.yml). Needs the GitHub secret ZERNIO_API_KEY; without it nothing happens.
+Runs from social-share.yml (after every site send, every 10 minutes, and by itself while posts wait). Needs the GitHub secret ZERNIO_API_KEY; without it nothing happens.
 Settings in config.json "social": {"enabled": false, "platforms": ["pinterest"] (or facebook), "pinterest_board": "" (a board id; empty = the account's first board), "daily_cap": 30, "min_gap_minutes": 12, "per_run": 5, "since": "YYYY-MM-DD"}.
 A post is shared when: it is live on the site with its featured image, it is newer than `since` (set when the switch is turned on, so nothing old is
 shared), nobody blocked is in it, it was not shared before (data/social.json), and the daily cap and the gap since the last share allow it. Newest first.
@@ -238,12 +238,11 @@ def main(argv=None):
                 break
             wait = gap_wait(cfg, state, now)
             if wait:
-                if drain and wait <= 20 * 60 and time.time() - started + wait < 80 * 60:
+                if drain and time.time() - started + wait < 80 * 60:
                     print(f"waiting {wait // 60} min {wait % 60} s before the next share")
                     time.sleep(wait)
                     continue
-                more = drain and wait > 20 * 60 or more
-                print(f"gap not over yet ({wait}s)")
+                print(f"gap not over yet ({wait}s); the next trigger continues")  # no self-restart here: that would loop when the gap is long
                 break
             batch, wp_id, stem, title, desc, link, celeb, media_id, img0 = todo[0]
             text = caption(title, desc, link)
