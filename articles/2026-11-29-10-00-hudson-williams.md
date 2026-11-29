@@ -23,6 +23,7 @@ wp_id: 4083
 wp_link: "https://moduscarry.com/hudson-williams-fashion-2026/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
