@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "social.json"
 API = "https://zernio.com/api/v1"
-DEFAULTS = {"enabled": False, "platforms": ["pinterest", "threads"], "pinterest_board": "", "daily_cap": 30, "min_gap_minutes": 12, "per_run": 5, "since": ""}
+DEFAULTS = {"enabled": False, "platforms": ["pinterest", "threads"], "pinterest_board": "", "daily_cap": 30, "platform_caps": {"pinterest": 25}, "min_gap_minutes": 12, "per_run": 5, "since": ""}  # Pinterest allows 25 posts a day per account
 
 
 def split(text):
@@ -50,7 +50,30 @@ def settings(cfg):
     return {**DEFAULTS, **(cfg.get("social") or {})}
 
 
-def candidates(cfg, state, articles_dir=None):
+def done_on(state, wp_id):
+    """Platforms a post was already shared on (older records only had plain names)."""
+    return {p["platform"] if isinstance(p, dict) else p for p in state["shared"].get(wp_id, {}).get("platforms", [])}
+
+
+def wanted(state, wp_id, platforms=None):
+    """True while the post still has a wanted platform to go to (platforms=None: any share at all counts as done)."""
+    return (wp_id not in state["shared"]) if platforms is None else bool(set(platforms) - done_on(state, wp_id))
+
+
+def today_count(state, platform, now):
+    day = now.strftime("%Y-%m-%d")
+    return sum(1 for v in state["shared"].values() for p in v.get("platforms", [])
+               if (p.get("platform") if isinstance(p, dict) else p) == platform and ((p.get("at") if isinstance(p, dict) else "") or v.get("at", ""))[:10] == day)
+
+
+def active_platforms(cfg, state, now, names):
+    """Platforms still under their own daily cap today (and not refused by Zernio today): a full Pinterest must not stop Threads."""
+    s = settings(cfg)
+    capped = set(state.get("capped", {}).get("platforms", [])) if state.get("capped", {}).get("date") == now.strftime("%Y-%m-%d") else set()
+    return [p for p in names if p not in capped and today_count(state, p, now) < s["platform_caps"].get(p, s["daily_cap"])]
+
+
+def candidates(cfg, state, articles_dir=None, platforms=None):
     """[(batch label, wp_id, file stem, title, description, link, celebrity, media id, image url)] of posts that may be shared, newest first."""
     since = settings(cfg)["since"]
     blocked = {b.lower() for b in cfg.get("blocked", [])}
@@ -59,7 +82,7 @@ def candidates(cfg, state, articles_dir=None):
         front, _ = split(f.read_text())
         wp_id, celeb = field(front, "wp_id"), field(front, "celebrity")
         batch = field(front, "batch")  # "2026-11-27 09:00"
-        if field(front, "status") != "sent" or field(front, "wp_synced") != "publish" or not wp_id or wp_id in state["shared"]:
+        if field(front, "status") != "sent" or field(front, "wp_synced") != "publish" or not wp_id or not wanted(state, wp_id, platforms):
             continue
         if not field(front, "wp_image") and not field(front, "wp_media_id"):
             continue  # never share a post without its picture
@@ -176,7 +199,7 @@ def share(key, accts, s, title, text, link, img, wp_id, desc=""):
     body = {"content": text, "publishNow": True, "platforms": entries(key, accts, s, title, text, link, img, desc)}
     if img:  # Pinterest needs a picture; Threads shows it with the post
         body["mediaItems"] = [{"type": "image", "url": img}]
-    return call("POST", "/posts", key, body, {"Idempotency-Key": f"moduscarry-{wp_id}"})
+    return call("POST", "/posts", key, body, {"Idempotency-Key": "moduscarry-%s-%s" % (wp_id, "-".join(sorted(p for p, _ in accts)))})
 
 
 def gap_wait(cfg, state, now):
@@ -185,11 +208,6 @@ def gap_wait(cfg, state, now):
         return 0
     last = datetime.fromisoformat(state["log"][-1])
     return max(0, int(settings(cfg)["min_gap_minutes"] * 60 - (now - last).total_seconds()))
-
-
-def day_room(cfg, state, now):
-    """How many more shares today's cap allows."""
-    return settings(cfg)["daily_cap"] - len([t for t in state["log"] if t[:10] == now.strftime("%Y-%m-%d")])
 
 
 def set_output(**kv):
@@ -228,10 +246,10 @@ def main(argv=None):
         site = (cfg.get("site") or {}).get("url", "")
         while True:
             now = datetime.now(timezone.utc)
-            todo = candidates(cfg, state)
-            room = day_room(cfg, state, now)
-            if not todo or room <= 0 or (not good_hour(now) and "--any-hour" not in a):
-                print(f"{len(todo)} waiting; room today {room}; best hour: {good_hour(now)}")
+            names = active_platforms(cfg, state, now, [p for p, _ in accts] if accts else s["platforms"])
+            todo = candidates(cfg, state, platforms=names) if names else []
+            if not todo or (not good_hour(now) and "--any-hour" not in a):
+                print(f"{len(todo)} waiting; platforms with room today: {names or 'none'}; best hour: {good_hour(now)}")
                 break
             if shared_now >= s["per_run"]:
                 more = True
@@ -249,12 +267,25 @@ def main(argv=None):
             if dry:
                 print(f"--- would share {stem}:\n{text}\n")
                 break
-            res = share(key, accts, s, title, text, link, image_url(media_id, img0, site), wp_id, desc)
+            go = [(p, i) for p, i in accts if p in names and p not in done_on(state, wp_id)]
+            try:
+                res = share(key, go, s, title, text, link, image_url(media_id, img0, site), wp_id, desc)
+            except urllib.error.HTTPError as e:
+                body = e.read().decode("utf-8", "replace")
+                if e.code != 429:
+                    raise urllib.error.HTTPError(e.url, e.code, body[:200], e.headers, None)
+                hit = re.findall(r"limit reached for: (\w+)", body) or [p for p, _ in go]  # Zernio names the full platform; leave it out for the rest of today
+                state["capped"] = {"date": now.strftime("%Y-%m-%d"), "platforms": sorted(set(hit) | set(state.get("capped", {}).get("platforms", []) if state.get("capped", {}).get("date") == now.strftime("%Y-%m-%d") else []))}
+                print(f"daily limit reached on {', '.join(hit)}; continuing with the others")
+                continue
             post = res.get("post") or {}
             urls = {x.get("platform"): x.get("platformPostUrl", "") for x in post.get("platforms", []) if isinstance(x, dict)}
             at = datetime.now(timezone.utc).isoformat(timespec="seconds")
-            state["shared"][wp_id] = {"at": at, "post": post.get("_id", ""), "title": title, "link": link,
-                                      "platforms": [{"platform": p, "url": urls.get(p, "")} for p, _ in accts]}
+            old = state["shared"].get(wp_id, {})
+            state["shared"][wp_id] = {"at": at, "post": post.get("_id", "") or old.get("post", ""), "title": title, "link": link,
+                                      "platforms": [{"platform": p, "url": u, "at": a} for p, u, a in
+                                                    [(q["platform"], q.get("url", ""), q.get("at") or old.get("at", "")) for q in old.get("platforms", []) if isinstance(q, dict)] +
+                                                    [(p, urls.get(p, ""), at) for p, _ in go]]}
             state["log"] = (state["log"] + [at])[-200:]
             state.pop("error", None)
             STATE.write_text(json.dumps(state, indent=1, ensure_ascii=False))

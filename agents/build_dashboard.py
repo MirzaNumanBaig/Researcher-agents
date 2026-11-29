@@ -5,6 +5,7 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import social_post
 import tracking
 import usage_stats
 
@@ -126,7 +127,10 @@ def social_summary():
             p = p if isinstance(p, dict) else {"platform": p, "url": ""}
             items.append({"platform": p["platform"], "title": v.get("title", ""), "link": v.get("link", ""), "url": p.get("url", ""), "at": v.get("at", "")})
     items.sort(key=lambda i: i["at"], reverse=True)
-    return {"shared_today": len([t for t in st.get("log", []) if t[:10] == today]), "shared_total": len(st.get("shared", {})), "items": items[:300],
+    now = datetime.now(timezone.utc)
+    sset = social_post.settings(cfg)
+    per = {p: [social_post.today_count(st, p, now), sset["platform_caps"].get(p, sset["daily_cap"])] for p in sset["platforms"]}
+    return {"today": per, "shared_today": len([t for t in st.get("log", []) if t[:10] == today]), "shared_total": len(st.get("shared", {})), "items": items[:300],
             "last_title": items[0]["title"] if items else "", "last_at": items[0]["at"] if items else "", "error": st.get("error", ""), "missing": st.get("missing", []), "times": social_times()}
 
 

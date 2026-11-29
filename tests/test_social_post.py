@@ -88,6 +88,19 @@ class Social(unittest.TestCase):
         self.assertFalse(sp.good_hour(datetime(2026, 11, 28, out, 5, tzinfo=timezone.utc), times))
         self.assertTrue(sp.good_hour(datetime(2026, 11, 28, out, 5, tzinfo=timezone.utc), {"platforms": {"pinterest": {"status": "learning"}}}))
 
+    def test_full_pinterest_does_not_stop_threads(self):
+        now = datetime(2026, 11, 29, 12, 0, tzinfo=timezone.utc)
+        at = now.isoformat()
+        state = {"shared": {str(i): {"at": at, "platforms": [{"platform": "pinterest", "at": at}, {"platform": "threads", "at": at}]} for i in range(25)}, "log": []}
+        cfg = {"social": {"platforms": ["pinterest", "threads"]}}
+        self.assertEqual(sp.active_platforms(cfg, state, now, ["pinterest", "threads"]), ["threads"])  # Pinterest 25/25, Threads 25/30
+        self.assertEqual(sp.active_platforms(cfg, {**state, "capped": {"date": "2026-11-29", "platforms": ["threads"]}}, now, ["threads"]), [])
+        tomorrow = datetime(2026, 11, 30, 0, 5, tzinfo=timezone.utc)
+        self.assertEqual(sp.active_platforms(cfg, state, tomorrow, ["pinterest", "threads"]), ["pinterest", "threads"])
+        state["shared"]["99"] = {"at": at, "platforms": [{"platform": "threads", "at": at}]}  # Threads only so far
+        self.assertTrue(sp.wanted(state, "99", ["pinterest"]))
+        self.assertFalse(sp.wanted(state, "99", ["threads"]))
+
 
 if __name__ == "__main__":
     unittest.main()
