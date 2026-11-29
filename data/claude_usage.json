@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-15",
-   "time": "2026-11-15T12:34:10+00:00",
-   "batch": "2026-11-15 23:00",
-   "celebrity": "Brendan Fraser",
-   "article": "2026-11-15-23-00-brendan-fraser.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 1387,
-   "cache_read_tokens": 114939,
-   "cache_write_tokens": 21870,
-   "turns": 7,
-   "seconds": 14,
-   "cost_usd": 0.113
-  },
-  {
-   "date": "2026-11-15",
    "time": "2026-11-15T12:34:57+00:00",
    "batch": "2026-11-15 23:00",
    "celebrity": "Delta Goodrem",
@@ -23999,6 +23983,22 @@
    "turns": 6,
    "seconds": 7,
    "cost_usd": 0.1011
+  },
+  {
+   "date": "2026-11-29",
+   "time": "2026-11-29T19:00:52+00:00",
+   "batch": "2026-11-30 05:00",
+   "celebrity": "Robert Pattinson",
+   "article": "2026-11-30-05-00-robert-pattinson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 3611,
+   "cache_read_tokens": 124022,
+   "cache_write_tokens": 27537,
+   "turns": 7,
+   "seconds": 26,
+   "cost_usd": 0.1588
   }
  ]
 }
