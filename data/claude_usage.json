@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-15",
-   "time": "2026-11-15T10:54:10+00:00",
-   "batch": "2026-11-15 21:00",
-   "celebrity": "Miranda Kerr",
-   "article": "2026-11-15-21-00-miranda-kerr.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 949,
-   "cache_read_tokens": 76865,
-   "cache_write_tokens": 19578,
-   "turns": 6,
-   "seconds": 9,
-   "cost_usd": 0.0956
-  },
-  {
-   "date": "2026-11-15",
    "time": "2026-11-15T10:56:02+00:00",
    "batch": "2026-11-15 21:00",
    "celebrity": "Nitesh Tiwari",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 33,
    "cost_usd": 0.2123
+  },
+  {
+   "date": "2026-11-29",
+   "time": "2026-11-29T10:33:44+00:00",
+   "batch": "2026-11-29 20:00",
+   "celebrity": "Russell Crowe",
+   "article": "2026-11-29-20-00-russell-crowe.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 10,
+   "output_tokens": 4348,
+   "cache_read_tokens": 172945,
+   "cache_write_tokens": 31825,
+   "turns": 7,
+   "seconds": 30,
+   "cost_usd": 0.1882
   }
  ]
 }
