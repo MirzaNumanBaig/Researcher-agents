@@ -1,20 +1,60 @@
 {
- "updated": "2026-11-28 11:59",
+ "updated": "2026-11-29 12:12",
  "min_posts": 20,
  "platforms": {
   "pinterest": {
-   "status": "learning",
-   "posts": 3,
-   "hours": [],
-   "best_first": [],
-   "best_hour_by_weekday": {}
+   "status": "ready",
+   "posts": 37,
+   "hours": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    14,
+    21,
+    23
+   ],
+   "best_first": [
+    4,
+    5,
+    1,
+    0,
+    21
+   ],
+   "best_hour_by_weekday": {
+    "6": 4,
+    "5": 4,
+    "4": 23
+   }
   },
   "threads": {
-   "status": "learning",
-   "posts": 0,
-   "hours": [],
-   "best_first": [],
-   "best_hour_by_weekday": {}
+   "status": "ready",
+   "posts": 37,
+   "hours": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    14,
+    21,
+    23
+   ],
+   "best_first": [
+    3,
+    4,
+    5,
+    1,
+    0
+   ],
+   "best_hour_by_weekday": {
+    "6": 3,
+    "5": 4,
+    "4": 23
+   }
   }
  }
 }
