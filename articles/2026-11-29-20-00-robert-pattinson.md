@@ -5,7 +5,7 @@ seo_title: "Danny Boyle Bond Villain Pick: Jack O'Connell for 007"
 seo_description: "Danny Boyle's Bond villain pick is Jack O'Connell. He tipped Robert Pattinson for 007 in 2019 and now names who should face him."
 focus_keyword: "Danny Boyle Bond villain"
 permalink: "danny-boyle-bond-villain"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-29 20:00"
 celebrity: "Robert Pattinson"
@@ -14,6 +14,15 @@ tags: ["Robert Pattinson", "James Bond", "Denis Villeneuve", "Tom Hardy"]
 image_prompt: "A dimly lit empty cinema auditorium with red seats and a single beam of projector light cutting through the dark."
 sources:
   - "https://www.cinemablend.com/movies/danny-boyle-said-robert-pattinson-would-make-great-bond-years-ago-now-backing-actor-to-be-villain-jack-oconnell"
+image: "images/2026-11-29-20-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Actor Robert Pattinson at the 75th Berlin International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65808.jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65808.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4100
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-20-00-robert-pattinson-768x432.webp"
+wp_id: 4101
+wp_link: "https://moduscarry.com/danny-boyle-bond-villain/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

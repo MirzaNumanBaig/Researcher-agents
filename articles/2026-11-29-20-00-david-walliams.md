@@ -5,7 +5,7 @@ seo_title: "David Walliams Sinitta Claims: What She Said and Why It Matters"
 seo_description: "David Walliams Sinitta claims: the singer calls his 2013 BGT behaviour 'sinister' as a letter probes HarperCollins' reliance on his books. He denies wrongdoing."
 focus_keyword: "David Walliams Sinitta"
 permalink: "david-walliams-sinitta-harpercollins-reliance"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-29 20:00"
 celebrity: "David Walliams"
@@ -16,6 +16,15 @@ sources:
   - "https://www.aol.co.uk/articles/simon-cowells-ex-recalls-sinister-175900000.html"
   - "https://cwibc.co.id/en/sinitta-walliams-humiliation-claims"
   - "https://www.yorkshirepost.co.uk/news/opinion/letters/harpercollins-reliance-on-david-walliams-book-sales-is-a-cautionary-tale-yorkshire-post-letters-9377539"
+image: "images/2026-11-29-20-00-david-walliams.webp"
+image_alt: "David Walliams: David Walliams"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_(6745348487).jpg\" rel=\"noopener\">Sean Reynolds from Liverpool, United Kingdom</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_(6745348487).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4086
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-20-00-david-walliams-768x432.webp"
+wp_id: 4087
+wp_link: "https://moduscarry.com/david-walliams-sinitta-harpercollins-reliance/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Ray Gunn Netflix Release: 18 December"
 seo_description: "Scarlett Johansson voices Venus Nova in Ray Gunn, arriving on Netflix 18 December, as Jurassic World Rebirth changes streaming homes. Here is the schedule."
 focus_keyword: "Scarlett Johansson Ray Gunn"
 permalink: "scarlett-johansson-ray-gunn-netflix"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-29 20:00"
 celebrity: "Scarlett Johansson"
@@ -16,6 +16,15 @@ sources:
   - "https://www.cbr.com/brad-bird-ray-gunn-netflix-release-december-2026/"
   - "https://www.yahoo.com/entertainment/movies/articles/scarlett-johansson-non-mcu-mega-010000529.html"
   - "https://thedirect.com/article/scarlett-johansson-florence-pugh-marvel-avengers-endgame"
+image: "images/2026-11-29-20-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson at the 64th annual New York Film Festival at Film at Lincoln Center"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-071_(cropped).jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-071_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4108
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-20-00-scarlett-johansson-768x432.webp"
+wp_id: 4109
+wp_link: "https://moduscarry.com/scarlett-johansson-ray-gunn-netflix-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

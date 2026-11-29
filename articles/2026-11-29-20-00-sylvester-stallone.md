@@ -5,7 +5,7 @@ seo_title: "I Play Rocky Costumes: How Stallone's Look Was Rebuilt"
 seo_description: "I Play Rocky costume designer Amy Roth reveals how vintage tanks, jeans and a plaid coat recreate Sylvester Stallone's rise. Read the details."
 focus_keyword: "I Play Rocky costumes"
 permalink: "i-play-rocky-costumes"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-29 20:00"
 celebrity: "Sylvester Stallone"
@@ -14,6 +14,15 @@ tags: ["Sylvester Stallone", "Rocky", "I Play Rocky", "Fashion"]
 image_prompt: "A vintage leather jacket and faded denim jeans hanging on a rack in a dimly lit costume workshop, warm tungsten light, 1970s mood"
 sources:
   - "https://thesetset.com/articles/i-play-rocky-costume-design-amy-roth"
+image: "images/2026-11-29-20-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/7588422376\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/7588422376\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4110
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-20-00-sylvester-stallone-768x432.webp"
+wp_id: 4111
+wp_link: "https://moduscarry.com/i-play-rocky-costumes/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
