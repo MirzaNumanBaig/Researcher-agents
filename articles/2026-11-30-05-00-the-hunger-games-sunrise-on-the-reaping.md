@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Predictable? One Review Says Yes"
 seo_description: "One US review calls Sunrise on the Reaping predictable and faults Joseph Zada's Haymitch. See how that compares with the film's critic scores and box office."
 focus_keyword: "Sunrise on the Reaping predictable"
 permalink: "sunrise-on-the-reaping-predictable"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 05:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"
@@ -15,6 +15,15 @@ image_prompt: "An empty cinema auditorium with red seats and a glowing blank scr
 sources:
   - "https://www.ntdaily.com/dose/the-hunger-games-sunrise-on-the-reaping-disappoints-with-another-predictable-game/article_b42f1eb8-3920-412d-9198-e2ec447d3714.html"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+image: "images/2026-11-30-05-00-the-hunger-games-sunrise-on-the-reaping.webp"
+image_alt: "The Hunger Games: Sunrise on the Reaping: Sunrise on the Reaping Review Calls Hunger Games Prequel Predictable"
+image_credit: "Image: <a href=\"https://www.ntdaily.com/dose/the-hunger-games-sunrise-on-the-reaping-disappoints-with-another-predictable-game/article_b42f1eb8-3920-412d-9198-e2ec447d3714.html\" rel=\"nofollow noopener\">ntdaily.com</a> (cropped)"
+wp_media_id: 4166
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-05-00-the-hunger-games-sunrise-on-the-reaping-768x432.webp"
+wp_id: 4167
+wp_link: "https://moduscarry.com/sunrise-on-the-reaping-predictable/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

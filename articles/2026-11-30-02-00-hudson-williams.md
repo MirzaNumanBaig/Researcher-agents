@@ -5,7 +5,7 @@ seo_title: "Heated Rivalry Bloopers: Hudson Williams and Cast Cut Loose"
 seo_description: "The Heated Rivalry bloopers are here, with Hudson Williams and Connor Storrie, plus what Jacob Tierney says about Season 2 and its new cast."
 focus_keyword: "Heated Rivalry bloopers"
 permalink: "heated-rivalry-bloopers"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 02:00"
 celebrity: "Hudson Williams"
@@ -14,6 +14,15 @@ tags: ["Hudson Williams", "Connor Storrie", "Heated Rivalry"]
 image_prompt: "An empty hockey rink at night with the lights glowing over the ice and a single stick leaning on the boards."
 sources:
   - "https://bleedingcool.com/tv/heated-rivalry-serves-up-season-1-bloopers-storrie-williams-more/"
+image: "images/2026-11-30-02-00-hudson-williams.webp"
+image_alt: "Hudson Williams: Hudson Williams during Making Waves at TIFF2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(20).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(20).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4130
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-02-00-hudson-williams-768x432.webp"
+wp_id: 4131
+wp_link: "https://moduscarry.com/heated-rivalry-bloopers-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

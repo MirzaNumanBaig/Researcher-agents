@@ -5,7 +5,7 @@ seo_title: "Alexander Skarsgård Wicker Box Office: Screens Cut at 94%"
 seo_description: "Alexander Skarsgård's Wicker has dropped from 2,374 to 257 US cinemas despite a 94% Rotten Tomatoes score. Here is what the numbers show."
 focus_keyword: "Alexander Skarsgård Wicker"
 permalink: "alexander-skarsgard-wicker-box-office"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 05:00"
 celebrity: "Alexander Skarsgård"
@@ -14,6 +14,15 @@ tags: ["Alexander Skarsgård", "Wicker", "Elizabeth Debicki", "Box Office"]
 image_prompt: "A quiet cinema foyer at night with a glowing poster light box, empty seats visible through the open doors, and warm lamplight on the carpet."
 sources:
   - "https://movieweb.com/wicker-box-office-november-2026/"
+image: "images/2026-11-30-05-00-alexander-skarsg-rd.webp"
+image_alt: "Alexander Skarsg\u00e5rd: Alexander Skarsg\u00e5rd speaking at the 2012 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Alexander_Skarsgard_2012.jpg\" rel=\"noopener\">Gage Skidmore from Peoria, AZ, United States of America</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Alexander_Skarsgard_2012.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4146
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-05-00-alexander-skarsg-rd-768x432.webp"
+wp_id: 4147
+wp_link: "https://moduscarry.com/alexander-skarsgard-wicker-box-office/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

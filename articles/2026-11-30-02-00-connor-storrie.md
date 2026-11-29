@@ -5,7 +5,7 @@ seo_title: "Heated Rivalry Bloopers: Connor Storrie Season 1 Reel"
 seo_description: "The Heated Rivalry bloopers are here, with Connor Storrie and Hudson Williams cutting loose, plus new Season 2 comments from creator Jacob Tierney."
 focus_keyword: "Heated Rivalry bloopers"
 permalink: "heated-rivalry-bloopers"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 02:00"
 celebrity: "Connor Storrie"
@@ -14,6 +14,15 @@ tags: ["Connor Storrie", "Hudson Williams", "Heated Rivalry"]
 image_prompt: "An empty ice hockey rink at night with bright overhead lights and a lone stick resting on the boards"
 sources:
   - "https://bleedingcool.com/tv/heated-rivalry-serves-up-season-1-bloopers-storrie-williams-more/"
+image: "images/2026-11-30-02-00-connor-storrie.webp"
+image_alt: "Connor Storrie: Connor Storrie at the Toronto premier of Heated Rivalry on November 24, 2025. Photo by Tara_taralynn"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn_(cropped).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4126
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-02-00-connor-storrie-768x432.webp"
+wp_id: 4127
+wp_link: "https://moduscarry.com/heated-rivalry-bloopers/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

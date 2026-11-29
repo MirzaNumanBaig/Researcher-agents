@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Crime 101 Tops Prime Video in 2026"
 seo_description: "Chris Hemsworth's Crime 101 is Prime Video's most-watched film of 2026 after a weak box office run. Here is how it turned around."
 focus_keyword: "Chris Hemsworth Crime 101"
 permalink: "chris-hemsworth-crime-101-streaming"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 05:00"
 celebrity: "Chris Hemsworth"
@@ -15,6 +15,15 @@ image_prompt: "A dusty Los Angeles freeway at golden hour with a lone sports car
 sources:
   - "https://www.cbr.com/chris-hemsworth-crime-101-thriller-is-prime-videos-biggest-movie-of-the-year/"
   - "https://www.yahoo.com/entertainment/movies/articles/chris-hemsworth-dakota-johnson-underrated-173000549.html"
+image: "images/2026-11-30-05-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/7400860530\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/7400860530\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4150
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-05-00-chris-hemsworth-768x432.webp"
+wp_id: 4151
+wp_link: "https://moduscarry.com/chris-hemsworth-crime-101-streaming/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

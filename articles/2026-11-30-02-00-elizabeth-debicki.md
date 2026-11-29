@@ -5,7 +5,7 @@ seo_title: "Elizabeth Debicki Irish Roots: Brad Pitt, Fincher, Tarantino"
 seo_description: "Elizabeth Debicki talks Irish roots, her Polish father and working with Brad Pitt, David Fincher and Quentin Tarantino on Cliff Booth. Read more."
 focus_keyword: "Elizabeth Debicki Irish roots"
 permalink: "elizabeth-debicki-irish-roots"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 02:00"
 celebrity: "Elizabeth Debicki"
@@ -14,6 +14,15 @@ tags: ["Elizabeth Debicki", "Brad Pitt", "David Fincher", "Netflix"]
 image_prompt: "An empty IMAX cinema auditorium with a glowing screen and rows of red seats, warm light in the aisles"
 sources:
   - "https://www.rte.ie/entertainment/2026/1129/1601050-debicki-on-the-nostalgic-storytelling-of-her-irish-roots/"
+image: "images/2026-11-30-02-00-elizabeth-debicki.webp"
+image_alt: "Elizabeth Debicki: Elizabeth Debicki on Irish Roots and Working With Brad Pitt"
+image_credit: "Image: <a href=\"https://www.rte.ie/entertainment/2026/1129/1601050-debicki-on-the-nostalgic-storytelling-of-her-irish-roots/\" rel=\"nofollow noopener\">RTE.ie</a> (cropped)"
+wp_media_id: 4128
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-02-00-elizabeth-debicki-768x432.webp"
+wp_id: 4129
+wp_link: "https://moduscarry.com/elizabeth-debicki-irish-roots/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

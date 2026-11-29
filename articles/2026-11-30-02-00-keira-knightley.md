@@ -5,7 +5,7 @@ seo_title: "Keira Knightley Bob: How to Recreate the Flicked Look"
 seo_description: "Keira Knightley's bob for the Black Doves premiere has soft waves and flicked ends. Stylist Luke Hersheson shares the steps to recreate it at home."
 focus_keyword: "Keira Knightley bob"
 permalink: "keira-knightley-bob"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 02:00"
 celebrity: "Keira Knightley"
@@ -14,6 +14,15 @@ tags: ["Keira Knightley", "Black Doves", "Fashion"]
 image_prompt: "A quiet hair salon at golden hour with a round mirror, a curling tong and a styling brush on a marble counter."
 sources:
   - "https://www.womanandhome.com/beauty/hair/keira-knightley-bob/"
+image: "images/2026-11-30-02-00-keira-knightley.webp"
+image_alt: "Keira Knightley: Keira Knightley smoking 3"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/9355127@N07/35392595510\" rel=\"noopener\">Nicholas R. Andrew</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" rel=\"noopener\">Public domain</a>, via <a href=\"https://www.flickr.com/photos/9355127@N07/35392595510\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4136
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-02-00-keira-knightley-768x432.webp"
+wp_id: 4137
+wp_link: "https://moduscarry.com/keira-knightley-bob/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

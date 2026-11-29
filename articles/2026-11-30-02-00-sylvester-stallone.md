@@ -5,7 +5,7 @@ seo_title: "Sylvester Stallone I Play Rocky: Farrelly's New Film"
 seo_description: "Sylvester Stallone I Play Rocky: how Peter Farrelly's film retells the making of Rocky, and how Anthony Ippolito prepared to play a young Stallone."
 focus_keyword: "Sylvester Stallone I Play Rocky"
 permalink: "sylvester-stallone-i-play-rocky-ippolito"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 02:00"
 celebrity: "Sylvester Stallone"
@@ -15,6 +15,15 @@ image_prompt: "An empty boxing gym at dawn with a worn punching bag, a typewrite
 sources:
   - "https://www.yahoo.com/entertainment/movies/articles/play-rocky-untold-struggles-brought-113800330.html"
   - "https://www.ynetnews.com/culture/article/sjp5m8ty7g"
+image: "images/2026-11-30-02-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/4840620570\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/4840620570\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4144
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-02-00-sylvester-stallone-768x432.webp"
+wp_id: 4145
+wp_link: "https://moduscarry.com/sylvester-stallone-i-play-rocky-ippolito/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
