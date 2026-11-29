@@ -23,6 +23,7 @@ wp_id: 4101
 wp_link: "https://moduscarry.com/danny-boyle-bond-villain/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

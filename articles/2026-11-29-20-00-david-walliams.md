@@ -25,6 +25,7 @@ wp_id: 4087
 wp_link: "https://moduscarry.com/david-walliams-sinitta-harpercollins-reliance/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
