@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-15",
-   "time": "2026-11-15T21:41:18+00:00",
-   "batch": "2026-11-16 07:00",
-   "celebrity": "Seth Rogen",
-   "article": "2026-11-16-07-00-seth-rogen.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3616,
-   "cache_read_tokens": 117409,
-   "cache_write_tokens": 26125,
-   "turns": 7,
-   "seconds": 26,
-   "cost_usd": 0.1526
-  },
-  {
-   "date": "2026-11-15",
    "time": "2026-11-15T21:42:40+00:00",
    "batch": "2026-11-16 07:00",
    "celebrity": "Sylvester Stallone",
@@ -23999,6 +23983,22 @@
    "turns": 8,
    "seconds": 28,
    "cost_usd": 0.1668
+  },
+  {
+   "date": "2026-11-30",
+   "time": "2026-11-30T01:32:56+00:00",
+   "batch": "2026-11-30 12:00",
+   "celebrity": "Mckenna Grace",
+   "article": "2026-11-30-12-00-mckenna-grace.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 4440,
+   "cache_read_tokens": 129685,
+   "cache_write_tokens": 31144,
+   "turns": 7,
+   "seconds": 31,
+   "cost_usd": 0.1821
   }
  ]
 }
