@@ -23,6 +23,7 @@ wp_id: 4147
 wp_link: "https://moduscarry.com/alexander-skarsgard-wicker-box-office/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

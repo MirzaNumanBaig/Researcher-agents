@@ -24,6 +24,7 @@ wp_id: 4151
 wp_link: "https://moduscarry.com/chris-hemsworth-crime-101-streaming/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
