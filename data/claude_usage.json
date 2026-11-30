@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-16",
-   "time": "2026-11-16T18:15:06+00:00",
-   "batch": "2026-11-17 04:00",
-   "celebrity": "Dane Cook",
-   "article": "2026-11-17-04-00-dane-cook.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 10,
-   "output_tokens": 3358,
-   "cache_read_tokens": 154199,
-   "cache_write_tokens": 25969,
-   "turns": 8,
-   "seconds": 33,
-   "cost_usd": 0.153
-  },
-  {
-   "date": "2026-11-16",
    "time": "2026-11-16T18:18:05+00:00",
    "batch": "2026-11-17 04:00",
    "celebrity": "David Walliams",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 25,
    "cost_usd": 0.1465
+  },
+  {
+   "date": "2026-11-30",
+   "time": "2026-11-30T11:50:21+00:00",
+   "batch": "2026-11-30 21:00",
+   "celebrity": "Zara Larsson",
+   "article": "2026-11-30-21-00-zara-larsson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 12,
+   "output_tokens": 1012,
+   "cache_read_tokens": 153384,
+   "cache_write_tokens": 21511,
+   "turns": 8,
+   "seconds": 12,
+   "cost_usd": 0.1122
   }
  ]
 }
