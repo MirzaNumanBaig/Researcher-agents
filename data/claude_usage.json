@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-15",
-   "time": "2026-11-15T21:24:50+00:00",
-   "batch": "2026-11-16 07:00",
-   "celebrity": "Martin McDonagh",
-   "article": "2026-11-16-07-00-martin-mcdonagh.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 1014,
-   "cache_read_tokens": 146314,
-   "cache_write_tokens": 20345,
-   "turns": 8,
-   "seconds": 11,
-   "cost_usd": 0.1063
-  },
-  {
-   "date": "2026-11-15",
    "time": "2026-11-15T21:25:34+00:00",
    "batch": "2026-11-16 07:00",
    "celebrity": "Mckenna Grace",
@@ -23999,6 +23983,22 @@
    "turns": 9,
    "seconds": 36,
    "cost_usd": 0.2416
+  },
+  {
+   "date": "2026-11-30",
+   "time": "2026-11-30T01:14:58+00:00",
+   "batch": "2026-11-30 12:00",
+   "celebrity": "Denis Villeneuve",
+   "article": "2026-11-30-12-00-denis-villeneuve.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 16,
+   "output_tokens": 1691,
+   "cache_read_tokens": 236324,
+   "cache_write_tokens": 25387,
+   "turns": 10,
+   "seconds": 26,
+   "cost_usd": 0.156
   }
  ]
 }
