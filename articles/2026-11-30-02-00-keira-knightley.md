@@ -23,6 +23,7 @@ wp_id: 4137
 wp_link: "https://moduscarry.com/keira-knightley-bob/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

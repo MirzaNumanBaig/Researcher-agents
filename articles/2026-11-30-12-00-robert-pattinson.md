@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Batman Part II Set Photos After Bond Casting"
 seo_description: "Robert Pattinson Batman Part II set photos show a shorter-haired Bruce Wayne in London, the first since his James Bond casting. Here is what we know."
 focus_keyword: "Robert Pattinson Batman Part II"
 permalink: "robert-pattinson-batman-part-ii-set-photos"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 12:00"
 celebrity: "Robert Pattinson"
@@ -15,6 +15,15 @@ image_prompt: "A rain-soaked Gothic city skyline at night with a glowing bat-sha
 sources:
   - "https://screenrant.com/robert-pattinson-the-batman-2-set-photos-return/"
   - "https://www.vice.com/en/article/3-artists-who-should-sing-the-theme-song-for-the-next-james-bond-with-robert-pattinson/"
+image: "images/2026-11-30-12-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Actor Robert Pattinson at the 75th Berlin International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65806.jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65806.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4184
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-12-00-robert-pattinson-768x432.webp"
+wp_id: 4185
+wp_link: "https://moduscarry.com/robert-pattinson-batman-part-ii-set-photos/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

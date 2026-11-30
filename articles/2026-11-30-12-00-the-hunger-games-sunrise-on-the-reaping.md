@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Streaming Date and Predictions"
 seo_description: "When will Sunrise on the Reaping stream? No date is official, but digital is tipped for January 2027 and Starz for March. See the predictions."
 focus_keyword: "Sunrise on the Reaping streaming"
 permalink: "sunrise-on-the-reaping-streaming"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 12:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"
@@ -15,6 +15,15 @@ image_prompt: "An empty cinema auditorium with a glowing screen and rows of red 
 sources:
   - "https://poppednews.com/2026/11/29/when-is-hunger-games-sunrise-on-the-reaping-streaming/"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+image: "images/2026-11-30-12-00-the-hunger-games-sunrise-on-the-reaping.webp"
+image_alt: "The Hunger Games: Sunrise on the Reaping: Sunrise on the Reaping Streaming Date: When to Expect It"
+image_credit: "Image: <a href=\"https://poppednews.com/2026/11/29/when-is-hunger-games-sunrise-on-the-reaping-streaming/\" rel=\"nofollow noopener\">poppednews.com</a> (cropped)"
+wp_media_id: 4190
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-12-00-the-hunger-games-sunrise-on-the-reaping-768x432.webp"
+wp_id: 4191
+wp_link: "https://moduscarry.com/sunrise-on-the-reaping-streaming/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

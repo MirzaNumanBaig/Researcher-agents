@@ -5,7 +5,7 @@ seo_title: "Elizabeth Debicki Karen Crosby: Cliff Booth Review"
 seo_description: "Elizabeth Debicki Karen Crosby gets the best notices in a Fort Worth Report review of David Fincher's Cliff Booth sequel. Here is what it says."
 focus_keyword: "Elizabeth Debicki Karen Crosby"
 permalink: "elizabeth-debicki-karen-crosby"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 12:00"
 celebrity: "Elizabeth Debicki"
@@ -14,6 +14,15 @@ tags: ["Elizabeth Debicki", "Cliff Booth", "David Fincher", "Brad Pitt", "Quenti
 image_prompt: "An empty 1970s-style revival cinema with a glowing screen, red seats and a vintage projector beam in the dark"
 sources:
   - "https://fortworthreport.org/2026/11/29/the-further-mis-adventures-of-cliff-booth-review-tarantinos-dna-is-all-but-gone-but-pitt-and-debicki-are-fun-to-watch/"
+image: "images/2026-11-30-12-00-elizabeth-debicki.webp"
+image_alt: "Elizabeth Debicki: Elizabeth Debicki Steals Cliff Booth, Says Fort Worth Review"
+image_credit: "Image: <a href=\"https://fortworthreport.org/2026/11/29/the-further-mis-adventures-of-cliff-booth-review-tarantinos-dna-is-all-but-gone-but-pitt-and-debicki-are-fun-to-watch/\" rel=\"nofollow noopener\">fortworthreport.org</a> (cropped)"
+wp_media_id: 4176
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-12-00-elizabeth-debicki-768x432.webp"
+wp_id: 4177
+wp_link: "https://moduscarry.com/elizabeth-debicki-karen-crosby-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
