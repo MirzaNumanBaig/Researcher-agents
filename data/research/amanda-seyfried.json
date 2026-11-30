@@ -1,0 +1,210 @@
+{
+ "name": "Amanda Seyfried",
+ "qid": "Q189226",
+ "description": "American actress (born 1985)",
+ "wikipedia_editions": 87,
+ "born": "1985-12-03",
+ "birthplace": "Allentown",
+ "occupations": [
+  "actor",
+  "singer",
+  "television actor",
+  "film actor",
+  "singer-songwriter",
+  "model",
+  "composer",
+  "voice actor"
+ ],
+ "relationships": [
+  {
+   "name": "Justin Long",
+   "qid": "Q298672",
+   "kind": "partner",
+   "start": "2013-00-00",
+   "end": "2015-09-00",
+   "ended_by": "",
+   "fame": 48
+  },
+  {
+   "name": "Thomas Sadoski",
+   "qid": "Q3525542",
+   "kind": "partner",
+   "start": "2015-00-00",
+   "end": "2026-00-00",
+   "ended_by": "",
+   "fame": 22
+  },
+  {
+   "name": "Thomas Sadoski",
+   "qid": "Q3525542",
+   "kind": "spouse",
+   "start": "2017-00-00",
+   "end": "2026-00-00",
+   "ended_by": "",
+   "fame": 22
+  }
+ ],
+ "family": {
+  "children_recorded": 2,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [
+  {
+   "title": "The Testament of Ann Lee",
+   "qid": "Q131441164",
+   "date": "2026-03-12",
+   "type": "film",
+   "directors": [
+    "Mona Fastvold"
+   ]
+  },
+  {
+   "title": "The Housemaid",
+   "qid": "Q131630491",
+   "date": "2026-01-15",
+   "type": "film",
+   "directors": [
+    "Paul Feig"
+   ]
+  },
+  {
+   "title": "I Don't Understand You",
+   "qid": "Q124537941",
+   "date": "2025-06-06",
+   "type": "film",
+   "directors": []
+  },
+  {
+   "title": "Seven Veils",
+   "qid": "Q120752067",
+   "date": "2025-03-07",
+   "type": "film",
+   "directors": [
+    "Atom Egoyan"
+   ]
+  },
+  {
+   "title": "My Ex-Friend's Wedding",
+   "qid": "Q124855580",
+   "date": "2024-05-10",
+   "type": "film",
+   "directors": [
+    "Kay Cannon"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Mona Fastvold",
+   "projects": 1
+  },
+  {
+   "name": "Paul Feig",
+   "projects": 1
+  },
+  {
+   "name": "Atom Egoyan",
+   "projects": 1
+  },
+  {
+   "name": "Kay Cannon",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Liam Neeson",
+   "qid": "Q58444",
+   "projects": 3,
+   "fame": 98
+  },
+  {
+   "name": "Russell Crowe",
+   "qid": "Q129817",
+   "projects": 2,
+   "fame": 125
+  },
+  {
+   "name": "Hugh Skinner",
+   "qid": "Q5932695",
+   "projects": 2,
+   "fame": 15
+  },
+  {
+   "name": "Diane Keaton",
+   "qid": "Q102642",
+   "projects": 2,
+   "fame": 100
+  },
+  {
+   "name": "Jennifer Carpenter",
+   "qid": "Q230641",
+   "projects": 2,
+   "fame": 48
+  },
+  {
+   "name": "Wes Bentley",
+   "qid": "Q368037",
+   "projects": 2,
+   "fame": 39
+  },
+  {
+   "name": "Olivia Wilde",
+   "qid": "Q200355",
+   "projects": 2,
+   "fame": 79
+  },
+  {
+   "name": "Rachel Roberts",
+   "qid": "Q261556",
+   "projects": 2,
+   "fame": 17
+  },
+  {
+   "name": "Ralph Garman",
+   "qid": "Q1187274",
+   "projects": 2,
+   "fame": 20
+  },
+  {
+   "name": "Gary Oldman",
+   "qid": "Q83492",
+   "projects": 2,
+   "fame": 103
+  },
+  {
+   "name": "Patrick Stewart",
+   "qid": "Q16296",
+   "projects": 2,
+   "fame": 93
+  },
+  {
+   "name": "Michael Angarano",
+   "qid": "Q317024",
+   "projects": 2,
+   "fame": 35
+  },
+  {
+   "name": "Adam Levine",
+   "qid": "Q219631",
+   "projects": 2,
+   "fame": 73
+  },
+  {
+   "name": "Aaron Paul",
+   "qid": "Q302491",
+   "projects": 2,
+   "fame": 58
+  },
+  {
+   "name": "Joel Edgerton",
+   "qid": "Q381768",
+   "projects": 2,
+   "fame": 40
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-11-30"
+}

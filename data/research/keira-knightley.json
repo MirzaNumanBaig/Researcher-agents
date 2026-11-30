@@ -1,0 +1,186 @@
+{
+ "name": "Keira Knightley",
+ "qid": "Q42581",
+ "description": "British actress (born 1985)",
+ "wikipedia_editions": 108,
+ "born": "1985-03-26",
+ "birthplace": "Teddington",
+ "occupations": [
+  "actor",
+  "television actor",
+  "film actor",
+  "voice actor",
+  "stage actor",
+  "singer",
+  "musician",
+  "children's writer"
+ ],
+ "relationships": [
+  {
+   "name": "Jamie Dornan",
+   "qid": "Q976022",
+   "kind": "partner",
+   "start": "2003-00-00",
+   "end": "2005-00-00",
+   "ended_by": "",
+   "fame": 51
+  },
+  {
+   "name": "Rupert Friend",
+   "qid": "Q314659",
+   "kind": "partner",
+   "start": "2006-00-00",
+   "end": "2010-00-00",
+   "ended_by": "",
+   "fame": 37
+  },
+  {
+   "name": "James Righton",
+   "qid": "Q5925855",
+   "kind": "spouse",
+   "start": "2013-05-04",
+   "end": "",
+   "ended_by": "",
+   "fame": 11
+  },
+  {
+   "name": "Del Synnott",
+   "qid": "Q5253002",
+   "kind": "partner",
+   "start": "",
+   "end": "",
+   "ended_by": "",
+   "fame": 2
+  }
+ ],
+ "family": {
+  "children_recorded": 0,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [
+  {
+   "title": "The Woman in Cabin 10",
+   "qid": "Q126119788",
+   "date": "2025-10-10",
+   "type": "film",
+   "directors": [
+    "Simon Stone"
+   ]
+  },
+  {
+   "title": "Boston Strangler",
+   "qid": "Q110010607",
+   "date": "2023-03-17",
+   "type": "film",
+   "directors": [
+    "Matt Ruskin"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Simon Stone",
+   "projects": 1
+  },
+  {
+   "name": "Matt Ruskin",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Colin Firth",
+   "qid": "Q162492",
+   "projects": 3,
+   "fame": 85
+  },
+  {
+   "name": "Matthew Goode",
+   "qid": "Q317337",
+   "projects": 3,
+   "fame": 43
+  },
+  {
+   "name": "Helen Mirren",
+   "qid": "Q349391",
+   "projects": 3,
+   "fame": 103
+  },
+  {
+   "name": "Matthew Macfadyen",
+   "qid": "Q314954",
+   "projects": 2,
+   "fame": 41
+  },
+  {
+   "name": "Domhnall Gleeson",
+   "qid": "Q456047",
+   "projects": 2,
+   "fame": 51
+  },
+  {
+   "name": "Pip Torrens",
+   "qid": "Q1387430",
+   "projects": 2,
+   "fame": 16
+  },
+  {
+   "name": "Kenneth Branagh",
+   "qid": "Q55294",
+   "projects": 2,
+   "fame": 70
+  },
+  {
+   "name": "Sam Worthington",
+   "qid": "Q82085",
+   "projects": 2,
+   "fame": 72
+  },
+  {
+   "name": "Lucy Punch",
+   "qid": "Q261579",
+   "projects": 2,
+   "fame": 32
+  },
+  {
+   "name": "Tom Mison",
+   "qid": "Q2589077",
+   "projects": 2,
+   "fame": 22
+  },
+  {
+   "name": "Stephen Graham",
+   "qid": "Q442547",
+   "projects": 2,
+   "fame": 40
+  },
+  {
+   "name": "Alexander Scheer",
+   "qid": "Q1555527",
+   "projects": 2,
+   "fame": 15
+  },
+  {
+   "name": "Tom Goodman-Hill",
+   "qid": "Q7815969",
+   "projects": 2,
+   "fame": 16
+  },
+  {
+   "name": "Emily Watson",
+   "qid": "Q229535",
+   "projects": 2,
+   "fame": 57
+  },
+  {
+   "name": "Jason Clarke",
+   "qid": "Q402764",
+   "projects": 2,
+   "fame": 40
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-11-30"
+}

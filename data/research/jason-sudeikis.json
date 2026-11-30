@@ -1,0 +1,160 @@
+{
+ "name": "Jason Sudeikis",
+ "qid": "Q14539",
+ "description": "American actor and comedian",
+ "wikipedia_editions": 50,
+ "born": "1975-09-18",
+ "birthplace": "Fairfax",
+ "occupations": [
+  "actor",
+  "television actor",
+  "film actor",
+  "comedian",
+  "voice actor",
+  "screenwriter"
+ ],
+ "relationships": [
+  {
+   "name": "Kay Cannon",
+   "qid": "Q4251124",
+   "kind": "spouse",
+   "start": "2004-00-00",
+   "end": "2010-00-00",
+   "ended_by": "Q93190",
+   "fame": 15
+  },
+  {
+   "name": "Olivia Wilde",
+   "qid": "Q200355",
+   "kind": "partner",
+   "start": "2011-11-00",
+   "end": "2020-11-00",
+   "ended_by": "",
+   "fame": 79
+  }
+ ],
+ "family": {
+  "children_recorded": 1,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [
+  {
+   "title": "Saturday Night Live 50th Anniversary Special",
+   "qid": "Q131806449",
+   "date": "2025-02-16",
+   "type": "television special",
+   "directors": []
+  },
+  {
+   "title": "Fool's Paradise",
+   "qid": "Q60737548",
+   "date": "2023-05-12",
+   "type": "film",
+   "directors": [
+    "Charlie Day"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Charlie Day",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Jennifer Aniston",
+   "qid": "Q32522",
+   "projects": 5,
+   "fame": 128
+  },
+  {
+   "name": "Will Forte",
+   "qid": "Q1319744",
+   "projects": 5,
+   "fame": 34
+  },
+  {
+   "name": "Charlie Day",
+   "qid": "Q365915",
+   "projects": 4,
+   "fame": 37
+  },
+  {
+   "name": "Kristen Wiig",
+   "qid": "Q231382",
+   "projects": 4,
+   "fame": 59
+  },
+  {
+   "name": "Jason Bateman",
+   "qid": "Q284636",
+   "projects": 3,
+   "fame": 110
+  },
+  {
+   "name": "Lindsay Sloane",
+   "qid": "Q469914",
+   "projects": 3,
+   "fame": 22
+  },
+  {
+   "name": "Christoph Waltz",
+   "qid": "Q76819",
+   "projects": 3,
+   "fame": 80
+  },
+  {
+   "name": "Zach Galifianakis",
+   "qid": "Q139325",
+   "projects": 3,
+   "fame": 50
+  },
+  {
+   "name": "Stephen Merchant",
+   "qid": "Q23814",
+   "projects": 2,
+   "fame": 28
+  },
+  {
+   "name": "Q147077",
+   "qid": "Q147077",
+   "projects": 2,
+   "fame": 114
+  },
+  {
+   "name": "Gerard Butler",
+   "qid": "Q169982",
+   "projects": 2,
+   "fame": 73
+  },
+  {
+   "name": "Zen Gesner",
+   "qid": "Q189438",
+   "projects": 2,
+   "fame": 17
+  },
+  {
+   "name": "Elizabeth Banks",
+   "qid": "Q219373",
+   "projects": 2,
+   "fame": 71
+  },
+  {
+   "name": "Leslie Bibb",
+   "qid": "Q239453",
+   "projects": 2,
+   "fame": 43
+  },
+  {
+   "name": "Common",
+   "qid": "Q286022",
+   "projects": 2,
+   "fame": 38
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-11-30"
+}

@@ -1,5 +1,5 @@
 {
- "built": "2026-11-23",
+ "built": "2026-11-30",
  "celebrities": [
   {
    "name": "Margot Robbie",
@@ -384,9 +384,149 @@
    "relationships": 0,
    "children_recorded": 0,
    "wikipedia_editions": 9
+  },
+  {
+   "name": "Bob Dylan",
+   "qid": "Q392",
+   "upcoming": 0,
+   "relationships": 5,
+   "children_recorded": 2,
+   "wikipedia_editions": 185
+  },
+  {
+   "name": "Inde Navarrette",
+   "qid": "Q106932301",
+   "upcoming": 0,
+   "relationships": 0,
+   "children_recorded": 0,
+   "wikipedia_editions": 39
+  },
+  {
+   "name": "Georgina Baillie",
+   "qid": "Q110370815",
+   "upcoming": 0,
+   "relationships": 0,
+   "children_recorded": 0,
+   "wikipedia_editions": 2
+  },
+  {
+   "name": "Ben Whishaw",
+   "qid": "Q342617",
+   "upcoming": 0,
+   "relationships": 1,
+   "children_recorded": 0,
+   "wikipedia_editions": 52
+  },
+  {
+   "name": "Johnny Flynn",
+   "qid": "Q3893931",
+   "upcoming": 1,
+   "relationships": 0,
+   "children_recorded": 0,
+   "wikipedia_editions": 25
+  },
+  {
+   "name": "Keira Knightley",
+   "qid": "Q42581",
+   "upcoming": 0,
+   "relationships": 4,
+   "children_recorded": 0,
+   "wikipedia_editions": 108
+  },
+  {
+   "name": "James Blunt",
+   "qid": "Q130799",
+   "upcoming": 0,
+   "relationships": 1,
+   "children_recorded": 0,
+   "wikipedia_editions": 71
+  },
+  {
+   "name": "Amanda Seyfried",
+   "qid": "Q189226",
+   "upcoming": 0,
+   "relationships": 3,
+   "children_recorded": 2,
+   "wikipedia_editions": 87
+  },
+  {
+   "name": "Bug Hall",
+   "qid": "Q766325",
+   "upcoming": 0,
+   "relationships": 0,
+   "children_recorded": 0,
+   "wikipedia_editions": 21
+  },
+  {
+   "name": "Sam Rockwell",
+   "qid": "Q316446",
+   "upcoming": 0,
+   "relationships": 0,
+   "children_recorded": 0,
+   "wikipedia_editions": 65
+  },
+  {
+   "name": "Scarlett Johansson",
+   "qid": "Q34436",
+   "upcoming": 3,
+   "relationships": 6,
+   "children_recorded": 1,
+   "wikipedia_editions": 158
+  },
+  {
+   "name": "Jason Sudeikis",
+   "qid": "Q14539",
+   "upcoming": 0,
+   "relationships": 2,
+   "children_recorded": 1,
+   "wikipedia_editions": 50
   }
  ],
  "expansion_candidates": [
+  {
+   "name": "Q147077",
+   "connected_to": [
+    "David Walliams",
+    "Druski",
+    "Jason Sudeikis",
+    "Ryan Gosling"
+   ],
+   "links": 4,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 114
+  },
+  {
+   "name": "Samuel L. Jackson",
+   "connected_to": [
+    "Chris Hemsworth",
+    "Sam Rockwell",
+    "Sandra Oh",
+    "Scarlett Johansson"
+   ],
+   "links": 4,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 99
+  },
+  {
+   "name": "Olivia Wilde",
+   "connected_to": [
+    "Amanda Seyfried",
+    "Jason Sudeikis",
+    "Sam Rockwell",
+    "Seth Rogen"
+   ],
+   "links": 4,
+   "roles": [
+    "co-star",
+    "director",
+    "partner/spouse"
+   ],
+   "wikipedia_editions": 79
+  },
   {
    "name": "Elle Fanning",
    "connected_to": [
@@ -402,6 +542,21 @@
    "wikipedia_editions": 71
   },
   {
+   "name": "Elizabeth Banks",
+   "connected_to": [
+    "Jason Sudeikis",
+    "Kristofer Hivju",
+    "Liam Hemsworth",
+    "Rebel Wilson"
+   ],
+   "links": 4,
+   "roles": [
+    "co-star",
+    "director"
+   ],
+   "wikipedia_editions": 71
+  },
+  {
    "name": "Greta Gerwig",
    "connected_to": [
     "Margot Robbie",
@@ -413,6 +568,20 @@
    "roles": [
     "co-star",
     "director"
+   ],
+   "wikipedia_editions": 68
+  },
+  {
+   "name": "Dave Bautista",
+   "connected_to": [
+    "Inde Navarrette",
+    "Pamela Anderson",
+    "Russell Crowe",
+    "Sylvester Stallone"
+   ],
+   "links": 4,
+   "roles": [
+    "co-star"
    ],
    "wikipedia_editions": 68
   },
@@ -459,11 +628,24 @@
    "wikipedia_editions": 128
   },
   {
-   "name": "Q147077",
+   "name": "Jeremy Renner",
    "connected_to": [
-    "David Walliams",
-    "Druski",
-    "Ryan Gosling"
+    "Chris Hemsworth",
+    "Ingrid Bolsø Berdal",
+    "Scarlett Johansson"
+   ],
+   "links": 3,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 126
+  },
+  {
+   "name": "Robert Downey Jr.",
+   "connected_to": [
+    "Chris Hemsworth",
+    "Rachel McAdams",
+    "Scarlett Johansson"
    ],
    "links": 3,
    "roles": [
@@ -485,6 +667,19 @@
    "wikipedia_editions": 113
   },
   {
+   "name": "Diane Keaton",
+   "connected_to": [
+    "Alisha Boe",
+    "Amanda Seyfried",
+    "Martin Short"
+   ],
+   "links": 3,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 100
+  },
+  {
    "name": "Christian Bale",
    "connected_to": [
     "Heath Ledger",
@@ -496,6 +691,46 @@
     "co-star"
    ],
    "wikipedia_editions": 99
+  },
+  {
+   "name": "Chris Evans",
+   "connected_to": [
+    "Chris Hemsworth",
+    "Mckenna Grace",
+    "Scarlett Johansson"
+   ],
+   "links": 3,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 99
+  },
+  {
+   "name": "Liam Neeson",
+   "connected_to": [
+    "Amanda Seyfried",
+    "Pamela Anderson",
+    "Sam Worthington"
+   ],
+   "links": 3,
+   "roles": [
+    "co-star",
+    "partner/spouse"
+   ],
+   "wikipedia_editions": 98
+  },
+  {
+   "name": "Patrick Stewart",
+   "connected_to": [
+    "Amanda Seyfried",
+    "Martin Short",
+    "Ryan Reynolds"
+   ],
+   "links": 3,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 93
   },
   {
    "name": "Benedict Cumberbatch",
@@ -522,6 +757,19 @@
     "co-star"
    ],
    "wikipedia_editions": 90
+  },
+  {
+   "name": "Mark Ruffalo",
+   "connected_to": [
+    "Chris Hemsworth",
+    "Mckenna Grace",
+    "Scarlett Johansson"
+   ],
+   "links": 3,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 89
   },
   {
    "name": "Ian McShane",
@@ -561,33 +809,6 @@
     "co-star"
    ],
    "wikipedia_editions": 83
-  },
-  {
-   "name": "Elizabeth Banks",
-   "connected_to": [
-    "Kristofer Hivju",
-    "Liam Hemsworth",
-    "Rebel Wilson"
-   ],
-   "links": 3,
-   "roles": [
-    "co-star",
-    "director"
-   ],
-   "wikipedia_editions": 70
-  },
-  {
-   "name": "Dave Bautista",
-   "connected_to": [
-    "Pamela Anderson",
-    "Russell Crowe",
-    "Sylvester Stallone"
-   ],
-   "links": 3,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 68
   },
   {
    "name": "Channing Tatum",
@@ -630,6 +851,32 @@
    "wikipedia_editions": 57
   },
   {
+   "name": "Anthony Mackie",
+   "connected_to": [
+    "Chris Hemsworth",
+    "Nathan Fielder",
+    "Scarlett Johansson"
+   ],
+   "links": 3,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 56
+  },
+  {
+   "name": "Danny Huston",
+   "connected_to": [
+    "Bug Hall",
+    "Pamela Anderson",
+    "Sam Worthington"
+   ],
+   "links": 3,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 45
+  },
+  {
    "name": "Rainer Bock",
    "connected_to": [
     "Ingrid Bolsø Berdal",
@@ -641,6 +888,45 @@
     "co-star"
    ],
    "wikipedia_editions": 15
+  },
+  {
+   "name": "Wes Anderson",
+   "connected_to": [
+    "Margot Robbie",
+    "Michael Cera",
+    "Scarlett Johansson"
+   ],
+   "links": 3,
+   "roles": [
+    "director"
+   ],
+   "wikipedia_editions": 0
+  },
+  {
+   "name": "Anthony Russo",
+   "connected_to": [
+    "Chris Hemsworth",
+    "Ryan Gosling",
+    "Scarlett Johansson"
+   ],
+   "links": 3,
+   "roles": [
+    "director"
+   ],
+   "wikipedia_editions": 0
+  },
+  {
+   "name": "Joe Russo",
+   "connected_to": [
+    "Chris Hemsworth",
+    "Ryan Gosling",
+    "Scarlett Johansson"
+   ],
+   "links": 3,
+   "roles": [
+    "director"
+   ],
+   "wikipedia_editions": 0
   },
   {
    "name": "Aziz Ansari",
@@ -705,6 +991,19 @@
    "wikipedia_editions": 135
   },
   {
+   "name": "Kate Winslet",
+   "connected_to": [
+    "Bob Dylan",
+    "Johnny Flynn"
+   ],
+   "links": 2,
+   "roles": [
+    "co-star",
+    "director"
+   ],
+   "wikipedia_editions": 134
+  },
+  {
    "name": "Tom Cruise",
    "connected_to": [
     "Nicole Kidman",
@@ -716,18 +1015,6 @@
     "partner/spouse"
    ],
    "wikipedia_editions": 129
-  },
-  {
-   "name": "Jeremy Renner",
-   "connected_to": [
-    "Chris Hemsworth",
-    "Ingrid Bolsø Berdal"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 126
   },
   {
    "name": "Sigourney Weaver",
@@ -766,18 +1053,6 @@
    "wikipedia_editions": 117
   },
   {
-   "name": "Robert Downey Jr.",
-   "connected_to": [
-    "Chris Hemsworth",
-    "Rachel McAdams"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 114
-  },
-  {
    "name": "Q6060",
    "connected_to": [
     "Rachel McAdams",
@@ -802,6 +1077,30 @@
    "wikipedia_editions": 107
   },
   {
+   "name": "Gary Oldman",
+   "connected_to": [
+    "Amanda Seyfried",
+    "Heath Ledger"
+   ],
+   "links": 2,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 104
+  },
+  {
+   "name": "Helen Mirren",
+   "connected_to": [
+    "Keira Knightley",
+    "Russell Brand"
+   ],
+   "links": 2,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 103
+  },
+  {
    "name": "Winona Ryder",
    "connected_to": [
     "Dacre Montgomery",
@@ -814,53 +1113,16 @@
    "wikipedia_editions": 101
   },
   {
-   "name": "Diane Keaton",
-   "connected_to": [
-    "Alisha Boe",
-    "Martin Short"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 100
-  },
-  {
-   "name": "Samuel L. Jackson",
+   "name": "Stan Lee",
    "connected_to": [
     "Chris Hemsworth",
-    "Sandra Oh"
+    "Scarlett Johansson"
    ],
    "links": 2,
    "roles": [
     "co-star"
    ],
    "wikipedia_editions": 99
-  },
-  {
-   "name": "Chris Evans",
-   "connected_to": [
-    "Chris Hemsworth",
-    "Mckenna Grace"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 99
-  },
-  {
-   "name": "Liam Neeson",
-   "connected_to": [
-    "Pamela Anderson",
-    "Sam Worthington"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star",
-    "partner/spouse"
-   ],
-   "wikipedia_editions": 98
   },
   {
    "name": "Orlando Bloom",
@@ -887,18 +1149,6 @@
    "wikipedia_editions": 95
   },
   {
-   "name": "Patrick Stewart",
-   "connected_to": [
-    "Martin Short",
-    "Ryan Reynolds"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 93
-  },
-  {
    "name": "Ian McKellen",
    "connected_to": [
     "Cate Blanchett",
@@ -909,18 +1159,6 @@
     "co-star"
    ],
    "wikipedia_editions": 91
-  },
-  {
-   "name": "Mark Ruffalo",
-   "connected_to": [
-    "Chris Hemsworth",
-    "Mckenna Grace"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 88
   },
   {
    "name": "Bill Murray",
@@ -959,6 +1197,18 @@
    "wikipedia_editions": 86
   },
   {
+   "name": "Colin Firth",
+   "connected_to": [
+    "Keira Knightley",
+    "Nicole Kidman"
+   ],
+   "links": 2,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 85
+  },
+  {
    "name": "Ashton Kutcher",
    "connected_to": [
     "Catherine O'Hara",
@@ -983,160 +1233,28 @@
    "wikipedia_editions": 81
   },
   {
-   "name": "Paul Rudd",
+   "name": "Ralph Fiennes",
    "connected_to": [
-    "Mckenna Grace",
-    "Michael Cera"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 78
-  },
-  {
-   "name": "Colin Farrell",
-   "connected_to": [
-    "Heath Ledger",
-    "Nicole Kidman"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 77
-  },
-  {
-   "name": "Sophie Turner",
-   "connected_to": [
-    "Alisha Boe",
-    "Kristofer Hivju"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 73
-  },
-  {
-   "name": "Neil Patrick Harris",
-   "connected_to": [
-    "Katy Perry",
-    "Martin Short"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 73
-  },
-  {
-   "name": "Famke Janssen",
-   "connected_to": [
-    "Hugh Jackman",
-    "Ingrid Bolsø Berdal"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 72
-  },
-  {
-   "name": "Dolph Lundgren",
-   "connected_to": [
-    "Nicole Kidman",
-    "Sylvester Stallone"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 71
-  },
-  {
-   "name": "Joseph Gordon-Levitt",
-   "connected_to": [
-    "Nathan Fielder",
-    "Seth Rogen"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 70
-  },
-  {
-   "name": "John Hurt",
-   "connected_to": [
-    "Aksel Hennie",
-    "Tobias Santelmann"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 66
-  },
-  {
-   "name": "Giovanni Ribisi",
-   "connected_to": [
-    "Ryan Reynolds",
+    "Ben Whishaw",
     "Sam Worthington"
    ],
    "links": 2,
    "roles": [
     "co-star"
    ],
-   "wikipedia_editions": 64
+   "wikipedia_editions": 81
   },
   {
-   "name": "Chiwetel Ejiofor",
+   "name": "Christoph Waltz",
    "connected_to": [
-    "Rachel McAdams",
-    "Renate Reinsve"
+    "Ben Whishaw",
+    "Jason Sudeikis"
    ],
    "links": 2,
    "roles": [
     "co-star"
    ],
-   "wikipedia_editions": 63
-  },
-  {
-   "name": "Dan Aykroyd",
-   "connected_to": [
-    "Martin Short",
-    "Mckenna Grace"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 60
-  },
-  {
-   "name": "Paul Giamatti",
-   "connected_to": [
-    "Kylie Minogue",
-    "Russell Brand"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 59
-  },
-  {
-   "name": "Q26308335",
-   "connected_to": [
-    "Dacre Montgomery",
-    "Mckenna Grace"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 59
+   "wikipedia_editions": 80
   }
  ]
 }

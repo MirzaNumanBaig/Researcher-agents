@@ -1,0 +1,278 @@
+{
+ "name": "Scarlett Johansson",
+ "qid": "Q34436",
+ "description": "American actress (born 1984)",
+ "wikipedia_editions": 158,
+ "born": "1984-11-22",
+ "birthplace": "Manhattan",
+ "occupations": [
+  "film actor",
+  "singer",
+  "stage actor",
+  "voice actor",
+  "recording artist",
+  "film director",
+  "actor",
+  "film producer"
+ ],
+ "relationships": [
+  {
+   "name": "Jack Antonoff",
+   "qid": "Q151304",
+   "kind": "partner",
+   "start": "2001-00-00",
+   "end": "2002-00-00",
+   "ended_by": "",
+   "fame": 33
+  },
+  {
+   "name": "Ryan Reynolds",
+   "qid": "Q192682",
+   "kind": "spouse",
+   "start": "2008-09-27",
+   "end": "2011-07-01",
+   "ended_by": "Q93190",
+   "fame": 92
+  },
+  {
+   "name": "Romain Dauriac",
+   "qid": "Q22808259",
+   "kind": "spouse",
+   "start": "2014-10-01",
+   "end": "2017-00-00",
+   "ended_by": "Q93190",
+   "fame": 0
+  },
+  {
+   "name": "Colin Jost",
+   "qid": "Q5145253",
+   "kind": "partner",
+   "start": "2017-00-00",
+   "end": "2020-00-00",
+   "ended_by": "Q8445",
+   "fame": 29
+  },
+  {
+   "name": "Colin Jost",
+   "qid": "Q5145253",
+   "kind": "spouse",
+   "start": "2020-00-00",
+   "end": "",
+   "ended_by": "",
+   "fame": 29
+  },
+  {
+   "name": "Josh Hartnett",
+   "qid": "Q303957",
+   "kind": "partner",
+   "start": "",
+   "end": "2006-00-00",
+   "ended_by": "",
+   "fame": 61
+  }
+ ],
+ "family": {
+  "children_recorded": 1,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [
+  {
+   "title": "Scapegoat",
+   "qid": "Q142115626",
+   "date": "2027-01-01",
+   "type": "film project",
+   "directors": [
+    "Ari Aster"
+   ]
+  },
+  {
+   "title": "The Exorcist: Martyrs",
+   "qid": "Q121029948",
+   "date": "2027-03-12",
+   "type": "film project",
+   "directors": [
+    "Mike Flanagan"
+   ]
+  },
+  {
+   "title": "The Batman: Part II",
+   "qid": "Q111187129",
+   "date": "2208-02-17",
+   "type": "film project",
+   "directors": [
+    "Matt Reeves"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "title": "Avengers: Endgame",
+   "qid": "Q23781155",
+   "date": "2026-09-24",
+   "type": "film",
+   "directors": [
+    "Anthony Russo",
+    "Joe Russo"
+   ]
+  },
+  {
+   "title": "My Mother's Wedding",
+   "qid": "Q115517901",
+   "date": "2025-08-08",
+   "type": "film",
+   "directors": [
+    "Kristin Scott Thomas"
+   ]
+  },
+  {
+   "title": "The Phoenician Scheme",
+   "qid": "Q124758337",
+   "date": "2025-05-30",
+   "type": "film",
+   "directors": [
+    "Wes Anderson"
+   ]
+  },
+  {
+   "title": "Saturday Night Live 50th Anniversary Special",
+   "qid": "Q131806449",
+   "date": "2025-02-16",
+   "type": "television special",
+   "directors": []
+  },
+  {
+   "title": "Asteroid City",
+   "qid": "Q108086029",
+   "date": "2023-09-14",
+   "type": "film",
+   "directors": [
+    "Wes Anderson"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Wes Anderson",
+   "projects": 2
+  },
+  {
+   "name": "Matt Reeves",
+   "projects": 1
+  },
+  {
+   "name": "Mike Flanagan",
+   "projects": 1
+  },
+  {
+   "name": "Ari Aster",
+   "projects": 1
+  },
+  {
+   "name": "Anthony Russo",
+   "projects": 1
+  },
+  {
+   "name": "Joe Russo",
+   "projects": 1
+  },
+  {
+   "name": "Kristin Scott Thomas",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Robert Downey Jr.",
+   "qid": "Q165219",
+   "projects": 9,
+   "fame": 114
+  },
+  {
+   "name": "Chris Evans",
+   "qid": "Q178348",
+   "projects": 9,
+   "fame": 99
+  },
+  {
+   "name": "Samuel L. Jackson",
+   "qid": "Q172678",
+   "projects": 8,
+   "fame": 99
+  },
+  {
+   "name": "Stan Lee",
+   "qid": "Q181900",
+   "projects": 8,
+   "fame": 99
+  },
+  {
+   "name": "Don Cheadle",
+   "qid": "Q272019",
+   "projects": 8,
+   "fame": 69
+  },
+  {
+   "name": "Elizabeth Olsen",
+   "qid": "Q234644",
+   "projects": 7,
+   "fame": 81
+  },
+  {
+   "name": "Anthony Mackie",
+   "qid": "Q511554",
+   "projects": 7,
+   "fame": 56
+  },
+  {
+   "name": "Jeremy Renner",
+   "qid": "Q23365",
+   "projects": 6,
+   "fame": 126
+  },
+  {
+   "name": "Mark Ruffalo",
+   "qid": "Q41422",
+   "projects": 6,
+   "fame": 89
+  },
+  {
+   "name": "Cobie Smulders",
+   "qid": "Q200566",
+   "projects": 6,
+   "fame": 71
+  },
+  {
+   "name": "Sebastian Stan",
+   "qid": "Q455898",
+   "projects": 6,
+   "fame": 58
+  },
+  {
+   "name": "Chris Hemsworth",
+   "qid": "Q54314",
+   "projects": 5,
+   "fame": 95
+  },
+  {
+   "name": "William Hurt",
+   "qid": "Q105825",
+   "projects": 5,
+   "fame": 74
+  },
+  {
+   "name": "Paul Bettany",
+   "qid": "Q242707",
+   "projects": 5,
+   "fame": 65
+  },
+  {
+   "name": "Josh Brolin",
+   "qid": "Q41396",
+   "projects": 5,
+   "fame": 66
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-11-30"
+}

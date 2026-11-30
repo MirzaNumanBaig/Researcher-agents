@@ -1,0 +1,190 @@
+{
+ "name": "Bob Dylan",
+ "qid": "Q392",
+ "description": "American singer-songwriter (born 1941)",
+ "wikipedia_editions": 185,
+ "born": "1941-05-24",
+ "birthplace": "Duluth",
+ "occupations": [
+  "songwriter",
+  "film actor",
+  "poet",
+  "guitarist",
+  "autobiographer",
+  "painter",
+  "record producer",
+  "film director",
+  "lyricist",
+  "composer",
+  "screenwriter",
+  "disc jockey",
+  "actor",
+  "singer",
+  "radio personality",
+  "designer",
+  "writer",
+  "musician",
+  "director",
+  "author",
+  "artist",
+  "pianist"
+ ],
+ "relationships": [
+  {
+   "name": "Sara Dylan",
+   "qid": "Q457433",
+   "kind": "spouse",
+   "start": "1965-11-22",
+   "end": "1977-06-29",
+   "ended_by": "",
+   "fame": 19
+  },
+  {
+   "name": "Carolyn Dennis",
+   "qid": "Q5045345",
+   "kind": "spouse",
+   "start": "1986-06-04",
+   "end": "1992-10-00",
+   "ended_by": "",
+   "fame": 5
+  },
+  {
+   "name": "Echo Helstrom",
+   "qid": "Q109180618",
+   "kind": "partner",
+   "start": "",
+   "end": "",
+   "ended_by": "",
+   "fame": 1
+  },
+  {
+   "name": "Suze Rotolo",
+   "qid": "Q439920",
+   "kind": "partner",
+   "start": "",
+   "end": "",
+   "ended_by": "",
+   "fame": 11
+  },
+  {
+   "name": "Joan Baez",
+   "qid": "Q131725",
+   "kind": "partner",
+   "start": "",
+   "end": "",
+   "ended_by": "",
+   "fame": 103
+  }
+ ],
+ "family": {
+  "children_recorded": 2,
+  "adult_children_public": [
+   {
+    "name": "Jesse Dylan",
+    "qid": "Q766818"
+   },
+   {
+    "name": "Jakob Dylan",
+    "qid": "Q555426"
+   }
+  ],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [],
+ "directors": [],
+ "costars": [
+  {
+   "name": "John Lennon",
+   "qid": "Q1203",
+   "projects": 2,
+   "fame": 186
+  },
+  {
+   "name": "Pablo Picasso",
+   "qid": "Q5593",
+   "projects": 1,
+   "fame": 266
+  },
+  {
+   "name": "Jeff Daniels",
+   "qid": "Q53680",
+   "projects": 1,
+   "fame": 51
+  },
+  {
+   "name": "Michael Fassbender",
+   "qid": "Q57147",
+   "projects": 1,
+   "fame": 74
+  },
+  {
+   "name": "Kate Winslet",
+   "qid": "Q202765",
+   "projects": 1,
+   "fame": 134
+  },
+  {
+   "name": "John Ortiz",
+   "qid": "Q210094",
+   "projects": 1,
+   "fame": 26
+  },
+  {
+   "name": "Seth Rogen",
+   "qid": "Q220308",
+   "projects": 1,
+   "fame": 59
+  },
+  {
+   "name": "Michael Stuhlbarg",
+   "qid": "Q438445",
+   "projects": 1,
+   "fame": 39
+  },
+  {
+   "name": "Perla Haney-Jardine",
+   "qid": "Q1193457",
+   "projects": 1,
+   "fame": 22
+  },
+  {
+   "name": "Sarah Snook",
+   "qid": "Q7422787",
+   "projects": 1,
+   "fame": 36
+  },
+  {
+   "name": "Katherine Waterston",
+   "qid": "Q15222780",
+   "projects": 1,
+   "fame": 42
+  },
+  {
+   "name": "Paul McCartney",
+   "qid": "Q2599",
+   "projects": 1,
+   "fame": 149
+  },
+  {
+   "name": "Ringo Starr",
+   "qid": "Q2632",
+   "projects": 1,
+   "fame": 116
+  },
+  {
+   "name": "George Harrison",
+   "qid": "Q2643",
+   "projects": 1,
+   "fame": 125
+  },
+  {
+   "name": "Terry Gilliam",
+   "qid": "Q25078",
+   "projects": 1,
+   "fame": 82
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-11-30"
+}
