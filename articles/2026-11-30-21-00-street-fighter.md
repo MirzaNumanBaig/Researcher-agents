@@ -5,7 +5,7 @@ seo_title: "Street Fighter Digital Release After Box Office Slump"
 seo_description: "Street Fighter arrives on digital 1 December after a weak box office run. Here are the numbers, the reviews and what comes next for the film."
 focus_keyword: "Street Fighter digital release"
 permalink: "street-fighter-digital-release"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 21:00"
 celebrity: "Street Fighter"
@@ -16,6 +16,15 @@ sources:
   - "https://fictionhorizon.com/?p=399818"
   - "https://en.wikipedia.org/wiki/Street_Fighter_(2026_film)"
   - "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTVBJcm51STI5QWFYNVAwWmNQNlRvX0wteEFqcnktdmVCS0Z6bk5jU2FXMm1rU2s3LS1FdWE1MlVkRmxzakJsTFZVYnNzdl9nUEpzMFBrcklZc2FBWDBJY0xpRUZqbUNobWRWcEJpalZrcGpvTGFwYWJnc0xfNlJ6UFpXQXJhS1Z5dkZHd2Z4ZEtJazZXZ2ZMSFFyakRKbWw0REhwdGZzbk9LZE94OWwtOGZwQlNCeVdISVA4a2xRS3NDRTlr?oc=5"
+image: "images/2026-11-30-21-00-street-fighter.webp"
+image_alt: "Street Fighter: Street Fighter Heads to Digital After a Rough Box Office Run"
+image_credit: "Image: <a href=\"https://fictionhorizon.com/street-fighter-is-heading-to-digital-after-a-rocky-run-at-the-box-office/\" rel=\"nofollow noopener\">fictionhorizon.com</a> (cropped)"
+wp_media_id: 4215
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-21-00-street-fighter-768x432.webp"
+wp_id: 4216
+wp_link: "https://moduscarry.com/street-fighter-digital-release/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

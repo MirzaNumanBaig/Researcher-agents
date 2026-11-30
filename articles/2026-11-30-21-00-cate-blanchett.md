@@ -5,7 +5,7 @@ seo_title: "Cate Blanchett AI Deepfakes: Actors Urge UK Action"
 seo_description: "Cate Blanchett AI deepfakes letter: stars urge the UK to bring in personality rights. Here is what Equity asks for and what the government says."
 focus_keyword: "Cate Blanchett AI deepfakes"
 permalink: "cate-blanchett-ai-deepfakes"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 21:00"
 celebrity: "Cate Blanchett"
@@ -16,6 +16,15 @@ sources:
   - "https://variety.com/2026/film/news/cate-blanchett-olivia-colman-kate-winslet-uk-ai-deepfakes-1236960721/"
   - "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes"
   - "https://superpowerdaily.com/posts/blanchett-winslet-and-mckellen-urge-uk-to-give-people-rights-over-ai-replicas"
+image: "images/2026-11-30-21-00-cate-blanchett.webp"
+image_alt: "Cate Blanchett: Cate Blanchett (actress) at Rendez-vous with Cate Blanchett at Cannes Film Festival 2026."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Cate_Blanchett_at_Cannes_Film_Festival_2026-6.jpg\" rel=\"noopener\">CaseyJNewell</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Cate_Blanchett_at_Cannes_Film_Festival_2026-6.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4192
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-21-00-cate-blanchett-768x432.webp"
+wp_id: 4193
+wp_link: "https://moduscarry.com/cate-blanchett-ai-deepfakes/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

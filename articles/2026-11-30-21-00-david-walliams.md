@@ -5,7 +5,7 @@ seo_title: "David Walliams £1m Loan Reported Against London Home"
 seo_description: "David Walliams reportedly borrowed £1m from a private lender against his London townhouse in March. What the records show and what is still unconfirmed."
 focus_keyword: "David Walliams loan"
 permalink: "david-walliams-loan-london-home"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 21:00"
 celebrity: "David Walliams"
@@ -15,6 +15,15 @@ image_prompt: "A grand Georgian townhouse terrace on a quiet London street at du
 sources:
   - "https://www.dailymail.com/tvshowbiz/article-16331689/Disgraced-David-Walliams-borrowed-1million.html"
   - "https://www.dailystar.co.uk/showbiz/david-walliams-house-hunting-marbella-37927373"
+image: "images/2026-11-30-21-00-david-walliams.webp"
+image_alt: "David Walliams: David Walliams, actor, comedian, and writer, at the 2025 Jaipur Literature Festival in Jaipur, India."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_at_the_2025_Jaipur_Literature_Festival.jpg\" rel=\"noopener\">Sriya Sarkar</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_at_the_2025_Jaipur_Literature_Festival.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4194
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-21-00-david-walliams-768x432.webp"
+wp_id: 4195
+wp_link: "https://moduscarry.com/david-walliams-loan-london-home/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

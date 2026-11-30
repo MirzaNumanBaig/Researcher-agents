@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Australian Box Office Win Again"
 seo_description: "Sunrise on the Reaping took $5.9 million in its second Australian weekend, ahead of Focker In-Law and Hexed. See the numbers and how reviews split."
 focus_keyword: "Sunrise on the Reaping Australian box office"
 permalink: "sunrise-reaping-australian-box-office"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 21:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"
@@ -17,6 +17,15 @@ sources:
   - "https://mainecampus.com/category/culture/2026/11/exquisitely-devastating-the-hunger-games-sunrise-on-the-reaping/"
   - "https://spectrumculture.com/2026/11/19/the-hunger-games-sunrise-on-the-reaping-review/"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+image: "images/2026-11-30-21-00-the-hunger-games-sunrise-on-the-reaping.webp"
+image_alt: "The Hunger Games: Sunrise on the Reaping: Sunrise on the Reaping Tops Australian Box Office Again"
+image_credit: "Image: <a href=\"https://if.com.au/box-office-the-hunger-games-sunrise-on-the-reaping-again-victorious-with-5-9-million-as-the-fox-ranks-fifth/\" rel=\"nofollow noopener\">if.com.au</a> (cropped)"
+wp_media_id: 4219
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-21-00-the-hunger-games-sunrise-on-the-reaping-768x432.webp"
+wp_id: 4220
+wp_link: "https://moduscarry.com/sunrise-reaping-australian-box-office/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

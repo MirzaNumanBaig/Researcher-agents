@@ -5,7 +5,7 @@ seo_title: "Sylvester Stallone Rocky Memoir: 5 Making-of Stories"
 seo_description: "Sylvester Stallone's Rocky memoir The Steps reveals five making-of stories, from the Poe script to casting Adrian. Here is what he says."
 focus_keyword: "Sylvester Stallone Rocky memoir"
 permalink: "sylvester-stallone-rocky-memoir"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 21:00"
 celebrity: "Sylvester Stallone"
@@ -14,6 +14,15 @@ tags: ["Sylvester Stallone", "Rocky"]
 image_prompt: "A empty boxing ring under a single spotlight in a dim gym, worn gloves hanging on the ropes, warm vintage tones."
 sources:
   - "https://www.phillyvoice.com/making-of-rocky-sylvester-stallone-memoir-the-steps-50th-anniversary/"
+image: "images/2026-11-30-21-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/7588423560\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/7588423560\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4217
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-21-00-sylvester-stallone-768x432.webp"
+wp_id: 4218
+wp_link: "https://moduscarry.com/sylvester-stallone-rocky-memoir/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

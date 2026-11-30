@@ -5,7 +5,7 @@ seo_title: "Evangeline Lilly Substack Update After Leaving Hollywood"
 seo_description: "Evangeline Lilly shared a new Substack project on Instagram two years after stepping back from Hollywood. Here is what she has said about her new path."
 focus_keyword: "Evangeline Lilly Substack"
 permalink: "evangeline-lilly-substack"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 21:00"
 celebrity: "Evangeline Lilly"
@@ -15,6 +15,15 @@ image_prompt: "A quiet wooden bench under palm trees beside a sunlit tropical ga
 sources:
   - "https://www.hellomagazine.com/us/937914/lost-star-evangeline-lilly-47-looks-ageless-in-tiny-hot-pants-amid-hollywood-retirement/"
   - "https://wisevoter.com/world/us/2026/11/30/evangeline-lilly-instagram-photo-substack-update"
+image: "images/2026-11-30-21-00-evangeline-lilly.webp"
+image_alt: "Evangeline Lilly: Evangeline Lilly"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/14796757204\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/14796757204\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4198
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-21-00-evangeline-lilly-768x432.webp"
+wp_id: 4199
+wp_link: "https://moduscarry.com/evangeline-lilly-substack/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

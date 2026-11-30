@@ -24,6 +24,7 @@ wp_id: 4185
 wp_link: "https://moduscarry.com/robert-pattinson-batman-part-ii-set-photos/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

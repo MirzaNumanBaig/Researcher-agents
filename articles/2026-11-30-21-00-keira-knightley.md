@@ -5,7 +5,7 @@ seo_title: "Keira Knightley Black Doves Season 2: Cast and Plot"
 seo_description: "Keira Knightley Black Doves season 2 is on Netflix with Ben Whishaw and new cast members. Here is who returns, the plot and the Thames drone show."
 focus_keyword: "Keira Knightley Black Doves"
 permalink: "keira-knightley-black-doves-season-2"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 21:00"
 celebrity: "Keira Knightley"
@@ -15,6 +15,15 @@ image_prompt: "A glowing swarm of drones forming a dove shape above a dark river
 sources:
   - "https://www.netflix.com/tudum/articles/black-doves-season-2"
   - "https://www.imdb.com/news/ni66092779/"
+image: "images/2026-11-30-21-00-keira-knightley.webp"
+image_alt: "Keira Knightley: Keira Knightley"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/36966509@N05/6138909957\" rel=\"noopener\">Josh Jensen</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/36966509@N05/6138909957\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4207
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-21-00-keira-knightley-768x432.webp"
+wp_id: 4208
+wp_link: "https://moduscarry.com/keira-knightley-black-doves-season-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

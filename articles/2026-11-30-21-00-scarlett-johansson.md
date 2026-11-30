@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Ray Gunn: Brad Bird Interview and Release"
 seo_description: "Scarlett Johansson and Brad Bird discuss Ray Gunn and why animation is not a genre. See the cast, the review verdict and the 18 December Netflix date."
 focus_keyword: "Scarlett Johansson Ray Gunn"
 permalink: "scarlett-johansson-ray-gunn-brad-bird"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-11-30 21:00"
 celebrity: "Scarlett Johansson"
@@ -14,6 +14,15 @@ tags: ["Scarlett Johansson", "Netflix", "Sam Rockwell"]
 image_prompt: "An empty vintage cinema with a glowing 70mm projector beam cutting through haze, neon noir city lights reflected on the screen."
 sources:
   - "https://awardsradar.com/2026/11/30/interview-ray-gunn-filmmaker-brad-bird-and-star-scarlett-johansson-discuss-the-misguided-notion-that-animation-is-a-genre/"
+image: "images/2026-11-30-21-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson at the 64th annual New York Film Festival at Film at Lincoln Center"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-071_(cropped_II).jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-071_(cropped_II).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4213
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-30-21-00-scarlett-johansson-768x432.webp"
+wp_id: 4214
+wp_link: "https://moduscarry.com/scarlett-johansson-ray-gunn-brad-bird-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
