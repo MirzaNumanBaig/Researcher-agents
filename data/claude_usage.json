@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-16",
-   "time": "2026-11-16T01:37:33+00:00",
-   "batch": "2026-11-16 11:00",
-   "celebrity": "Sam Rockwell",
-   "article": "2026-11-16-11-00-sam-rockwell.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 14,
-   "output_tokens": 3403,
-   "cache_read_tokens": 183256,
-   "cache_write_tokens": 24018,
-   "turns": 9,
-   "seconds": 35,
-   "cost_usd": 0.151
-  },
-  {
-   "date": "2026-11-16",
    "time": "2026-11-16T01:38:46+00:00",
    "batch": "2026-11-16 11:00",
    "celebrity": "Seth Rogen",
@@ -23999,6 +23983,22 @@
    "turns": 12,
    "seconds": 38,
    "cost_usd": 0.1959
+  },
+  {
+   "date": "2026-11-30",
+   "time": "2026-11-30T11:24:42+00:00",
+   "batch": "2026-11-30 21:00",
+   "celebrity": "Kylie Minogue",
+   "article": "2026-11-30-21-00-kylie-minogue.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 1068,
+   "cache_read_tokens": 122030,
+   "cache_write_tokens": 24526,
+   "turns": 7,
+   "seconds": 10,
+   "cost_usd": 0.1211
   }
  ]
 }
