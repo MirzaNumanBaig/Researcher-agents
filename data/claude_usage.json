@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-16",
-   "time": "2026-11-16T08:03:45+00:00",
-   "batch": "2026-11-16 18:00",
-   "celebrity": "Inde Navarrette",
-   "article": "2026-11-16-18-00-inde-navarrette.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 888,
-   "cache_read_tokens": 74585,
-   "cache_write_tokens": 20845,
-   "turns": 6,
-   "seconds": 10,
-   "cost_usd": 0.0999
-  },
-  {
-   "date": "2026-11-16",
    "time": "2026-11-16T08:06:27+00:00",
    "batch": "2026-11-16 18:00",
    "celebrity": "Jason Sudeikis",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 12,
    "cost_usd": 0.1382
+  },
+  {
+   "date": "2026-11-30",
+   "time": "2026-11-30T11:28:09+00:00",
+   "batch": "2026-11-30 21:00",
+   "celebrity": "Mckenna Grace",
+   "article": "2026-11-30-21-00-mckenna-grace.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 12,
+   "output_tokens": 1020,
+   "cache_read_tokens": 159445,
+   "cache_write_tokens": 23397,
+   "turns": 8,
+   "seconds": 9,
+   "cost_usd": 0.1199
   }
  ]
 }
