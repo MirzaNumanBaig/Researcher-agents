@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-17",
-   "time": "2026-11-17T10:36:12+00:00",
-   "batch": "2026-11-17 21:00",
-   "celebrity": "Hudson Williams",
-   "article": "2026-11-17-21-00-hudson-williams.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 1108,
-   "cache_read_tokens": 112382,
-   "cache_write_tokens": 20316,
-   "turns": 7,
-   "seconds": 9,
-   "cost_usd": 0.1037
-  },
-  {
-   "date": "2026-11-17",
    "time": "2026-11-17T10:39:08+00:00",
    "batch": "2026-11-17 21:00",
    "celebrity": "Inde Navarrette",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 22,
    "cost_usd": 0.1272
+  },
+  {
+   "date": "2026-12-01",
+   "time": "2026-12-01T17:10:45+00:00",
+   "batch": "2026-12-02 02:00",
+   "celebrity": "Ryan Gosling",
+   "article": "2026-12-02-02-00-ryan-gosling.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 5053,
+   "cache_read_tokens": 140962,
+   "cache_write_tokens": 37293,
+   "turns": 7,
+   "seconds": 39,
+   "cost_usd": 0.214
   }
  ]
 }
