@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette Obsession Success: What Comes Next"
 seo_description: "Inde Navarrette's Obsession success has led to Rogue in X-Men and a thriller called Invertigo. Here is what she is doing next and what she loved in 2026."
 focus_keyword: "Inde Navarrette Obsession success"
 permalink: "inde-navarrette-obsession-success"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-01 10:00"
 celebrity: "Inde Navarrette"
@@ -17,6 +17,15 @@ sources:
   - "https://www.rogerebert.com/interviews/obsession-inde-navarrette-interview"
   - "https://www.vulture.com/article/culturati-50-2026-inde-navarrette-interview-questionnaire.html"
   - "https://www.redcarpet-fashionawards.com/2026/11/30/inde-navarrettes-natural-waves-get-the-honeyque-treatment/"
+image: "images/2026-12-01-10-00-inde-navarrette.webp"
+image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_01.jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_01.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4240
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-01-10-00-inde-navarrette-768x432.webp"
+wp_id: 4241
+wp_link: "https://moduscarry.com/inde-navarrette-obsession-success/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

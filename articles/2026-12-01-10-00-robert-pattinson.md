@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Bond Batman: Set Sighting and Casting Buzz"
 seo_description: "Robert Pattinson was spotted filming The Batman: Part II after the Bond news, and Q and M casting talk is building. Here is what is confirmed."
 focus_keyword: "Robert Pattinson Bond Batman"
 permalink: "robert-pattinson-bond-batman"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-01 10:00"
 celebrity: "Robert Pattinson"
@@ -17,6 +17,15 @@ sources:
   - "https://extratv.com/2026/11/30/olivia-colman-reacts-to-robert-pattinson-as-bond-says-she-wants-to-play-m-exclusive/"
   - "https://insidethemagic.net/2026/11/james-bond-26-q-casting-rumor-emerges-following-robert-pattinson-announcement-dr1/"
   - "https://www.inkl.com/news/james-bond-producers-reportedly-eyeing-comedian-david-mitchell-as-new-q-alongside-robert-pattinson"
+image: "images/2026-12-01-10-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson attends the \"Primetime\" Screening during the 83rd Venice International Film Festival at Sala Grande on September 05, 2026 in Venice, Italy"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival.jpg\" rel=\"noopener\">Colleen Sturtevant</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4262
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-01-10-00-robert-pattinson-768x432.webp"
+wp_id: 4263
+wp_link: "https://moduscarry.com/robert-pattinson-bond-batman/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

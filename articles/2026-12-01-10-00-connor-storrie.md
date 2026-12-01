@@ -5,7 +5,7 @@ seo_title: "Connor Storrie Hudson Williams Roommates on Heated Rivalry"
 seo_description: "Connor Storrie says he lives with Hudson Williams while filming Heated Rivalry season 2, as bloopers and a Vogue cover arrive. Here is the latest."
 focus_keyword: "Connor Storrie Hudson Williams"
 permalink: "connor-storrie-hudson-williams-roommates"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-01 10:00"
 celebrity: "Connor Storrie"
@@ -16,6 +16,10 @@ sources:
   - "https://okmagazine.com/p/connor-storrie-living-with-heated-rivalry-costar-hudson-williams-season-2/"
   - "https://www.attitude.co.uk/culture/heated-rivalry-bloopers-connor-storrie-hudson-williams-540814/"
   - "https://www.out.com/celebs/connor-storrie-vogue-video"
+wp_id: 4229
+wp_link: "https://moduscarry.com/?p=4229"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

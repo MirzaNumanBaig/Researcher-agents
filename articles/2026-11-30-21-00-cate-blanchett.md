@@ -25,6 +25,7 @@ wp_id: 4193
 wp_link: "https://moduscarry.com/cate-blanchett-ai-deepfakes/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

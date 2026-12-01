@@ -5,7 +5,7 @@ seo_title: "Sam Worthington Tropfest 2027 Jury: Who Is Judging"
 seo_description: "Sam Worthington joins Naomi Watts and George Miller on the Tropfest 2027 jury under Rose Byrne. See the dates, prizes and how to enter."
 focus_keyword: "Sam Worthington Tropfest"
 permalink: "sam-worthington-tropfest-2027-jury"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-01 10:00"
 celebrity: "Sam Worthington"
@@ -15,6 +15,15 @@ image_prompt: "A large open-air park screen glowing at dusk above a crowd on pic
 sources:
   - "https://www.filmink.com.au/public-notice/naomi-watts-sam-worthington-and-george-miller-join-tropfest-2027-jury/"
   - "https://www.bandt.com.au/george-miller-naomi-watts-sam-worthington-join-tropfest-2027-jury/"
+image: "images/2026-12-01-10-00-sam-worthington.webp"
+image_alt: "Sam Worthington: Sam Worthington"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/8481009657\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/8481009657\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4272
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-01-10-00-sam-worthington-768x432.webp"
+wp_id: 4273
+wp_link: "https://moduscarry.com/sam-worthington-tropfest-2027-jury/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

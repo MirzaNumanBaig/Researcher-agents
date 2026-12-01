@@ -5,7 +5,7 @@ seo_title: "Hudson Williams Heated Rivalry: Firstman Praise and Season 2"
 seo_description: "Hudson Williams is in the news again: Jordan Firstman praises him, Connor Storrie says they live together, and Heated Rivalry season 2 nears a wrap."
 focus_keyword: "Hudson Williams Heated Rivalry"
 permalink: "hudson-williams-heated-rivalry-firstman"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-01 10:00"
 celebrity: "Hudson Williams"
@@ -17,6 +17,15 @@ sources:
   - "https://www.attitude.co.uk/culture/heated-rivalry-bloopers-connor-storrie-hudson-williams-540814/"
   - "https://okmagazine.com/p/connor-storrie-living-with-heated-rivalry-costar-hudson-williams-season-2/"
   - "https://www.teenvogue.com/story/olive-young-cyber-monday-deals-hudson-williams-11-30-2026"
+image: "images/2026-12-01-10-00-hudson-williams.webp"
+image_alt: "Hudson Williams: Hudson Williams during Making Waves at TIFF2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(24).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(24).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4236
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-01-10-00-hudson-williams-768x432.webp"
+wp_id: 4237
+wp_link: "https://moduscarry.com/hudson-williams-heated-rivalry-firstman/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

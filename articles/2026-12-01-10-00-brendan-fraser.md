@@ -5,7 +5,7 @@ seo_title: "Brendan Fraser Mummy 4 Filming Update: Homestretch"
 seo_description: "Brendan Fraser says Mummy 4 is in the homestretch of filming and teases more cast news. Here is what is confirmed before the October 2027 release."
 focus_keyword: "Brendan Fraser Mummy 4"
 permalink: "brendan-fraser-mummy-4-update"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-01 10:00"
 celebrity: "Brendan Fraser"
@@ -18,6 +18,10 @@ sources:
   - "https://www.comingsoon.net/movies/news/2234107-the-mummy-4-brendan-fraser-secret-casting-announcements-coming-soon"
   - "https://ihorror.com/brendan-fraser-london-mummy-screening-book-of-the-dead/"
   - "https://www.tomsguide.com/entertainment/streaming/what-to-watch-tonight-36-new-shows-and-movies-just-added-to-netflix-prime-video-and-more-including-a-true-story-war-drama-starring-brendan-fraser-nov-30"
+wp_id: 4226
+wp_link: "https://moduscarry.com/?p=4226"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Street Fighter Movie Digital Release: Where to Buy"
 seo_description: "The Street Fighter movie digital release is live from 1 December with two bonus featurettes and a disc date. See prices, box office and sequel odds."
 focus_keyword: "Street Fighter movie digital release"
 permalink: "street-fighter-movie-digital-release"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-01 10:00"
 celebrity: "Street Fighter"
@@ -18,6 +18,15 @@ sources:
   - "https://screenrant.com/street-fighter-movie-2026-digital-release-date-confirmed/"
   - "https://www.vitalthrills.com/street-fighter-digital-release-set-for-dec-1/"
   - "https://en.wikipedia.org/wiki/Street_Fighter_(2026_film)"
+image: "images/2026-12-01-10-00-street-fighter.webp"
+image_alt: "Street Fighter: Street Fighter Is Out on Digital: Extras, Prices and Sequel Odds"
+image_credit: "Image: <a href=\"https://decider.com/2026/11/30/street-fighter-movie-streaming-release-date-street-fighter-2026-digital-release/\" rel=\"nofollow noopener\">Decider</a> (cropped)"
+wp_media_id: 4274
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-01-10-00-street-fighter-768x432.webp"
+wp_id: 4275
+wp_link: "https://moduscarry.com/street-fighter-movie-digital-release/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

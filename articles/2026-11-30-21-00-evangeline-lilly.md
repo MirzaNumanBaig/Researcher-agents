@@ -24,6 +24,7 @@ wp_id: 4199
 wp_link: "https://moduscarry.com/evangeline-lilly-substack/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Review: Solid Hunger Games Prequel"
 seo_description: "Our Sunrise on the Reaping review round-up: a US critic calls the Hunger Games prequel solid but softer than the novel. See the box office and scores."
 focus_keyword: "Sunrise on the Reaping review"
 permalink: "sunrise-on-the-reaping-review-solid-entry"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-01 10:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"
@@ -15,6 +15,15 @@ image_prompt: "An empty cinema auditorium lit by a single beam of light, rows of
 sources:
   - "https://saportareport.com/the-hunger-games-sunrise-on-the-reaping-is-a-solid-entry-into-the-franchise-2/columnists/manderson/"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+image: "images/2026-12-01-10-00-the-hunger-games-sunrise-on-the-reaping.webp"
+image_alt: "The Hunger Games: Sunrise on the Reaping: Sunrise on the Reaping Review: A Solid Hunger Games Entry"
+image_credit: "Image: <a href=\"https://saportareport.com/the-hunger-games-sunrise-on-the-reaping-is-a-solid-entry-into-the-franchise-2/columnists/manderson/\" rel=\"nofollow noopener\">saportareport.com</a> (cropped)"
+wp_media_id: 4276
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-01-10-00-the-hunger-games-sunrise-on-the-reaping-768x432.webp"
+wp_id: 4277
+wp_link: "https://moduscarry.com/sunrise-on-the-reaping-review-solid-entry/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

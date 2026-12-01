@@ -5,7 +5,7 @@ seo_title: "David Walliams Marbella Move Reported Amid Police Inquiry"
 seo_description: "David Walliams Marbella plans are reported by insiders as the Met Police investigate allegations he denies. What is confirmed, and what is not."
 focus_keyword: "David Walliams Marbella"
 permalink: "david-walliams-marbella"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-01 10:00"
 celebrity: "David Walliams"
@@ -19,6 +19,10 @@ sources:
   - "https://deadline.com/2026/11/netflix-ciisa-meet-funding-register-brand-walliams-1237234264/"
   - "https://uk.news.yahoo.com/isle-wight-council-statement-david-111100878.html"
   - "https://okmagazine.com/p/simon-cowell-fell-out-david-walliams-hated-pawed-comic/"
+wp_id: 4230
+wp_link: "https://moduscarry.com/?p=4230"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

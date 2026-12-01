@@ -5,7 +5,7 @@ seo_title: "Pamela Anderson Fashion Awards: Westwood Gown in London"
 seo_description: "Pamela Anderson Fashion Awards look: a custom Vivienne Westwood corset gown, diamond earrings and an umbrella on a rainy London red carpet."
 focus_keyword: "Pamela Anderson Fashion Awards"
 permalink: "pamela-anderson-fashion-awards"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-01 10:00"
 celebrity: "Pamela Anderson"
@@ -17,6 +17,15 @@ sources:
   - "https://www.instyle.com/pamela-anderson-sheer-black-corset-gown-diamond-earrings-fashion-awards-2026-12290030"
   - "https://www.irishnews.com/life/paloma-faith-pamela-anderson-and-maya-jama-bring-festive-fashion-to-the-fashion-awards-2026-PZZ635XZSBJCRDDIRLQBEYGYVQ/"
   - "https://www.glam.com/2331180/joanna-gaines-pamela-anderson-no-mani-nails-minimalism-glam-easy-to-diy/"
+image: "images/2026-12-01-10-00-pamela-anderson.webp"
+image_alt: "Pamela Anderson: Actress Pamela Anderson at the 2026 Berlin International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson-69699.jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson-69699.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4260
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-01-10-00-pamela-anderson-768x432.webp"
+wp_id: 4261
+wp_link: "https://moduscarry.com/pamela-anderson-fashion-awards/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

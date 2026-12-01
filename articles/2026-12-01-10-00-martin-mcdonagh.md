@@ -5,7 +5,7 @@ seo_title: "Wild Horse Nine Theatre Count Halves After Thanksgiving"
 seo_description: "The Wild Horse Nine theatre count fell from 2,000 to 1,000 over Thanksgiving, yet Martin McDonagh's film has passed US$20 million. Here is what is next."
 focus_keyword: "Wild Horse Nine theatre count"
 permalink: "wild-horse-nine-theatre-count"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-01 10:00"
 celebrity: "Martin McDonagh"
@@ -14,6 +14,15 @@ tags: ["Martin McDonagh", "Wild Horse Nine", "Sam Rockwell", "Box Office"]
 image_prompt: "An empty cinema auditorium with rows of red seats and a softly lit screen, half the lights switched off"
 sources:
   - "https://movieweb.com/wild-horse-nine-theater-count/"
+image: "images/2026-12-01-10-00-martin-mcdonagh.webp"
+image_alt: "Martin McDonagh: Martin McDonagh, director, at 82nd Venice International Film Festival in Venice, Italy for the film Wild Horse Nine."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7_(cropped_3x4).jpg\" rel=\"noopener\">LucaFazPhoto</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7_(cropped_3x4).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4256
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-01-10-00-martin-mcdonagh-768x432.webp"
+wp_id: 4257
+wp_link: "https://moduscarry.com/wild-horse-nine-theatre-count/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

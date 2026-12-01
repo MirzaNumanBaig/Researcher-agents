@@ -5,7 +5,7 @@ seo_title: "Dune Part Three Chani: How Villeneuve Rewrote Her Role"
 seo_description: "Dune Part Three Chani explained: Denis Villeneuve says she remains a critic of Paul, far from the book. Here is what else changes before 18 December."
 focus_keyword: "Dune Part Three Chani"
 permalink: "dune-part-three-chani-changes"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-01 10:00"
 celebrity: "Denis Villeneuve"
@@ -18,6 +18,15 @@ sources:
   - "https://www.russh.com/dune-part-three/"
   - "https://uk.movies.yahoo.com/denis-villeneuve-explains-dune-name-080000911.html"
   - "https://nerdist.com/article/denis-villeneuve-says-james-bond-character-dna-classic-traits-will-not-change/"
+image: "images/2026-12-01-10-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4232
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-01-10-00-denis-villeneuve-768x432.webp"
+wp_id: 4233
+wp_link: "https://moduscarry.com/dune-part-three-chani-changes/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
