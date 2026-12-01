@@ -17,9 +17,14 @@ sources:
   - "https://www.attitude.co.uk/culture/heated-rivalry-bloopers-connor-storrie-hudson-williams-540814/"
   - "https://www.out.com/celebs/connor-storrie-vogue-video"
 wp_id: 4229
-wp_link: "https://moduscarry.com/?p=4229"
-wp_synced: pending
+wp_link: "https://moduscarry.com/connor-storrie-hudson-williams-roommates/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-01-10-00-connor-storrie.webp"
+image_alt: "Connor Storrie: Connor Storrie at the Toronto premier of Heated Rivalry on November 24, 2025. Photo by Tara_taralynn"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn_(cropped).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4292
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-01-10-00-connor-storrie-768x432.webp"
 ---
 
 **Quick summary**

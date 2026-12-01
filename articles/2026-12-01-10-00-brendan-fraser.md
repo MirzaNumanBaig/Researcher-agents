@@ -19,9 +19,14 @@ sources:
   - "https://ihorror.com/brendan-fraser-london-mummy-screening-book-of-the-dead/"
   - "https://www.tomsguide.com/entertainment/streaming/what-to-watch-tonight-36-new-shows-and-movies-just-added-to-netflix-prime-video-and-more-including-a-true-story-war-drama-starring-brendan-fraser-nov-30"
 wp_id: 4226
-wp_link: "https://moduscarry.com/?p=4226"
-wp_synced: pending
+wp_link: "https://moduscarry.com/brendan-fraser-mummy-4-update/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-01-10-00-brendan-fraser.webp"
+image_alt: "Brendan Fraser: Photo by: Neil Grabowsky"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Brendan_Fraser_(54886110968).jpg\" rel=\"noopener\">Montclair Film</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Brendan_Fraser_(54886110968).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4286
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-01-10-00-brendan-fraser-768x432.webp"
 ---
 
 **Quick summary**
