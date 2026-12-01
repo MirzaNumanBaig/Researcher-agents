@@ -1,5 +1,731 @@
 [
   {
+    "path": "articles/2026-12-02-02-00-amanda-seyfried.md",
+    "title": "Amanda Seyfried files for divorce from Thomas Sadoski",
+    "description": "Amanda Seyfried has filed for divorce from Thomas Sadoski in New York, nine years after their secret wedding, Page Six reports.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "pending",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Amanda Seyfried",
+    "wp_link": "https://moduscarry.com/?p=4300",
+    "wp_id": 4300,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities"
+    ],
+    "slug": "amanda-seyfried-divorce"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-bob-dylan.md",
+    "title": "Bob Dylan and U2 Left a Song Unfinished in the Vault",
+    "description": "The Edge says U2 started a song with Bob Dylan and T-Bone Burnett in the late 1980s. It was never completed and sits in the vault.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "pending",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Bob Dylan",
+    "wp_link": "https://moduscarry.com/?p=4301",
+    "wp_id": 4301,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Music",
+      "Celebrities"
+    ],
+    "slug": "bob-dylan-u2-unfinished-song"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-brendan-fraser.md",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Brendan Fraser",
+    "skip_reason": "The Mummy: Book of the Dead homestretch update was already published on 2026-12-01 (brendan-fraser-mummy-4-update); the Netflix WWII story has no readable source.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-02-02-00-callina-liang.md",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Callina Liang",
+    "skip_reason": "Both stories repeat the December 1 digital release of Street Fighter, already published on the site in the 2026-12-01 10:00 article with no new facts.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-02-02-00-callum-turner.md",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Callum Turner",
+    "skip_reason": "Only readable source is a Johnnie Walker cocktail promo (product plug, already covered by an earlier post); the Dua Lipa story could not be fetched (403), so no verifiable news.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-02-02-00-cate-blanchett.md",
+    "title": "Cate Blanchett's Electra/Persona to Stream from 5 January",
+    "description": "Cate Blanchett and Nina Hoss's Electra/Persona joins National Theatre at Home on 5 January 2027, as a Kidman parody and an Oxford talk add to her week.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Cate Blanchett",
+    "wp_link": "https://moduscarry.com/cate-blanchett-electra-persona-streaming/",
+    "wp_id": 4303,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-cate-blanchett-768x432.webp",
+    "categories": [
+      "Celebrities"
+    ],
+    "slug": "cate-blanchett-electra-persona-streaming"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-chris-hemsworth.md",
+    "title": "Chris Hemsworth",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Chris Hemsworth",
+    "skip_reason": "Only one thin story (The Cabin in the Woods left HBO Max on 1 December); the page holds about five usable facts, no new Hemsworth news, and not enough for 450 honest words.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-02-02-00-connie-nielsen.md",
+    "title": "Connie Nielsen",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Connie Nielsen",
+    "skip_reason": "no readable source text",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-02-02-00-connor-storrie.md",
+    "title": "Connor Storrie",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Connor Storrie",
+    "skip_reason": "Only source is an AI-assisted recipe-site rewrite of a Vogue cooking video (Nov 23) with no reportable news about Connor Storrie and no second source to verify it.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-02-02-00-david-walliams.md",
+    "title": "Doctor Who Episode With David Walliams Back on BBC iPlayer",
+    "description": "The BBC has put Doctor Who's The God Complex and Room on the Broom back on iPlayer, while Little Britain and Come Fly With Me stay off.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "David Walliams",
+    "wp_link": "https://moduscarry.com/david-walliams-doctor-who-iplayer/",
+    "wp_id": 4305,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-david-walliams-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "TV & Dramas"
+    ],
+    "slug": "david-walliams-doctor-who-iplayer"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-denis-villeneuve.md",
+    "title": "Denis Villeneuve Promises a Bond Film True to 007 Tradition",
+    "description": "Denis Villeneuve says his Robert Pattinson Bond film will embrace 007's DNA, and that he ignores the casting backlash.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Denis Villeneuve",
+    "wp_link": "https://moduscarry.com/denis-villeneuve-bond-film-3/",
+    "wp_id": 4307,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-denis-villeneuve-768x432.webp",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "denis-villeneuve-bond-film"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-druski.md",
+    "title": "Druski's Collect & Praise Lands on Netflix as Pastor Dru",
+    "description": "Druski's first TV series, Collect & Praise, premiered on Netflix on 1 December, with Mike Epps as his scheming deacon.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Druski",
+    "wp_link": "https://moduscarry.com/druski-collect-and-praise-2/",
+    "wp_id": 4309,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-druski-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "TV & Dramas"
+    ],
+    "slug": "druski-collect-and-praise"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-elizabeth-debicki.md",
+    "title": "Elizabeth Debicki Wears Conner Ives to the Fashion Awards",
+    "description": "Elizabeth Debicki arrived at London's Fashion Awards in a custom Conner Ives gown and Jimmy Choo slingbacks, and shared her party-season tips.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Elizabeth Debicki",
+    "wp_link": "https://moduscarry.com/elizabeth-debicki-fashion-awards/",
+    "wp_id": 4311,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-elizabeth-debicki-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "Fashion"
+    ],
+    "slug": "elizabeth-debicki-fashion-awards"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-heath-ledger.md",
+    "title": "Heath Ledger",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Heath Ledger",
+    "skip_reason": "no readable source text",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-02-02-00-hugh-jackman.md",
+    "title": "Hugh Jackman Returns to London Stage in 2027 With Together",
+    "description": "Hugh Jackman and Sonia Friedman bring their Together theatre company to the Harold Pinter Theatre in summer 2027, with 200 tickets at £10 a show.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Hugh Jackman",
+    "wp_link": "https://moduscarry.com/hugh-jackman-london-stage-together/",
+    "wp_id": 4313,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-hugh-jackman-768x432.webp",
+    "categories": [
+      "Celebrities"
+    ],
+    "slug": "hugh-jackman-london-stage-together"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-inde-navarrette.md",
+    "title": "Inde Navarrette Honoured at the 2026 Gotham Awards",
+    "description": "Inde Navarrette received the Gotham Spotlight Tribute in New York. She spoke about her Obsession year, producing and playing Rogue in X-Men.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Inde Navarrette",
+    "wp_link": "https://moduscarry.com/inde-navarrette-gotham-awards/",
+    "wp_id": 4315,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-inde-navarrette-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "Movies"
+    ],
+    "slug": "inde-navarrette-gotham-awards"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-jacob-elordi.md",
+    "title": "Jacob Elordi's Dog Stars Hits Disney+ as Thanksgiving Buzz Builds",
+    "description": "Jacob Elordi's The Dog Stars streams on Disney+ Australia from 3 December, as reports place him at a Kardashian-Jenner Thanksgiving.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Jacob Elordi",
+    "wp_link": "https://moduscarry.com/jacob-elordi-the-dog-stars-disney-plus/",
+    "wp_id": 4317,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-jacob-elordi-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "Movies"
+    ],
+    "slug": "jacob-elordi-the-dog-stars-disney-plus"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-johnny-depp.md",
+    "title": "Johnny Depp's Ebenezer Passes US$100 Million Worldwide",
+    "description": "Ebenezer, Johnny Depp's take on A Christmas Carol, has passed US$100 million at the global box office, against a reported US$38 million budget.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Johnny Depp",
+    "wp_link": "https://moduscarry.com/johnny-depp-ebenezer-box-office-4/",
+    "wp_id": 4319,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-johnny-depp-768x432.webp",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "johnny-depp-ebenezer-box-office"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-katy-perry.md",
+    "title": "Katy Perry Back in Federal Court Over Katie Perry Label",
+    "description": "Katy Perry returns to Australia's Federal Court over damages and costs after designer Katie Perry won at the High Court in March.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Katy Perry",
+    "wp_link": "https://moduscarry.com/katy-perry-trademark-battle/",
+    "wp_id": 4321,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-katy-perry-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "Music"
+    ],
+    "slug": "katy-perry-trademark-battle"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-keanu-reeves.md",
+    "title": "Keanu Reeves and Alexandra Grant Ride a Race Car at MotoGP",
+    "description": "Keanu Reeves and Alexandra Grant took a spin in a race car at the Valencia Grand Prix, while an unconfirmed report links her to his John Wick plans.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Keanu Reeves",
+    "wp_link": "https://moduscarry.com/keanu-reeves-alexandra-grant-motogp/",
+    "wp_id": 4323,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-keanu-reeves-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "Movies"
+    ],
+    "slug": "keanu-reeves-alexandra-grant-motogp"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-kylie-minogue.md",
+    "title": "Kylie Minogue Barbie Doll Arrives on March 27",
+    "description": "Mattel's signature Kylie Minogue Barbie, styled on her Padam Padam video look, is up for pre-order from US$54.97 ahead of a March 27 launch.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Kylie Minogue",
+    "wp_link": "https://moduscarry.com/kylie-minogue-barbie-doll/",
+    "wp_id": 4325,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-kylie-minogue-768x432.webp",
+    "categories": [
+      "Music",
+      "Fashion"
+    ],
+    "slug": "kylie-minogue-barbie-doll"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-liam-hemsworth.md",
+    "title": "Liam Hemsworth",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Liam Hemsworth",
+    "skip_reason": "Only story is an evergreen biography of Luke Hemsworth with no new news about Liam Hemsworth.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-02-02-00-margot-robbie.md",
+    "title": "Margot Robbie",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Margot Robbie",
+    "skip_reason": "Only one story: an evergreen Yahoo/Nicki Swift piece on her natural hair colour. No news, a single source that can't be cross-checked, and too thin to support a 450-word article.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-02-02-00-martin-mcdonagh.md",
+    "title": "Martin McDonagh's Wild Horse Nine Script Goes Public",
+    "description": "Deadline has published the Wild Horse Nine screenplay by Martin McDonagh, as the Chile-set film posts his biggest opening and $45.6 million worldwide.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Martin McDonagh",
+    "wp_link": "https://moduscarry.com/martin-mcdonagh-wild-horse-nine-2/",
+    "wp_id": 4327,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-martin-mcdonagh-768x432.webp",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "martin-mcdonagh-wild-horse-nine"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-martin-short.md",
+    "title": "Martin Short",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Martin Short",
+    "skip_reason": "no readable source text: the only story (Baltimore Sun) is paywalled, only a teaser was visible",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-02-02-00-mckenna-grace.md",
+    "title": "Mckenna Grace Named Among Teen Vogue's Best Dressed",
+    "description": "Mckenna Grace made Teen Vogue's best-dressed under-21 list, after a Forbes shoot in Tiffany jewels and a white cape at the Macy's parade.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Mckenna Grace",
+    "wp_link": "https://moduscarry.com/mckenna-grace-best-dressed/",
+    "wp_id": 4329,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-mckenna-grace-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "Fashion"
+    ],
+    "slug": "mckenna-grace-best-dressed"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-michael-j-fox.md",
+    "title": "Tom Hanks as Michael J. Fox's Uncle Ned on Family Ties",
+    "description": "Entertainment Weekly revisits Tom Hanks' three Family Ties episodes as Uncle Ned, and the Michael J. Fox scene that made the character stick.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Michael J. Fox",
+    "wp_link": "https://moduscarry.com/michael-j-fox-family-ties-tom-hanks/",
+    "wp_id": 4331,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-michael-j-fox-768x432.webp",
+    "categories": [
+      "TV & Dramas",
+      "Celebrities"
+    ],
+    "slug": "michael-j-fox-family-ties-tom-hanks"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-nathan-fielder.md",
+    "title": "Nathan Fielder's You Can See Everything Tops US$105M",
+    "description": "Nathan Fielder's Elizabeth Holmes film You Can See Everything has passed US$100 million on a US$7 million budget, and critics and radio hosts are split on its method.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Nathan Fielder",
+    "wp_link": "https://moduscarry.com/nathan-fielder-you-can-see-everything-3/",
+    "wp_id": 4333,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-nathan-fielder-768x432.webp",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "nathan-fielder-you-can-see-everything"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-nicole-kidman.md",
+    "title": "A Kidman Carol Opens Off Broadway to Mixed Reviews",
+    "description": "Critics split on A Kidman Carol, the Off-Broadway parody that casts Nicole Kidman as a trio of Christmas ghosts haunting Cate Blanchett.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Nicole Kidman",
+    "wp_link": "https://moduscarry.com/a-kidman-carol-review/",
+    "wp_id": 4335,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-nicole-kidman-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "TV & Dramas"
+    ],
+    "slug": "a-kidman-carol-review"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-pamela-anderson.md",
+    "title": "Pamela Anderson's Old Hollywood Bob Steals Fashion Awards",
+    "description": "Pamela Anderson arrived at London's Fashion Awards in Vivienne Westwood with a set, Marilyn Monroe-style bob that stylists say fine hair can copy.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Pamela Anderson",
+    "wp_link": "https://moduscarry.com/pamela-anderson-bob-fashion-awards/",
+    "wp_id": 4337,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-pamela-anderson-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "Fashion"
+    ],
+    "slug": "pamela-anderson-bob-fashion-awards"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-robert-pattinson.md",
+    "title": "Robert Pattinson's The Take Trailer: Heist Before Bond",
+    "description": "Netflix has released the first trailer for The Take, a heist thriller with Robert Pattinson and Denzel Washington, arriving on 15 January 2027.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Robert Pattinson",
+    "wp_link": "https://moduscarry.com/robert-pattinson-the-take-trailer/",
+    "wp_id": 4339,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-robert-pattinson-768x432.webp",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "robert-pattinson-the-take-trailer"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-russell-brand.md",
+    "title": "Russell Brand",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Russell Brand",
+    "skip_reason": "All stories repeat the Saima Afzal Channel 4 News interview already published in batch 2026-12-01 10:00 (russell-brand-saima-afzal); the new outlets add no fresh news.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-02-02-00-russell-crowe.md",
+    "title": "Russell Crowe Indoor Garden Party in Sofia",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Russell Crowe",
+    "skip_reason": "Only source is a GoGuide listing for the Sofia concert on 30 May 2027, already covered in the published post russell-crowe-bluefly-sofia-concert; no new facts.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-02-02-00-ryan-gosling.md",
+    "title": "Ryan Gosling's Starfighter Teaser and the Clay Behind Rocky",
+    "description": "Ryan Gosling plays rogue pilot Kade Auberon in the Star Wars: Starfighter teaser, while Project Hail Mary's makers explain how Rocky was built.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Ryan Gosling",
+    "wp_link": "https://moduscarry.com/ryan-gosling-starfighter-teaser-kade-auberon/",
+    "wp_id": 4341,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-ryan-gosling-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "Movies"
+    ],
+    "slug": "ryan-gosling-starfighter-teaser-kade-auberon"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-ryan-reynolds.md",
+    "title": "Ryan Reynolds and Hugh Jackman Swap Suits in Times Square",
+    "description": "Ryan Reynolds wore Wolverine and Hugh Jackman wore Deadpool in Times Square to settle a sailing bet, weeks before Avengers: Doomsday.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Ryan Reynolds",
+    "wp_link": "https://moduscarry.com/ryan-reynolds-hugh-jackman-swap/",
+    "wp_id": 4343,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-ryan-reynolds-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "Movies"
+    ],
+    "slug": "ryan-reynolds-hugh-jackman-swap"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-sam-rockwell.md",
+    "title": "Sam Rockwell",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Sam Rockwell",
+    "skip_reason": "Only one readable source (Deadline's screenplay-release item on Wild Horse Nine); Rockwell appears only in a cast list and the film has already been covered in many earlier drafts.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-02-02-00-scarlett-johansson.md",
+    "title": "Scarlett Johansson's Ray Gunn Scores 91% on Rotten Tomatoes",
+    "description": "Ray Gunn, Brad Bird's animated noir with Scarlett Johansson, is Certified Fresh at 91% ahead of its cinema run and Netflix debut on 18 December.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Scarlett Johansson",
+    "wp_link": "https://moduscarry.com/scarlett-johansson-ray-gunn-rotten-tomatoes/",
+    "wp_id": 4345,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-scarlett-johansson-768x432.webp",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "scarlett-johansson-ray-gunn-rotten-tomatoes"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-seth-rogen.md",
+    "title": "Seth Rogen's The Studio Season 2 Gets March Date and Madonna Teaser",
+    "description": "Apple TV has set The Studio Season 2 for 17 March 2027 and released a teaser with Madonna, Emma Stone and Channing Tatum.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Seth Rogen",
+    "wp_link": "https://moduscarry.com/the-studio-season-2-release-date/",
+    "wp_id": 4347,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-seth-rogen-768x432.webp",
+    "categories": [
+      "TV & Dramas",
+      "Celebrities"
+    ],
+    "slug": "the-studio-season-2-release-date"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-street-fighter.md",
+    "title": "Street Fighter",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Street Fighter",
+    "skip_reason": "Only repeats the 1 December digital release news already published in three earlier posts (including 2026-12-01-10-00); no new facts in the sources.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-02-02-00-sylvester-stallone.md",
+    "title": "Stallone's Unmade Poe Screenplays Head to Auction",
+    "description": "Two unproduced Edgar Allan Poe biopic drafts by Sylvester Stallone, plus early Rocky papers, are up for auction from his first manager's archive.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Sylvester Stallone",
+    "wp_link": "https://moduscarry.com/stallone-poe-screenplays-auction/",
+    "wp_id": 4349,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-sylvester-stallone-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "Movies"
+    ],
+    "slug": "stallone-poe-screenplays-auction"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-the-kid-laroi.md",
+    "title": "The Kid LAROI",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "The Kid LAROI",
+    "skip_reason": "Only story is a Justin Bieber and Hailey Bieber photo dump where The Kid LAROI left two heart emojis in the comments; no news about LAROI himself, and one thin gossip source.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-02-02-00-the-take.md",
+    "title": "The Take Trailer: Robert Pattinson Joins a Netflix Bank Heist",
+    "description": "Netflix has released the first trailer for The Take, a heist thriller with Robert Pattinson and Denzel Washington, arriving 15 January 2027.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "The Take",
+    "wp_link": "https://moduscarry.com/the-take-trailer-pattinson-netflix/",
+    "wp_id": 4351,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-the-take-768x432.webp",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "the-take-trailer-pattinson-netflix"
+  },
+  {
+    "path": "articles/2026-12-02-02-00-tom-hardy.md",
+    "title": "Tom Hardy",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-02 02:00",
+    "celebrity": "Tom Hardy",
+    "skip_reason": "Only story is a Collider retrospective opinion piece on The Dark Knight Rises (2012); no new news, and one source cannot support a 450-word article.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
     "path": "articles/2026-12-01-10-00-alexander-skarsg-rd.md",
     "title": "Alexander Skarsgård",
     "status": "skipped",
@@ -1725,6 +2451,26 @@
     "slug": "ryan-gosling-ghost-rider"
   },
   {
+    "path": "articles/2026-11-30-12-00-ryan-reynolds.md",
+    "title": "Ryan Reynolds' Mayday Still No. 2 on Apple TV",
+    "description": "Ryan Reynolds' Cold War comedy Mayday is still the No. 2 movie on Apple TV worldwide, almost three months after its September premiere.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "pending",
+    "batch": "2026-11-30 12:00",
+    "celebrity": "Ryan Reynolds",
+    "wp_link": "https://moduscarry.com/?p=4299",
+    "wp_id": 4299,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "ryan-reynolds-mayday-apple-tv"
+  },
+  {
     "path": "articles/2026-11-30-12-00-scarlett-johansson.md",
     "title": "Scarlett Johansson",
     "status": "skipped",
@@ -1972,6 +2718,26 @@
     "image": "",
     "description": "",
     "categories": []
+  },
+  {
+    "path": "articles/2026-11-30-05-00-joseph-zada.md",
+    "title": "Joseph Zada's Haymitch Panned in Hunger Games Review",
+    "description": "A North Texas student review calls Joseph Zada's Haymitch weak in Sunrise on the Reaping, while the film's wider critic scores sit in the middle.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "pending",
+    "batch": "2026-11-30 05:00",
+    "celebrity": "Joseph Zada",
+    "wp_link": "https://moduscarry.com/?p=4298",
+    "wp_id": 4298,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "joseph-zada-haymitch-review-panned"
   },
   {
     "path": "articles/2026-11-30-05-00-keanu-reeves.md",
@@ -6210,6 +6976,17 @@
     "batch": "2026-11-27 13:00",
     "celebrity": "Alexander Skarsgård",
     "skip_reason": "Only one thin source (a CinemaBlend opinion piece on a joke prop from Olivia Colman's British Vogue bag segment); too little verified news for 450+ words.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-11-27-13-00-brigitte-nielsen.md",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-11-27 13:00",
+    "celebrity": "Brigitte Nielsen",
+    "skip_reason": "no readable source text",
     "image": "",
     "description": "",
     "categories": []
