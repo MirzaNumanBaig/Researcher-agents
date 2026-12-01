@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-17",
-   "time": "2026-11-17T10:24:39+00:00",
-   "batch": "2026-11-17 21:00",
-   "celebrity": "Dacre Montgomery",
-   "article": "2026-11-17-21-00-dacre-montgomery.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 831,
-   "cache_read_tokens": 77492,
-   "cache_write_tokens": 19851,
-   "turns": 6,
-   "seconds": 8,
-   "cost_usd": 0.0956
-  },
-  {
-   "date": "2026-11-17",
    "time": "2026-11-17T10:25:20+00:00",
    "batch": "2026-11-17 21:00",
    "celebrity": "Dane Cook",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 38,
    "cost_usd": 0.2008
+  },
+  {
+   "date": "2026-12-01",
+   "time": "2026-12-01T16:49:52+00:00",
+   "batch": "2026-12-02 02:00",
+   "celebrity": "Michael J. Fox",
+   "article": "2026-12-02-02-00-michael-j-fox.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 3478,
+   "cache_read_tokens": 123688,
+   "cache_write_tokens": 27214,
+   "turns": 7,
+   "seconds": 33,
+   "cost_usd": 0.1562
   }
  ]
 }
