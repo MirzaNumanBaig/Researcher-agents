@@ -5,7 +5,7 @@ seo_title: "Nathan Fielder You Can See Everything Box Office Hit"
 seo_description: "Nathan Fielder's You Can See Everything has grossed about US$105 million on a US$7 million budget. See what critics and commentators say about the film."
 focus_keyword: "Nathan Fielder You Can See Everything"
 permalink: "nathan-fielder-you-can-see-everything"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 02:00"
 celebrity: "Nathan Fielder"
@@ -16,6 +16,15 @@ sources:
   - "https://www.1057thepoint.com/episode/nathan-fielders-mind-games-rocky-movie-obsession-hollywood-chaos/"
   - "https://www.splicetoday.com/moving-pictures/nathan-fielder-is-an-emotional-vampire"
   - "https://en.wikipedia.org/wiki/You_Can_See_Everything"
+image: "images/2026-12-02-02-00-nathan-fielder.webp"
+image_alt: "Nathan Fielder: Nathan Fielder at a Summit Ice pop-up store in Vancouver, British Columbia on March 26, 2017"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Northwest</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4332
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-nathan-fielder-768x432.webp"
+wp_id: 4333
+wp_link: "https://moduscarry.com/nathan-fielder-you-can-see-everything-3/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

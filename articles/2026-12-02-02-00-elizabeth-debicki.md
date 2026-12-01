@@ -5,7 +5,7 @@ seo_title: "Elizabeth Debicki Fashion Awards 2026: Conner Ives Look"
 seo_description: "Elizabeth Debicki wore a custom Conner Ives gown and Jimmy Choo heels to the Fashion Awards 2026 in London. See the look and her party tips."
 focus_keyword: "Elizabeth Debicki Fashion Awards"
 permalink: "elizabeth-debicki-fashion-awards"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 02:00"
 celebrity: "Elizabeth Debicki"
@@ -15,6 +15,15 @@ image_prompt: "A glossy London hotel ballroom entrance at night with a red carpe
 sources:
   - "https://www.vogue.co.uk/article/elizabeth-debicki-fashion-awards-2026"
   - "https://ca.news.yahoo.com/pamela-anderson-elizabeth-debicki-more-125102234.html"
+image: "images/2026-12-02-02-00-elizabeth-debicki.webp"
+image_alt: "Elizabeth Debicki: Elizabeth Debicki Wears Conner Ives to the Fashion Awards"
+image_credit: "Image: <a href=\"https://www.vogue.co.uk/article/elizabeth-debicki-fashion-awards-2026\" rel=\"nofollow noopener\">British Vogue</a> (cropped)"
+wp_media_id: 4310
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-elizabeth-debicki-768x432.webp"
+wp_id: 4311
+wp_link: "https://moduscarry.com/elizabeth-debicki-fashion-awards/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

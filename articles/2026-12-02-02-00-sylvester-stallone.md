@@ -5,7 +5,7 @@ seo_title: "Stallone Poe Screenplays Auction: Unmade Biopic Drafts"
 seo_description: "Sylvester Stallone Poe screenplays from 1973 and 1974 go to auction with Rocky and Paradise Alley drafts from his first manager's papers."
 focus_keyword: "Stallone Poe screenplays"
 permalink: "stallone-poe-screenplays-auction"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 02:00"
 celebrity: "Sylvester Stallone"
@@ -14,6 +14,15 @@ tags: ["Sylvester Stallone", "Rocky"]
 image_prompt: "A dim writer's desk with a stack of typed manuscripts, a quill, a candle and a raven silhouette at the window"
 sources:
   - "https://www.finebooksmagazine.com/fine-books-news/sylvester-stallone-unproduced-edgar-allan-poe-biopic-screenplays-auction"
+image: "images/2026-12-02-02-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone inside?"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/75062596@N00/462568919\" rel=\"noopener\">Lars Plougmann</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/75062596@N00/462568919\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4348
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-sylvester-stallone-768x432.webp"
+wp_id: 4349
+wp_link: "https://moduscarry.com/stallone-poe-screenplays-auction/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

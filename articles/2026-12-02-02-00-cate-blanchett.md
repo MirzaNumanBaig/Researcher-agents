@@ -5,7 +5,7 @@ seo_title: "Cate Blanchett Electra Persona: Streaming 5 January 2027"
 seo_description: "Cate Blanchett Electra Persona streams on National Theatre at Home from 5 January 2027. Here is the cast, the dates and what else she is up to."
 focus_keyword: "Cate Blanchett Electra Persona"
 permalink: "cate-blanchett-electra-persona-streaming"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 02:00"
 celebrity: "Cate Blanchett"
@@ -18,6 +18,15 @@ sources:
   - "https://www.dukagjini.com/en/2026/12/judi-dench-cate-blanchett-misuse-artificial-intelligence/"
   - "https://exeuntnyc.com/reviews/review-a-kidman-carol-at-new-world-stages/"
   - "https://1minutecritic.com/a-kidman-carol-off-broadway-review/"
+image: "images/2026-12-02-02-00-cate-blanchett.webp"
+image_alt: "Cate Blanchett: Cate Blanchett (actress) at Rendez-vous with Cate Blanchett at Cannes Film Festival 2026."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Cate_Blanchett_at_Cannes_Film_Festival_2026-4.jpg\" rel=\"noopener\">CaseyJNewell</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Cate_Blanchett_at_Cannes_Film_Festival_2026-4.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4302
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-cate-blanchett-768x432.webp"
+wp_id: 4303
+wp_link: "https://moduscarry.com/cate-blanchett-electra-persona-streaming/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Bond Film: Pattinson 007 Will Honour Tradition"
 seo_description: "Denis Villeneuve says his Robert Pattinson Bond film will embrace 007's DNA, ignore the casting noise and stay a pure cinematic pleasure."
 focus_keyword: "Denis Villeneuve Bond film"
 permalink: "denis-villeneuve-bond-film"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 02:00"
 celebrity: "Denis Villeneuve"
@@ -14,6 +14,15 @@ tags: ["Denis Villeneuve", "Robert Pattinson", "James Bond"]
 image_prompt: "An empty vintage cinema at night with a red velvet curtain, a single spotlight and a faint beam of projector smoke."
 sources:
   - "https://www.syfy.com/syfy-wire/denis-villeneuve-teases-james-bond-reboot-with-robert-pattinson"
+image: "images/2026-12-02-02-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: _MG_6742.jpg"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Tabercil from Canadian</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4306
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-denis-villeneuve-768x432.webp"
+wp_id: 4307
+wp_link: "https://moduscarry.com/denis-villeneuve-bond-film-3/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson The Take Trailer: Netflix Heist Thriller"
 seo_description: "The Robert Pattinson The Take trailer is out. See the Netflix heist cast, plot and 15 January 2027 date, plus what Villeneuve says about Bond."
 focus_keyword: "Robert Pattinson The Take"
 permalink: "robert-pattinson-the-take-trailer"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 02:00"
 celebrity: "Robert Pattinson"
@@ -19,6 +19,15 @@ sources:
   - "https://www.polygon.com/the-take-teaser-trailer-robert-pattinson/"
   - "https://www.buzzfeed.com/bendzialdowski/the-take-film-robert-pattinson"
   - "https://www.syfy.com/syfy-wire/denis-villeneuve-teases-james-bond-reboot-with-robert-pattinson"
+image: "images/2026-12-02-02-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson at Berlinale 2025"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_at_Berlinale_2025_(cropped).jpg\" rel=\"noopener\">Elena Ternovaja</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_at_Berlinale_2025_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4338
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-robert-pattinson-768x432.webp"
+wp_id: 4339
+wp_link: "https://moduscarry.com/robert-pattinson-the-take-trailer/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

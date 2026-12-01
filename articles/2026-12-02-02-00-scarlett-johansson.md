@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Ray Gunn Rotten Tomatoes Score of 91%"
 seo_description: "Scarlett Johansson Ray Gunn is Certified Fresh at 91% on Rotten Tomatoes. See what critics praised, what they didn't, and the Netflix date."
 focus_keyword: "Scarlett Johansson Ray Gunn"
 permalink: "scarlett-johansson-ray-gunn-rotten-tomatoes"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 02:00"
 celebrity: "Scarlett Johansson"
@@ -14,6 +14,15 @@ tags: ["Scarlett Johansson", "Sam Rockwell", "Netflix"]
 image_prompt: "An empty retro-futuristic city street at dusk with neon signs, steam and a lone cinema marquee glowing in the rain."
 sources:
   - "https://movieweb.com/ray-gunn-scarlett-johansson-rotten-tomatoes-score/"
+image: "images/2026-12-02-02-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson at the 64th annual New York Film Festival at Film at Lincoln Center"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-077.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-077.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4344
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-scarlett-johansson-768x432.webp"
+wp_id: 4345
+wp_link: "https://moduscarry.com/scarlett-johansson-ray-gunn-rotten-tomatoes/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

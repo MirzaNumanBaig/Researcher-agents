@@ -27,6 +27,7 @@ image_alt: "Brendan Fraser: Photo by: Neil Grabowsky"
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Brendan_Fraser_(54886110968).jpg\" rel=\"noopener\">Montclair Film</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Brendan_Fraser_(54886110968).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 wp_media_id: 4286
 wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-01-10-00-brendan-fraser-768x432.webp"
+embed_checked: 1
 ---
 
 **Quick summary**

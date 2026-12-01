@@ -5,7 +5,7 @@ seo_title: "Pamela Anderson Bob: Old Hollywood Look at Fashion Awards"
 seo_description: "The Pamela Anderson bob stole the Fashion Awards in London. Here is what she wore, why stylists call it a statement and how to copy the volume."
 focus_keyword: "Pamela Anderson bob"
 permalink: "pamela-anderson-bob-fashion-awards"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 02:00"
 celebrity: "Pamela Anderson"
@@ -16,6 +16,15 @@ sources:
   - "https://graziadaily.co.uk/beauty-hair/hair/pamela-anderson-old-hollywood-bob-british-fashion-awards/"
   - "https://www.hellomagazine.com/fashion/938266/fashion-awards-2026-kate-moss-emotional-tribute-pamela-anderson-sheer-dress/"
   - "https://www.harpersbazaar.com/uk/beauty/hair/a74575363/pamela-anderson-italian-bob/"
+image: "images/2026-12-02-02-00-pamela-anderson.webp"
+image_alt: "Pamela Anderson: Pamela Anderson at Berlin Film Festival 2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson_at_Berlin_Film_Festival_2026,_(P1230517).jpg\" rel=\"noopener\">User:Celestinesucess</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson_at_Berlin_Film_Festival_2026,_(P1230517).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4336
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-pamela-anderson-768x432.webp"
+wp_id: 4337
+wp_link: "https://moduscarry.com/pamela-anderson-bob-fashion-awards/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

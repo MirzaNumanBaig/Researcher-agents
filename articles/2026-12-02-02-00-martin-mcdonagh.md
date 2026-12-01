@@ -5,7 +5,7 @@ seo_title: "Martin McDonagh Wild Horse Nine Screenplay Released"
 seo_description: "Read the Martin McDonagh Wild Horse Nine screenplay: Deadline publishes the script as the Venice winner posts his biggest opening and $45.6 million."
 focus_keyword: "Martin McDonagh Wild Horse Nine"
 permalink: "martin-mcdonagh-wild-horse-nine"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 02:00"
 celebrity: "Martin McDonagh"
@@ -14,6 +14,15 @@ tags: ["Martin McDonagh", "Wild Horse Nine", "Sam Rockwell", "Box Office"]
 image_prompt: "A lone row of weathered stone statues on a windswept grassy headland under a stormy sky at dusk, an empty film script page fluttering nearby"
 sources:
   - "https://deadline.com/2026/11/wild-horse-nine-script-martin-mcdonagh-screenplay-1237235115/"
+image: "images/2026-12-02-02-00-martin-mcdonagh.webp"
+image_alt: "Martin McDonagh: Martin McDonagh, director, at 82nd Venice International Film Festival in Venice, Italy for the film Wild Horse Nine."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7_(cropped).jpg\" rel=\"noopener\">LucaFazPhoto</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4326
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-martin-mcdonagh-768x432.webp"
+wp_id: 4327
+wp_link: "https://moduscarry.com/martin-mcdonagh-wild-horse-nine-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

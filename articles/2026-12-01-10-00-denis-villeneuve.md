@@ -27,6 +27,7 @@ wp_id: 4233
 wp_link: "https://moduscarry.com/dune-part-three-chani-changes/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

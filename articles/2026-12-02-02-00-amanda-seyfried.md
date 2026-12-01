@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried Divorce: Filing Made After Split"
 seo_description: "Amanda Seyfried divorce filing against Thomas Sadoski was lodged in New York on Monday, Page Six reports, months after their September separation."
 focus_keyword: "Amanda Seyfried divorce"
 permalink: "amanda-seyfried-divorce"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 02:00"
 celebrity: "Amanda Seyfried"
@@ -14,6 +14,10 @@ tags: ["Amanda Seyfried", "Thomas Sadoski"]
 image_prompt: "An empty courthouse corridor in soft morning light, a wooden bench and tall windows, quiet and reflective mood"
 sources:
   - "https://pagesix.com/2026/12/01/celebrity-news/amanda-seyfried-files-for-divorce-from-thomas-sadoski-after-9-years-of-marriage/"
+wp_id: 4300
+wp_link: "https://moduscarry.com/?p=4300"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

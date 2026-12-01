@@ -5,7 +5,7 @@ seo_title: "David Walliams Doctor Who iPlayer Return: BBC Reinstates"
 seo_description: "The David Walliams Doctor Who iPlayer return: the BBC reinstated The God Complex and Room on the Broom after review. Here is what stays off."
 focus_keyword: "David Walliams Doctor Who iPlayer"
 permalink: "david-walliams-doctor-who-iplayer"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 02:00"
 celebrity: "David Walliams"
@@ -17,6 +17,15 @@ sources:
   - "https://www.law.com/international-edition/2026/12/01/schillings-letter-for-david-walliams-draws-regulator-scrutiny/"
   - "https://www.aol.co.uk/articles/simon-cowell-fell-david-walliams-161500000.html"
   - "https://morningstaronline.co.uk/article/brand-walliams-all-others-are-symptoms-real-problem-misogyny"
+image: "images/2026-12-02-02-00-david-walliams.webp"
+image_alt: "David Walliams: David Walliams"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_(6745348487).jpg\" rel=\"noopener\">Sean Reynolds from Liverpool, United Kingdom</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_(6745348487).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4304
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-david-walliams-768x432.webp"
+wp_id: 4305
+wp_link: "https://moduscarry.com/david-walliams-doctor-who-iplayer/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
