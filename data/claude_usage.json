@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-17",
-   "time": "2026-11-17T10:33:37+00:00",
-   "batch": "2026-11-17 21:00",
-   "celebrity": "Elizabeth Debicki",
-   "article": "2026-11-17-21-00-elizabeth-debicki.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 7415,
-   "cache_read_tokens": 253856,
-   "cache_write_tokens": 42205,
-   "turns": 10,
-   "seconds": 51,
-   "cost_usd": 0.2685
-  },
-  {
-   "date": "2026-11-17",
    "time": "2026-11-17T10:35:11+00:00",
    "batch": "2026-11-17 21:00",
    "celebrity": "Georgina Baillie",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 42,
    "cost_usd": 0.2443
+  },
+  {
+   "date": "2026-12-01",
+   "time": "2026-12-01T17:06:16+00:00",
+   "batch": "2026-12-02 02:00",
+   "celebrity": "Russell Brand",
+   "article": "2026-12-02-02-00-russell-brand.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 12,
+   "output_tokens": 1501,
+   "cache_read_tokens": 252326,
+   "cache_write_tokens": 40118,
+   "turns": 9,
+   "seconds": 30,
+   "cost_usd": 0.2009
   }
  ]
 }
