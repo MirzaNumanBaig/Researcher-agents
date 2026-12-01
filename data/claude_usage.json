@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-17",
-   "time": "2026-11-17T01:35:44+00:00",
-   "batch": "2026-11-17 12:00",
-   "celebrity": "Amanda Seyfried",
-   "article": "2026-11-17-12-00-amanda-seyfried.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 3771,
-   "cache_read_tokens": 188739,
-   "cache_write_tokens": 26627,
-   "turns": 9,
-   "seconds": 29,
-   "cost_usd": 0.1633
-  },
-  {
-   "date": "2026-11-17",
    "time": "2026-11-17T01:38:57+00:00",
    "batch": "2026-11-17 12:00",
    "celebrity": "Bob Dylan",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 12,
    "cost_usd": 0.1754
+  },
+  {
+   "date": "2026-12-01",
+   "time": "2026-12-01T01:30:33+00:00",
+   "batch": "2026-12-01 10:00",
+   "celebrity": "Sam Rockwell",
+   "article": "2026-12-01-10-00-sam-rockwell.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 3673,
+   "cache_read_tokens": 121841,
+   "cache_write_tokens": 26391,
+   "turns": 7,
+   "seconds": 27,
+   "cost_usd": 0.1546
   }
  ]
 }
