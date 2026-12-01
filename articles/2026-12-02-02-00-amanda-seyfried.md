@@ -15,9 +15,14 @@ image_prompt: "An empty courthouse corridor in soft morning light, a wooden benc
 sources:
   - "https://pagesix.com/2026/12/01/celebrity-news/amanda-seyfried-files-for-divorce-from-thomas-sadoski-after-9-years-of-marriage/"
 wp_id: 4300
-wp_link: "https://moduscarry.com/?p=4300"
-wp_synced: pending
+wp_link: "https://moduscarry.com/amanda-seyfried-divorce/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-02-02-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried, model, actrs, at 83rd Venice International Film Festival in Venice, Italy for the film Miu Miu Women's Tales ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-1.jpg\" rel=\"noopener\">LucaFazPhoto</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-1.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4356
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-02-00-amanda-seyfried-768x432.webp"
 ---
 
 **Quick summary**
