@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-17",
-   "time": "2026-11-17T01:58:59+00:00",
-   "batch": "2026-11-17 12:00",
-   "celebrity": "Jason Sudeikis",
-   "article": "2026-11-17-12-00-jason-sudeikis.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 10,
-   "output_tokens": 4365,
-   "cache_read_tokens": 158105,
-   "cache_write_tokens": 26408,
-   "turns": 10,
-   "seconds": 30,
-   "cost_usd": 0.1654
-  },
-  {
-   "date": "2026-11-17",
    "time": "2026-11-17T02:00:55+00:00",
    "batch": "2026-11-17 12:00",
    "celebrity": "Jim Carrey",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 27,
    "cost_usd": 0.1619
+  },
+  {
+   "date": "2026-12-01",
+   "time": "2026-12-01T15:55:53+00:00",
+   "batch": "2026-12-02 02:00",
+   "celebrity": "Bob Dylan",
+   "article": "2026-12-02-02-00-bob-dylan.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 4087,
+   "cache_read_tokens": 134713,
+   "cache_write_tokens": 33502,
+   "turns": 7,
+   "seconds": 30,
+   "cost_usd": 0.1885
   }
  ]
 }
