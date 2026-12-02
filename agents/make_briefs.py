@@ -7,6 +7,8 @@ import json
 import re
 from pathlib import Path
 
+import google_trends
+
 ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -31,6 +33,7 @@ def film_facts(celeb, films):
 def main():
     mf = ROOT / "data" / "movies.json"
     films = json.loads(mf.read_text()).get("films", []) if mf.exists() else []
+    trends = google_trends.load()
     stories = json.loads((ROOT / "data" / "stories.json").read_text())
     made = 0
     for s in stories:
@@ -42,6 +45,9 @@ def main():
             facts = film_facts(celeb, films)
             if facts:
                 brief["film_facts"] = facts  # budget, box office, scope and critics' view for the writer
+            hot = google_trends.for_name(celeb, trends)
+            if hot:
+                brief["google_trends"] = hot  # searched a lot right now in the audience countries
             have = next((x for x in brief["stories"] if x["url"] == s["url"]), None)
             if have:
                 if s.get("image") and not have.get("image"):  # image links found after the brief was first written

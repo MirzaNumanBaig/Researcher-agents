@@ -8,6 +8,10 @@ stories about them, each with the outlets and links that covered it).
 - `film_facts` holds recorded figures (budget, box office in US dollars, scope = budget class, verdict = gross against budget, Rotten Tomatoes / Metacritic, a critics' consensus line, a source list). Use them where they help the story: put the numbers in context ("on a US$150 million budget"), say how critics reacted in your own words, and name the source ("according to Wikipedia / Box Office Mojo-style trackers" only if it is in `sources`).
 - Never invent a figure. A missing number stays missing; "No figures yet" or "Too early" means say nothing about how it performed. Do not copy the critics' wording; paraphrase. Skip `film_facts` entirely when the news stories are about something else.
 
+## Trending on Google (when the brief has `google_trends`)
+- It means people in the listed countries are searching for this person or film right now (`approx_searches` = searches in the last day or so, `headlines` = the stories Google shows for it). It is a reason the story matters today, not a fact about them.
+- You may say they are "trending" or "drawing a wave of searches" in those countries when it helps the opening. Never print the search number as a fact about the person, and never use the headlines as sources: only the stories in the brief are sources. Skip it when the news is about something else.
+
 ## Writing skills (read all five before drafting; they are part of these instructions)
 - `.claude/skills/celebrity-feature-writing/SKILL.md`: publisher-grade structure, hook, numbers, open loops, length.
 - `.claude/skills/geo-aeo-writing/SKILL.md`: answer-first layout, key facts, FAQ, on-page SEO, AI-search citability, safety.

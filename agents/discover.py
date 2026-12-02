@@ -4,8 +4,8 @@ Reads data/trending.json (Wikipedia most-viewed pages + Wikidata roles, built by
 Ranking is by Wikipedia page views this week ("how much people are looking them up"); a film scores the views of the people attached to it.
 Every addition is stamped in config.json "added" so the dashboard can show a "New" tag; collect.yml then searches news for it like for anyone else.
 
-  python agents/discover.py [--mode all|movies] [--people 8] [--movies 10]
-mode "movies" (the weekly run) adds only films that have a tracked or hot person in them; mode "all" (the dashboard button) also adds hot people.
+  python agents/discover.py [--mode all|movies|google] [--people 8] [--movies 10]
+mode "movies" (the weekly run) adds only films that have a tracked or hot person in them; mode "all" (the dashboard button) also adds hot people; mode "google" (google-trends.yml, every 3 hours) adds only people trending on Google.
 """
 import json
 import sys
@@ -65,6 +65,27 @@ def pick_movies(movies, trend, cfg, n, need_tracked, today):
     return [f for _, f in out[:n]]
 
 
+def add_trending(cfg, terms, today, limit=2, min_traffic=2000):
+    """Add up to `limit` people who are trending on Google in the audience countries: 2+ words, living film/TV/music people on Wikidata, citizens of an audience country or the USA."""
+    import countries
+    import trending_people as tp
+    have = {c.lower() for c in cfg["celebrities"]} | {b.lower() for b in cfg.get("blocked", [])}
+    cand = [t["term"].title() for t in terms if t["traffic"] >= min_traffic and 2 <= len(t["term"].split()) <= 4 and t["term"].lower() not in have][:25]
+    people = tp.people_for([c.replace(" ", "_") for c in cand]) if cand else {}
+    label = countries.countries_of(people)
+    added = []
+    for q, p in sorted(people.items(), key=lambda kv: cand.index(kv[1]["page"].replace("_", " ")) if kv[1]["page"].replace("_", " ") in cand else 99):
+        if len(added) >= limit:
+            break
+        if p["name"].lower() in have or label.get(q) not in (*countries.SHOWN, "USA"):
+            continue
+        cfg["celebrities"].append(p["name"])
+        cfg.setdefault("countries", {})[p["name"]] = label[q]
+        cfg.setdefault("added", {})[p["name"]] = today.isoformat()
+        added.append(p["name"])
+    return added
+
+
 def run(mode="all", people=4, movies=10, today=None):  # people = per country
     today = today or date.today()
     cfg = tracking.load()
@@ -86,6 +107,14 @@ def run(mode="all", people=4, movies=10, today=None):  # people = per country
                 if p["name"].split()[-1].lower() in {"hall", "cook", "grace", "hardy", "fox", "short"}:
                     cfg.setdefault("headline_full_name_only", []).append(p["name"])
         countries.fill_countries(cfg)  # label anyone still without a country
+
+    if mode in ("all", "google"):  # Google Trends: people searched for right now in the audience countries
+        import google_trends
+        log["people"] += add_trending(cfg, google_trends.load(), today)
+        if mode == "google":  # the quick 3-hourly run adds people only
+            if log["people"]:
+                tracking.save(cfg)
+            return log
 
     for f in pick_movies(films, trend, cfg, movies, mode != "all", today):
         cfg.setdefault("movies", []).append(f["title"])

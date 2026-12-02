@@ -1,0 +1,28 @@
+name: Google Trends (what is searched right now)
+# Every 3 hours (and manual): saves Google's trending searches for Australia, UK, Norway, Denmark and Canada to data/google_trends.json (briefs and
+# articles use it), and adds at most 2 trending entertainers to config.json (NEW tag, collected like anyone else). Nothing else changes.
+on:
+  schedule: [{cron: "17 */3 * * *"}]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency: {group: repo-writes, cancel-in-progress: false}
+jobs:
+  trends:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python -u agents/google_trends.py
+      - run: python -u agents/discover.py --mode google
+      - name: Commit
+        run: |
+          git config user.name "researcher-bot"
+          git config user.email "researcher-bot@users.noreply.github.com"
+          git add config.json data/google_trends.json
+          git diff --cached --quiet || { git commit -m "Update Google Trends" && bash scripts/push_retry.sh && git diff --quiet HEAD~1 HEAD -- config.json || gh workflow run collect.yml --ref main; }
+        env:
+          GH_TOKEN: ${{ github.token }}
