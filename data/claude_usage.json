@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-17",
-   "time": "2026-11-17T20:45:15+00:00",
-   "batch": "2026-11-18 06:00",
-   "celebrity": "Martin Short",
-   "article": "2026-11-18-06-00-martin-short.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 18,
-   "output_tokens": 4230,
-   "cache_read_tokens": 313342,
-   "cache_write_tokens": 35450,
-   "turns": 11,
-   "seconds": 39,
-   "cost_usd": 0.2275
-  },
-  {
-   "date": "2026-11-17",
    "time": "2026-11-17T20:48:07+00:00",
    "batch": "2026-11-18 06:00",
    "celebrity": "Mckenna Grace",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 36,
    "cost_usd": 0.2153
+  },
+  {
+   "date": "2026-12-02",
+   "time": "2026-12-02T15:05:57+00:00",
+   "batch": "2026-12-02 20:00",
+   "celebrity": "Keira Knightley",
+   "article": "2026-12-02-20-00-keira-knightley.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 756,
+   "cache_read_tokens": 81048,
+   "cache_write_tokens": 20693,
+   "turns": 6,
+   "seconds": 8,
+   "cost_usd": 0.0986
   }
  ]
 }
