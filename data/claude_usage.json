@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-17",
-   "time": "2026-11-17T19:59:33+00:00",
-   "batch": "2026-11-18 06:00",
-   "celebrity": "Delta Goodrem",
-   "article": "2026-11-18-06-00-delta-goodrem.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 20,
-   "output_tokens": 5301,
-   "cache_read_tokens": 384555,
-   "cache_write_tokens": 32345,
-   "turns": 13,
-   "seconds": 41,
-   "cost_usd": 0.221
-  },
-  {
-   "date": "2026-11-17",
    "time": "2026-11-17T20:02:40+00:00",
    "batch": "2026-11-18 06:00",
    "celebrity": "Denis Villeneuve",
@@ -23999,6 +23983,22 @@
    "turns": 9,
    "seconds": 18,
    "cost_usd": 0.1762
+  },
+  {
+   "date": "2026-12-02",
+   "time": "2026-12-02T14:27:16+00:00",
+   "batch": "2026-12-02 20:00",
+   "celebrity": "Chris Hemsworth",
+   "article": "2026-12-02-20-00-chris-hemsworth.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 5178,
+   "cache_read_tokens": 159455,
+   "cache_write_tokens": 46420,
+   "turns": 7,
+   "seconds": 35,
+   "cost_usd": 0.2536
   }
  ]
 }
