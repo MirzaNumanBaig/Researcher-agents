@@ -1,0 +1,92 @@
+{
+  "batch": "2026-12-03 00:00",
+  "celebrity": "Robert Pattinson",
+  "stories": [
+    {
+      "title": "Robert Pattinson's last Netflix film before James Bond released its first trailer",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NT04wbXhQSUJjdGJpMVU5MmdZemlVYTZ0WGhpSUgwbzk3ZF9fX2VzaXJIR3ZIbkJWd0hwWmRCNV9wY2RrM2g2cnhmSVVlcHVSZW1pekRQQkM?oc=5",
+      "published": "2026-12-02T13:00:17+00:00",
+      "outlets": [
+        {
+          "source": "Pocket-lint",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NT04wbXhQSUJjdGJpMVU5MmdZemlVYTZ0WGhpSUgwbzk3ZF9fX2VzaXJIR3ZIbkJWd0hwWmRCNV9wY2RrM2g2cnhmSVVlcHVSZW1pekRQQkM?oc=5",
+          "article_url": "https://www.pocket-lint.com/the-take-trailer/",
+          "image": "https://static0.pocketlintimages.com/wordpress/wp-content/uploads/2026/12/robert-pattinson-the-take.jpg?w=1600&h=900&fit=crop"
+        }
+      ],
+      "image": "https://static0.pocketlintimages.com/wordpress/wp-content/uploads/2026/12/robert-pattinson-the-take.jpg?w=1600&h=900&fit=crop",
+      "image_source": "https://www.pocket-lint.com/the-take-trailer/"
+    },
+    {
+      "title": "Robert Pattinson isn’t slowing down. Next up? A film with Denzel Washington",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0za25ld2tya3doSDNnY3YzVXlxOWt2ZExRWF9YRE94TXpyeXpXTGxyZlZYMVB6XzB5Qi0wNWdBeEozQmFrWkdUcHg5U0s5MG95bFQ3ekZjc255M1JpXzRZdzBSUkZXSjFGWmZHbzJWM0xMTTZ6cG15Y0Qwemk?oc=5",
+      "published": "2026-12-02T09:48:02+00:00",
+      "outlets": [
+        {
+          "source": "Vogue Adria",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0za25ld2tya3doSDNnY3YzVXlxOWt2ZExRWF9YRE94TXpyeXpXTGxyZlZYMVB6XzB5Qi0wNWdBeEozQmFrWkdUcHg5U0s5MG95bFQ3ekZjc255M1JpXzRZdzBSUkZXSjFGWmZHbzJWM0xMTTZ6cG15Y0Qwemk?oc=5",
+          "article_url": "",
+          "image": ""
+        }
+      ],
+      "image": "",
+      "image_source": ""
+    }
+  ],
+  "film_facts": [
+    {
+      "title": "The Take",
+      "release": "2027-01-15",
+      "director": [
+        "Fernando Meirelles"
+      ],
+      "cast": [
+        "Robert Pattinson",
+        "Daisy Edgar-Jones",
+        "Danai Gurira",
+        "Sean Harris",
+        "Moisés Arias"
+      ],
+      "budget_usd": null,
+      "box_office_usd": null,
+      "scope": "",
+      "verdict": "Upcoming",
+      "gross_vs_budget": null,
+      "rotten_tomatoes": null,
+      "metacritic": null,
+      "critics_consensus": null,
+      "critics_overview": null,
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q136231215",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Take_(2027_film)"
+      }
+    },
+    {
+      "title": "Primetime",
+      "release": "2026-09-05",
+      "director": [
+        "Lance Oppenheim"
+      ],
+      "cast": [
+        "Robert Pattinson",
+        "Phoebe Bridgers",
+        "Merritt Wever",
+        "Sean Bridgers",
+        "Skyler Gisondo"
+      ],
+      "budget_usd": 14500000,
+      "box_office_usd": 64200000,
+      "scope": "Indie / low budget",
+      "verdict": "Hit",
+      "gross_vs_budget": 4.43,
+      "rotten_tomatoes": "86%",
+      "metacritic": "68/100 from 54 critics",
+      "critics_consensus": "Turning the camera's scrutinizing eye back onto To Catch a Predator's journalistic legacy, Primetime interrogates the slippery boundary between justice and lurid spectacle with crackling style and an outstanding Robert Pattinson.",
+      "critics_overview": "Robert Pattinson received widespread acclaim from critics for his performance. Manohla Dargis for The New York Times praised Skyler Gisondo and Alex Winter, writing that they added \"emotion\" and \"push the movie into depths it doesn’t remain in\" but otherwise felt that Primetime \"looks good and moves well, and the dark, saturated colors and visual grittiness add some fine Expressionistic texture.",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q133273688",
+        "wikipedia": "https://en.wikipedia.org/wiki/Primetime_(film)"
+      }
+    }
+  ]
+}
