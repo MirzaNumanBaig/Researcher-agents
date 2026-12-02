@@ -24,6 +24,7 @@ wp_id: 4311
 wp_link: "https://moduscarry.com/elizabeth-debicki-fashion-awards/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
