@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-17",
-   "time": "2026-11-17T11:30:25+00:00",
-   "batch": "2026-11-17 21:00",
-   "celebrity": "Seth Rogen",
-   "article": "2026-11-17-21-00-seth-rogen.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 6284,
-   "cache_read_tokens": 234943,
-   "cache_write_tokens": 36983,
-   "turns": 9,
-   "seconds": 43,
-   "cost_usd": 0.2344
-  },
-  {
-   "date": "2026-11-17",
    "time": "2026-11-17T11:32:20+00:00",
    "batch": "2026-11-17 21:00",
    "celebrity": "The Take",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 25,
    "cost_usd": 0.1438
+  },
+  {
+   "date": "2026-12-02",
+   "time": "2026-12-02T13:49:15+00:00",
+   "batch": "2026-12-03 00:00",
+   "celebrity": "Martin Short",
+   "article": "2026-12-03-00-00-martin-short.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 3025,
+   "cache_read_tokens": 122061,
+   "cache_write_tokens": 25893,
+   "turns": 7,
+   "seconds": 23,
+   "cost_usd": 0.1462
   }
  ]
 }
