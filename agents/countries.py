@@ -30,8 +30,11 @@ def label_for(country_ids):
     return min(labels, key=lambda l: RANK[l]) if labels else "Other"
 
 
-def countries_of(qids):
-    """{qid: label} for people (ONE query per 150)."""
+EXCLUDED = {"Q668", "Q155", "Q928", "Q843", "Q902", "Q854", "Q837"}  # owner's rule: never India, Brazil, Philippines, Pakistan (nor Bangladesh, Sri Lanka, Nepal)
+
+
+def countries_of(qids, ids_out=None):
+    """{qid: label} for people (ONE query per 150). ids_out, when given, is filled with {qid: [citizenship ids]}."""
     out, qs = {}, list(qids)
     for i in range(0, len(qs), 150):
         vals = " ".join(f"wd:{q}" for q in qs[i:i + 150])
@@ -44,6 +47,8 @@ def countries_of(qids):
         for b in rows:
             got.setdefault(rc.qid_of(rc.val(b, "p")), []).append(rc.qid_of(rc.val(b, "c")))
         out.update({q: label_for(c) for q, c in got.items()})
+        if ids_out is not None:
+            ids_out.update(got)
     return out
 
 

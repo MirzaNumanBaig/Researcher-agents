@@ -206,7 +206,7 @@ details>div{padding:0 14px 12px}
 <div class="people" id="people"></div>
 <div id="profile"></div>
 <div class="toolbar">
-<div class="seg" role="tablist"><button id="v-stories" class="on">Stories</button><button id="v-articles">Articles</button><button id="v-live">Live posts</button><button id="v-movies">Movies</button><button id="v-social">Social</button><button id="v-usage">Usage</button></div>
+<div class="seg" role="tablist"><button id="v-stories" class="on">Stories</button><button id="v-articles">Articles</button><button id="v-live">Live posts</button><button id="v-movies">Movies</button><button id="v-trends">Trends</button><button id="v-social">Social</button><button id="v-usage">Usage</button></div>
 <div class="seg" id="pool-seg" role="tablist"><button id="p-recent" class="on">Last 48 hours</button><button id="p-archive">Archive</button></div>
 <input id="q" type="search" placeholder="Search headlines" aria-label="Search headlines">
 <select id="batch" aria-label="Run"></select>
@@ -453,11 +453,12 @@ const olderBtn=n=>n?'<div style="text-align:center;margin:16px 0"><button class=
 function wireOlder(){const b=$("show-old");if(b)b.onclick=()=>{showOld=true;render()}}
 function render(){
 usageBar();
-$("v-stories").classList.toggle("on",view==="stories");$("v-articles").classList.toggle("on",view==="articles");$("v-usage").classList.toggle("on",view==="usage");$("v-movies").classList.toggle("on",view==="movies");$("v-social").classList.toggle("on",view==="social");$("v-live").classList.toggle("on",view==="live");
+$("v-stories").classList.toggle("on",view==="stories");$("v-articles").classList.toggle("on",view==="articles");$("v-usage").classList.toggle("on",view==="usage");$("v-movies").classList.toggle("on",view==="movies");$("v-trends").classList.toggle("on",view==="trends");$("v-social").classList.toggle("on",view==="social");$("v-live").classList.toggle("on",view==="live");
 ["q","batch","src","when","sort"].forEach(i=>$(i).hidden=view!=="stories");
 $("pool-seg").hidden=view!=="stories";
-[document.querySelector(".peoplebar"),$("people"),$("profile"),$("countrybar")].forEach(e=>{if(e)e.hidden=(e===$("countrybar")&&view==="live")?false:view==="usage"||view==="hot"||view==="movies"||view==="social"||view==="live"});
+[document.querySelector(".peoplebar"),$("people"),$("profile"),$("countrybar")].forEach(e=>{if(e)e.hidden=(e===$("countrybar")&&view==="live")?false:view==="usage"||view==="hot"||view==="movies"||view==="trends"||view==="social"||view==="live"});
 if(view==="usage"){$("top").innerHTML="";$("list").innerHTML=usageView();return}
+if(view==="trends"){$("top").innerHTML="";$("list").innerHTML=trendsView();return}
 if(view==="movies"){$("top").innerHTML="";$("list").innerHTML=moviesView();return}
 if(view==="social"){socialView();return}
 if(view==="live"){liveView();return}
@@ -499,9 +500,15 @@ $("list").innerHTML=Object.keys(g).sort().map(k=>'<h2 class="sec">'+esc(k)+' <sp
 $("batch").onchange=()=>{batch=$("batch").value;render()};
 $("p-recent").onclick=()=>{pool="recent";render()};
 $("p-archive").onclick=async()=>{pool="archive";render();if(D.archive_count&&!D.archiveLoaded){$("list").innerHTML='<div class="empty">Loading the archive…</div>';try{const r=await fetch(D.archive_file||"archive.json");if(!r.ok)throw new Error("HTTP "+r.status);D.leads=D.leads.concat(await r.json());D.archiveLoaded=true;render()}catch(e){$("list").innerHTML='<div class="empty">The archive could not be loaded here ('+esc(e.message)+'). Open the dashboard on its web address instead of as a local file.</div>'}}};
-$("v-stories").onclick=()=>{view="stories";render()};$("v-articles").onclick=()=>{view="articles";render()};$("v-usage").onclick=()=>{view="usage";render()};$("v-movies").onclick=()=>{view="movies";render()};$("v-social").onclick=()=>{view="social";render()};$("v-live").onclick=()=>{view="live";render()};
+$("v-stories").onclick=()=>{view="stories";render()};$("v-articles").onclick=()=>{view="articles";render()};$("v-usage").onclick=()=>{view="usage";render()};$("v-movies").onclick=()=>{view="movies";render()};$("v-trends").onclick=()=>{view="trends";render()};$("v-social").onclick=()=>{view="social";render()};$("v-live").onclick=()=>{view="live";render()};
 
 
+
+/* --- Trends view (data/google_trends.json, refreshed with every collection run and every 3 hours) --- */
+function trendsView(){const T=D.trends||{};if(!(T.terms||[]).length)return'<div class="empty">No Google Trends data yet. It is saved by the "Google Trends" workflow and every collection run.</div>';
+const row=t=>'<li class="hrow"><div><b>'+esc(t.term)+'</b> '+(t.followed?'<span class="chip ok">we follow '+esc(t.followed)+'</span> ':'')+t.countries.map(c=>'<span class="chip">'+esc(c)+'</span>').join(" ")+(t.traffic?' <span class="chip">'+nf(t.traffic)+'+ searches</span>':"")+'</div>'+(t.news||[]).map(n=>'<div class="muted small"><a href="'+esc(safeUrl(n.url))+'" target="_blank" rel="noopener">'+esc(n.title)+'</a> · '+esc(n.source)+'</div>').join("")+'</li>';
+const f=T.terms.filter(t=>t.followed),o=T.terms.filter(t=>!t.followed);
+return'<div class="muted small" style="margin:8px 0">Updated '+esc(T.updated)+'. What people search for in Australia, UK, Norway, Denmark and Canada (Google Trends). When someone we follow is here, the article is told they are trending. Entertainers from any country except India, Brazil, the Philippines and Pakistan are added automatically.</div>'+(f.length?'<section class="ucard"><h2>People and films we follow</h2><ul class="hlist">'+f.map(row).join("")+'</ul></section>':"")+'<section class="ucard"><h2>All trending searches</h2><ul class="hlist">'+o.map(row).join("")+'</ul></section>'}
 
 /* --- Movies view (data/trending.json and data/movies.json, built weekly from Wikipedia + Wikidata) --- */
 const mon=n=>!n?"-":n>=1e9?"$"+(n/1e9).toFixed(2)+"B":n>=1e6?"$"+Math.round(n/1e6)+"M":"$"+Math.round(n/1e3)+"k";

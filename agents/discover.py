@@ -66,18 +66,19 @@ def pick_movies(movies, trend, cfg, n, need_tracked, today):
 
 
 def add_trending(cfg, terms, today, limit=2, min_traffic=2000):
-    """Add up to `limit` people who are trending on Google in the audience countries: 2+ words, living film/TV/music people on Wikidata, citizens of an audience country or the USA."""
+    """Add up to `limit` people trending on Google: 2-4 words, living film/TV/music people on Wikidata with a recorded citizenship anywhere except countries.EXCLUDED."""
     import countries
     import trending_people as tp
     have = {c.lower() for c in cfg["celebrities"]} | {b.lower() for b in cfg.get("blocked", [])}
     cand = [t["term"].title() for t in terms if t["traffic"] >= min_traffic and 2 <= len(t["term"].split()) <= 4 and t["term"].lower() not in have][:25]
     people = tp.people_for([c.replace(" ", "_") for c in cand]) if cand else {}
-    label = countries.countries_of(people)
+    cit = {}
+    label = countries.countries_of(people, cit)
     added = []
     for q, p in sorted(people.items(), key=lambda kv: cand.index(kv[1]["page"].replace("_", " ")) if kv[1]["page"].replace("_", " ") in cand else 99):
         if len(added) >= limit:
             break
-        if p["name"].lower() in have or label.get(q) not in (*countries.SHOWN, "USA"):
+        if p["name"].lower() in have or not cit.get(q) or set(cit[q]) & countries.EXCLUDED:  # no recorded citizenship = cannot tell, so skip
             continue
         cfg["celebrities"].append(p["name"])
         cfg.setdefault("countries", {})[p["name"]] = label[q]

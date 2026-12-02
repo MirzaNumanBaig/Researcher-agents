@@ -24,6 +24,9 @@ jobs:
         continue-on-error: true
         run: python agents/fetch_images.py
       - run: python agents/build_dashboard.py
+      - name: Refresh Google Trends (briefs mention people who are trending)
+        continue-on-error: true
+        run: python agents/google_trends.py
       - run: python agents/make_briefs.py
       - name: Commit results
         run: |

@@ -25,5 +25,24 @@ class T(unittest.TestCase):
         self.assertIsNone(g.for_name("Kidman Nicole", terms))
 
 
+class Add(unittest.TestCase):
+    def test_excluded_countries_are_never_added(self):
+        import countries
+        import discover
+        import trending_people as tp
+        from datetime import date
+        people = {"Q1": {"page": "Ana Silva", "name": "Ana Silva"}, "Q2": {"page": "Tom Hale", "name": "Tom Hale"}, "Q3": {"page": "Raj Rao", "name": "Raj Rao"}}
+        cit = {"Q1": ["Q155"], "Q2": ["Q34"], "Q3": []}  # Brazil, Sweden, unknown
+        old = tp.people_for, countries.countries_of
+        tp.people_for = lambda titles: people
+        countries.countries_of = lambda q, ids_out=None: (ids_out.update(cit), {"Q2": "Other"})[1]
+        try:
+            terms = [{"term": t, "traffic": 9000} for t in ("ana silva", "tom hale", "raj rao")]
+            cfg = {"celebrities": [], "blocked": []}
+            self.assertEqual(discover.add_trending(cfg, terms, date(2026, 12, 2), limit=5), ["Tom Hale"])
+        finally:
+            tp.people_for, countries.countries_of = old
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -5,6 +5,7 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import google_trends
 import social_post
 import tracking
 import usage_stats
@@ -114,6 +115,16 @@ def social_times():
         return {}
 
 
+def trends_summary(cfg):
+    terms = google_trends.load()
+    names = tracking.topics(cfg)
+    try:
+        updated = json.loads(google_trends.OUT.read_text())["updated"]
+    except (OSError, ValueError, KeyError):
+        updated = ""
+    return {"updated": updated, "terms": [{**t, "followed": next((n for n in names if google_trends.for_name(n, [t])), "")} for t in terms]}
+
+
 def social_summary():
     """What the dashboard shows about social sharing: counts, the shared posts per network (newest first), the last error."""
     try:
@@ -183,6 +194,7 @@ data = {
     "archive_count": len(archive), "archive_file": "archive.json", "story_count": stories_all,
     "wp": json.loads((ROOT / "data" / "wp_sync.json").read_text()) if (ROOT / "data" / "wp_sync.json").exists() else None,
     "movies": json.loads((ROOT / "data" / "movies.json").read_text()) if (ROOT / "data" / "movies.json").exists() else None,    # Movies view
+    "trends": trends_summary(cfg),                         # Trends view: Google's trending searches, marked when we follow the person or film
     "neurons": usage_stats.neuron_summary(ROOT, cfg),       # Usage view: Cloudflare neuron estimates per account
     "claude_usage": usage_stats.claude_summary(ROOT),       # Usage view: Claude tokens spent on writing articles
 }
