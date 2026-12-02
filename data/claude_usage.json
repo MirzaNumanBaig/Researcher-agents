@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-17",
-   "time": "2026-11-17T20:29:06+00:00",
-   "batch": "2026-11-18 06:00",
-   "celebrity": "Johnny Depp",
-   "article": "2026-11-18-06-00-johnny-depp.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4245,
-   "cache_read_tokens": 123023,
-   "cache_write_tokens": 28904,
-   "turns": 7,
-   "seconds": 31,
-   "cost_usd": 0.1705
-  },
-  {
-   "date": "2026-11-17",
    "time": "2026-11-17T20:31:25+00:00",
    "batch": "2026-11-18 06:00",
    "celebrity": "Johnny Flynn",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 33,
    "cost_usd": 0.2279
+  },
+  {
+   "date": "2026-12-02",
+   "time": "2026-12-02T14:50:38+00:00",
+   "batch": "2026-12-02 20:00",
+   "celebrity": "Isla Fisher",
+   "article": "2026-12-02-20-00-isla-fisher.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 1285,
+   "cache_read_tokens": 125118,
+   "cache_write_tokens": 25993,
+   "turns": 7,
+   "seconds": 12,
+   "cost_usd": 0.1295
   }
  ]
 }
