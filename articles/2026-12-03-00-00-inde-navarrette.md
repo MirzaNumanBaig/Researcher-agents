@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette GTA 6: Too Busy to Play It Yet"
 seo_description: "Inde Navarrette GTA 6 update: the Obsession star says she has downloaded the game but has not played a minute, and denies saying otherwise."
 focus_keyword: "Inde Navarrette GTA 6"
 permalink: "inde-navarrette-gta-6-not-played"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 00:00"
 celebrity: "Inde Navarrette"
@@ -14,6 +14,15 @@ tags: ["Inde Navarrette", "Obsession", "GTA 6", "X-Men"]
 image_prompt: "A games console glowing on a living room shelf beside a packed suitcase, late evening light, quiet and warm mood"
 sources:
   - "https://www.aol.com/articles/inde-navarrette-very-relatable-problem-035926000.html"
+image: "images/2026-12-03-00-00-inde-navarrette.webp"
+image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_02_(cropped).jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_02_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4393
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-00-00-inde-navarrette-768x432.webp"
+wp_id: 4394
+wp_link: "https://moduscarry.com/inde-navarrette-gta-6-not-played/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

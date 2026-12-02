@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Cinematography: Jo Willems Reveals Look"
 seo_description: "Sunrise on the Reaping cinematography explained: Jo Willems on IMAX Games scenes, Sony Venice 2 cameras, Spanish valleys and a colourful look."
 focus_keyword: "Sunrise on the Reaping cinematography"
 permalink: "sunrise-on-the-reaping-cinematography"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 00:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"
@@ -15,6 +15,10 @@ image_prompt: "A lush green mountain valley at golden hour with an empty film ca
 sources:
   - "https://www.cinematography.world/dp-jo-willems-shoots-the-hunger-games-sunrise-on-the-reaping/"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+wp_id: 4408
+wp_link: "https://moduscarry.com/?p=4408"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

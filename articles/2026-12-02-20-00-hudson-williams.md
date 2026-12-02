@@ -5,7 +5,7 @@ seo_title: "Hudson Williams The Altruists: Co-Star Speaks Out"
 seo_description: "Hudson Williams plays Duncan Rheingans-Yoo in Netflix's The Altruists. Co-star Marianna Phung explains what he was like before Heated Rivalry."
 focus_keyword: "Hudson Williams The Altruists"
 permalink: "hudson-williams-the-altruists"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 20:00"
 celebrity: "Hudson Williams"
@@ -15,6 +15,15 @@ image_prompt: "A quiet film set at dusk with an empty director's chair, a monito
 sources:
   - "https://charactermedia.com/marianna-phung-on-the-altruists-working-with-hudson-williams-and-finding-her-voice-as-a-filmmaker/"
   - "https://www.yahoo.com/entertainment/tv/reviews/articles/7-hudson-williams-noah-reid-181224147.html"
+image: "images/2026-12-02-20-00-hudson-williams.webp"
+image_alt: "Hudson Williams: Hudson Williams attends the premiere of \"YAGA\" during the 2026 Toronto International Film Festival at TIFF Lightbox on September 17, 2026 in Toronto, Ontario"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:2026_Toronto_International_Film_Festival_-_%22YAGA%22_Premiere_16.jpg\" rel=\"noopener\">Gabriel Hutchinson</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:2026_Toronto_International_Film_Festival_-_%22YAGA%22_Premiere_16.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4378
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-20-00-hudson-williams-768x432.webp"
+wp_id: 4379
+wp_link: "https://moduscarry.com/hudson-williams-the-altruists-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

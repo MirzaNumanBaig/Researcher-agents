@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Avengers: Doomsday Seoul Visit, You Quiz"
 seo_description: "Chris Hemsworth and Chris Evans will join Korea's You Quiz on the Block on 16 December for Avengers: Doomsday. Here is what we know so far."
 focus_keyword: "Chris Hemsworth Avengers: Doomsday"
 permalink: "chris-hemsworth-avengers-doomsday-seoul"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 20:00"
 celebrity: "Chris Hemsworth"
@@ -19,6 +19,15 @@ sources:
   - "https://biz.chosun.com/en/en-entertainment/2026/12/02/6G7OO4GUFBHZXF4VQURCCKRXQY/"
   - "https://biz.chosun.com/en/en-entertainment/2026/12/02/FHUK5EJNZRCSRJEMUBWHI7W234/"
   - "https://www.sportschosun.com/en/movie/2026-12-02/202612020100012550000549"
+image: "images/2026-12-02-20-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth at a Q&A for Crime 101 in Los Angeles, California"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Kevin Paul</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4368
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-20-00-chris-hemsworth-768x432.webp"
+wp_id: 4369
+wp_link: "https://moduscarry.com/chris-hemsworth-avengers-doomsday-seoul/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

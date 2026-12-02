@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette Alec Baldwin Gotham Awards Moment"
 seo_description: "Inde Navarrette was starstruck when Alec Baldwin crashed her Gotham Awards interview to praise Obsession. Here is what he said and what she's doing next."
 focus_keyword: "Inde Navarrette Alec Baldwin"
 permalink: "inde-navarrette-alec-baldwin-gotham"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 20:00"
 celebrity: "Inde Navarrette"
@@ -19,6 +19,15 @@ sources:
   - "https://ca.movies.yahoo.com/inde-navarrette-reveals-obsession-role-060000138.html"
   - "https://www.complex.com/pop-culture/a/treyalston/inde-navarrette-christmas-disguise-obsession"
   - "https://www.hola.com/us/celebrities/20261201938456/inde-navarrette-cream-alaia-gown-thigh-high-slits-gotham-awards-2026/"
+image: "images/2026-12-02-20-00-inde-navarrette.webp"
+image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03_(cropped).jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4382
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-20-00-inde-navarrette-768x432.webp"
+wp_id: 4383
+wp_link: "https://moduscarry.com/inde-navarrette-alec-baldwin-gotham/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

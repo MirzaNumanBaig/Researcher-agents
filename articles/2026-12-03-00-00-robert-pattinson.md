@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson The Take: Netflix Heist Teaser Lands"
 seo_description: "Robert Pattinson The Take: Netflix released the first teaser on 1 December for the Manhattan heist film with Denzel Washington, out 15 January 2027."
 focus_keyword: "Robert Pattinson The Take"
 permalink: "robert-pattinson-the-take-heist-teaser"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 00:00"
 celebrity: "Robert Pattinson"
@@ -16,6 +16,15 @@ sources:
   - "https://www.pocket-lint.com/the-take-trailer/"
   - "https://en.wikipedia.org/wiki/The_Take_(2027_film)"
   - "https://en.wikipedia.org/wiki/Primetime_(film)"
+image: "images/2026-12-03-00-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson and director Lance Oppenheim attend the \u2018Primetime\u2019 premiere during the 83rd Venice International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Lance_Oppenheim_2026_portrait_(3x4_cropped).jpg\" rel=\"noopener\">Colleen Sturtevant</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Lance_Oppenheim_2026_portrait_(3x4_cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4402
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-00-00-robert-pattinson-768x432.webp"
+wp_id: 4403
+wp_link: "https://moduscarry.com/robert-pattinson-the-take-heist-teaser/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

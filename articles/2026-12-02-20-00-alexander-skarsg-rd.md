@@ -5,7 +5,7 @@ seo_title: "Alexander Skarsgård Wicker Digital Hit After Cinema Run"
 seo_description: "Alexander Skarsgård's Wicker has landed on the digital charts after a $41 million cinema run. Here is how the sleeper hit got there and what it means."
 focus_keyword: "Alexander Skarsgård Wicker"
 permalink: "alexander-skarsgard-wicker-digital-hit"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 20:00"
 celebrity: "Alexander Skarsgård"
@@ -14,6 +14,15 @@ tags: ["Alexander Skarsgård", "Olivia Colman", "Wicker"]
 image_prompt: "A cosy living room at night with a television glowing softly, a blanket on the sofa and a rainy window behind it."
 sources:
   - "https://collider.com/wicker-alexander-skarsgard-fantasy-digital-success-removed-from-2000-theaters/"
+image: "images/2026-12-02-20-00-alexander-skarsg-rd.webp"
+image_alt: "Alexander Skarsg\u00e5rd: Alexander Skarsg\u00e5rd at the 2025 Telluride Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Alexander_Skarsg%C3%A5rd_05.jpg\" rel=\"noopener\">FiesolanaNYC</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Alexander_Skarsg%C3%A5rd_05.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4360
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-20-00-alexander-skarsg-rd-768x432.webp"
+wp_id: 4361
+wp_link: "https://moduscarry.com/alexander-skarsgard-wicker-digital-hit/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

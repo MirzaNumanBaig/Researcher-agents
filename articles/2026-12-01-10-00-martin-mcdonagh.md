@@ -23,6 +23,7 @@ wp_id: 4257
 wp_link: "https://moduscarry.com/wild-horse-nine-theatre-count/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried Billy Evans: Uno Post After Divorce Filing"
 seo_description: "Amanda Seyfried Billy Evans feud reignites as Evans posts an Uno reverse card a day after her divorce filing. What he said and what led to it."
 focus_keyword: "Amanda Seyfried Billy Evans"
 permalink: "amanda-seyfried-billy-evans"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 20:00"
 celebrity: "Amanda Seyfried"
@@ -17,6 +17,15 @@ sources:
   - "https://openthemagazine.com/entertainment/amanda-seyfried-trolled-by-elizabeth-holmes-partner-billy-evans-after-divorce-filing-what-sparked-their-feud"
   - "https://www.eonline.com/news/1438540/elizabeth-holmes-fiance-billy-evans-shades-amanda-seyfried-divorce"
   - "https://www.huffpost.com/entry/1-person-in-elizabeth-holmes-life-seems-pretty-happy-about-amanda-seyfrieds-divorce_n_6b0f4299e4b0d91a1805b35a"
+image: "images/2026-12-02-20-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried , 83rd Venice International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried-1.jpg\" rel=\"noopener\">CaseyJNewell</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried-1.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4362
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-20-00-amanda-seyfried-768x432.webp"
+wp_id: 4363
+wp_link: "https://moduscarry.com/amanda-seyfried-billy-evans-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

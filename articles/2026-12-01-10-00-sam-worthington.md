@@ -24,6 +24,7 @@ wp_id: 4273
 wp_link: "https://moduscarry.com/sam-worthington-tropfest-2027-jury/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
