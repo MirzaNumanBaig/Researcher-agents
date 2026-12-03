@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-18",
-   "time": "2026-11-18T02:31:16+00:00",
-   "batch": "2026-11-18 13:00",
-   "celebrity": "Isla Fisher",
-   "article": "2026-11-18-13-00-isla-fisher.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 1003,
-   "cache_read_tokens": 146107,
-   "cache_write_tokens": 19845,
-   "turns": 8,
-   "seconds": 11,
-   "cost_usd": 0.1042
-  },
-  {
-   "date": "2026-11-18",
    "time": "2026-11-18T02:32:06+00:00",
    "batch": "2026-11-18 13:00",
    "celebrity": "Jacob Tremblay",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 29,
    "cost_usd": 0.1866
+  },
+  {
+   "date": "2026-12-03",
+   "time": "2026-12-03T13:30:31+00:00",
+   "batch": "2026-12-03 23:00",
+   "celebrity": "Rachel McAdams",
+   "article": "2026-12-03-23-00-rachel-mcadams.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 14,
+   "output_tokens": 1246,
+   "cache_read_tokens": 196754,
+   "cache_write_tokens": 23082,
+   "turns": 9,
+   "seconds": 20,
+   "cost_usd": 0.1251
   }
  ]
 }
