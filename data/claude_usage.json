@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-18",
-   "time": "2026-11-18T20:06:27+00:00",
-   "batch": "2026-11-19 06:00",
-   "celebrity": "Callum Turner",
-   "article": "2026-11-19-06-00-callum-turner.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 16,
-   "output_tokens": 4285,
-   "cache_read_tokens": 236986,
-   "cache_write_tokens": 27973,
-   "turns": 11,
-   "seconds": 45,
-   "cost_usd": 0.1936
-  },
-  {
-   "date": "2026-11-18",
    "time": "2026-11-18T20:08:34+00:00",
    "batch": "2026-11-19 06:00",
    "celebrity": "Catherine O'Hara",
@@ -23999,6 +23983,22 @@
    "turns": 8,
    "seconds": 15,
    "cost_usd": 0.2028
+  },
+  {
+   "date": "2026-12-03",
+   "time": "2026-12-03T18:10:05+00:00",
+   "batch": "2026-12-03 04:00",
+   "celebrity": "Ryan Gosling",
+   "article": "2026-12-03-04-00-ryan-gosling.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 3130,
+   "cache_read_tokens": 127627,
+   "cache_write_tokens": 28942,
+   "turns": 7,
+   "seconds": 27,
+   "cost_usd": 0.16
   }
  ]
 }
