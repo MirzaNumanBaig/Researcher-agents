@@ -1,0 +1,42 @@
+name: Keep-alive (starts the 3-hourly jobs itself)
+# GitHub's own timer skips many runs on this repo (hours with nothing collected). This job does not depend on it: each run starts
+# the jobs that are due (news collection, Google Trends, WordPress sync), waits interval_hours, then starts the next copy of itself.
+# The hourly cron below only restarts the chain if it ever breaks. Stop everything with "paused": true in config.json (the chain keeps waiting).
+on:
+  schedule: [{cron: "25 * * * *"}]
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+concurrency: {group: tick, cancel-in-progress: false}
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start what is due
+        run: |
+          python3 - >> "$GITHUB_ENV" <<'PY'
+          import json
+          from datetime import datetime, timezone
+          cfg = json.load(open("config.json"))
+          try:
+              last = json.load(open("data/usage.json")).get("last_run")
+          except OSError:
+              last = None
+          hrs = cfg.get("interval_hours", 3)
+          due = not last or (datetime.now(timezone.utc) - datetime.fromisoformat(last)).total_seconds() / 3600 >= hrs - 0.2
+          print(f"COLLECT={'yes' if due and not cfg.get('paused') else 'no'}")
+          print(f"WAIT={int(hrs * 3600)}")
+          PY
+          gh workflow run google-trends.yml --ref main || true
+          gh workflow run publish-wordpress.yml --ref main || true
+          [ "$COLLECT" = yes ] && gh workflow run collect.yml --ref main || echo "collection not due or paused"
+      - name: Wait one interval
+        run: sleep "$WAIT"
+      - name: Start the next copy
+        if: always()
+        run: gh workflow run tick.yml --ref main
