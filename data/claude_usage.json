@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-18",
-   "time": "2026-11-18T02:24:07+00:00",
-   "batch": "2026-11-18 13:00",
-   "celebrity": "Georgina Baillie",
-   "article": "2026-11-18-13-00-georgina-baillie.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 1001,
-   "cache_read_tokens": 77798,
-   "cache_write_tokens": 19880,
-   "turns": 6,
-   "seconds": 8,
-   "cost_usd": 0.0975
-  },
-  {
-   "date": "2026-11-18",
    "time": "2026-11-18T02:25:57+00:00",
    "batch": "2026-11-18 13:00",
    "celebrity": "Hudson Williams",
@@ -23999,6 +23983,22 @@
    "turns": 10,
    "seconds": 22,
    "cost_usd": 0.1473
+  },
+  {
+   "date": "2026-12-03",
+   "time": "2026-12-03T13:23:03+00:00",
+   "batch": "2026-12-03 23:00",
+   "celebrity": "Miranda Kerr",
+   "article": "2026-12-03-23-00-miranda-kerr.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 12,
+   "output_tokens": 1378,
+   "cache_read_tokens": 164401,
+   "cache_write_tokens": 26355,
+   "turns": 9,
+   "seconds": 18,
+   "cost_usd": 0.1478
   }
  ]
 }
