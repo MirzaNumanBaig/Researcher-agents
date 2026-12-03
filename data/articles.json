@@ -3,11 +3,31 @@
     "path": "articles/2026-12-03-23-00-amanda-seyfried.md",
     "title": "Amanda Seyfried Readies for First Saturday Night Live Hosting Gig",
     "description": "Amanda Seyfried hosts Saturday Night Live for the first time on 5 December, and her deadpan promos with Andrew Dismukes are already online.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-03 23:00",
+    "celebrity": "Amanda Seyfried",
+    "wp_link": "https://moduscarry.com/amanda-seyfried-snl-host-2/",
+    "wp_id": 4415,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-23-00-amanda-seyfried-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "TV & Dramas"
+    ],
+    "slug": "amanda-seyfried-snl-host"
+  },
+  {
+    "path": "articles/2026-12-03-23-00-brendan-fraser.md",
+    "title": "Brendan Fraser Turns 58 as The Mummy Sequel Nears",
+    "description": "Brendan Fraser turns 58 on 3 December 2026, with The Mummy: Book of the Dead due in October 2027 and the 1999 original leaving Netflix soon.",
     "status": "pending",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2026-12-03 23:00",
-    "celebrity": "Amanda Seyfried",
+    "celebrity": "Brendan Fraser",
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
@@ -15,9 +35,21 @@
     "image": "",
     "categories": [
       "Celebrities",
-      "TV & Dramas"
+      "Movies"
     ],
-    "slug": "amanda-seyfried-snl-host"
+    "slug": "brendan-fraser-turns-58-mummy-sequel"
+  },
+  {
+    "path": "articles/2026-12-03-23-00-callum-turner.md",
+    "title": "Callum Turner",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-03 23:00",
+    "celebrity": "Callum Turner",
+    "skip_reason": "Both stories are about Robert Pattinson's Bond casting; Callum Turner is only named in passing as a rejected contender, so there is no news about him.",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-12-03-00-00-bob-dylan.md",
