@@ -18,9 +18,15 @@ sources:
   - "https://www.expressandstar.com/whats-on/showbiz/bbc-re-adds-room-on-the-broom-after-considering-david-walliams-involvement-9388354"
   - "https://www.elystandard.co.uk/things-to-do/national/26782869.bbc-re-adds-room-broom-considering-david-walliams-involvement/"
 wp_id: 4528
-wp_link: "https://moduscarry.com/?p=4528"
-wp_synced: pending
+wp_link: "https://moduscarry.com/david-walliams-room-on-the-broom/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-03-03-00-david-walliams.webp"
+image_alt: "David Walliams: David Walliams, actor, comedian, and writer, at the 2025 Jaipur Literature Festival in Jaipur, India."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_at_the_2025_Jaipur_Literature_Festival.jpg\" rel=\"noopener\">Sriya Sarkar</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_at_the_2025_Jaipur_Literature_Festival.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+embed_checked: 1
+wp_media_id: 4589
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-03-00-david-walliams-768x432.webp"
 ---
 
 **Quick summary**

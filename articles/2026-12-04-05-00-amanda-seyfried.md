@@ -16,9 +16,14 @@ sources:
   - "https://www.enstarz.com/articles/246899/20261203/birthday-films-seyfried-fraser-moore-hannah.htm"
   - "https://www.yahoo.com/entertainment/celebrity/articles/amanda-seyfried-thomas-sadoski-reportedly-053025483.html"
 wp_id: 4534
-wp_link: "https://moduscarry.com/?p=4534"
-wp_synced: pending
+wp_link: "https://moduscarry.com/amanda-seyfried-birthday/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-04-05-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried, actor, at the 2025 Toronto International Film Festival (TIFF) for the movie The Testament of Ann Lee ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._01.jpg\" rel=\"noopener\">Sara Komatsu</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._01.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4601
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-05-00-amanda-seyfried-768x432.webp"
 ---
 
 **Quick summary**

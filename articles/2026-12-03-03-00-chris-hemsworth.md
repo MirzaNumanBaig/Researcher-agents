@@ -15,9 +15,15 @@ image_prompt: "A cosy television talk-show studio with two empty armchairs, a sm
 sources:
   - "https://www.mk.co.kr/en/broadcasting-service/12223620"
 wp_id: 4527
-wp_link: "https://moduscarry.com/?p=4527"
-wp_synced: pending
+wp_link: "https://moduscarry.com/chris-hemsworth-you-quiz-on-the-block/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-03-03-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth at a Q&A for Crime 101 in Los Angeles, California"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Kevin Paul</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+embed_checked: 1
+wp_media_id: 4587
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-03-00-chris-hemsworth-768x432.webp"
 ---
 
 **Quick summary**

@@ -18,9 +18,15 @@ sources:
   - "https://www.comingsoon.net/movies/news/2234514-tony-matt-johnson-surprising-inde-navarrette-obsession-theory"
   - "https://www.fashiontimes.co.uk/inde-navarrette-alaia-gown-gotham-film-awards-1768897"
 wp_id: 4531
-wp_link: "https://moduscarry.com/?p=4531"
-wp_synced: pending
+wp_link: "https://moduscarry.com/inde-navarrette-actors-on-actors/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-03-03-00-inde-navarrette.webp"
+image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_02.jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_02.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+embed_checked: 1
+wp_media_id: 4595
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-03-00-inde-navarrette-768x432.webp"
 ---
 
 **Quick summary**

@@ -15,9 +15,15 @@ image_prompt: "An empty film set at dusk with a director's chair, a camera on a 
 sources:
   - "https://faroutmagazine.co.uk/keira-knightley-filmed-scene-freaked-the-fuck-out-of-her-burst-into-tears/"
 wp_id: 4533
-wp_link: "https://moduscarry.com/?p=4533"
-wp_synced: pending
+wp_link: "https://moduscarry.com/keira-knightley-domino-machine-gun/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-03-03-00-keira-knightley.webp"
+image_alt: "Keira Knightley: Keira Knightley pastel"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/89587384@N00/22933591432\" rel=\"noopener\">David in Lisburn</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://www.flickr.com/photos/89587384@N00/22933591432\" rel=\"noopener\">Flickr</a> (cropped)"
+embed_checked: 1
+wp_media_id: 4599
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-03-00-keira-knightley-768x432.webp"
 ---
 
 **Quick summary**

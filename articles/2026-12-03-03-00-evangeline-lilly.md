@@ -15,9 +15,15 @@ image_prompt: "A superhero costume on a mannequin beside a pair of high-heeled s
 sources:
   - "https://www.fashiontimes.co.uk/evangeline-lilly-marvel-male-heroes-costume-complaints-1768989"
 wp_id: 4529
-wp_link: "https://moduscarry.com/?p=4529"
-wp_synced: pending
+wp_link: "https://moduscarry.com/evangeline-lilly-marvel-suit/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-03-03-00-evangeline-lilly.webp"
+image_alt: "Evangeline Lilly: Evangeline Lilly"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/14796757204\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/14796757204\" rel=\"noopener\">Flickr</a> (cropped)"
+embed_checked: 1
+wp_media_id: 4591
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-03-00-evangeline-lilly-768x432.webp"
 ---
 
 **Quick summary**
