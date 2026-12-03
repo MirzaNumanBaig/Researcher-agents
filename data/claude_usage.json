@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-18",
-   "time": "2026-11-18T02:53:50+00:00",
-   "batch": "2026-11-18 13:00",
-   "celebrity": "Nicolas Winding Refn",
-   "article": "2026-11-18-13-00-nicolas-winding-refn.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 909,
-   "cache_read_tokens": 79200,
-   "cache_write_tokens": 21169,
-   "turns": 6,
-   "seconds": 7,
-   "cost_usd": 0.1018
-  },
-  {
-   "date": "2026-11-18",
    "time": "2026-11-18T02:55:58+00:00",
    "batch": "2026-11-18 13:00",
    "celebrity": "Nicole Kidman",
@@ -23999,6 +23983,22 @@
    "turns": 6,
    "seconds": 14,
    "cost_usd": 0.1276
+  },
+  {
+   "date": "2026-12-03",
+   "time": "2026-12-03T13:53:02+00:00",
+   "batch": "2026-12-03 12:00",
+   "celebrity": "Amanda Seyfried",
+   "article": "2026-12-03-12-00-amanda-seyfried.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 12,
+   "output_tokens": 5677,
+   "cache_read_tokens": 229911,
+   "cache_write_tokens": 34027,
+   "turns": 10,
+   "seconds": 45,
+   "cost_usd": 0.216
   }
  ]
 }
