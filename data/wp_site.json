@@ -9,25 +9,25 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1396,
+      "count": 1421,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
       "id": 32,
       "name": "Fashion",
-      "count": 123,
+      "count": 124,
       "link": "https://moduscarry.com/category/fashion/"
     },
     {
       "id": 29,
       "name": "Movies",
-      "count": 793,
+      "count": 808,
       "link": "https://moduscarry.com/category/movies/"
     },
     {
       "id": 30,
       "name": "Music",
-      "count": 129,
+      "count": 131,
       "link": "https://moduscarry.com/category/music/"
     },
     {
@@ -39,7 +39,7 @@
     {
       "id": 28,
       "name": "TV & Dramas",
-      "count": 250,
+      "count": 255,
       "link": "https://moduscarry.com/category/tv-dramas/"
     },
     {
@@ -59,25 +59,25 @@
     {
       "id": 70,
       "name": "Netflix",
-      "count": 181,
+      "count": 184,
       "link": "https://moduscarry.com/tag/netflix/"
     },
     {
       "id": 274,
       "name": "Fashion",
-      "count": 125,
+      "count": 127,
       "link": "https://moduscarry.com/tag/fashion/"
     },
     {
       "id": 108,
       "name": "James Bond",
-      "count": 110,
+      "count": 112,
       "link": "https://moduscarry.com/tag/james-bond/"
     },
     {
       "id": 383,
       "name": "Robert Pattinson",
-      "count": 106,
+      "count": 108,
       "link": "https://moduscarry.com/tag/robert-pattinson/"
     },
     {
@@ -87,16 +87,22 @@
       "link": "https://moduscarry.com/tag/russell-brand/"
     },
     {
+      "id": 147,
+      "name": "Red carpet",
+      "count": 92,
+      "link": "https://moduscarry.com/tag/red-carpet/"
+    },
+    {
       "id": 111,
       "name": "Denis Villeneuve",
-      "count": 89,
+      "count": 90,
       "link": "https://moduscarry.com/tag/denis-villeneuve/"
     },
     {
-      "id": 147,
-      "name": "Red carpet",
-      "count": 89,
-      "link": "https://moduscarry.com/tag/red-carpet/"
+      "id": 530,
+      "name": "Mckenna Grace",
+      "count": 76,
+      "link": "https://moduscarry.com/tag/mckenna-grace/"
     },
     {
       "id": 196,
@@ -105,39 +111,33 @@
       "link": "https://moduscarry.com/tag/marvel-studios/"
     },
     {
-      "id": 530,
-      "name": "Mckenna Grace",
-      "count": 73,
-      "link": "https://moduscarry.com/tag/mckenna-grace/"
-    },
-    {
       "id": 73,
       "name": "Marvel",
-      "count": 70,
+      "count": 71,
       "link": "https://moduscarry.com/tag/marvel/"
     },
     {
       "id": 591,
       "name": "Hunger Games",
-      "count": 65,
+      "count": 68,
       "link": "https://moduscarry.com/tag/hunger-games/"
     },
     {
       "id": 53,
       "name": "Nicole Kidman",
-      "count": 60,
+      "count": 61,
       "link": "https://moduscarry.com/tag/nicole-kidman/"
     },
     {
       "id": 48,
       "name": "Hugh Jackman",
-      "count": 57,
+      "count": 60,
       "link": "https://moduscarry.com/tag/hugh-jackman/"
     },
     {
       "id": 197,
       "name": "Ryan Gosling",
-      "count": 57,
+      "count": 60,
       "link": "https://moduscarry.com/tag/ryan-gosling/"
     },
     {
@@ -149,8 +149,14 @@
     {
       "id": 431,
       "name": "Sam Rockwell",
-      "count": 54,
+      "count": 55,
       "link": "https://moduscarry.com/tag/sam-rockwell/"
+    },
+    {
+      "id": 201,
+      "name": "Ryan Reynolds",
+      "count": 52,
+      "link": "https://moduscarry.com/tag/ryan-reynolds/"
     },
     {
       "id": 461,
@@ -165,16 +171,16 @@
       "link": "https://moduscarry.com/tag/hudson-williams/"
     },
     {
-      "id": 201,
-      "name": "Ryan Reynolds",
-      "count": 49,
-      "link": "https://moduscarry.com/tag/ryan-reynolds/"
-    },
-    {
       "id": 485,
       "name": "Katy Perry",
-      "count": 48,
+      "count": 49,
       "link": "https://moduscarry.com/tag/katy-perry/"
+    },
+    {
+      "id": 668,
+      "name": "Joseph Zada",
+      "count": 49,
+      "link": "https://moduscarry.com/tag/joseph-zada/"
     },
     {
       "id": 179,
@@ -183,27 +189,15 @@
       "link": "https://moduscarry.com/tag/keanu-reeves/"
     },
     {
-      "id": 668,
-      "name": "Joseph Zada",
-      "count": 47,
-      "link": "https://moduscarry.com/tag/joseph-zada/"
-    },
-    {
       "id": 195,
       "name": "X-Men",
-      "count": 46,
+      "count": 47,
       "link": "https://moduscarry.com/tag/x-men/"
-    },
-    {
-      "id": 490,
-      "name": "Nathan Fielder",
-      "count": 44,
-      "link": "https://moduscarry.com/tag/nathan-fielder/"
     },
     {
       "id": 43,
       "name": "Chris Hemsworth",
-      "count": 44,
+      "count": 45,
       "link": "https://moduscarry.com/tag/chris-hemsworth/"
     },
     {
@@ -213,10 +207,10 @@
       "link": "https://moduscarry.com/tag/amanda-seyfried/"
     },
     {
-      "id": 479,
-      "name": "Ebenezer",
-      "count": 43,
-      "link": "https://moduscarry.com/tag/ebenezer/"
+      "id": 490,
+      "name": "Nathan Fielder",
+      "count": 44,
+      "link": "https://moduscarry.com/tag/nathan-fielder/"
     },
     {
       "id": 478,
@@ -225,16 +219,28 @@
       "link": "https://moduscarry.com/tag/johnny-depp/"
     },
     {
+      "id": 479,
+      "name": "Ebenezer",
+      "count": 43,
+      "link": "https://moduscarry.com/tag/ebenezer/"
+    },
+    {
       "id": 62,
       "name": "Cate Blanchett",
       "count": 42,
       "link": "https://moduscarry.com/tag/cate-blanchett/"
     },
     {
-      "id": 109,
-      "name": "Callum Turner",
+      "id": 191,
+      "name": "Pamela Anderson",
       "count": 39,
-      "link": "https://moduscarry.com/tag/callum-turner/"
+      "link": "https://moduscarry.com/tag/pamela-anderson/"
+    },
+    {
+      "id": 81,
+      "name": "Margot Robbie",
+      "count": 39,
+      "link": "https://moduscarry.com/tag/margot-robbie/"
     },
     {
       "id": 170,
@@ -243,16 +249,16 @@
       "link": "https://moduscarry.com/tag/connor-storrie/"
     },
     {
-      "id": 81,
-      "name": "Margot Robbie",
-      "count": 38,
-      "link": "https://moduscarry.com/tag/margot-robbie/"
-    },
-    {
       "id": 507,
       "name": "Tom Hardy",
-      "count": 37,
+      "count": 39,
       "link": "https://moduscarry.com/tag/tom-hardy/"
+    },
+    {
+      "id": 109,
+      "name": "Callum Turner",
+      "count": 39,
+      "link": "https://moduscarry.com/tag/callum-turner/"
     },
     {
       "id": 505,
@@ -261,52 +267,52 @@
       "link": "https://moduscarry.com/tag/sylvester-stallone/"
     },
     {
+      "id": 126,
+      "name": "Russell Crowe",
+      "count": 37,
+      "link": "https://moduscarry.com/tag/russell-crowe/"
+    },
+    {
+      "id": 486,
+      "name": "Martin McDonagh",
+      "count": 37,
+      "link": "https://moduscarry.com/tag/martin-mcdonagh/"
+    },
+    {
       "id": 416,
       "name": "Rocky",
       "count": 37,
       "link": "https://moduscarry.com/tag/rocky/"
     },
     {
-      "id": 191,
-      "name": "Pamela Anderson",
+      "id": 206,
+      "name": "Seth Rogen",
       "count": 36,
-      "link": "https://moduscarry.com/tag/pamela-anderson/"
-    },
-    {
-      "id": 126,
-      "name": "Russell Crowe",
-      "count": 36,
-      "link": "https://moduscarry.com/tag/russell-crowe/"
+      "link": "https://moduscarry.com/tag/seth-rogen/"
     },
     {
       "id": 482,
       "name": "MobLand",
-      "count": 35,
+      "count": 36,
       "link": "https://moduscarry.com/tag/mobland/"
     },
     {
-      "id": 206,
-      "name": "Seth Rogen",
+      "id": 487,
+      "name": "Wild Horse Nine",
       "count": 35,
-      "link": "https://moduscarry.com/tag/seth-rogen/"
+      "link": "https://moduscarry.com/tag/wild-horse-nine/"
     },
     {
-      "id": 486,
-      "name": "Martin McDonagh",
-      "count": 35,
-      "link": "https://moduscarry.com/tag/martin-mcdonagh/"
+      "id": 500,
+      "name": "Scarlett Johansson",
+      "count": 34,
+      "link": "https://moduscarry.com/tag/scarlett-johansson/"
     },
     {
       "id": 104,
       "name": "Delta Goodrem",
       "count": 33,
       "link": "https://moduscarry.com/tag/delta-goodrem/"
-    },
-    {
-      "id": 487,
-      "name": "Wild Horse Nine",
-      "count": 33,
-      "link": "https://moduscarry.com/tag/wild-horse-nine/"
     },
     {
       "id": 447,
@@ -321,16 +327,10 @@
       "link": "https://moduscarry.com/tag/strictly-come-dancing/"
     },
     {
-      "id": 453,
-      "name": "Bob Dylan",
+      "id": 297,
+      "name": "Project Hail Mary",
       "count": 31,
-      "link": "https://moduscarry.com/tag/bob-dylan/"
-    },
-    {
-      "id": 500,
-      "name": "Scarlett Johansson",
-      "count": 31,
-      "link": "https://moduscarry.com/tag/scarlett-johansson/"
+      "link": "https://moduscarry.com/tag/project-hail-mary/"
     },
     {
       "id": 186,
@@ -339,10 +339,10 @@
       "link": "https://moduscarry.com/tag/michael-j-fox/"
     },
     {
-      "id": 480,
-      "name": "Ti West",
-      "count": 29,
-      "link": "https://moduscarry.com/tag/ti-west/"
+      "id": 453,
+      "name": "Bob Dylan",
+      "count": 31,
+      "link": "https://moduscarry.com/tag/bob-dylan/"
     },
     {
       "id": 452,
@@ -357,6 +357,18 @@
       "link": "https://moduscarry.com/tag/chanel/"
     },
     {
+      "id": 547,
+      "name": "Inde Navarrette",
+      "count": 29,
+      "link": "https://moduscarry.com/tag/inde-navarrette/"
+    },
+    {
+      "id": 480,
+      "name": "Ti West",
+      "count": 29,
+      "link": "https://moduscarry.com/tag/ti-west/"
+    },
+    {
       "id": 107,
       "name": "Jacob Elordi",
       "count": 28,
@@ -369,34 +381,22 @@
       "link": "https://moduscarry.com/tag/kai-widdrington/"
     },
     {
-      "id": 297,
-      "name": "Project Hail Mary",
-      "count": 28,
-      "link": "https://moduscarry.com/tag/project-hail-mary/"
-    },
-    {
-      "id": 547,
-      "name": "Inde Navarrette",
-      "count": 28,
-      "link": "https://moduscarry.com/tag/inde-navarrette/"
-    },
-    {
       "id": 472,
       "name": "James Blunt",
       "count": 26,
       "link": "https://moduscarry.com/tag/james-blunt/"
     },
     {
-      "id": 451,
-      "name": "Ben Whishaw",
-      "count": 25,
-      "link": "https://moduscarry.com/tag/ben-whishaw/"
-    },
-    {
       "id": 112,
       "name": "Kylie Minogue",
       "count": 25,
       "link": "https://moduscarry.com/tag/kylie-minogue/"
+    },
+    {
+      "id": 451,
+      "name": "Ben Whishaw",
+      "count": 25,
+      "link": "https://moduscarry.com/tag/ben-whishaw/"
     },
     {
       "id": 450,
@@ -417,16 +417,22 @@
       "link": "https://moduscarry.com/tag/ghost-rider/"
     },
     {
-      "id": 519,
-      "name": "Elizabeth Debicki",
-      "count": 22,
-      "link": "https://moduscarry.com/tag/elizabeth-debicki/"
-    },
-    {
       "id": 182,
       "name": "Martin Short",
       "count": 22,
       "link": "https://moduscarry.com/tag/martin-short/"
+    },
+    {
+      "id": 331,
+      "name": "Box Office",
+      "count": 22,
+      "link": "https://moduscarry.com/tag/box-office/"
+    },
+    {
+      "id": 519,
+      "name": "Elizabeth Debicki",
+      "count": 22,
+      "link": "https://moduscarry.com/tag/elizabeth-debicki/"
     },
     {
       "id": 473,
@@ -441,18 +447,6 @@
       "link": "https://moduscarry.com/tag/yaga/"
     },
     {
-      "id": 331,
-      "name": "Box Office",
-      "count": 21,
-      "link": "https://moduscarry.com/tag/box-office/"
-    },
-    {
-      "id": 377,
-      "name": "Sydney",
-      "count": 20,
-      "link": "https://moduscarry.com/tag/sydney/"
-    },
-    {
       "id": 181,
       "name": "John Wick",
       "count": 20,
@@ -463,6 +457,12 @@
       "name": "I Play Rocky",
       "count": 20,
       "link": "https://moduscarry.com/tag/i-play-rocky/"
+    },
+    {
+      "id": 377,
+      "name": "Sydney",
+      "count": 20,
+      "link": "https://moduscarry.com/tag/sydney/"
     },
     {
       "id": 445,
@@ -479,7 +479,7 @@
     {
       "id": 529,
       "name": "Justin Trudeau",
-      "count": 17,
+      "count": 18,
       "link": "https://moduscarry.com/tag/justin-trudeau/"
     },
     {
@@ -497,7 +497,7 @@
     {
       "id": 466,
       "name": "Druski",
-      "count": 14,
+      "count": 15,
       "link": "https://moduscarry.com/tag/druski/"
     },
     {
@@ -509,7 +509,7 @@
     {
       "id": 227,
       "name": "The Studio",
-      "count": 13,
+      "count": 14,
       "link": "https://moduscarry.com/tag/the-studio/"
     },
     {
@@ -525,16 +525,16 @@
       "link": "https://moduscarry.com/tag/jonathan-ross/"
     },
     {
+      "id": 122,
+      "name": "Rebel Wilson",
+      "count": 13,
+      "link": "https://moduscarry.com/tag/rebel-wilson/"
+    },
+    {
       "id": 238,
       "name": "Heath Ledger",
       "count": 12,
       "link": "https://moduscarry.com/tag/heath-ledger/"
-    },
-    {
-      "id": 122,
-      "name": "Rebel Wilson",
-      "count": 12,
-      "link": "https://moduscarry.com/tag/rebel-wilson/"
     },
     {
       "id": 194,
@@ -561,22 +561,16 @@
       "link": "https://moduscarry.com/tag/celebrity-traitors/"
     },
     {
-      "id": 167,
-      "name": "Catherine O'Hara",
-      "count": 10,
-      "link": "https://moduscarry.com/tag/catherine-ohara/"
-    },
-    {
       "id": 509,
       "name": "Zara Larsson",
       "count": 10,
       "link": "https://moduscarry.com/tag/zara-larsson/"
     },
     {
-      "id": 658,
-      "name": "Brad Pitt",
+      "id": 508,
+      "name": "Taboo",
       "count": 10,
-      "link": "https://moduscarry.com/tag/brad-pitt/"
+      "link": "https://moduscarry.com/tag/taboo/"
     },
     {
       "id": 460,
@@ -585,34 +579,28 @@
       "link": "https://moduscarry.com/tag/dane-cook/"
     },
     {
+      "id": 130,
+      "name": "Troye Sivan",
+      "count": 10,
+      "link": "https://moduscarry.com/tag/troye-sivan/"
+    },
+    {
+      "id": 167,
+      "name": "Catherine O'Hara",
+      "count": 10,
+      "link": "https://moduscarry.com/tag/catherine-ohara/"
+    },
+    {
+      "id": 658,
+      "name": "Brad Pitt",
+      "count": 10,
+      "link": "https://moduscarry.com/tag/brad-pitt/"
+    },
+    {
       "id": 316,
       "name": "Martin Scorsese",
       "count": 9,
       "link": "https://moduscarry.com/tag/martin-scorsese/"
-    },
-    {
-      "id": 130,
-      "name": "Troye Sivan",
-      "count": 9,
-      "link": "https://moduscarry.com/tag/troye-sivan/"
-    },
-    {
-      "id": 481,
-      "name": "Johnny Flynn",
-      "count": 9,
-      "link": "https://moduscarry.com/tag/johnny-flynn/"
-    },
-    {
-      "id": 268,
-      "name": "The Hunger Games",
-      "count": 9,
-      "link": "https://moduscarry.com/tag/the-hunger-games/"
-    },
-    {
-      "id": 246,
-      "name": "Family Ties",
-      "count": 9,
-      "link": "https://moduscarry.com/tag/family-ties/"
     },
     {
       "id": 603,
@@ -621,10 +609,22 @@
       "link": "https://moduscarry.com/tag/sunrise-on-the-reaping/"
     },
     {
-      "id": 87,
-      "name": "Displacement Film Fund",
-      "count": 8,
-      "link": "https://moduscarry.com/tag/displacement-film-fund/"
+      "id": 268,
+      "name": "The Hunger Games",
+      "count": 9,
+      "link": "https://moduscarry.com/tag/the-hunger-games/"
+    },
+    {
+      "id": 481,
+      "name": "Johnny Flynn",
+      "count": 9,
+      "link": "https://moduscarry.com/tag/johnny-flynn/"
+    },
+    {
+      "id": 246,
+      "name": "Family Ties",
+      "count": 9,
+      "link": "https://moduscarry.com/tag/family-ties/"
     },
     {
       "id": 136,
@@ -633,16 +633,10 @@
       "link": "https://moduscarry.com/tag/kendall-jenner/"
     },
     {
-      "id": 286,
-      "name": "Patrick Stewart",
+      "id": 77,
+      "name": "Paramount+",
       "count": 8,
-      "link": "https://moduscarry.com/tag/patrick-stewart/"
-    },
-    {
-      "id": 508,
-      "name": "Taboo",
-      "count": 8,
-      "link": "https://moduscarry.com/tag/taboo/"
+      "link": "https://moduscarry.com/tag/paramount/"
     },
     {
       "id": 319,
@@ -651,13 +645,359 @@
       "link": "https://moduscarry.com/tag/wrexham/"
     },
     {
-      "id": 77,
-      "name": "Paramount+",
+      "id": 87,
+      "name": "Displacement Film Fund",
       "count": 8,
-      "link": "https://moduscarry.com/tag/paramount/"
+      "link": "https://moduscarry.com/tag/displacement-film-fund/"
+    },
+    {
+      "id": 286,
+      "name": "Patrick Stewart",
+      "count": 8,
+      "link": "https://moduscarry.com/tag/patrick-stewart/"
     }
   ],
   "recent_posts": [
+    {
+      "title": "Pamela Anderson on Michael Cera’s Film: ‘A Better Actress’",
+      "link": "https://moduscarry.com/pamela-anderson-michael-cera-film/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        1023,
+        1022,
+        191,
+        1024
+      ]
+    },
+    {
+      "title": "Michael Cera’s Directing Debut Pushed Pamela Anderson Hard",
+      "link": "https://moduscarry.com/michael-cera-directing-debut-pamela-anderson/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        1022,
+        191
+      ]
+    },
+    {
+      "title": "Troye Sivan and Role Model Swap Spotify Wrapped Videos",
+      "link": "https://moduscarry.com/troye-sivan-spotify-wrapped-role-model/",
+      "categories": [
+        31,
+        30
+      ],
+      "tags": [
+        655,
+        1021,
+        1020,
+        130
+      ]
+    },
+    {
+      "title": "Tom Hardy Confirms Taboo Series 2 Is Happening",
+      "link": "https://moduscarry.com/taboo-series-2-tom-hardy/",
+      "categories": [
+        31,
+        28
+      ],
+      "tags": [
+        1019,
+        696,
+        508,
+        507
+      ]
+    },
+    {
+      "title": "Sunrise on the Reaping Cast Get Matching Tattoos",
+      "link": "https://moduscarry.com/sunrise-on-the-reaping-cast-tattoos/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        591,
+        108,
+        668,
+        530,
+        383
+      ]
+    },
+    {
+      "title": "Seth Rogen’s The Studio Season 2 Heads to Cannes in New Trailer",
+      "link": "https://moduscarry.com/seth-rogen-the-studio-season-2/",
+      "categories": [
+        31,
+        28
+      ],
+      "tags": [
+        206,
+        227
+      ]
+    },
+    {
+      "title": "Scarlett Johansson Wins National Board of Review Honour",
+      "link": "https://moduscarry.com/scarlett-johansson-national-board-of-review/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        1016,
+        297,
+        500,
+        1018
+      ]
+    },
+    {
+      "title": "Sam Rockwell Admits His Way, Way Back Role Copied Bill Murray",
+      "link": "https://moduscarry.com/sam-rockwell-bill-murray-way-way-back/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        1016,
+        431,
+        1017
+      ]
+    },
+    {
+      "title": "Ryan Gosling’s Project Hail Mary Named Best Film by NBR",
+      "link": "https://moduscarry.com/project-hail-mary-nbr-best-film/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        486,
+        297,
+        197,
+        500,
+        487
+      ]
+    },
+    {
+      "title": "Russell Crowe’s Gladiator Leaves Netflix on December 21",
+      "link": "https://moduscarry.com/gladiator-leaving-netflix/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        661,
+        70,
+        60,
+        126
+      ]
+    },
+    {
+      "title": "Zendaya Jokes Robert Pattinson Is a ‘Good Liar’ Over Bond",
+      "link": "https://moduscarry.com/robert-pattinson-bond-secret-zendaya/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        111,
+        108,
+        70,
+        383
+      ]
+    },
+    {
+      "title": "Rebel Wilson Defamation Case: Producers Seek More Testimony",
+      "link": "https://moduscarry.com/rebel-wilson-defamation-case/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        122
+      ]
+    },
+    {
+      "title": "Pamela Anderson: Gardening Beats the Gym at 59",
+      "link": "https://moduscarry.com/pamela-anderson-gardening-workout/",
+      "categories": [
+        31
+      ],
+      "tags": [
+        274,
+        191,
+        147
+      ]
+    },
+    {
+      "title": "Nicole Kidman on Lioness Season 3 and Calling Taylor Sheridan",
+      "link": "https://moduscarry.com/nicole-kidman-lioness-season-3/",
+      "categories": [
+        31,
+        28
+      ],
+      "tags": [
+        158,
+        1015,
+        53,
+        694
+      ]
+    },
+    {
+      "title": "Mckenna Grace Wears Pantone’s Aqua Splash in Betsey Johnson",
+      "link": "https://moduscarry.com/mckenna-grace-aqua-splash/",
+      "categories": [
+        31,
+        32
+      ],
+      "tags": [
+        274,
+        591,
+        530,
+        147
+      ]
+    },
+    {
+      "title": "Martin McDonagh’s Wild Horse Nine Wins Three NBR Awards",
+      "link": "https://moduscarry.com/martin-mcdonagh-wild-horse-nine-nbr/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        486,
+        297,
+        197,
+        500,
+        487
+      ]
+    },
+    {
+      "title": "Katy Perry and Justin Trudeau’s Orient Express Night",
+      "link": "https://moduscarry.com/katy-perry-justin-trudeau-orient-express/",
+      "categories": [
+        31,
+        30
+      ],
+      "tags": [
+        529,
+        485,
+        1014,
+        1013
+      ]
+    },
+    {
+      "title": "Joseph Zada’s Hunger Games Prequel Gets a 4K Steelbook",
+      "link": "https://moduscarry.com/joseph-zada-hunger-games-steelbook/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        331,
+        591,
+        668,
+        530
+      ]
+    },
+    {
+      "title": "Inde Navarrette and Cara Delevingne Award $300,000 in Scholarships",
+      "link": "https://moduscarry.com/inde-navarrette-scholarships/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        1012,
+        547,
+        147
+      ]
+    },
+    {
+      "title": "Hugh Jackman ‘Very Close’ to Norwich City Stake",
+      "link": "https://moduscarry.com/hugh-jackman-norwich-city-deal/",
+      "categories": [
+        31
+      ],
+      "tags": [
+        48,
+        201,
+        195
+      ]
+    },
+    {
+      "title": "Druski Named College GameDay Guest Picker After Netflix Launch",
+      "link": "https://moduscarry.com/druski-college-gameday-guest-picker/",
+      "categories": [
+        31,
+        28
+      ],
+      "tags": [
+        733,
+        1011,
+        466,
+        70
+      ]
+    },
+    {
+      "title": "Tom Hardy Says Taboo Season 2 Is Greenlit, Scripts Written",
+      "link": "https://moduscarry.com/tom-hardy-taboo-season-2-4/",
+      "categories": [
+        31,
+        28
+      ],
+      "tags": [
+        482,
+        538,
+        696,
+        508,
+        507
+      ]
+    },
+    {
+      "title": "Ryan Reynolds and Blake Lively Help Two Lost Boys in Times Square",
+      "link": "https://moduscarry.com/ryan-reynolds-times-square-lost-boys/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        202,
+        330,
+        48,
+        201,
+        1010
+      ]
+    },
+    {
+      "title": "Ryan Gosling’s Training Secrets Ahead of Star Wars: Starfighter",
+      "link": "https://moduscarry.com/ryan-gosling-training-starfighter/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        43,
+        81,
+        197
+      ]
+    },
+    {
+      "title": "Hugh Jackman and Ryan Reynolds Help Two Lost Boys",
+      "link": "https://moduscarry.com/hugh-jackman-times-square-lost-boys/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        48,
+        73,
+        201
+      ]
+    },
     {
       "title": "Sunrise on the Reaping Critics: Too Much Talk, Real Heart",
       "link": "https://moduscarry.com/sunrise-on-the-reaping-critics/",
@@ -1645,339 +1985,6 @@
         274,
         191,
         147
-      ]
-    },
-    {
-      "title": "Druski’s Collect & Praise Lands on Netflix as Pastor Dru",
-      "link": "https://moduscarry.com/druski-collect-and-praise-2/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        733,
-        466,
-        70
-      ]
-    },
-    {
-      "title": "Denis Villeneuve Promises a Bond Film True to 007 Tradition",
-      "link": "https://moduscarry.com/denis-villeneuve-bond-film-3/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        111,
-        108,
-        383
-      ]
-    },
-    {
-      "title": "Doctor Who Episode With David Walliams Back on BBC iPlayer",
-      "link": "https://moduscarry.com/david-walliams-doctor-who-iplayer/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        461,
-        976,
-        441
-      ]
-    },
-    {
-      "title": "Cate Blanchett’s Electra/Persona to Stream from 5 January",
-      "link": "https://moduscarry.com/cate-blanchett-electra-persona-streaming/",
-      "categories": [
-        31
-      ],
-      "tags": [
-        62,
-        479,
-        53
-      ]
-    },
-    {
-      "title": "Delta Goodrem Calls Strictly a ‘Second Chance’ After Cancer",
-      "link": "https://moduscarry.com/delta-goodrem-strictly-second-chance/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        104,
-        964,
-        106,
-        105
-      ]
-    },
-    {
-      "title": "David Walliams Marbella Move Reported as Police Inquiry Goes On",
-      "link": "https://moduscarry.com/david-walliams-marbella/",
-      "categories": [
-        31,
-        27
-      ],
-      "tags": [
-        963,
-        461,
-        595,
-        934
-      ]
-    },
-    {
-      "title": "Connor Storrie Is Living With Hudson Williams on Heated Rivalry Set",
-      "link": "https://moduscarry.com/connor-storrie-hudson-williams-roommates/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        170,
-        274,
-        171,
-        172
-      ]
-    },
-    {
-      "title": "Callum Turner Fronts Johnnie Walker Blue Label Holiday Ads",
-      "link": "https://moduscarry.com/callum-turner-johnnie-walker-holiday/",
-      "categories": [
-        31,
-        32
-      ],
-      "tags": [
-        109,
-        540,
-        274,
-        108
-      ]
-    },
-    {
-      "title": "Callina Liang’s Street Fighter Hits Digital on December 1",
-      "link": "https://moduscarry.com/callina-liang-street-fighter-digital/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        771,
-        786,
-        730,
-        573,
-        743
-      ]
-    },
-    {
-      "title": "Brendan Fraser Says Mummy 4 Is in the Homestretch",
-      "link": "https://moduscarry.com/brendan-fraser-mummy-4-update/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        669,
-        781
-      ]
-    },
-    {
-      "title": "Bob Dylan Debuts Sister Rosetta Tharpe Cover in Birmingham",
-      "link": "https://moduscarry.com/bob-dylan-how-far-from-god/",
-      "categories": [
-        30
-      ],
-      "tags": [
-        453,
-        889,
-        962,
-        961
-      ]
-    },
-    {
-      "title": "Who Replaces Ben Whishaw as Q in Bond 26? A Rumour",
-      "link": "https://moduscarry.com/ben-whishaw-q-replacement/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        451,
-        111,
-        108,
-        383
-      ]
-    },
-    {
-      "title": "Tom Hardy Back Filming MobLand as The Take Tops Australia",
-      "link": "https://moduscarry.com/tom-hardy-mobland-season-3-filming-2/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        482,
-        77,
-        592,
-        507
-      ]
-    },
-    {
-      "title": "Tom Hardy’s The Take Hits No. 1 on Apple TV in Australia",
-      "link": "https://moduscarry.com/tom-hardy-the-take-apple-tv-australia/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        482,
-        592,
-        507
-      ]
-    },
-    {
-      "title": "Sunrise on the Reaping Review: A Solid Hunger Games Entry",
-      "link": "https://moduscarry.com/sunrise-on-the-reaping-review-solid-entry/",
-      "categories": [
-        29
-      ],
-      "tags": [
-        591,
-        668,
-        530
-      ]
-    },
-    {
-      "title": "Street Fighter Is Out on Digital: Extras, Prices and Sequel Odds",
-      "link": "https://moduscarry.com/street-fighter-movie-digital-release/",
-      "categories": [
-        29
-      ],
-      "tags": [
-        771,
-        331,
-        730,
-        743
-      ]
-    },
-    {
-      "title": "Sam Worthington Joins the Tropfest 2027 Jury",
-      "link": "https://moduscarry.com/sam-worthington-tropfest-2027-jury/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        971,
-        970,
-        969,
-        617,
-        968
-      ]
-    },
-    {
-      "title": "Sam Rockwell’s Wild Horse Nine Loses 1,000 US Cinemas",
-      "link": "https://moduscarry.com/sam-rockwell-wild-horse-nine-cinemas-2/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        331,
-        486,
-        431,
-        487
-      ]
-    },
-    {
-      "title": "Ryan Gosling Flies Into Star Wars: Starfighter Teaser",
-      "link": "https://moduscarry.com/ryan-gosling-star-wars-starfighter-4/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        297,
-        197
-      ]
-    },
-    {
-      "title": "Russell Crowe’s Kelly Gang Western Lands on Free Tubi Today",
-      "link": "https://moduscarry.com/russell-crowe-kelly-gang-tubi/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        966,
-        126,
-        967
-      ]
-    },
-    {
-      "title": "Russell Brand Accuser Saima Afzal Urges Rape Myth Reform",
-      "link": "https://moduscarry.com/russell-brand-saima-afzal/",
-      "categories": [
-        31,
-        27
-      ],
-      "tags": [
-        947,
-        441
-      ]
-    },
-    {
-      "title": "Robert Pattinson Juggles Bond and Batman as Casting Talk Grows",
-      "link": "https://moduscarry.com/robert-pattinson-bond-batman/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        451,
-        111,
-        108,
-        383
-      ]
-    },
-    {
-      "title": "Pamela Anderson Wears Vivienne Westwood at the Fashion Awards",
-      "link": "https://moduscarry.com/pamela-anderson-fashion-awards/",
-      "categories": [
-        31,
-        32
-      ],
-      "tags": [
-        274,
-        191,
-        147
-      ]
-    },
-    {
-      "title": "Nicole Kidman: Practical Magic 2 Lands on 4K, and a Parody Plays New York",
-      "link": "https://moduscarry.com/nicole-kidman-practical-magic-2-4k/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        62,
-        53,
-        157
-      ]
-    },
-    {
-      "title": "Wild Horse Nine Loses 1,000 Cinemas but Passes US$20m",
-      "link": "https://moduscarry.com/wild-horse-nine-theatre-count/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        331,
-        486,
-        431,
-        487
       ]
     }
   ]
