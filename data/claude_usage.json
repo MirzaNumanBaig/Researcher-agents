@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-18",
-   "time": "2026-11-18T20:52:52+00:00",
-   "batch": "2026-11-19 06:00",
-   "celebrity": "Miranda Kerr",
-   "article": "2026-11-19-06-00-miranda-kerr.md",
-   "writer": "claude1",
-   "ok": false,
-   "input_tokens": 0,
-   "output_tokens": 0,
-   "cache_read_tokens": 0,
-   "cache_write_tokens": 0,
-   "turns": 1,
-   "seconds": 1,
-   "cost_usd": 0.0
-  },
-  {
-   "date": "2026-11-18",
    "time": "2026-11-18T20:54:23+00:00",
    "batch": "2026-11-19 06:00",
    "celebrity": "Nathan Fielder",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 26,
    "cost_usd": 0.154
+  },
+  {
+   "date": "2026-12-03",
+   "time": "2026-12-03T19:01:22+00:00",
+   "batch": "2026-12-04 05:00",
+   "celebrity": "Johnny Depp",
+   "article": "2026-12-04-05-00-johnny-depp.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 16,
+   "output_tokens": 4173,
+   "cache_read_tokens": 247241,
+   "cache_write_tokens": 30134,
+   "turns": 11,
+   "seconds": 46,
+   "cost_usd": 0.2012
   }
  ]
 }
