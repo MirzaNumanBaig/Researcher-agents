@@ -25,6 +25,7 @@ wp_id: 4415
 wp_link: "https://moduscarry.com/amanda-seyfried-snl-host-2/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

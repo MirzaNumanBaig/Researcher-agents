@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Cast Tattoos and 4K Steelbook"
 seo_description: "Sunrise on the Reaping stars Joseph Zada and Mckenna Grace got matching tattoos, while Lionsgate unveils an Amazon-exclusive 4K steelbook edition."
 focus_keyword: "Sunrise on the Reaping cast"
 permalink: "sunrise-on-the-reaping-cast-tattoos"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 12:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"
@@ -16,6 +16,15 @@ sources:
   - "https://www.siriusxm.com/blog/hunger-games-sunrise-on-the-reaping-front-row"
   - "https://movies.mxdwn.com/news/lionsgate-unveils-amazon-exclusive-4k-steelbook-edition-for-the-hunger-games-sunrise-on-the-reaping-while-box-office-surges/"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+image: "images/2026-12-03-12-00-the-hunger-games-sunrise-on-the-reaping.webp"
+image_alt: "The Hunger Games: Sunrise on the Reaping: Sunrise on the Reaping Cast Get Matching Tattoos"
+image_credit: "Image: <a href=\"https://www.siriusxm.com/blog/hunger-games-sunrise-on-the-reaping-front-row\" rel=\"nofollow noopener\">siriusxm.com</a> (cropped)"
+wp_media_id: 4510
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-12-00-the-hunger-games-sunrise-on-the-reaping-768x432.webp"
+wp_id: 4511
+wp_link: "https://moduscarry.com/sunrise-on-the-reaping-cast-tattoos/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

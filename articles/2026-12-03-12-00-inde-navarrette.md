@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette Scholarships: $300,000 Awarded at THR Gala"
 seo_description: "Inde Navarrette scholarships: she and Cara Delevingne presented two full-ride awards worth $300,000 at THR's Women in Entertainment gala. Here are the details."
 focus_keyword: "Inde Navarrette scholarships"
 permalink: "inde-navarrette-scholarships"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 12:00"
 celebrity: "Inde Navarrette"
@@ -19,6 +19,15 @@ sources:
   - "https://bloody-disgusting.com/movie/3977311/independent-spirit-awards-horror-nominations-include-inde-navarrette-for-best-performance-and-more/"
   - "https://www.cinemablend.com/movies/inde-navarrette-too-famous-have-wear-disguise-christmas-tradition"
   - "https://www.yahoo.com/entertainment/celebrity/articles/women-entertainment-taylor-swift-mindy-221628777.html"
+image: "images/2026-12-03-12-00-inde-navarrette.webp"
+image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03.jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4482
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-12-00-inde-navarrette-768x432.webp"
+wp_id: 4483
+wp_link: "https://moduscarry.com/inde-navarrette-scholarships/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

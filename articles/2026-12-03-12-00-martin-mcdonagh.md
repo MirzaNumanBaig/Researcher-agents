@@ -5,7 +5,7 @@ seo_title: "Martin McDonagh Wild Horse Nine Wins Three NBR Awards"
 seo_description: "Martin McDonagh's Wild Horse Nine won three National Board of Review awards, matching his Banshees of Inisherin haul. See the winners and what it means."
 focus_keyword: "Martin McDonagh Wild Horse Nine"
 permalink: "martin-mcdonagh-wild-horse-nine-nbr"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 12:00"
 celebrity: "Martin McDonagh"
@@ -15,6 +15,15 @@ image_prompt: "An empty grand ballroom set for an awards gala at night, round ta
 sources:
   - "https://variety.com/2026/film/awards/national-board-of-review-winners-2026-project-hail-mary-1236962977/"
   - "https://www.moneycontrol.com/entertainment/ryan-gosling-s-project-hail-mary-wins-best-film-at-national-board-of-review-awards-2026-scarlett-johansson-sandra-h-ller-among-winners-article-14094659.html"
+image: "images/2026-12-03-12-00-martin-mcdonagh.webp"
+image_alt: "Martin McDonagh: Martin McDonagh, director, at 82nd Venice International Film Festival in Venice, Italy for the film Wild Horse Nine."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7.jpg\" rel=\"noopener\">LucaFazPhoto</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4488
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-12-00-martin-mcdonagh-768x432.webp"
+wp_id: 4489
+wp_link: "https://moduscarry.com/martin-mcdonagh-wild-horse-nine-nbr/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

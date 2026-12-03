@@ -5,7 +5,7 @@ seo_title: "Pamela Anderson Michael Cera Film: Love Is Not the Answer"
 seo_description: "Pamela Anderson says working on Michael Cera's directorial debut made her a better actress. What she told Variety about Love Is Not the Answer."
 focus_keyword: "Pamela Anderson Michael Cera"
 permalink: "pamela-anderson-michael-cera-film"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 03:00"
 celebrity: "Pamela Anderson"
@@ -14,6 +14,15 @@ tags: ["Pamela Anderson", "Michael Cera", "Love Is Not the Answer", "Sonsie"]
 image_prompt: "An empty film set at dusk with a lone director's chair, a clapperboard and warm lights glowing behind a vintage dressing-room mirror."
 sources:
   - "https://variety.com/2026/film/festivals/pamela-anderson-michael-cera-1236964225/"
+image: "images/2026-12-04-03-00-pamela-anderson.webp"
+image_alt: "Pamela Anderson: Actress Pamela Anderson at the 2026 Berlin International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson-69699.jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson-69699.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4518
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-03-00-pamela-anderson-768x432.webp"
+wp_id: 4519
+wp_link: "https://moduscarry.com/pamela-anderson-michael-cera-film/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

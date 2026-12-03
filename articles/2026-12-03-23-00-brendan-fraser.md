@@ -25,6 +25,7 @@ wp_id: 4425
 wp_link: "https://moduscarry.com/brendan-fraser-turns-58-mummy-sequel/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

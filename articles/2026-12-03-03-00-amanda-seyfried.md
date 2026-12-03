@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried Actors on Actors: Season Opens 4 December"
 seo_description: "Amanda Seyfried Actors on Actors kicks off Variety and CNN's 25th season on 4 December, paired with Seth Rogen. Here is the full schedule."
 focus_keyword: "Amanda Seyfried Actors on Actors"
 permalink: "amanda-seyfried-actors-on-actors"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 03:00"
 celebrity: "Amanda Seyfried"
@@ -15,6 +15,10 @@ image_prompt: "A quiet television studio set with two empty armchairs facing eac
 sources:
   - "https://variety.com/2026/film/news/actors-on-actors-lineup-matt-damon-inde-navarrette-amanda-seyfried-1236961909/"
   - "https://twaslnews1.twaslnews.com/8693928/"
+wp_id: 4467
+wp_link: "https://moduscarry.com/?p=4467"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

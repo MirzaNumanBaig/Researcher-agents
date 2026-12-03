@@ -5,7 +5,7 @@ seo_title: "The Northman Leaving Netflix: Alexander Skarsgård Film"
 seo_description: "The Northman, starring Alexander Skarsgård, is due to leave Netflix on December 3, 2026. Here is what the film is about and who stars in it."
 focus_keyword: "The Northman Netflix"
 permalink: "the-northman-leaving-netflix"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 04:00"
 celebrity: "Alexander Skarsgård"
@@ -14,6 +14,10 @@ tags: ["Alexander Skarsgård", "Netflix", "Nicole Kidman"]
 image_prompt: "A dark Viking longship on a misty Icelandic fjord at dusk, with a burning torch glowing on the shore."
 sources:
   - "https://www.mandatory.com/news/1905653-alexander-skarsgard-the-northman-leaving-netflix"
+wp_id: 4469
+wp_link: "https://moduscarry.com/?p=4469"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson National Board of Review Win 2026"
 seo_description: "Scarlett Johansson wins a National Board of Review acting honour as Project Hail Mary takes best film. See what the result means for Oscar season."
 focus_keyword: "Scarlett Johansson National Board of Review"
 permalink: "scarlett-johansson-national-board-of-review"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 12:00"
 celebrity: "Scarlett Johansson"
@@ -16,6 +16,15 @@ sources:
   - "https://variety.com/2026/film/awards/national-board-of-review-winners-2026-project-hail-mary-1236962977/"
   - "https://www.moneycontrol.com/entertainment/ryan-gosling-s-project-hail-mary-wins-best-film-at-national-board-of-review-awards-2026-scarlett-johansson-sandra-h-ller-among-winners-article-14094659.html"
   - "https://faroutmagazine.co.uk/2003-scarlett-johansson-work-with-bill-murray-on-tenterhooks/"
+image: "images/2026-12-03-12-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson at the 64th annual New York Film Festival at Film at Lincoln Center"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-080.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-080.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4506
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-12-00-scarlett-johansson-768x432.webp"
+wp_id: 4507
+wp_link: "https://moduscarry.com/scarlett-johansson-national-board-of-review/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

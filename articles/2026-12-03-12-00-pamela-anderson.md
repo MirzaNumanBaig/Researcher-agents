@@ -5,7 +5,7 @@ seo_title: "Pamela Anderson Gardening Workout: Why She Skips the Gym"
 seo_description: "Pamela Anderson says her gardening workout beats the gym. See what she told People and Town & Country about fitness, looks and becoming a grandmother."
 focus_keyword: "Pamela Anderson gardening workout"
 permalink: "pamela-anderson-gardening-workout"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 12:00"
 celebrity: "Pamela Anderson"
@@ -17,6 +17,15 @@ sources:
   - "https://twaslnews1.twaslnews.com/8713795/"
   - "https://www.elle.com/beauty/hair/a74589096/pamela-anderson-airy-bob/"
   - "https://www.themix.net/celebrity/kristen-bell-pamela-anderson-steve-martin-and-more-the-best-red-carpet-photos-of-the-week/"
+image: "images/2026-12-03-12-00-pamela-anderson.webp"
+image_alt: "Pamela Anderson: Pamela Anderson at Berlin Film Festival 2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson_at_Berlin_Film_Festival_2026,_(P1230517).jpg\" rel=\"noopener\">User:Celestinesucess</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson_at_Berlin_Film_Festival_2026,_(P1230517).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4494
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-12-00-pamela-anderson-768x432.webp"
+wp_id: 4495
+wp_link: "https://moduscarry.com/pamela-anderson-gardening-workout/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
