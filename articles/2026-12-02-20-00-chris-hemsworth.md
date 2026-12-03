@@ -28,6 +28,7 @@ wp_id: 4369
 wp_link: "https://moduscarry.com/chris-hemsworth-avengers-doomsday-seoul/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

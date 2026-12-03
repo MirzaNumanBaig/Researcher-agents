@@ -24,6 +24,7 @@ wp_id: 4379
 wp_link: "https://moduscarry.com/hudson-williams-the-altruists-2/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

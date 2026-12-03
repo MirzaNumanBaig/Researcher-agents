@@ -24,6 +24,7 @@ wp_id: 4375
 wp_link: "https://moduscarry.com/elizabeth-debicki-cliff-booth-slap/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

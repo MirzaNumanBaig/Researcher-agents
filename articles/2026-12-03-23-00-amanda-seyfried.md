@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried SNL Host Debut: Promos and What to Expect"
 seo_description: "Amanda Seyfried makes her SNL host debut on 5 December with Don Toliver as musical guest. Here is what we know after her deadpan promos."
 focus_keyword: "Amanda Seyfried SNL"
 permalink: "amanda-seyfried-snl-host"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-03 23:00"
 celebrity: "Amanda Seyfried"
@@ -16,6 +16,15 @@ sources:
   - "https://mashable.com/entertainment/amanda-seyfried-snl-promo"
   - "https://thewrap.com/creative-content/tv-shows/snl-amanda-seyfried-host-don-toliver-musical-guest/"
   - "https://www.cinemablend.com/television/shocked-took-documentary-amanda-seyfried-snl-sweet-response-cake-you-can-see-everything"
+image: "images/2026-12-03-23-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried , 83rd Venice International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried-2.jpg\" rel=\"noopener\">CaseyJNewell</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried-2.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4414
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-23-00-amanda-seyfried-768x432.webp"
+wp_id: 4415
+wp_link: "https://moduscarry.com/amanda-seyfried-snl-host-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
