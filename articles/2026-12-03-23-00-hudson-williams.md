@@ -5,7 +5,7 @@ seo_title: "Hudson Williams Forbes 30 Under 30: Heated Rivalry Star Honoured"
 seo_description: "Hudson Williams makes the Forbes 30 Under 30 Entertainment 2027 list. See what the Heated Rivalry star has done since leaving his restaurant job."
 focus_keyword: "Hudson Williams Forbes 30 Under 30"
 permalink: "hudson-williams-forbes-30-under-30"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 23:00"
 celebrity: "Hudson Williams"
@@ -14,6 +14,15 @@ tags: ["Hudson Williams", "Heated Rivalry"]
 image_prompt: "A spotlit empty stage with a single microphone stand and warm gold curtains, quiet and expectant mood"
 sources:
   - "https://nowtoronto.com/culture/hudson-williams-canadians-forbes-30-under-30-entertainment-list/"
+image: "images/2026-12-03-23-00-hudson-williams.webp"
+image_alt: "Hudson Williams: Hudson Williams during Making Waves at TIFF2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(7).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(7).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4434
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-23-00-hudson-williams-768x432.webp"
+wp_id: 4435
+wp_link: "https://moduscarry.com/hudson-williams-forbes-30-under-30/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

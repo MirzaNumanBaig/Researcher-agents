@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Dune Part Three: First Reactions"
 seo_description: "Denis Villeneuve's Dune: Part Three draws glowing first reactions, and he explains why Robert Pattinson was his first pick for Scytale."
 focus_keyword: "Denis Villeneuve Dune Part Three"
 permalink: "denis-villeneuve-dune-part-three"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 23:00"
 celebrity: "Denis Villeneuve"
@@ -17,6 +17,15 @@ sources:
   - "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-collab-dune-james-bond-1236766601/"
   - "https://variety.com/2026/film/global/robert-pattinson-dune-voice-lawrence-of-arabia-mrs-doubtfire-1236964086/"
   - "https://collider.com/denis-villeneuve-best-thriller-prisoners/"
+image: "images/2026-12-03-23-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4430
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-23-00-denis-villeneuve-768x432.webp"
+wp_id: 4431
+wp_link: "https://moduscarry.com/denis-villeneuve-dune-part-three-4/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

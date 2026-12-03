@@ -5,7 +5,7 @@ seo_title: "Sylvester Stallone Actors on Actors: Meets His Screen Double"
 seo_description: "Sylvester Stallone Actors on Actors pairs him with Anthony Ippolito, who plays him in I Play Rocky. See when the episode premieres and where to watch."
 focus_keyword: "Sylvester Stallone Actors on Actors"
 permalink: "sylvester-stallone-actors-on-actors"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 23:00"
 celebrity: "Sylvester Stallone"
@@ -14,6 +14,15 @@ tags: ["Sylvester Stallone", "Anthony Ippolito", "I Play Rocky", "Actors on Acto
 image_prompt: "An empty two-chair interview set with warm studio lights, a boxing glove resting on a side table, cinematic mood"
 sources:
   - "https://digg.com/entertainment/pkjdxyvo"
+image: "images/2026-12-03-23-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone & Arnold Schwarzenegger speaking at the 2012 San Diego Comic-Con International in San Diego, California. Please attribute to Gage Skidmore if used elsewhere."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Sylvester_Stallone_%26_Arnold_Schwarzenegger_(7588432508)_(cropped).jpg\" rel=\"noopener\">Gage Skidmore from Peoria, AZ, United States of America</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Sylvester_Stallone_%26_Arnold_Schwarzenegger_(7588432508)_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4462
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-23-00-sylvester-stallone-768x432.webp"
+wp_id: 4463
+wp_link: "https://moduscarry.com/sylvester-stallone-actors-on-actors/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Critics Split on Hunger Games Prequel"
 seo_description: "Sunrise on the Reaping critics praise its heart but fault its heavy exposition. See what two new reviews say and how the film has done at the box office."
 focus_keyword: "Sunrise on the Reaping critics"
 permalink: "sunrise-on-the-reaping-critics"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 23:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"
@@ -16,6 +16,15 @@ sources:
   - "https://mancunion.com/film/the-hunger-games-sunrise-on-the-reaping-review"
   - "https://growomaha.com/the-hunger-games-sunrise-on-the-reaping-review/"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+image: "images/2026-12-03-23-00-the-hunger-games-sunrise-on-the-reaping.webp"
+image_alt: "The Hunger Games: Sunrise on the Reaping: Sunrise on the Reaping Critics: Too Much Talk, Real Heart"
+image_credit: "Image: <a href=\"https://mancunion.com/film/the-hunger-games-sunrise-on-the-reaping-review\" rel=\"nofollow noopener\">The Mancunion</a> (cropped)"
+wp_media_id: 4464
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-23-00-the-hunger-games-sunrise-on-the-reaping-768x432.webp"
+wp_id: 4465
+wp_link: "https://moduscarry.com/sunrise-on-the-reaping-critics/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

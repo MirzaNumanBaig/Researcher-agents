@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried Divorce: Billy Evans Reacts on X"
 seo_description: "Amanda Seyfried divorce news: Billy Evans mocked the filing on X, and she was seen without her ring days before her SNL debut. Read the details."
 focus_keyword: "Amanda Seyfried divorce"
 permalink: "amanda-seyfried-divorce-billy-evans-reaction"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 12:00"
 celebrity: "Amanda Seyfried"
@@ -16,6 +16,15 @@ sources:
   - "https://www.usatoday.com/story/entertainment/movies/2026/12/02/billy-evans-elizabeth-holmes-partner-amanda-seyfried-divorce/93051939007/"
   - "https://www.instyle.com/amanda-seyfried-seen-without-ring-after-divorce-filing-thomas-sadoski-12295180"
   - "https://www.yahoo.com/entertainment/celebrity/articles/elizabeth-holmes-fianc-shades-amanda-024205433.html"
+image: "images/2026-12-03-12-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried , 83rd Venice International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried-4.jpg\" rel=\"noopener\">CaseyJNewell</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried-4.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4418
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-12-00-amanda-seyfried-768x432.webp"
+wp_id: 4419
+wp_link: "https://moduscarry.com/amanda-seyfried-divorce-billy-evans-reaction/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

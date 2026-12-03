@@ -16,9 +16,14 @@ sources:
   - "https://www.cinematography.world/dp-jo-willems-shoots-the-hunger-games-sunrise-on-the-reaping/"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
 wp_id: 4408
-wp_link: "https://moduscarry.com/?p=4408"
-wp_synced: pending
+wp_link: "https://moduscarry.com/sunrise-on-the-reaping-cinematography/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-03-00-00-the-hunger-games-sunrise-on-the-reaping.webp"
+image_alt: "The Hunger Games: Sunrise on the Reaping: Sunrise on the Reaping: How Jo Willems Shot the Hunger Games Prequel"
+image_credit: "Image: <a href=\"https://www.cinematography.world/dp-jo-willems-shoots-the-hunger-games-sunrise-on-the-reaping/\" rel=\"nofollow noopener\">cinematography.world</a> (cropped)"
+wp_media_id: 4416
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-00-00-the-hunger-games-sunrise-on-the-reaping-768x432.webp"
 ---
 
 **Quick summary**

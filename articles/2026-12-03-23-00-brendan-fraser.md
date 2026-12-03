@@ -5,7 +5,7 @@ seo_title: "Brendan Fraser Turns 58 as Mummy Sequel Nears"
 seo_description: "Brendan Fraser turns 58 as The Mummy: Book of the Dead heads to cinemas in October 2027. Here is where his comeback stands and what comes next."
 focus_keyword: "Brendan Fraser turns 58"
 permalink: "brendan-fraser-turns-58-mummy-sequel"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 23:00"
 celebrity: "Brendan Fraser"
@@ -16,6 +16,15 @@ sources:
   - "https://www.yahoo.com/entertainment/celebrity/articles/happy-birthday-brendan-fraser-see-120200102.html"
   - "https://comicbook.com/movies/news/brendan-frasers-action-adventure-classic-is-wrapping-up-its-netflix-run-in-less-than-a-month-as-a-long-awaited-sequel-is-finally-filming/"
   - "https://www.upi.com/Entertainment_News/2026/12/03/Famous-birthdays-for-Dec-3-Amanda-Seyfried-Brendan-Fraser/1561796272292/"
+image: "images/2026-12-03-23-00-brendan-fraser.webp"
+image_alt: "Brendan Fraser: Photo by: Neil Grabowsky"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Brendan_Fraser_(54886110943).jpg\" rel=\"noopener\">Montclair Film</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Brendan_Fraser_(54886110943).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4424
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-23-00-brendan-fraser-768x432.webp"
+wp_id: 4425
+wp_link: "https://moduscarry.com/brendan-fraser-turns-58-mummy-sequel/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

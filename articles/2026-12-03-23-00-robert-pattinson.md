@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Bond Interview: Dune 3 Voice and Rejection"
 seo_description: "Robert Pattinson's first Bond interview covers his 'strange' career, a Dune: Part Three villain voice and the Esquire UK cover story. Read what he said."
 focus_keyword: "Robert Pattinson Bond interview"
 permalink: "robert-pattinson-bond-interview"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 23:00"
 celebrity: "Robert Pattinson"
@@ -17,6 +17,15 @@ sources:
   - "https://variety.com/2026/film/global/robert-pattinson-dune-voice-lawrence-of-arabia-mrs-doubtfire-1236964086/"
   - "https://www.independent.co.uk/arts-entertainment/films/news/robert-pattinson-james-bond-audition-dune-b3096028.html"
   - "https://www.wionews.com/entertainment/hollywood/yearender-2026-robert-pattinson-s-biggest-year-yet-how-the-batman-and-dune-3-star-landed-james-bond-1796208581839"
+image: "images/2026-12-03-23-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson at Berlinale 2025"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_at_Berlinale_2025.jpg\" rel=\"noopener\">Elena Ternovaja</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_at_Berlinale_2025.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4454
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-23-00-robert-pattinson-768x432.webp"
+wp_id: 4455
+wp_link: "https://moduscarry.com/robert-pattinson-bond-interview/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

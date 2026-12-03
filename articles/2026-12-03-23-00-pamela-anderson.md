@@ -5,7 +5,7 @@ seo_title: "Pamela Anderson Torino Film Festival: Hair and Style"
 seo_description: "Pamela Anderson at the Torino Film Festival: two Taller Marmo looks, a bell-bottom bob and a Stella della Mole award. See what she wore and what is next."
 focus_keyword: "Pamela Anderson Torino Film Festival"
 permalink: "pamela-anderson-torino-film-festival"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 23:00"
 celebrity: "Pamela Anderson"
@@ -17,6 +17,15 @@ sources:
   - "https://graziamagazine.com/us/articles/pamela-anderson-taller-marmo-torino-film-festival-2026/"
   - "https://www.goodhousekeeping.com/uk/beauty/hair/a74598552/pamela-anderson-bixie-hair/"
   - "https://www.geo.tv/latest/693665-p"
+image: "images/2026-12-03-23-00-pamela-anderson.webp"
+image_alt: "Pamela Anderson: Pamela Anderson at Berlin Film Festival 2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson_at_Berlin_Film_Festival_2026,_(P1230509).jpg\" rel=\"noopener\">User:Celestinesucess</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson_at_Berlin_Film_Festival_2026,_(P1230509).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4452
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-23-00-pamela-anderson-768x432.webp"
+wp_id: 4453
+wp_link: "https://moduscarry.com/pamela-anderson-torino-film-festival-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

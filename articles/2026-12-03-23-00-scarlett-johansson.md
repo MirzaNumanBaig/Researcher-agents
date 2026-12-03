@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Black Widow: Bob Iger's Avengers Notes"
 seo_description: "Scarlett Johansson's Black Widow was meant to flirt more in The Avengers, according to Bob Iger's 2011 script notes revealed in a new book. Read the details."
 focus_keyword: "Scarlett Johansson Black Widow"
 permalink: "scarlett-johansson-black-widow-bob-iger-notes"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 23:00"
 celebrity: "Scarlett Johansson"
@@ -14,6 +14,15 @@ tags: ["Scarlett Johansson", "Marvel", "Marvel Studios"]
 image_prompt: "An empty film script lying on a director's desk beside a clapperboard, warm studio light, a movie set softly blurred in the background."
 sources:
   - "https://geektyrant.com/news/disneys-bob-iger-wanted-scarlett-johanssons-black-widow-to-be-more-flirty-in-the-avengers"
+image: "images/2026-12-03-23-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson at the 64th annual New York Film Festival at Film at Lincoln Center"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-071.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-071.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4460
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-23-00-scarlett-johansson-768x432.webp"
+wp_id: 4461
+wp_link: "https://moduscarry.com/scarlett-johansson-black-widow-bob-iger-notes/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

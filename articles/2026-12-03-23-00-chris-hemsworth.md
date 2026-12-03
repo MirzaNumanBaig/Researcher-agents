@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth aespa Meeting Teased Ahead of Seoul Visit"
 seo_description: "Chris Hemsworth hints at a Chris Hemsworth aespa meeting during his 7 December Seoul visit for Avengers: Doomsday. Here is what is confirmed so far."
 focus_keyword: "Chris Hemsworth aespa"
 permalink: "chris-hemsworth-aespa-seoul"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 23:00"
 celebrity: "Chris Hemsworth"
@@ -17,6 +17,15 @@ sources:
   - "https://biz.chosun.com/en/en-entertainment/2026/12/03/CFPULYWQWVFWJBGNBBC3HHXRWQ/"
   - "https://www.chosun.com/english/kpop-culture-en/2026/12/03/T7OIXYDQXVFCPLRUSUMZMJTYTM/"
   - "https://www.1news.co.nz/2026/12/03/chris-hemsworth-takes-on-nzs-southern-alps-with-son-in-tow/"
+image: "images/2026-12-03-23-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/7400859836\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/7400859836\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4426
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-23-00-chris-hemsworth-768x432.webp"
+wp_id: 4427
+wp_link: "https://moduscarry.com/chris-hemsworth-aespa-seoul/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

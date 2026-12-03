@@ -5,7 +5,7 @@ seo_title: "Elizabeth Debicki Richard II: Phil Dunster Joins RSC Cast"
 seo_description: "Elizabeth Debicki Richard II at the RSC gets its Bolingbroke: Ted Lasso's Phil Dunster joins the cast. Dates, creative team and what is still to come."
 focus_keyword: "Elizabeth Debicki Richard II"
 permalink: "elizabeth-debicki-richard-ii-rsc"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 23:00"
 celebrity: "Elizabeth Debicki"
@@ -15,6 +15,15 @@ image_prompt: "An empty Elizabethan-style theatre stage lit by a single warm spo
 sources:
   - "https://variety.com/2026/theater/news/ted-lasso-phil-dunster-elizabeth-debicki-richard-ii-rsc-1236963750/"
   - "https://www.westendbestfriend.co.uk/news/phil-dunster-elizabeth-debicki-rsc-richard-ii"
+image: "images/2026-12-03-23-00-elizabeth-debicki.webp"
+image_alt: "Elizabeth Debicki: Elizabeth Debicki's RSC Richard II Adds Phil Dunster"
+image_credit: "Image: <a href=\"https://www.westendbestfriend.co.uk/news/phil-dunster-elizabeth-debicki-rsc-richard-ii\" rel=\"nofollow noopener\">West End Best Friend</a> (cropped)"
+wp_media_id: 4432
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-23-00-elizabeth-debicki-768x432.webp"
+wp_id: 4433
+wp_link: "https://moduscarry.com/elizabeth-debicki-richard-ii-rsc/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
