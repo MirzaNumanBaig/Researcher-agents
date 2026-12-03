@@ -25,6 +25,7 @@ wp_id: 4337
 wp_link: "https://moduscarry.com/pamela-anderson-bob-fashion-awards/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

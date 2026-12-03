@@ -23,6 +23,7 @@ wp_id: 4349
 wp_link: "https://moduscarry.com/stallone-poe-screenplays-auction/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
