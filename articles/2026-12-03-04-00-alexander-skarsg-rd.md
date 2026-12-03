@@ -15,9 +15,15 @@ image_prompt: "A dark Viking longship on a misty Icelandic fjord at dusk, with a
 sources:
   - "https://www.mandatory.com/news/1905653-alexander-skarsgard-the-northman-leaving-netflix"
 wp_id: 4469
-wp_link: "https://moduscarry.com/?p=4469"
-wp_synced: pending
+wp_link: "https://moduscarry.com/the-northman-leaving-netflix-2/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-03-04-00-alexander-skarsg-rd.webp"
+image_alt: "Alexander Skarsg\u00e5rd: Alexander Skarsg\u00e5rd at the 2025 Telluride Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Alexander_Skarsg%C3%A5rd_01.jpg\" rel=\"noopener\">FiesolanaNYC</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Alexander_Skarsg%C3%A5rd_01.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+embed_checked: 1
+wp_media_id: 4524
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-04-00-alexander-skarsg-rd-768x432.webp"
 ---
 
 **Quick summary**

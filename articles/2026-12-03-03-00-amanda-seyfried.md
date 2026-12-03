@@ -16,9 +16,15 @@ sources:
   - "https://variety.com/2026/film/news/actors-on-actors-lineup-matt-damon-inde-navarrette-amanda-seyfried-1236961909/"
   - "https://twaslnews1.twaslnews.com/8693928/"
 wp_id: 4467
-wp_link: "https://moduscarry.com/?p=4467"
-wp_synced: pending
+wp_link: "https://moduscarry.com/amanda-seyfried-actors-on-actors/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-03-03-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried , 83rd Venice International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried-6.jpg\" rel=\"noopener\">CaseyJNewell</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried-6.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+embed_checked: 1
+wp_media_id: 4520
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-03-00-amanda-seyfried-768x432.webp"
 ---
 
 **Quick summary**
