@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-18",
-   "time": "2026-11-18T20:14:31+00:00",
-   "batch": "2026-11-19 06:00",
-   "celebrity": "Denis Villeneuve",
-   "article": "2026-11-19-06-00-denis-villeneuve.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 10,
-   "output_tokens": 3522,
-   "cache_read_tokens": 157059,
-   "cache_write_tokens": 26143,
-   "turns": 8,
-   "seconds": 27,
-   "cost_usd": 0.1557
-  },
-  {
-   "date": "2026-11-18",
    "time": "2026-11-18T20:17:47+00:00",
    "batch": "2026-11-19 06:00",
    "celebrity": "Druski",
@@ -23999,6 +23983,22 @@
    "turns": 13,
    "seconds": 50,
    "cost_usd": 0.3265
+  },
+  {
+   "date": "2026-12-03",
+   "time": "2026-12-03T18:19:15+00:00",
+   "batch": "2026-12-03 03:00",
+   "celebrity": "Bob Dylan",
+   "article": "2026-12-03-03-00-bob-dylan.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 3572,
+   "cache_read_tokens": 87033,
+   "cache_write_tokens": 28347,
+   "turns": 6,
+   "seconds": 25,
+   "cost_usd": 0.158
   }
  ]
 }
