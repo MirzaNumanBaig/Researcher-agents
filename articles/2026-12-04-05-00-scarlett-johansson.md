@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Monopoly Go Ad: Chris Evans Rivalry"
 seo_description: "Scarlett Johansson and Chris Evans reunite for the new Monopoly Go! campaign, with 30 videos and a hero spot on NBC Sunday Night Football on 6 December."
 focus_keyword: "Scarlett Johansson Monopoly Go"
 permalink: "scarlett-johansson-monopoly-go"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 05:00"
 celebrity: "Scarlett Johansson"
@@ -19,6 +19,15 @@ sources:
   - "https://mobilegamer.biz/chris-evans-and-scarlett-johansson-star-in-scopelys-latest-big-money-monopoly-go-campaign/"
   - "https://www.adweek.com/creativity/monopoly-go-turns-scarlett-johansson-and-chris-evans-into-frenemies/"
   - "https://movieweb.com/i-am-the-river-scarlett-johansson-movie/"
+image: "images/2026-12-04-05-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson at the 64th annual New York Film Festival at Film at Lincoln Center"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-069.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-069.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4577
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-05-00-scarlett-johansson-768x432.webp"
+wp_id: 4578
+wp_link: "https://moduscarry.com/scarlett-johansson-monopoly-go/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

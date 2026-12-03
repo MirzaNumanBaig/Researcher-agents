@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth You Quiz on the Block Appearance Confirmed"
 seo_description: "Chris Hemsworth and Chris Evans are confirmed for tvN's You Quiz on the Block, airing 16 December, as Avengers: Doomsday heads to South Korea first."
 focus_keyword: "Chris Hemsworth You Quiz"
 permalink: "chris-hemsworth-you-quiz-on-the-block"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 03:00"
 celebrity: "Chris Hemsworth"
@@ -14,6 +14,10 @@ tags: ["Chris Hemsworth", "Marvel Studios", "Marvel"]
 image_prompt: "A cosy television talk-show studio with two empty armchairs, a small table and warm stage lights, city skyline backdrop at dusk."
 sources:
   - "https://www.mk.co.kr/en/broadcasting-service/12223620"
+wp_id: 4527
+wp_link: "https://moduscarry.com/?p=4527"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

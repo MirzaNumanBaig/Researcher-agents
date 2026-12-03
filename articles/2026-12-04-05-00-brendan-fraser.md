@@ -5,7 +5,7 @@ seo_title: "Brendan Fraser Breaking Bear Now on Peacock"
 seo_description: "Brendan Fraser Breaking Bear is streaming on Peacock from 1 December, all eight episodes. See who voices the bears and what he has next."
 focus_keyword: "Brendan Fraser Breaking Bear"
 permalink: "brendan-fraser-breaking-bear-peacock"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 05:00"
 celebrity: "Brendan Fraser"
@@ -15,6 +15,15 @@ image_prompt: "A quiet forest clearing at dusk with a glowing television screen 
 sources:
   - "https://screenrant.com/breaking-bear-show-peacock-new-streaming-home/"
   - "https://www.enstarz.com/articles/246899/20261203/birthday-films-seyfried-fraser-moore-hannah.htm"
+image: "images/2026-12-04-05-00-brendan-fraser.webp"
+image_alt: "Brendan Fraser: Photo by: Neil Grabowsky"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Brendan_Fraser_(54886110983).jpg\" rel=\"noopener\">Montclair Film</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Brendan_Fraser_(54886110983).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4537
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-05-00-brendan-fraser-768x432.webp"
+wp_id: 4538
+wp_link: "https://moduscarry.com/brendan-fraser-breaking-bear-peacock/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

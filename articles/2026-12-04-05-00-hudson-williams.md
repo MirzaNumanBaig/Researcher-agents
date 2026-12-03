@@ -5,7 +5,7 @@ seo_title: "Hudson Williams Grindr Hottest Man: Unwrapped 2026 Result"
 seo_description: "Hudson Williams is Grindr's Hottest Man in Unwrapped 2026, ahead of Connor Storrie and Tom Holland. See the top five and how fans reacted online."
 focus_keyword: "Hudson Williams Grindr Hottest Man"
 permalink: "hudson-williams-grindr-hottest-man"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 05:00"
 celebrity: "Hudson Williams"
@@ -14,6 +14,15 @@ tags: ["Hudson Williams", "Connor Storrie", "Heated Rivalry", "Grindr", "Tom Hol
 image_prompt: "A glowing smartphone on a dark table beside a golden trophy, soft city lights blurred in the background at night."
 sources:
   - "https://www.indiatimes.com/trending/hudson-williams-faces-backlash-after-beating-connor-storrie-and-tom-holland-for-grindrs-hottest-man-title-netizens-say-biggest-joke-ever/articleshow/136424917.html"
+image: "images/2026-12-04-05-00-hudson-williams.webp"
+image_alt: "Hudson Williams: Hudson Williams during Making Waves at TIFF2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(21).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(21).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4549
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-05-00-hudson-williams-768x432.webp"
+wp_id: 4550
+wp_link: "https://moduscarry.com/hudson-williams-grindr-hottest-man/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

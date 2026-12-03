@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried Birthday: Turns 41 After Divorce Filing"
 seo_description: "Amanda Seyfried birthday on 3 December brings a career look-back and the reported divorce filing from Thomas Sadoski. Here is what is confirmed so far."
 focus_keyword: "Amanda Seyfried birthday"
 permalink: "amanda-seyfried-birthday"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 05:00"
 celebrity: "Amanda Seyfried"
@@ -15,6 +15,10 @@ image_prompt: "An empty cinema with red velvet seats, warm light on the screen a
 sources:
   - "https://www.enstarz.com/articles/246899/20261203/birthday-films-seyfried-fraser-moore-hannah.htm"
   - "https://www.yahoo.com/entertainment/celebrity/articles/amanda-seyfried-thomas-sadoski-reportedly-053025483.html"
+wp_id: 4534
+wp_link: "https://moduscarry.com/?p=4534"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

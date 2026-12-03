@@ -5,7 +5,7 @@ seo_title: "Dune Part Three Reactions: Critics Split on Villeneuve Finale"
 seo_description: "Dune Part Three reactions are in: critics praise the spectacle but some call Denis Villeneuve's finale the weakest of the trilogy. Here is what they said."
 focus_keyword: "Dune Part Three reactions"
 permalink: "dune-part-three-reactions"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 05:00"
 celebrity: "Denis Villeneuve"
@@ -14,6 +14,15 @@ tags: ["Denis Villeneuve", "Dune: Part Three", "Robert Pattinson", "Florence Pug
 image_prompt: "An empty cinema auditorium with a vast desert landscape glowing on the screen at dusk, rows of red seats in shadow."
 sources:
   - "https://www.cinemablend.com/movies/dont-think-denis-villeneuve-stuck-landing-dune-3-ton-critics-agree-timothee-chalamet-zendaya-robert-pattinson"
+image: "images/2026-12-04-05-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: _MG_6742.jpg"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Tabercil from Canadian</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4545
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-05-00-denis-villeneuve-768x432.webp"
+wp_id: 4546
+wp_link: "https://moduscarry.com/dune-part-three-reactions/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

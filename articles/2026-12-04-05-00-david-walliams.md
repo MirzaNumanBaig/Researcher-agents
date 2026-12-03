@@ -5,7 +5,7 @@ seo_title: "David Walliams Doctor Who Episode Back on iPlayer"
 seo_description: "David Walliams Doctor Who episode The God Complex is back on BBC iPlayer, while the comedian denies allegations and his business ties face scrutiny."
 focus_keyword: "David Walliams Doctor Who"
 permalink: "david-walliams-doctor-who-iplayer"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 05:00"
 celebrity: "David Walliams"
@@ -16,6 +16,15 @@ sources:
   - "https://www.classichits.ie/news/showbiz/bbc-doctor-who-david-walliams/"
   - "https://www.dailystar.co.uk/news/latest-news/david-walliams-1m-payday-kids-37937927"
   - "https://www.thetimes.com/uk/media/article/bbc-iplayer-david-walliams-room-on-the-broom-bxs2tjmvf"
+image: "images/2026-12-04-05-00-david-walliams.webp"
+image_alt: "David Walliams: David Walliams, actor, comedian, and writer, at the 2025 Jaipur Literature Festival in Jaipur, India."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_at_the_2025_Jaipur_Literature_Festival_(cropped).jpg\" rel=\"noopener\">Sriya Sarkar</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_at_the_2025_Jaipur_Literature_Festival_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4543
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-05-00-david-walliams-768x432.webp"
+wp_id: 4544
+wp_link: "https://moduscarry.com/david-walliams-doctor-who-iplayer-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

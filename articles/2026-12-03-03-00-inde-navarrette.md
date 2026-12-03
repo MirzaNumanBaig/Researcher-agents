@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette Actors on Actors: Jessica Lange Chat Set"
 seo_description: "Inde Navarrette Actors on Actors: the Obsession star talks with Jessica Lange on 10 December. Here is the full season schedule and why it matters."
 focus_keyword: "Inde Navarrette Actors on Actors"
 permalink: "inde-navarrette-actors-on-actors"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 03:00"
 celebrity: "Inde Navarrette"
@@ -17,6 +17,10 @@ sources:
   - "https://twaslnews1.twaslnews.com/8693928/"
   - "https://www.comingsoon.net/movies/news/2234514-tony-matt-johnson-surprising-inde-navarrette-obsession-theory"
   - "https://www.fashiontimes.co.uk/inde-navarrette-alaia-gown-gotham-film-awards-1768897"
+wp_id: 4531
+wp_link: "https://moduscarry.com/?p=4531"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

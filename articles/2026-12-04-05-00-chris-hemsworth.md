@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Alpine Climbing Trip With His Son"
 seo_description: "Chris Hemsworth shared video of an alpine climbing trip in New Zealand with his 12-year-old son. Here is what he said about the adventure."
 focus_keyword: "Chris Hemsworth alpine climbing"
 permalink: "chris-hemsworth-alpine-climbing"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 05:00"
 celebrity: "Chris Hemsworth"
@@ -14,6 +14,15 @@ tags: ["Chris Hemsworth", "Elsa Pataky"]
 image_prompt: "Snow-covered alpine ridge at sunset with golden light on distant peaks and climbing ropes trailing across the snow"
 sources:
   - "https://www.hellomagazine.com/us/938778/chris-hemsworth-and-elsa-patakys-son-tough-obsession/"
+image: "images/2026-12-04-05-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/7400860530\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/7400860530\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4539
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-05-00-chris-hemsworth-768x432.webp"
+wp_id: 4540
+wp_link: "https://moduscarry.com/chris-hemsworth-alpine-climbing/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

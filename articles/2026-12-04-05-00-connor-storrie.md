@@ -5,7 +5,7 @@ seo_title: "Connor Storrie Grindr Unwrapped 2026: Two Titles, No. 2"
 seo_description: "Connor Storrie finished second in Grindr's Unwrapped 2026 ranking behind Hudson Williams and won two physique categories. Here is how the list played out."
 focus_keyword: "Connor Storrie Grindr Unwrapped"
 permalink: "connor-storrie-grindr-unwrapped"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 05:00"
 celebrity: "Connor Storrie"
@@ -14,6 +14,15 @@ tags: ["Connor Storrie", "Hudson Williams", "Heated Rivalry", "Tom Holland", "Ro
 image_prompt: "A glowing smartphone on a dark nightstand beside a champagne glass, warm city lights blurred behind a window at night."
 sources:
   - "https://www.indiatimes.com/trending/hudson-williams-faces-backlash-after-beating-connor-storrie-and-tom-holland-for-grindrs-hottest-man-title-netizens-say-biggest-joke-ever/articleshow/136424917.html"
+image: "images/2026-12-04-05-00-connor-storrie.webp"
+image_alt: "Connor Storrie: Connor Storrie at the Toronto premier of Heated Rivalry on November 24, 2025. Photo by Tara_taralynn"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn_(cropped).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4541
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-05-00-connor-storrie-768x432.webp"
+wp_id: 4542
+wp_link: "https://moduscarry.com/connor-storrie-grindr-unwrapped/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

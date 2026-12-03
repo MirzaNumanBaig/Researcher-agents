@@ -5,7 +5,7 @@ seo_title: "Keira Knightley Atonement Dress Heads to Christie's Auction"
 seo_description: "Keira Knightley's Atonement dress is up for sale at Christie's with an estimate of up to £120,000. See what it sold for in 2008 and what comes next."
 focus_keyword: "Keira Knightley Atonement dress"
 permalink: "keira-knightley-atonement-dress-auction"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 05:00"
 celebrity: "Keira Knightley"
@@ -15,6 +15,15 @@ image_prompt: "A single emerald green silk gown on a mannequin in an elegant auc
 sources:
   - "https://www.suaralandak.co.id/en/keira-knightley-atonement-dress-auction"
   - "https://www.comingsoon.net/tv/news/2231861-emma-corrin-jack-lowden-pride-and-prejudice-netflix"
+image: "images/2026-12-04-05-00-keira-knightley.webp"
+image_alt: "Keira Knightley: Madame Tussauds London - Keira Knightley"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/36708987@N06/3430590331\" rel=\"noopener\">the12thplaya</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://www.flickr.com/photos/36708987@N06/3430590331\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4561
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-05-00-keira-knightley-768x432.webp"
+wp_id: 4562
+wp_link: "https://moduscarry.com/keira-knightley-atonement-dress-auction/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

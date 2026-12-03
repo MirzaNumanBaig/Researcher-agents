@@ -5,7 +5,7 @@ seo_title: "David Walliams Room On The Broom Back on BBC iPlayer"
 seo_description: "David Walliams Room On The Broom is back on BBC iPlayer after a review. Here is what returned, what stays offline and what other broadcasters did."
 focus_keyword: "David Walliams Room On The Broom"
 permalink: "david-walliams-room-on-the-broom"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 03:00"
 celebrity: "David Walliams"
@@ -17,6 +17,10 @@ sources:
   - "https://www.manchestereveningnews.co.uk/news/tv/bbc-statement-film-involving-david-34999757"
   - "https://www.expressandstar.com/whats-on/showbiz/bbc-re-adds-room-on-the-broom-after-considering-david-walliams-involvement-9388354"
   - "https://www.elystandard.co.uk/things-to-do/national/26782869.bbc-re-adds-room-broom-considering-david-walliams-involvement/"
+wp_id: 4528
+wp_link: "https://moduscarry.com/?p=4528"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Evangeline Lilly Marvel Suit Comment Resurfaces Online"
 seo_description: "Evangeline Lilly's blunt 2018 remark about Marvel men and their costume complaints has resurfaced. Here is what she said and why it is back."
 focus_keyword: "Evangeline Lilly Marvel suit"
 permalink: "evangeline-lilly-marvel-suit"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 03:00"
 celebrity: "Evangeline Lilly"
@@ -14,6 +14,10 @@ tags: ["Marvel", "Marvel Studios"]
 image_prompt: "A superhero costume on a mannequin beside a pair of high-heeled shoes in a softly lit film studio wardrobe room"
 sources:
   - "https://www.fashiontimes.co.uk/evangeline-lilly-marvel-male-heroes-costume-complaints-1768989"
+wp_id: 4529
+wp_link: "https://moduscarry.com/?p=4529"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

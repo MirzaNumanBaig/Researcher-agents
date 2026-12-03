@@ -25,6 +25,7 @@ wp_id: 4507
 wp_link: "https://moduscarry.com/scarlett-johansson-national-board-of-review/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

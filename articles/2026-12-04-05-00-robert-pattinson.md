@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Furniture Design: The Sofa Before Bond"
 seo_description: "Robert Pattinson says he nearly quit acting for furniture design after his sofa found no buyer. Here is what he told Esquire before his Bond casting."
 focus_keyword: "Robert Pattinson furniture design"
 permalink: "robert-pattinson-furniture-design"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 05:00"
 celebrity: "Robert Pattinson"
@@ -16,6 +16,15 @@ sources:
   - "https://people.com/robert-pattinson-didn-t-know-if-he-d-landed-james-bond-role-before-007-announcement-12323648"
   - "https://www.usatoday.com/story/entertainment/movies/2026/12/03/robert-pattinson-james-bond-quit-acting/93066234007/"
   - "https://www.thecut.com/article/robert-pattinson-brings-his-mrs-doubtfire-voice-to-dune-3.html"
+image: "images/2026-12-04-05-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson attends the \"Primetime\" Screening during the 83rd Venice International Film Festival at Sala Grande on September 05, 2026 in Venice, Italy"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival_(cropped).jpg\" rel=\"noopener\">Colleen Sturtevant</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4569
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-05-00-robert-pattinson-768x432.webp"
+wp_id: 4570
+wp_link: "https://moduscarry.com/robert-pattinson-furniture-design/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

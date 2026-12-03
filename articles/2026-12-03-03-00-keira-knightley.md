@@ -5,7 +5,7 @@ seo_title: "Keira Knightley Domino Machine Gun Scene Left Her in Tears"
 seo_description: "Keira Knightley Domino machine gun: the actress recalls how a weapon in the 2005 film frightened her at 19, and how she now fires guns in Black Doves."
 focus_keyword: "Keira Knightley Domino"
 permalink: "keira-knightley-domino-machine-gun"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 03:00"
 celebrity: "Keira Knightley"
@@ -14,6 +14,10 @@ tags: ["Keira Knightley", "Domino", "Black Doves", "Netflix"]
 image_prompt: "An empty film set at dusk with a director's chair, a camera on a dolly and a prop crate under warm studio lights."
 sources:
   - "https://faroutmagazine.co.uk/keira-knightley-filmed-scene-freaked-the-fuck-out-of-her-burst-into-tears/"
+wp_id: 4533
+wp_link: "https://moduscarry.com/?p=4533"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**
