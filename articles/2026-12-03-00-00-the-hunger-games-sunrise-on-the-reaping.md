@@ -24,6 +24,7 @@ image_alt: "The Hunger Games: Sunrise on the Reaping: Sunrise on the Reaping: Ho
 image_credit: "Image: <a href=\"https://www.cinematography.world/dp-jo-willems-shoots-the-hunger-games-sunrise-on-the-reaping/\" rel=\"nofollow noopener\">cinematography.world</a> (cropped)"
 wp_media_id: 4416
 wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-00-00-the-hunger-games-sunrise-on-the-reaping-768x432.webp"
+embed_checked: 1
 ---
 
 **Quick summary**

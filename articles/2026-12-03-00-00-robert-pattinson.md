@@ -25,6 +25,7 @@ wp_id: 4403
 wp_link: "https://moduscarry.com/robert-pattinson-the-take-heist-teaser/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

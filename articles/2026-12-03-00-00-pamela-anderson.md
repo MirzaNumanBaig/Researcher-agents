@@ -25,6 +25,7 @@ wp_id: 4401
 wp_link: "https://moduscarry.com/pamela-anderson-love-is-not-the-answer/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
