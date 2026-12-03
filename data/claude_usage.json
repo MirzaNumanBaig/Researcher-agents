@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-18",
-   "time": "2026-11-18T12:16:33+00:00",
-   "batch": "2026-11-17 04:00",
-   "celebrity": "Street Fighter",
-   "article": "2026-11-17-04-00-street-fighter.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 930,
-   "cache_read_tokens": 145833,
-   "cache_write_tokens": 19770,
-   "turns": 7,
-   "seconds": 12,
-   "cost_usd": 0.1031
-  },
-  {
-   "date": "2026-11-18",
    "time": "2026-11-18T20:00:33+00:00",
    "batch": "2026-11-19 06:00",
    "celebrity": "Amanda Seyfried",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 20,
    "cost_usd": 0.1178
+  },
+  {
+   "date": "2026-12-03",
+   "time": "2026-12-03T18:03:03+00:00",
+   "batch": "2026-12-03 04:00",
+   "celebrity": "Keanu Reeves",
+   "article": "2026-12-03-04-00-keanu-reeves.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 1101,
+   "cache_read_tokens": 122285,
+   "cache_write_tokens": 23193,
+   "turns": 7,
+   "seconds": 24,
+   "cost_usd": 0.1162
   }
  ]
 }
