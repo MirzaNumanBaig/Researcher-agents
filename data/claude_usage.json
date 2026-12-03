@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-18",
-   "time": "2026-11-18T02:44:53+00:00",
-   "batch": "2026-11-18 13:00",
-   "celebrity": "Martin Short",
-   "article": "2026-11-18-13-00-martin-short.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3159,
-   "cache_read_tokens": 115567,
-   "cache_write_tokens": 23725,
-   "turns": 7,
-   "seconds": 24,
-   "cost_usd": 0.1382
-  },
-  {
-   "date": "2026-11-18",
    "time": "2026-11-18T02:47:39+00:00",
    "batch": "2026-11-18 13:00",
    "celebrity": "Mckenna Grace",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 29,
    "cost_usd": 0.1574
+  },
+  {
+   "date": "2026-12-03",
+   "time": "2026-12-03T13:41:52+00:00",
+   "batch": "2026-12-03 23:00",
+   "celebrity": "Street Fighter",
+   "article": "2026-12-03-23-00-street-fighter.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 1111,
+   "cache_read_tokens": 122771,
+   "cache_write_tokens": 23398,
+   "turns": 7,
+   "seconds": 14,
+   "cost_usd": 0.1171
   }
  ]
 }
