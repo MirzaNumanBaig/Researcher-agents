@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried SNL Host Debut: Promos and What to Expect"
 seo_description: "Amanda Seyfried makes her SNL host debut on 5 December with Don Toliver as musical guest. Here is what we know after her deadpan promos."
 focus_keyword: "Amanda Seyfried SNL"
 permalink: "amanda-seyfried-snl-host"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-12-03 23:00"
 celebrity: "Amanda Seyfried"
