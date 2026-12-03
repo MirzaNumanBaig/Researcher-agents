@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-18",
-   "time": "2026-11-18T02:39:37+00:00",
-   "batch": "2026-11-18 13:00",
-   "celebrity": "Joseph Zada",
-   "article": "2026-11-18-13-00-joseph-zada.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 20,
-   "output_tokens": 6275,
-   "cache_read_tokens": 428497,
-   "cache_write_tokens": 37084,
-   "turns": 14,
-   "seconds": 50,
-   "cost_usd": 0.2541
-  },
-  {
-   "date": "2026-11-18",
    "time": "2026-11-18T02:40:54+00:00",
    "batch": "2026-11-18 13:00",
    "celebrity": "Keira Knightley",
@@ -23999,6 +23983,22 @@
    "turns": 6,
    "seconds": 9,
    "cost_usd": 0.107
+  },
+  {
+   "date": "2026-12-03",
+   "time": "2026-12-03T13:36:28+00:00",
+   "batch": "2026-12-03 23:00",
+   "celebrity": "Ryan Gosling",
+   "article": "2026-12-03-23-00-ryan-gosling.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 16,
+   "output_tokens": 2073,
+   "cache_read_tokens": 248529,
+   "cache_write_tokens": 28386,
+   "turns": 12,
+   "seconds": 38,
+   "cost_usd": 0.1734
   }
  ]
 }
