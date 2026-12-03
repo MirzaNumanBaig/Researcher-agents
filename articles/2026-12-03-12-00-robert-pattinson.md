@@ -27,6 +27,7 @@ wp_id: 4499
 wp_link: "https://moduscarry.com/robert-pattinson-bond-secret-zendaya/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
