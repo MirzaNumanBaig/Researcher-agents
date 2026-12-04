@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-19",
-   "time": "2026-11-19T10:51:47+00:00",
-   "batch": "2026-11-19 12:00",
-   "celebrity": "Joseph Zada",
-   "article": "2026-11-19-12-00-joseph-zada.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 20,
-   "output_tokens": 6250,
-   "cache_read_tokens": 393728,
-   "cache_write_tokens": 32517,
-   "turns": 13,
-   "seconds": 56,
-   "cost_usd": 0.2321
-  },
-  {
-   "date": "2026-11-19",
    "time": "2026-11-19T10:52:59+00:00",
    "batch": "2026-11-19 12:00",
    "celebrity": "Justine Lupe",
@@ -23999,6 +23983,22 @@
    "turns": 6,
    "seconds": 10,
    "cost_usd": 0.1261
+  },
+  {
+   "date": "2026-12-04",
+   "time": "2026-12-04T10:31:14+00:00",
+   "batch": "2026-12-03 03:00",
+   "celebrity": "Pamela Anderson",
+   "article": "2026-12-03-03-00-pamela-anderson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 3592,
+   "cache_read_tokens": 130054,
+   "cache_write_tokens": 29799,
+   "turns": 7,
+   "seconds": 28,
+   "cost_usd": 0.1683
   }
  ]
 }
