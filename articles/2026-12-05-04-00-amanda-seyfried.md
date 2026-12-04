@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried You Can See Everything: 'Stepped Too Far'"
 seo_description: "Amanda Seyfried You Can See Everything interview: she tells Seth Rogen why a call with Elizabeth Holmes made her feel she had stepped too far."
 focus_keyword: "Amanda Seyfried You Can See Everything"
 permalink: "amanda-seyfried-you-can-see-everything"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 04:00"
 celebrity: "Amanda Seyfried"
@@ -14,6 +14,15 @@ tags: ["Amanda Seyfried", "You Can See Everything", "Seth Rogen", "Nathan Fielde
 image_prompt: "A dimly lit living room at night with an old landline phone on a side table beside a worn couch."
 sources:
   - "https://www.the-independent.com/arts-entertainment/films/news/amanda-seyfried-elizabeth-holmes-actors-on-actors-b3096943.html"
+image: "images/2026-12-05-04-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried, actor, at the 2025 Toronto International Film Festival (TIFF) for the movie The Testament of Ann Lee ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._02.jpg\" rel=\"noopener\">Sara Komatsu</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._02.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4734
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-04-00-amanda-seyfried-768x432.webp"
+wp_id: 4735
+wp_link: "https://moduscarry.com/amanda-seyfried-you-can-see-everything-5/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

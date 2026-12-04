@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Ray Gunn: First 7 Minutes Released"
 seo_description: "Scarlett Johansson Ray Gunn: Netflix has released the film's first seven minutes ahead of its 18 December debut. See what the footage shows."
 focus_keyword: "Scarlett Johansson Ray Gunn"
 permalink: "scarlett-johansson-ray-gunn"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 04:00"
 celebrity: "Scarlett Johansson"
@@ -15,6 +15,15 @@ image_prompt: "A neon-lit retro-futuristic city skyline at night with rain-soake
 sources:
   - "https://movieweb.com/ray-gunn-first-7-minutes/"
   - "https://www.ynetnews.com/culture/article/ski5czcyxg"
+image: "images/2026-12-05-04-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson at the 64th annual New York Film Festival at Film at Lincoln Center"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-108.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-108.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4758
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-04-00-scarlett-johansson-768x432.webp"
+wp_id: 4759
+wp_link: "https://moduscarry.com/scarlett-johansson-ray-gunn-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

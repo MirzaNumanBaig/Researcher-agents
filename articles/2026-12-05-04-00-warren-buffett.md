@@ -5,7 +5,7 @@ seo_title: "Warren Buffett Dies at 96: Tributes and Legacy Explained"
 seo_description: "Warren Buffett has died aged 96. See what Berkshire Hathaway's record, his giving and his famous sayings tell us about the Oracle of Omaha's legacy."
 focus_keyword: "Warren Buffett legacy"
 permalink: "warren-buffett-legacy"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 04:00"
 celebrity: "Warren Buffett"
@@ -16,6 +16,15 @@ sources:
   - "https://www.thefp.com/p/how-warren-buffett-changed-my-life"
   - "https://www.theguardian.com/commentisfree/2026/dec/04/warren-buffett-abortion-taxes"
   - "https://stockhead.com.au/experts/criterion-dissecting-the-warren-buffett-legacy-one-aphorism-at-a-time/"
+image: "images/2026-12-05-04-00-warren-buffett.webp"
+image_alt: "Warren Buffett: Warren Buffett Dies at 96: A Legacy in Numbers and Words"
+image_credit: "Image: <a href=\"https://www.thefp.com/p/how-warren-buffett-changed-my-life\" rel=\"nofollow noopener\">thefp.com</a> (cropped)"
+wp_media_id: 4764
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-04-00-warren-buffett-768x432.webp"
+wp_id: 4765
+wp_link: "https://moduscarry.com/warren-buffett-legacy/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

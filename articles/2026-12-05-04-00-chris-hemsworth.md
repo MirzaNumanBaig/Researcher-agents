@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Gold Coast Incident: Man Charged After Rush"
 seo_description: "A man rushed Chris Hemsworth during an Avengers: Doomsday interview on the Gold Coast. Here is what happened and what police have said so far."
 focus_keyword: "Chris Hemsworth Gold Coast incident"
 permalink: "chris-hemsworth-gold-coast-incident"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 04:00"
 celebrity: "Chris Hemsworth"
@@ -14,6 +14,15 @@ tags: ["Chris Hemsworth", "Marvel Studios", "Marvel", "Red carpet"]
 image_prompt: "A empty red carpet behind metal crowd barriers outside a shopping centre at dusk, warm lights and a blank backdrop"
 sources:
   - "https://nz.news.yahoo.com/chris-hemsworth-rushed-man-shocking-172319795.html"
+image: "images/2026-12-05-04-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/7400746282\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/7400746282\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4736
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-04-00-chris-hemsworth-768x432.webp"
+wp_id: 4737
+wp_link: "https://moduscarry.com/chris-hemsworth-gold-coast-incident/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

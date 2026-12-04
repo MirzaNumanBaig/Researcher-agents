@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried You Can See Everything Oscar Push"
 seo_description: "Amanda Seyfried's Oscar chances for You Can See Everything, her Seth Rogen interview and her first SNL hosting gig this weekend. Here's what to know."
 focus_keyword: "Amanda Seyfried You Can See Everything"
 permalink: "amanda-seyfried-you-can-see-everything"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 02:00"
 celebrity: "Amanda Seyfried"
@@ -17,6 +17,10 @@ sources:
   - "https://www.latimes.com/entertainment-arts/awards/story/2026-12-04/you-can-see-everything-amanda-seyfried-oscar-nomination-analysis"
   - "https://www.cinemablend.com/movies/i-dont-think-you-can-see-everything-would-have-worked-without-amanda-seyfried"
   - "https://mashable.com/entertainment/amanda-seyfried-snl-promo-you-can-see-everything"
+wp_id: 4710
+wp_link: "https://moduscarry.com/?p=4710"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

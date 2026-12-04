@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Avengers Doomsday Event Rushed by Man"
 seo_description: "Chris Hemsworth shielded a reporter when a man rushed him at an Avengers Doomsday event on the Gold Coast. A 27-year-old has been charged."
 focus_keyword: "Chris Hemsworth Avengers Doomsday"
 permalink: "chris-hemsworth-avengers-doomsday"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 02:00"
 celebrity: "Chris Hemsworth"
@@ -19,6 +19,10 @@ sources:
   - "https://www.yahoo.com/entertainment/celebrity/article/chris-hemsworth-rushed-by-gatecrasher-at-avengers-event-143030846.html"
   - "https://ew.com/chris-hemsworth-rushed-avengers-doomsday-premiere-same-fan-ariana-grande-12337066"
   - "https://www.buzzfeed.com/hanifahrahman/chris-hemsworth-rushed-avengers-doomsday-ariana"
+wp_id: 4714
+wp_link: "https://moduscarry.com/?p=4714"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

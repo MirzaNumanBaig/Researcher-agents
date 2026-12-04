@@ -5,7 +5,7 @@ seo_title: "Nathan Fielder You Can See Everything: Seyfried Speaks"
 seo_description: "Nathan Fielder's You Can See Everything is still the talk of the season. Amanda Seyfried explains her part, and Dazed maps his best work."
 focus_keyword: "Nathan Fielder You Can See Everything"
 permalink: "nathan-fielder-you-can-see-everything"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 02:00"
 celebrity: "Nathan Fielder"
@@ -16,6 +16,15 @@ sources:
   - "https://variety.com/2026/film/features/amanda-seyfried-seth-rogen-you-can-see-everything-elizabeth-holmes-1236964741/"
   - "https://www.dazeddigital.com/film-tv/article/71471/1/nathan-fielder-introduction-you-can-see-everything-rehearsal-curse-summit-ice"
   - "https://en.wikipedia.org/wiki/You_Can_See_Everything"
+image: "images/2026-12-05-02-00-nathan-fielder.webp"
+image_alt: "Nathan Fielder: Nathan Fielder at a Summit Ice pop-up store in Vancouver, British Columbia on March 26, 2017"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Northwest</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4726
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-02-00-nathan-fielder-768x432.webp"
+wp_id: 4727
+wp_link: "https://moduscarry.com/nathan-fielder-you-can-see-everything-4/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

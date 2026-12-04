@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Dune Part Three Oscars Chances Explained"
 seo_description: "Denis Villeneuve Dune Part Three Oscars chances: why the director has no Dune nomination yet, and how Zendaya and Nolan's Odyssey shape the race."
 focus_keyword: "Denis Villeneuve Dune Part Three"
 permalink: "denis-villeneuve-dune-part-three-oscars"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 04:00"
 celebrity: "Denis Villeneuve"
@@ -15,6 +15,15 @@ image_prompt: "An empty grand cinema at night with a glowing screen showing a va
 sources:
   - "https://variety.com/2026/film/awards/denis-villenueve-zendaya-dune-3-oscars-chances-1236965157/"
   - "https://winteriscoming.net/denis-villeneuve-hinted-career-defining-scene-dune-part-three"
+image: "images/2026-12-05-04-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4740
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-04-00-denis-villeneuve-768x432.webp"
+wp_id: 4741
+wp_link: "https://moduscarry.com/denis-villeneuve-dune-part-three-oscars/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

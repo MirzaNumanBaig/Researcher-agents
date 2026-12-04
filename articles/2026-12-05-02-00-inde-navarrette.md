@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette Heat 2 Role Reportedly Turned Down"
 seo_description: "Inde Navarrette has reportedly passed on a Heat 2 role to play Rogue in Marvel's X-Men. Here is what the reports say and what is still unconfirmed."
 focus_keyword: "Inde Navarrette Heat 2"
 permalink: "inde-navarrette-heat-2"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 02:00"
 celebrity: "Inde Navarrette"
@@ -15,6 +15,15 @@ image_prompt: "An empty cinema at night with a single spotlight on the red velve
 sources:
   - "https://tbreak.com/inde-navarrette-heat-2-x-men/"
   - "https://www.aol.com/articles/inde-navarrette-plunging-dress-hangs-102108000.html"
+image: "images/2026-12-05-02-00-inde-navarrette.webp"
+image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03_(cropped2).jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03_(cropped2).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4718
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-02-00-inde-navarrette-768x432.webp"
+wp_id: 4719
+wp_link: "https://moduscarry.com/inde-navarrette-heat-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

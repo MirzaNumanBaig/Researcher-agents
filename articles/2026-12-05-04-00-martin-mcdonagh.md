@@ -5,7 +5,7 @@ seo_title: "Martin McDonagh Wild Horse Nine Politics Interview"
 seo_description: "Martin McDonagh on Wild Horse Nine: why he set a CIA story in 1973 Chile, borrowed from Peckinpah Westerns and wrote for Sam Rockwell again."
 focus_keyword: "Martin McDonagh Wild Horse Nine"
 permalink: "martin-mcdonagh-wild-horse-nine-politics"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 04:00"
 celebrity: "Martin McDonagh"
@@ -14,6 +14,15 @@ tags: ["Martin McDonagh", "Wild Horse Nine", "Sam Rockwell"]
 image_prompt: "Wild horses running across a grassy volcanic hillside on a remote island at dusk, with weathered stone statues in the distance and a stormy sky."
 sources:
   - "https://www.hollywoodreporter.com/movies/movie-features/martin-mcdonagh-interview-wild-horse-nine-real-politics-1236766689/"
+image: "images/2026-12-05-04-00-martin-mcdonagh.webp"
+image_alt: "Martin McDonagh: Director Martin McDonagh at the premiere of Seven Psychopaths, Toronto Film Festival 2012"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Seven_Psychopaths_29.jpg\" rel=\"noopener\">GabboT</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Seven_Psychopaths_29.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4746
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-04-00-martin-mcdonagh-768x432.webp"
+wp_id: 4747
+wp_link: "https://moduscarry.com/martin-mcdonagh-wild-horse-nine-politics/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

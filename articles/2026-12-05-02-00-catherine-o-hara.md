@@ -5,7 +5,7 @@ seo_title: "Catherine O'Hara Auction: Julien's Sells Nearly 220 Lots"
 seo_description: "The Catherine O'Hara auction at Julien's on December 15 offers nearly 220 lots, from Schitt's Creek props to a Fraggle Rock puppet. See the estimates."
 focus_keyword: "Catherine O'Hara auction"
 permalink: "catherine-ohara-auction-julien"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 02:00"
 celebrity: "Catherine O'Hara"
@@ -14,6 +14,10 @@ tags: ["Catherine O'Hara", "Schitt's Creek", "Home Alone"]
 image_prompt: "A softly lit auction room with rows of empty chairs, a wooden podium and costume props displayed under glass at dusk"
 sources:
   - "https://wisevoter.com/world/us/2026/12/04/juliens-auction-catherine-ohara-collection"
+wp_id: 4713
+wp_link: "https://moduscarry.com/?p=4713"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

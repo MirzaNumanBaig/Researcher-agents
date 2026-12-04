@@ -5,7 +5,7 @@ seo_title: "Alexander Skarsgård Grindr Daddy of the Year 2026"
 seo_description: "Alexander Skarsgård won Daddy of the Year at Grindr UNWRAPPED 2026, ahead of Ryan Gosling and Theo James. See the winners and what is next."
 focus_keyword: "Alexander Skarsgård Grindr"
 permalink: "alexander-skarsgard-grindr-daddy-of-the-year"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 02:00"
 celebrity: "Alexander Skarsgård"
@@ -14,6 +14,10 @@ tags: ["Alexander Skarsgård", "Ryan Gosling", "Heated Rivalry", "Wicker", "Conn
 image_prompt: "A glossy awards stage at night with a gold trophy on a pedestal, warm spotlights and rows of empty velvet seats."
 sources:
   - "https://www.fashiontimes.co.uk/alexander-skarsgard-grindr-daddy-year-2026-1769061"
+wp_id: 4709
+wp_link: "https://moduscarry.com/?p=4709"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

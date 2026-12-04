@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Therapy Story: Quit After One Session"
 seo_description: "Robert Pattinson's therapy story: he tells Esquire UK he quit after one session because his therapist asked if he was on drugs."
 focus_keyword: "Robert Pattinson therapy"
 permalink: "robert-pattinson-therapy"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 02:00"
 celebrity: "Robert Pattinson"
@@ -16,6 +16,15 @@ sources:
   - "https://www.esquire.com/uk/culture/a74600653/robert-pattinson-therapy/"
   - "https://www.thepinknews.com/2026/12/04/robert-pattinson-custom-couches/"
   - "https://www.independent.co.uk/arts-entertainment/films/news/denis-villeneuve-robert-pattinson-bond-b3096736.html"
+image: "images/2026-12-05-02-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson at Berlinale 2025"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_at_Berlinale_2025_(cropped).jpg\" rel=\"noopener\">Elena Ternovaja</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_at_Berlinale_2025_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4730
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-02-00-robert-pattinson-768x432.webp"
+wp_id: 4731
+wp_link: "https://moduscarry.com/robert-pattinson-therapy/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

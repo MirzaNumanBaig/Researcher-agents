@@ -5,7 +5,7 @@ seo_title: "Cate Blanchett A Kidman Carol: Off Broadway Oscars Parody"
 seo_description: "Cate Blanchett becomes Scrooge in A Kidman Carol, an Off Broadway Oscars parody with Josh Sharp and Marla Mindelle. Here is what the show does."
 focus_keyword: "Cate Blanchett A Kidman Carol"
 permalink: "cate-blanchett-a-kidman-carol"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 02:00"
 celebrity: "Cate Blanchett"
@@ -15,6 +15,10 @@ image_prompt: "An empty red-velvet cinema auditorium with golden statuette silho
 sources:
   - "https://variety.com/2026/legit/features/a-kidman-carol-off-broadway-nicole-kidman-cate-blanchett-marla-mindelle-josh-sharp-1236964265/"
   - "https://twaslnews1.twaslnews.com/8834904/"
+wp_id: 4712
+wp_link: "https://moduscarry.com/?p=4712"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

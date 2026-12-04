@@ -5,7 +5,7 @@ seo_title: "Sylvester Stallone DeMille Award: Golden Globes 2027 Honour"
 seo_description: "Sylvester Stallone will receive the 2027 Cecil B. DeMille Award at the Golden Globes, just after Rocky's 50th anniversary. See who he joins."
 focus_keyword: "Sylvester Stallone DeMille Award"
 permalink: "sylvester-stallone-demille-award"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 04:00"
 celebrity: "Sylvester Stallone"
@@ -14,6 +14,15 @@ tags: ["Sylvester Stallone", "Rocky"]
 image_prompt: "A golden trophy on a draped stage under warm spotlights, with an empty boxing ring glowing softly in the background."
 sources:
   - "https://variety.com/2026/film/news/sylvester-stallone-cecil-b-demille-award-golden-globes-1236964511/"
+image: "images/2026-12-05-04-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/4840654690\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/4840654690\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4760
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-04-00-sylvester-stallone-768x432.webp"
+wp_id: 4761
+wp_link: "https://moduscarry.com/sylvester-stallone-demille-award/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
