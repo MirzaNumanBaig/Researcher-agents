@@ -5,7 +5,7 @@ seo_title: "Street Fighter Movie Moves to Premium Video-on-Demand"
 seo_description: "Street Fighter has left most cinemas for premium video-on-demand after a weak box office run. Here is what it earned and what critics said."
 focus_keyword: "Street Fighter movie"
 permalink: "street-fighter-movie-premium-video-on-demand"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 20:00"
 celebrity: "Street Fighter"
@@ -16,6 +16,15 @@ sources:
   - "https://wisevoter.com/world/us/2026/12/03/street-fighter-moves-to-premium-video-on-demand"
   - "https://www.arcurrent.com/arts-culture/2026/12/03/review-street-fighter-delivers-good-vibes/"
   - "https://en.wikipedia.org/wiki/Street_Fighter_(2026_film)"
+image: "images/2026-12-04-20-00-street-fighter.webp"
+image_alt: "Street Fighter: Street Fighter Leaves Cinemas for Home Rental After Weak Run"
+image_credit: "Image: <a href=\"https://wisevoter.com/world/us/2026/12/03/street-fighter-moves-to-premium-video-on-demand\" rel=\"nofollow noopener\">wisevoter.com</a> (cropped)"
+wp_media_id: 4617
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-20-00-street-fighter-768x432.webp"
+wp_id: 4618
+wp_link: "https://moduscarry.com/street-fighter-movie-premium-video-on-demand/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

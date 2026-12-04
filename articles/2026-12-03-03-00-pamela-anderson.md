@@ -5,7 +5,7 @@ seo_title: "Pamela Anderson Town & Country: Persona a 'Ball and Chain'"
 seo_description: "Pamela Anderson Town & Country cover: she calls her public persona a ball and chain and says at 59 she is just starting. Read what she said."
 focus_keyword: "Pamela Anderson Town & Country"
 permalink: "pamela-anderson-town-and-country"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 03:00"
 celebrity: "Pamela Anderson"
@@ -15,6 +15,15 @@ image_prompt: "A quiet magazine stand at dawn with glossy covers in soft winter 
 sources:
   - "https://fashionweekdaily.com/pamela-anderson-town-and-country/"
   - "https://www.elle.com/uk/beauty/nails/a74586082/pamela-anderson-vanilla-creme/"
+image: "images/2026-12-03-03-00-pamela-anderson.webp"
+image_alt: "Pamela Anderson: Pamela Anderson at the WWD Style Awards 2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson_at_WWD_Style_Awards_2026.jpg\" rel=\"noopener\">Kevin Paul</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson_at_WWD_Style_Awards_2026.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4607
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-03-00-pamela-anderson-768x432.webp"
+wp_id: 4608
+wp_link: "https://moduscarry.com/pamela-anderson-town-and-country/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

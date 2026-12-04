@@ -5,7 +5,7 @@ seo_title: "Sylvester Stallone I Play Rocky: Why He Didn't Produce"
 seo_description: "Sylvester Stallone I Play Rocky: director Peter Farrelly explains why he talked Stallone out of producing, and what happened next. Read the full story."
 focus_keyword: "Sylvester Stallone I Play Rocky"
 permalink: "sylvester-stallone-i-play-rocky-producer"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 20:00"
 celebrity: "Sylvester Stallone"
@@ -16,6 +16,15 @@ sources:
   - "https://www.independent.co.uk/arts-entertainment/films/news/i-play-rocky-sylvester-stallone-peter-farrelly-b3096515.html"
   - "https://www.yahoo.com/entertainment/celebrity/interviews/articles/sylvester-stallone-sits-down-actor-123041687.html"
   - "https://fermanaghherald.com/2026/12/everybody-has-a-price-sylvester-stallone-didnt/"
+image: "images/2026-12-04-20-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone & Arnold Schwarzenegger speaking at the 2012 San Diego Comic-Con International in San Diego, California. Please attribute to Gage Skidmore if used elsewhere."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Sylvester_Stallone_%26_Arnold_Schwarzenegger_(7588431274).jpg\" rel=\"noopener\">Gage Skidmore from Peoria, AZ, United States of America</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Sylvester_Stallone_%26_Arnold_Schwarzenegger_(7588431274).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4619
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-20-00-sylvester-stallone-768x432.webp"
+wp_id: 4620
+wp_link: "https://moduscarry.com/sylvester-stallone-i-play-rocky-producer/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

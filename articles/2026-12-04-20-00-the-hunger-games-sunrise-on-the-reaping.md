@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Review: Zada Leads a Gripping Prequel"
 seo_description: "Our Sunrise on the Reaping review round-up: one critic praises Joseph Zada and the ensemble, while the box office and scores tell a more mixed story."
 focus_keyword: "Sunrise on the Reaping review"
 permalink: "sunrise-on-the-reaping-review"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 20:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"
@@ -16,6 +16,15 @@ sources:
   - "https://www.canyon-news.com/the-hunger-games-sunrise-on-the-reaping-is-gripping/"
   - "https://adria.ign.com/sl/the-hunger-games-sunrise-on-the-reaping?galleries=1"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+image: "images/2026-12-04-20-00-the-hunger-games-sunrise-on-the-reaping.webp"
+image_alt: "The Hunger Games: Sunrise on the Reaping: Sunrise on the Reaping Review: Zada Anchors Hunger Games"
+image_credit: "Image: <a href=\"https://www.canyon-news.com/the-hunger-games-sunrise-on-the-reaping-is-gripping/\" rel=\"nofollow noopener\">canyon-news.com</a> (cropped)"
+wp_media_id: 4621
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-20-00-the-hunger-games-sunrise-on-the-reaping-768x432.webp"
+wp_id: 4622
+wp_link: "https://moduscarry.com/sunrise-on-the-reaping-review-3/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

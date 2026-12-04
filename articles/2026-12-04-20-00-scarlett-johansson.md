@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Monopoly Go: Ads With Chris Evans"
 seo_description: "Scarlett Johansson Monopoly Go ads pit her against Chris Evans in a movie-trailer spoof and a Sunday Night Football spot on 6 December. Here is what to know."
 focus_keyword: "Scarlett Johansson Monopoly Go"
 permalink: "scarlett-johansson-monopoly-go-campaign"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 20:00"
 celebrity: "Scarlett Johansson"
@@ -15,6 +15,15 @@ image_prompt: "A giant glowing board game path winding through a miniature toy t
 sources:
   - "https://www.bandt.com.au/chris-evans-scarlett-johansson-front-fun-monopoly-go-ads/"
   - "https://www.campaignlive.com/article/scarlett-johansson-chris-evans-face-off-monopoly-gos-biggest-push-yet/1976855"
+image: "images/2026-12-04-20-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson at the 64th annual New York Film Festival at Film at Lincoln Center"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4615
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-20-00-scarlett-johansson-768x432.webp"
+wp_id: 4616
+wp_link: "https://moduscarry.com/scarlett-johansson-monopoly-go-campaign/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
