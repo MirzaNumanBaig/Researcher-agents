@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-20",
-   "time": "2026-11-20T01:14:40+00:00",
-   "batch": "2026-11-20 12:00",
-   "celebrity": "Connor Storrie",
-   "article": "2026-11-20-12-00-connor-storrie.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 10,
-   "output_tokens": 4034,
-   "cache_read_tokens": 165801,
-   "cache_write_tokens": 29932,
-   "turns": 8,
-   "seconds": 28,
-   "cost_usd": 0.1768
-  },
-  {
-   "date": "2026-11-20",
    "time": "2026-11-20T01:16:02+00:00",
    "batch": "2026-11-20 12:00",
    "celebrity": "Hudson Williams",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 26,
    "cost_usd": 0.1819
+  },
+  {
+   "date": "2026-12-04",
+   "time": "2026-12-04T19:41:43+00:00",
+   "batch": "2026-12-05 02:00",
+   "celebrity": "Seth Rogen",
+   "article": "2026-12-05-02-00-seth-rogen.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 10,
+   "output_tokens": 3860,
+   "cache_read_tokens": 179089,
+   "cache_write_tokens": 32630,
+   "turns": 8,
+   "seconds": 149,
+   "cost_usd": 0.1872
   }
  ]
 }
