@@ -17,10 +17,10 @@ import urllib.parse
 import commons_photos as cp
 
 API = os.environ.get("OPENVERSE_API_URL", "https://api.openverse.org/v1/images/")
-VERSION = 1  # bump to search everybody again
-ENOUGH = 3  # people with fewer verified Commons photos than this also get Openverse photos
+VERSION = 2  # bump to search everybody again
+ENOUGH = 10  # people with fewer verified Commons photos than this also get Openverse photos
 MIN_SIDE, MIN_LONG = 640, 1000
-KEEP, CHECK, PAGES = 8, 14, 2
+KEEP, CHECK, PAGES = 12, 24, 3
 MULTI = re.compile(r"(\band\b|&|\bwith\b|\bfeat\.?|\bplus\b|\bfeaturing\b|\bvs\.?\b|\bx\b|,)", re.I)  # "Miley Cyrus and Liam Hemsworth": a picture of two people is not this person's portrait
 MEME = re.compile(r"\b(quotes?|memes?|wallpapers?|poster|text|typography|collage|fanart|fan art|edit)\b", re.I)  # graphics with words on them, not photographs
 FACE_MIN = 0.18  # Flickr copies are only 1024 px wide: a small face would look soft when enlarged to 1600 px
