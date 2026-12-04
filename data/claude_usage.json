@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-20",
-   "time": "2026-11-20T09:49:02+00:00",
-   "batch": "2026-11-20 20:00",
-   "celebrity": "Brendan Fraser",
-   "article": "2026-11-20-20-00-brendan-fraser.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 1210,
-   "cache_read_tokens": 118253,
-   "cache_write_tokens": 22501,
-   "turns": 7,
-   "seconds": 12,
-   "cost_usd": 0.1141
-  },
-  {
-   "date": "2026-11-20",
    "time": "2026-11-20T09:50:59+00:00",
    "batch": "2026-11-20 20:00",
    "celebrity": "Callina Liang",
@@ -23999,6 +23983,22 @@
    "turns": 13,
    "seconds": 59,
    "cost_usd": 0.3313
+  },
+  {
+   "date": "2026-12-04",
+   "time": "2026-12-04T20:48:07+00:00",
+   "batch": "2026-12-02 20:00",
+   "celebrity": "Sam Rockwell",
+   "article": "2026-12-02-20-00-sam-rockwell.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 18,
+   "output_tokens": 2033,
+   "cache_read_tokens": 287419,
+   "cache_write_tokens": 28750,
+   "turns": 12,
+   "seconds": 35,
+   "cost_usd": 0.1729
   }
  ]
 }
