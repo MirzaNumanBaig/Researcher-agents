@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-19",
-   "time": "2026-11-19T20:24:22+00:00",
-   "batch": "2026-11-20 05:00",
-   "celebrity": "Zara Larsson",
-   "article": "2026-11-20-05-00-zara-larsson.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4032,
-   "cache_read_tokens": 132784,
-   "cache_write_tokens": 32971,
-   "turns": 7,
-   "seconds": 27,
-   "cost_usd": 0.1856
-  },
-  {
-   "date": "2026-11-19",
    "time": "2026-11-19T20:26:12+00:00",
    "batch": "2026-11-19 06:00",
    "celebrity": "Seth Rogen",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 30,
    "cost_usd": 0.1994
+  },
+  {
+   "date": "2026-12-04",
+   "time": "2026-12-04T19:13:25+00:00",
+   "batch": "2026-12-05 02:00",
+   "celebrity": "Nicole Kidman",
+   "article": "2026-12-05-02-00-nicole-kidman.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 3782,
+   "cache_read_tokens": 94287,
+   "cache_write_tokens": 35732,
+   "turns": 6,
+   "seconds": 26,
+   "cost_usd": 0.1903
   }
  ]
 }
