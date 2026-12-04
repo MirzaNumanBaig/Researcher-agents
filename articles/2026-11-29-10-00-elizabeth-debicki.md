@@ -17,13 +17,12 @@ sources:
 image: "images/2026-11-29-10-00-elizabeth-debicki.webp"
 image_alt: "Elizabeth Debicki: Elizabeth Debicki Steals Cliff Booth, Says Review"
 image_credit: "Image: <a href=\"https://cultmtl.com/2026/11/the-further-misadventures-of-cliff-booth-david-fincher-and-elizabeth-debicki-bring-a-bit-of-magic-to-tarantinos-sleepy-hangout-movie-review/\" rel=\"nofollow noopener\">cultmtl.com</a> (cropped)"
-wp_media_id: 4064
-wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-10-00-elizabeth-debicki-1-768x432.webp"
-wp_id: 4065
-wp_link: "https://moduscarry.com/elizabeth-debicki-cliff-booth-review-2/"
+wp_media_id: 4705
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-11-29-10-00-elizabeth-debicki-768x432.webp"
+wp_id: 4706
+wp_link: "https://moduscarry.com/elizabeth-debicki-cliff-booth-review-3/"
 wp_synced: publish
 seo_synced: 1
-embed_checked: 1
 ---
 
 **Quick summary**

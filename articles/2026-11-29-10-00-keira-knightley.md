@@ -15,15 +15,14 @@ image_prompt: "A dimly lit London street at night with rain-slicked pavements, a
 sources:
   - "https://movieweb.com/black-doves-netflix-streaming-success/"
 image: "images/2026-11-29-10-00-keira-knightley.webp"
-image_alt: "Keira Knightley: Keira Knightley pastel"
-image_credit: "Photo: <a href=\"https://www.flickr.com/photos/89587384@N00/22933591432\" rel=\"noopener\">David in Lisburn</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://www.flickr.com/photos/89587384@N00/22933591432\" rel=\"noopener\">Flickr</a> (cropped)"
-wp_media_id: 4066
-wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-29-10-00-keira-knightley-1-768x432.webp"
-wp_id: 4067
-wp_link: "https://moduscarry.com/keira-knightley-black-doves-3/"
+image_alt: "Keira Knightley: Keira Knightley smoking 3"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/9355127@N07/35392595510\" rel=\"noopener\">Nicholas R. Andrew</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" rel=\"noopener\">Public domain</a>, via <a href=\"https://www.flickr.com/photos/9355127@N07/35392595510\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4707
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-11-29-10-00-keira-knightley-768x432.webp"
+wp_id: 4708
+wp_link: "https://moduscarry.com/keira-knightley-black-doves-4/"
 wp_synced: publish
 seo_synced: 1
-embed_checked: 1
 ---
 
 **Quick summary**
