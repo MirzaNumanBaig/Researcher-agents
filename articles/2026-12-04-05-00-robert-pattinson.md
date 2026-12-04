@@ -25,6 +25,7 @@ wp_id: 4570
 wp_link: "https://moduscarry.com/robert-pattinson-furniture-design/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

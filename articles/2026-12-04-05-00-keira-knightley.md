@@ -24,6 +24,7 @@ wp_id: 4562
 wp_link: "https://moduscarry.com/keira-knightley-atonement-dress-auction/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
