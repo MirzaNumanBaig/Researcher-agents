@@ -23,6 +23,7 @@ wp_id: 4519
 wp_link: "https://moduscarry.com/pamela-anderson-michael-cera-film/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

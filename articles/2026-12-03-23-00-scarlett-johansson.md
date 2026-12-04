@@ -23,6 +23,7 @@ wp_id: 4461
 wp_link: "https://moduscarry.com/scarlett-johansson-black-widow-bob-iger-notes/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

@@ -25,6 +25,7 @@ wp_id: 4465
 wp_link: "https://moduscarry.com/sunrise-on-the-reaping-critics/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

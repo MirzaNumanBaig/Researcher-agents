@@ -24,6 +24,7 @@ image_alt: "Amanda Seyfried: Amanda Seyfried, actor, at the 2025 Toronto Interna
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._01.jpg\" rel=\"noopener\">Sara Komatsu</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._01.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 wp_media_id: 4601
 wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-05-00-amanda-seyfried-768x432.webp"
+embed_checked: 1
 ---
 
 **Quick summary**
