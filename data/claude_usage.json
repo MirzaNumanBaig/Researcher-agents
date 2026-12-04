@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-20",
-   "time": "2026-11-20T02:06:48+00:00",
-   "batch": "2026-11-18 06:00",
-   "celebrity": "Cobie Smulders",
-   "article": "2026-11-18-06-00-cobie-smulders.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 1036,
-   "cache_read_tokens": 83754,
-   "cache_write_tokens": 25141,
-   "turns": 6,
-   "seconds": 9,
-   "cost_usd": 0.1195
-  },
-  {
-   "date": "2026-11-20",
    "time": "2026-11-20T02:08:24+00:00",
    "batch": "2026-11-17 04:00",
    "celebrity": "Claes Bang",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 32,
    "cost_usd": 0.2024
+  },
+  {
+   "date": "2026-12-04",
+   "time": "2026-12-04T20:32:08+00:00",
+   "batch": "2026-12-02 20:00",
+   "celebrity": "Pamela Anderson",
+   "article": "2026-12-02-20-00-pamela-anderson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 4829,
+   "cache_read_tokens": 146942,
+   "cache_write_tokens": 39432,
+   "turns": 7,
+   "seconds": 32,
+   "cost_usd": 0.2209
   }
  ]
 }
