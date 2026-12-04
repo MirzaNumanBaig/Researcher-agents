@@ -18,9 +18,14 @@ sources:
   - "https://www.comingsoon.net/movies/news/2235139-street-fighter-giveaway-digital-code-popcorn-buckets-more?amp"
   - "https://en.wikipedia.org/wiki/Street_Fighter_(2026_film)"
 wp_id: 4782
-wp_link: "https://moduscarry.com/?p=4782"
-wp_synced: pending
+wp_link: "https://moduscarry.com/street-fighter-movies-to-watch-next/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-02-20-00-street-fighter.webp"
+image_alt: "Street Fighter: Street Fighter Fans Pick Their Next Watch After Digital Release"
+image_credit: "Image: <a href=\"https://www.sweetyhigh.com/read/27-street-fighter-2026-quotes-to-use-as-instagram-captions\" rel=\"nofollow noopener\">sweetyhigh.com</a> (cropped)"
+wp_media_id: 4861
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-20-00-street-fighter-768x432.webp"
 ---
 
 **Quick summary**

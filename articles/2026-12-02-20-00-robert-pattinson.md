@@ -20,9 +20,15 @@ sources:
   - "https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot"
   - "https://en.wikipedia.org/wiki/The_Take_(2027_film)"
 wp_id: 4776
-wp_link: "https://moduscarry.com/?p=4776"
-wp_synced: pending
+wp_link: "https://moduscarry.com/the-take-trailer-robert-pattinson/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-02-20-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson and director Lance Oppenheim attend the \u2018Primetime\u2019 premiere during the 83rd Venice International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Lance_Oppenheim_2026_portrait_(3x4_cropped).jpg\" rel=\"noopener\">Colleen Sturtevant</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Lance_Oppenheim_2026_portrait_(3x4_cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+embed_checked: 1
+wp_media_id: 4849
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-20-00-robert-pattinson-768x432.webp"
 ---
 
 **Quick summary**

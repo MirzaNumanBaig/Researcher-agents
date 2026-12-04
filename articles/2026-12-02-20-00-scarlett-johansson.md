@@ -16,9 +16,14 @@ sources:
   - "https://screenrant.com/scarlett-johansson-ray-gunn-blade-runner-comparisons-70mm-theatrical-release/"
   - "https://www.yahoo.com/entertainment/celebrity/interviews/articles/scarlett-johansson-says-she-second-082734809.html"
 wp_id: 4780
-wp_link: "https://moduscarry.com/?p=4780"
-wp_synced: pending
+wp_link: "https://moduscarry.com/scarlett-johansson-ray-gunn-70mm/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-02-20-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson at the 64th annual New York Film Festival at Film at Lincoln Center"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-071_(cropped_II).jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-071_(cropped_II).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4857
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-20-00-scarlett-johansson-768x432.webp"
 ---
 
 **Quick summary**

@@ -16,9 +16,15 @@ sources:
   - "https://www.laineygossip.com/nathan-fielders-you-can-see-everything-is-legitimized-as-an-oscar-contender-by-the-nyfcc/"
   - "https://en.wikipedia.org/wiki/You_Can_See_Everything"
 wp_id: 4772
-wp_link: "https://moduscarry.com/?p=4772"
-wp_synced: pending
+wp_link: "https://moduscarry.com/nathan-fielder-you-can-see-everything-nyfcc/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-02-20-00-nathan-fielder.webp"
+image_alt: "Nathan Fielder: Nathan Fielder at a Summit Ice pop-up store in Vancouver, British Columbia on March 26, 2017"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Northwest</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+embed_checked: 1
+wp_media_id: 4841
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-20-00-nathan-fielder-768x432.webp"
 ---
 
 **Quick summary**
