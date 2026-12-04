@@ -5,7 +5,7 @@ seo_title: "Catherine O'Hara Auction: Schitt's Creek, Home Alone Lots"
 seo_description: "The Catherine O'Hara auction on 15 December offers nearly 220 lots, from Schitt's Creek fashion to Beetlejuice and Home Alone 2 scripts."
 focus_keyword: "Catherine O'Hara auction"
 permalink: "catherine-ohara-auction"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 20:00"
 celebrity: "Catherine O'Hara"
@@ -14,6 +14,15 @@ tags: ["Catherine O'Hara", "Schitt's Creek", "Fashion", "Martin Short"]
 image_prompt: "A quiet auction house preview room at dusk with costume dresses on mannequins, a vintage script on a table and warm spotlights"
 sources:
   - "https://www.cbc.ca/news/entertainment/catherine-ohara-auction-9.7445521"
+image: "images/2026-12-04-20-00-catherine-o-hara.webp"
+image_alt: "Catherine O'Hara: Catherine O'Hara as part of SCTV Network 90"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_as_part_of_SCTV_Network_90_(1981).jpg\" rel=\"noopener\">NBC</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_as_part_of_SCTV_Network_90_(1981).jpg\" rel=\"noopener\">Public domain</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_as_part_of_SCTV_Network_90_(1981).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4633
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-20-00-catherine-o-hara-768x432.webp"
+wp_id: 4634
+wp_link: "https://moduscarry.com/catherine-ohara-auction-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

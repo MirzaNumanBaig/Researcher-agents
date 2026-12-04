@@ -5,7 +5,7 @@ seo_title: "Extraction 3 Hemsworth: Trilogy Finale, Cast and Spinoffs"
 seo_description: "Extraction 3 Hemsworth news: the Netflix film is billed as the trilogy finale, with a new cast member and spinoffs on the way. Here is what we know."
 focus_keyword: "Extraction 3 Hemsworth"
 permalink: "extraction-3-hemsworth"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 20:00"
 celebrity: "Chris Hemsworth"
@@ -15,6 +15,15 @@ image_prompt: "A rain-soaked city street at night with a lone armoured van, neon
 sources:
   - "https://screenrant.com/chris-hemsworth-extraction-franchise-future-netflix-trilogy-ending/"
   - "https://au.lifestyle.yahoo.com/chris-hemsworth-continually-impressed-by-sons-new-obsession-proud-dad-232556461.html"
+image: "images/2026-12-04-20-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth at a Q&A for Crime 101 in Los Angeles, California"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Kevin Paul</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4635
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-20-00-chris-hemsworth-768x432.webp"
+wp_id: 4636
+wp_link: "https://moduscarry.com/extraction-3-hemsworth/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

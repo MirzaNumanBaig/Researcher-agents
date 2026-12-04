@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried SNL Promos: Lemon Squares and Don Toliver"
 seo_description: "Amanda Seyfried's SNL promos joke about lemon squares with Don Toliver as both make their debut this weekend. Here is what the clips show."
 focus_keyword: "Amanda Seyfried SNL promos"
 permalink: "amanda-seyfried-snl-promos"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 20:00"
 celebrity: "Amanda Seyfried"
@@ -14,6 +14,15 @@ tags: ["Amanda Seyfried", "Don Toliver", "Saturday Night Live", "You Can See Eve
 image_prompt: "An empty late-night television studio stage with a warm spotlight, a microphone stand and a plate of lemon squares on a small table."
 sources:
   - "https://www.billboard.com/culture/tv-film/don-toliver-amanda-seyfried-snl-promos-1236394654/"
+image: "images/2026-12-04-20-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried, model, actrs, at 83rd Venice International Film Festival in Venice, Italy for the film Miu Miu Women's Tales ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-3.jpg\" rel=\"noopener\">LucaFazPhoto</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-3.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4631
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-20-00-amanda-seyfried-768x432.webp"
+wp_id: 4632
+wp_link: "https://moduscarry.com/amanda-seyfried-snl-promos/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

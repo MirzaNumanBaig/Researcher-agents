@@ -5,7 +5,7 @@ seo_title: "Pamela Anderson Liam Neeson Romance Was Real, She Says"
 seo_description: "Pamela Anderson says her Liam Neeson romance after The Naked Gun was real, not a publicity stunt. Here is what she told Variety in Turin."
 focus_keyword: "Pamela Anderson Liam Neeson"
 permalink: "pamela-anderson-liam-neeson-romance"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 20:00"
 celebrity: "Pamela Anderson"
@@ -18,6 +18,15 @@ sources:
   - "https://www.wmagazine.com/fashion/pamela-anderson-silver-dress-taller-marmo-torino-film-festival"
   - "https://www.harpersbazaar.com/celebrity/latest/a74602218/pamela-anderson-old-hollywood-style-streak-turin-film-festival-red-carpet-photos/"
   - "https://www.yahoo.com/entertainment/celebrity/fashion/articles/pamela-andersons-marilyn-bob-milky-183950444.html"
+image: "images/2026-12-04-20-00-pamela-anderson.webp"
+image_alt: "Pamela Anderson: Pamela Anderson at the WWD Style Awards 2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson_at_WWD_Style_Awards_2026.jpg\" rel=\"noopener\">Kevin Paul</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson_at_WWD_Style_Awards_2026.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4659
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-20-00-pamela-anderson-768x432.webp"
+wp_id: 4660
+wp_link: "https://moduscarry.com/pamela-anderson-liam-neeson-romance/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

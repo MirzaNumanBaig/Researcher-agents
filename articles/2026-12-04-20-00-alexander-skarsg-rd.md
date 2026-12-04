@@ -5,7 +5,7 @@ seo_title: "Alexander Skarsgård Wicker Suit: Bugs Moved In, Makeup Team Says"
 seo_description: "The Alexander Skarsgård Wicker suit took 18 months to build and looked so real bugs nested in it, the film's makeup team told TheWrap. Here is how it was made."
 focus_keyword: "Alexander Skarsgård Wicker suit"
 permalink: "alexander-skarsgard-wicker-suit"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 20:00"
 celebrity: "Alexander Skarsgård"
@@ -15,6 +15,15 @@ image_prompt: "A handwoven wicker figure standing in a misty coastal field at da
 sources:
   - "https://www.thewrap.com/industry-news/awards/wrap-screening-series-wicker-alexander-skarsgard-makeup-crafts-team-interview/"
   - "https://www.musicmundial.com/hudson-williams-tops-grindr-list-of-the-hottest-men-of-2026"
+image: "images/2026-12-04-20-00-alexander-skarsg-rd.webp"
+image_alt: "Alexander Skarsg\u00e5rd: Alexander Skarsg\u00e5rd at the 63rd New York Film Festival in New York City for the film Pillion"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Alexander_Skarsg%C3%A5rd_at_NYFF_2025_02_(cropped).jpg\" rel=\"noopener\">Veggiegalaxy</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Alexander_Skarsg%C3%A5rd_at_NYFF_2025_02_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4629
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-20-00-alexander-skarsg-rd-768x432.webp"
+wp_id: 4630
+wp_link: "https://moduscarry.com/alexander-skarsgard-wicker-suit/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

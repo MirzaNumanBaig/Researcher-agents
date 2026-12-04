@@ -5,7 +5,7 @@ seo_title: "Jason Sudeikis Angry Birds Movie 3: 21 New Posters"
 seo_description: "Jason Sudeikis returns as Red in Angry Birds Movie 3. Paramount has unveiled 21 character posters and a trailer ahead of the December 23 release."
 focus_keyword: "Jason Sudeikis Angry Birds Movie 3"
 permalink: "jason-sudeikis-angry-birds-movie-3"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 20:00"
 celebrity: "Jason Sudeikis"
@@ -14,6 +14,15 @@ tags: ["Jason Sudeikis", "Angry Birds Movie 3", "Josh Gad", "Emma Myers", "Anima
 image_prompt: "A bright toy-like slingshot standing on a green hill beside a small wooden nest, with a cinema curtain glowing in the background."
 sources:
   - "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/the-angry-birds-movie-3-jason-sudeikis-josh-gad-emma-myers-return-for-animated-adventure/articleshow/136438016.cms"
+image: "images/2026-12-04-20-00-jason-sudeikis.webp"
+image_alt: "Jason Sudeikis: Jason Sudeikis 2011 Shankbone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/27865228@N06/5678011903\" rel=\"noopener\">david_shankbone</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" rel=\"noopener\">Public domain</a>, via <a href=\"https://www.flickr.com/photos/27865228@N06/5678011903\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4645
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-20-00-jason-sudeikis-768x432.webp"
+wp_id: 4646
+wp_link: "https://moduscarry.com/jason-sudeikis-angry-birds-movie-3-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

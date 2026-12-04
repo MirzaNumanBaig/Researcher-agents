@@ -5,7 +5,7 @@ seo_title: "Connor Storrie Grindr Unwrapped 2026: No. 2 and Two Wins"
 seo_description: "Connor Storrie Grindr Unwrapped 2026 results: he came second to Hudson Williams, won two extra titles, and Heated Rivalry was named Best Show."
 focus_keyword: "Connor Storrie Grindr Unwrapped"
 permalink: "connor-storrie-grindr-unwrapped-ranking"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 20:00"
 celebrity: "Connor Storrie"
@@ -14,6 +14,15 @@ tags: ["Connor Storrie", "Hudson Williams", "Heated Rivalry", "Robert Pattinson"
 image_prompt: "A glossy awards stage at night with a gold trophy on a pedestal, warm spotlights and an empty audience in soft focus."
 sources:
   - "https://www.musicmundial.com/hudson-williams-tops-grindr-list-of-the-hottest-men-of-2026"
+image: "images/2026-12-04-20-00-connor-storrie.webp"
+image_alt: "Connor Storrie: Connor Storrie at the Toronto premier of Heated Rivalry on November 24, 2025. Photo by Tara_taralynn"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn_(cropped).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4637
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-20-00-connor-storrie-768x432.webp"
+wp_id: 4638
+wp_link: "https://moduscarry.com/connor-storrie-grindr-unwrapped-ranking/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

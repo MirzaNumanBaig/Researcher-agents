@@ -5,7 +5,7 @@ seo_title: "Martin McDonagh Wild Horse Nine Named AFI Top Ten Film"
 seo_description: "Martin McDonagh's Wild Horse Nine is one of ten AFI Awards 2026 Motion Pictures of the Year. See the full list, the jury process and the January date."
 focus_keyword: "Martin McDonagh Wild Horse Nine"
 permalink: "martin-mcdonagh-wild-horse-nine-afi-awards"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 20:00"
 celebrity: "Martin McDonagh"
@@ -14,6 +14,15 @@ tags: ["Martin McDonagh", "Wild Horse Nine", "Sam Rockwell", "Project Hail Mary"
 image_prompt: "An empty luxury cinema auditorium with red velvet seats and a bright screen glowing in the dark, a golden spotlight on the aisle."
 sources:
   - "https://www.scannain.com/news/afi-awards-2026-wild-horse-nine-elsinore/"
+image: "images/2026-12-04-20-00-martin-mcdonagh.webp"
+image_alt: "Martin McDonagh: Martin McDonagh attends the \"Wild Horse Nine\" Screening during the 83rd Venice International Film Festival, at Sala Grande on September 03, 2026 in Venice, Italy"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Martin_McDonagh_Venice_Film_Festival.jpg\" rel=\"noopener\">Colleen Sturtevant</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Martin_McDonagh_Venice_Film_Festival.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4655
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-20-00-martin-mcdonagh-768x432.webp"
+wp_id: 4656
+wp_link: "https://moduscarry.com/martin-mcdonagh-wild-horse-nine-afi-awards/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

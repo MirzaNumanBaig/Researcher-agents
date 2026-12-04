@@ -5,7 +5,7 @@ seo_title: "Renate Reinsve Fjord Interview: 50 Takes, Stillness, Norway"
 seo_description: "Renate Reinsve opens up about Fjord, Cristian Mungiu's 40 to 50 takes and the debate in Norway over child services. Read what she told Gold Derby."
 focus_keyword: "Renate Reinsve Fjord"
 permalink: "renate-reinsve-fjord-interview"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 20:00"
 celebrity: "Renate Reinsve"
@@ -15,6 +15,15 @@ image_prompt: "An empty wooden church pew facing a rain-streaked window over a g
 sources:
   - "https://www.goldderby.com/film/2026/renate-reinsve-fjord-interview-oscars-backrooms/"
   - "https://www.imdb.com/news/ni66139524/?ref_=int_nwr_1"
+image: "images/2026-12-04-20-00-renate-reinsve.webp"
+image_alt: "Renate Reinsve: Actress Renate Reinsve at the 2025 Cannes Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Renate_Reinsve-9952.jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Renate_Reinsve-9952.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4661
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-20-00-renate-reinsve-768x432.webp"
+wp_id: 4662
+wp_link: "https://moduscarry.com/renate-reinsve-fjord-interview-3/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

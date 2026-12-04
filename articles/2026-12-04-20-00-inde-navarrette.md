@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette Obsession: Why First-Time Filmmakers Matter"
 seo_description: "Inde Navarrette says Obsession's $500 million box office on a $750,000 budget proves first-time filmmakers need more chances in Hollywood."
 focus_keyword: "Inde Navarrette Obsession"
 permalink: "inde-navarrette-obsession-first-time-filmmakers"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 20:00"
 celebrity: "Inde Navarrette"
@@ -14,6 +14,15 @@ tags: ["Inde Navarrette", "X-Men", "Marvel Studios"]
 image_prompt: "An empty cinema auditorium with a single beam of projector light cutting through the dark toward a glowing screen."
 sources:
   - "https://www.film-news.co.uk/news/UK/130617/Inde-Navarrette-says-Obsession-s-500-million-success-proves-first-time-filmmakers-deserve-more-opportunities"
+image: "images/2026-12-04-20-00-inde-navarrette.webp"
+image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_01.jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_01.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4643
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-20-00-inde-navarrette-768x432.webp"
+wp_id: 4644
+wp_link: "https://moduscarry.com/inde-navarrette-obsession-first-time-filmmakers/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

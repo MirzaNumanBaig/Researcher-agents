@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Robert Pattinson Bond: 'Acrobat' Praise"
 seo_description: "Denis Villeneuve calls Robert Pattinson an 'acrobat as an actor' and says he is deeply excited to direct him as James Bond after Dune: Part Three."
 focus_keyword: "Denis Villeneuve Robert Pattinson Bond"
 permalink: "denis-villeneuve-robert-pattinson-bond"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-04 20:00"
 celebrity: "Denis Villeneuve"
@@ -15,6 +15,15 @@ image_prompt: "A lone figure's silhouette walking across wind-swept desert dunes
 sources:
   - "https://uk.movies.yahoo.com/james-bond-director-denis-villeneuve-080000351.html"
   - "https://extratv.com/2026/12/03/denis-villeneuve-deeply-excited-to-make-bond-with-robert-pattinson-exclusive/"
+image: "images/2026-12-04-20-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4639
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-04-20-00-denis-villeneuve-768x432.webp"
+wp_id: 4640
+wp_link: "https://moduscarry.com/denis-villeneuve-robert-pattinson-bond/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
