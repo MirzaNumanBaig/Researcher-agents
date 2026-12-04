@@ -23,6 +23,7 @@ wp_id: 4632
 wp_link: "https://moduscarry.com/amanda-seyfried-snl-promos/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
