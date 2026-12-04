@@ -23,6 +23,7 @@ wp_id: 4708
 wp_link: "https://moduscarry.com/keira-knightley-black-doves-4/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

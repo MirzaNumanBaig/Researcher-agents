@@ -23,6 +23,7 @@ wp_id: 4706
 wp_link: "https://moduscarry.com/elizabeth-debicki-cliff-booth-review-3/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
