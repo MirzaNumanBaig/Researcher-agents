@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-19",
-   "time": "2026-11-19T12:02:20+00:00",
-   "batch": "2026-11-19 06:00",
-   "celebrity": "Sam Rockwell",
-   "article": "2026-11-19-06-00-sam-rockwell.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3671,
-   "cache_read_tokens": 126461,
-   "cache_write_tokens": 29567,
-   "turns": 7,
-   "seconds": 30,
-   "cost_usd": 0.1678
-  },
-  {
-   "date": "2026-11-19",
    "time": "2026-11-19T18:53:34+00:00",
    "batch": "2026-11-20 05:00",
    "celebrity": "Amanda Seyfried",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 32,
    "cost_usd": 0.2438
+  },
+  {
+   "date": "2026-12-04",
+   "time": "2026-12-04T15:31:22+00:00",
+   "batch": "2026-12-04 20:00",
+   "celebrity": "Russell Brand",
+   "article": "2026-12-04-20-00-russell-brand.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 3916,
+   "cache_read_tokens": 136835,
+   "cache_write_tokens": 33460,
+   "turns": 7,
+   "seconds": 26,
+   "cost_usd": 0.1868
   }
  ]
 }
