@@ -1,5 +1,445 @@
 [
   {
+    "path": "articles/2026-12-05-04-00-amanda-seyfried.md",
+    "title": "Amanda Seyfried on the Moment She 'Stepped Too Far'",
+    "description": "Amanda Seyfried tells Seth Rogen the phone call with Elizabeth Holmes in You Can See Everything left her feeling she had stepped too far.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Amanda Seyfried",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "amanda-seyfried-you-can-see-everything"
+  },
+  {
+    "path": "articles/2026-12-05-04-00-bob-dylan.md",
+    "title": "Bob Dylan",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Bob Dylan",
+    "skip_reason": "Only a wellness piece using a Bob Dylan meme clip (no news about him) and an unreadable U2 archive-song page; sources cannot support a factual article.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-05-04-00-callina-liang.md",
+    "title": "Callina Liang",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Callina Liang",
+    "skip_reason": "Only source is a ScreenRant film database page for Street Fighter that never mentions Callina Liang; no new news, and many earlier articles already cover the film.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-05-04-00-chris-hemsworth.md",
+    "title": "Chris Hemsworth Dodges Man Who Rushed Him on Gold Coast",
+    "description": "A man crossed a barrier during Chris Hemsworth's Avengers: Doomsday interview on the Gold Coast. Police have charged a 27-year-old.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Chris Hemsworth",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Movies"
+    ],
+    "slug": "chris-hemsworth-gold-coast-incident"
+  },
+  {
+    "path": "articles/2026-12-05-04-00-dan-houser.md",
+    "title": "Dan Houser",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Dan Houser",
+    "skip_reason": "Only one source (LevelUp, a recap of the Smilegate deal and IGN's Absurd Marin report), and two sent articles on the site already cover all of it.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-05-04-00-delta-goodrem.md",
+    "title": "Delta Goodrem Hopes to Be a 'Pillar of Strength' on Strictly",
+    "description": "Delta Goodrem says she wants to be a pillar of hope for others with cancer after reaching the Strictly Come Dancing quarter-final.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Delta Goodrem",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "TV & Dramas"
+    ],
+    "slug": "delta-goodrem-cancer-strictly"
+  },
+  {
+    "path": "articles/2026-12-05-04-00-denis-villeneuve.md",
+    "title": "Denis Villeneuve's Dune: Part Three Eyes an Oscar Breakthrough",
+    "description": "Denis Villeneuve has never been nominated for directing a Dune film. Variety says Part Three and a Zendaya campaign could change that.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Denis Villeneuve",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "denis-villeneuve-dune-part-three-oscars"
+  },
+  {
+    "path": "articles/2026-12-05-04-00-druski.md",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Druski",
+    "skip_reason": "Same Collect & Praise gospel album story is already published (druski-gospel-album, batch 2026-12-04 20:00); no new facts in this batch.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-05-04-00-johnny-depp.md",
+    "title": "Johnny Depp's Ebenezer Passes US$50 Million in the US",
+    "description": "Ebenezer has crossed US$50 million at the US box office after three weeks, far slower than Depp's last big release but well above its budget.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Johnny Depp",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "johnny-depp-ebenezer-50-million-domestic"
+  },
+  {
+    "path": "articles/2026-12-05-04-00-joseph-zada.md",
+    "title": "Joseph Zada's Flower Bouquet Moment Sparks a Debate",
+    "description": "A clip of Joseph Zada beaming at a plush bouquet on the Hunger Games press tour has fans asking why men rarely receive flowers.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Joseph Zada",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Movies"
+    ],
+    "slug": "joseph-zada-flowers-clip"
+  },
+  {
+    "path": "articles/2026-12-05-04-00-keira-knightley.md",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Keira Knightley",
+    "skip_reason": "The Potter audio story dates from October 2025 and its page was unreadable; the other item is a Jane Austen listicle that mentions Keira Knightley only in passing.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-05-04-00-kristofer-hivju.md",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Kristofer Hivju",
+    "skip_reason": "no readable source text",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-05-04-00-martin-mcdonagh.md",
+    "title": "Martin McDonagh on the Real Politics Behind Wild Horse Nine",
+    "description": "Martin McDonagh tells The Hollywood Reporter why Wild Horse Nine pairs 1973 Chile and CIA guilt with a Peckinpah-style Western and a love story.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Martin McDonagh",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Movies"
+    ],
+    "slug": "martin-mcdonagh-wild-horse-nine-politics"
+  },
+  {
+    "path": "articles/2026-12-05-04-00-mckenna-grace.md",
+    "title": "Mckenna Grace Wears SHUSHU/TONG on The View",
+    "description": "Mckenna Grace chose a SHUSHU/TONG Fall 2026 floral dress and faux-fur bolero for The View while promoting The Hunger Games: Sunrise on the Reaping.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Mckenna Grace",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Fashion",
+      "Celebrities"
+    ],
+    "slug": "mckenna-grace-shushu-tong-the-view"
+  },
+  {
+    "path": "articles/2026-12-05-04-00-nicole-kidman.md",
+    "title": "Nicole Kidman's Practical Magic 2 Lands on HBO Max Dec 11",
+    "description": "Practical Magic 2, with Nicole Kidman and Sandra Bullock, arrives on HBO Max on December 11 after a split between critics and audiences.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Nicole Kidman",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "practical-magic-2-hbo-max"
+  },
+  {
+    "path": "articles/2026-12-05-04-00-ryan-gosling.md",
+    "title": "Ryan Gosling's Improv Shaped Star Wars: Starfighter, Says Levy",
+    "description": "Director Shawn Levy says Ryan Gosling improvised a nightclub gesture in Star Wars: Starfighter and calls the film's tone a little audacious.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Ryan Gosling",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "ryan-gosling-starfighter-improv"
+  },
+  {
+    "path": "articles/2026-12-05-04-00-ryan-reynolds.md",
+    "title": "Ryan Reynolds Animal Oddballs Clip Shows a Chameleon's Race",
+    "description": "A new Animal Oddballs clip, narrated by Ryan Reynolds, follows a Madagascan chameleon racing to grow before the dry season. All episodes land 26 December.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Ryan Reynolds",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "TV & Dramas",
+      "Celebrities"
+    ],
+    "slug": "ryan-reynolds-animal-oddballs-clip"
+  },
+  {
+    "path": "articles/2026-12-05-04-00-sam-rockwell.md",
+    "title": "Sam Rockwell: McDonagh Wrote Wild Horse Nine for Him",
+    "description": "Martin McDonagh tells The Hollywood Reporter he wrote Wild Horse Nine for Sam Rockwell, a quieter role than their earlier films together.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Sam Rockwell",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "sam-rockwell-wild-horse-nine"
+  },
+  {
+    "path": "articles/2026-12-05-04-00-scarlett-johansson.md",
+    "title": "Scarlett Johansson's Ray Gunn Opening Scene Released by Netflix",
+    "description": "Netflix has put the first seven minutes of Ray Gunn online, two weeks before its 18 December debut, with Scarlett Johansson voicing pop star Venus Nova.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Scarlett Johansson",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "scarlett-johansson-ray-gunn"
+  },
+  {
+    "path": "articles/2026-12-05-04-00-street-fighter.md",
+    "title": "Street Fighter",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Street Fighter",
+    "skip_reason": "Sources are weekend viewing roundups and a database page; the digital release is already covered by several earlier posts, including the 2026-12-04 20:00 one, and there is no new news.",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-05-04-00-sylvester-stallone.md",
+    "title": "Sylvester Stallone to Receive Golden Globes' DeMille Award",
+    "description": "Sylvester Stallone will receive the 2027 Cecil B. DeMille Award at the Golden Globes' Golden Eve, weeks after Rocky turned 50.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Sylvester Stallone",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Movies"
+    ],
+    "slug": "sylvester-stallone-demille-award"
+  },
+  {
+    "path": "articles/2026-12-05-04-00-troye-sivan.md",
+    "title": "Troye Sivan Sex Star Merch: Tartan Shorts Arrive",
+    "description": "Troye Sivan has released Sex Star merchandise, led by gold-embroidered tartan boxer-style shorts that he modelled on Instagram.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Troye Sivan",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Music",
+      "Fashion"
+    ],
+    "slug": "troye-sivan-sex-star-merch"
+  },
+  {
+    "path": "articles/2026-12-05-04-00-warren-buffett.md",
+    "title": "Warren Buffett Dies at 96: A Legacy in Numbers and Words",
+    "description": "Warren Buffett has died at 96. Tributes cite his Berkshire Hathaway record, his pledge to give away his fortune and a plain-spoken style.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 04:00",
+    "celebrity": "Warren Buffett",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "News",
+      "Celebrities"
+    ],
+    "slug": "warren-buffett-legacy"
+  },
+  {
+    "path": "articles/2026-12-05-02-00-alexander-skarsg-rd.md",
+    "title": "Alexander Skarsgård Named Grindr's Daddy of the Year",
+    "description": "Alexander Skarsgård beat Ryan Gosling and Theo James to win Daddy of the Year at Grindr's UNWRAPPED 2026 awards, announced on 3 December.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 02:00",
+    "celebrity": "Alexander Skarsgård",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Movies"
+    ],
+    "slug": "alexander-skarsgard-grindr-daddy-of-the-year"
+  },
+  {
+    "path": "articles/2026-12-05-02-00-amanda-seyfried.md",
+    "title": "Amanda Seyfried Eyes Oscar Nod for You Can See Everything",
+    "description": "Amanda Seyfried's surprise role in You Can See Everything has her talking awards with Seth Rogen and heading to SNL this weekend.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-05 02:00",
+    "celebrity": "Amanda Seyfried",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Celebrities"
+    ],
+    "slug": "amanda-seyfried-you-can-see-everything"
+  },
+  {
     "path": "articles/2026-12-04-20-00-alexander-skarsg-rd.md",
     "title": "Alexander Skarsgård's Wicker Suit Became a Home for Bugs",
     "description": "Wicker's makeup team says Alexander Skarsgård's basket-weave suit looked so real that insects moved in, and it took 18 months to design.",
