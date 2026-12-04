@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-20",
-   "time": "2026-11-20T01:57:51+00:00",
-   "batch": "2026-11-20 12:00",
-   "celebrity": "Sylvester Stallone",
-   "article": "2026-11-20-12-00-sylvester-stallone.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 1408,
-   "cache_read_tokens": 81664,
-   "cache_write_tokens": 23289,
-   "turns": 6,
-   "seconds": 11,
-   "cost_usd": 0.1156
-  },
-  {
-   "date": "2026-11-20",
    "time": "2026-11-20T01:58:38+00:00",
    "batch": "2026-11-20 12:00",
    "celebrity": "Zara Larsson",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 28,
    "cost_usd": 0.2123
+  },
+  {
+   "date": "2026-12-04",
+   "time": "2026-12-04T20:21:32+00:00",
+   "batch": "2026-12-02 20:00",
+   "celebrity": "Mckenna Grace",
+   "article": "2026-12-02-20-00-mckenna-grace.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 4319,
+   "cache_read_tokens": 134013,
+   "cache_write_tokens": 32590,
+   "turns": 7,
+   "seconds": 30,
+   "cost_usd": 0.1871
   }
  ]
 }
