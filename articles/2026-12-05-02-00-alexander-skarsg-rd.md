@@ -15,9 +15,15 @@ image_prompt: "A glossy awards stage at night with a gold trophy on a pedestal, 
 sources:
   - "https://www.fashiontimes.co.uk/alexander-skarsgard-grindr-daddy-year-2026-1769061"
 wp_id: 4709
-wp_link: "https://moduscarry.com/?p=4709"
-wp_synced: pending
+wp_link: "https://moduscarry.com/alexander-skarsgard-grindr-daddy-of-the-year/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-05-02-00-alexander-skarsg-rd.webp"
+image_alt: "Alexander Skarsg\u00e5rd: Alexander Skarsg\u00e5rd, actor, and Harry Lighton, director, at the 63rd New York Film Festival for the film Pillion"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Alexander_Skarsg%C3%A5rd_and_Harry_Lighton_at_NYFF_2025.jpg\" rel=\"noopener\">Claire Fridkin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Alexander_Skarsg%C3%A5rd_and_Harry_Lighton_at_NYFF_2025.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+embed_checked: 1
+wp_media_id: 4805
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-02-00-alexander-skarsg-rd-768x432.webp"
 ---
 
 **Quick summary**

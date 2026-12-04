@@ -5,7 +5,7 @@ seo_title: "Nathan Fielder You Can See Everything Wins NYFCC Best Film"
 seo_description: "Nathan Fielder's You Can See Everything was named best film of 2026 by the New York Film Critics Circle, boosting its Oscar hopes. Here is what it means."
 focus_keyword: "Nathan Fielder You Can See Everything"
 permalink: "nathan-fielder-you-can-see-everything-nyfcc"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 20:00"
 celebrity: "Nathan Fielder"
@@ -15,6 +15,10 @@ image_prompt: "An empty cinema auditorium at night with a single spotlight on th
 sources:
   - "https://www.laineygossip.com/nathan-fielders-you-can-see-everything-is-legitimized-as-an-oscar-contender-by-the-nyfcc/"
   - "https://en.wikipedia.org/wiki/You_Can_See_Everything"
+wp_id: 4772
+wp_link: "https://moduscarry.com/?p=4772"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

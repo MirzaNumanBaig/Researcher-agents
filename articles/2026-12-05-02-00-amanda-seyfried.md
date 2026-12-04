@@ -18,9 +18,15 @@ sources:
   - "https://www.cinemablend.com/movies/i-dont-think-you-can-see-everything-would-have-worked-without-amanda-seyfried"
   - "https://mashable.com/entertainment/amanda-seyfried-snl-promo-you-can-see-everything"
 wp_id: 4710
-wp_link: "https://moduscarry.com/?p=4710"
-wp_synced: pending
+wp_link: "https://moduscarry.com/amanda-seyfried-you-can-see-everything-4/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-05-02-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried, actor, at the 2025 Toronto International Film Festival (TIFF) for the movie The Testament of Ann Lee ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._03_(cropped).jpg\" rel=\"noopener\">Sara Komatsu</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._03_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+embed_checked: 1
+wp_media_id: 4807
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-02-00-amanda-seyfried-768x432.webp"
 ---
 
 **Quick summary**

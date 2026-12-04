@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Review: Haymitch's Games Revisited"
 seo_description: "Our Sunrise on the Reaping review round-up: Joseph Zada leads the 50th Games prequel, with striking visuals but a long, familiar story. See the box office."
 focus_keyword: "Sunrise on the Reaping review"
 permalink: "sunrise-on-the-reaping-review-roundup"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 03:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"
@@ -15,6 +15,15 @@ image_prompt: "An overgrown arena garden at sunrise with vines, flowers and a di
 sources:
   - "https://www.postandcourier.com/kingstree/community-news/the-hunger-games-sunrise-on-the-reaping/article_6a28d505-e9d2-48fa-ba62-ffd99152955b.html"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+image: "images/2026-12-03-03-00-the-hunger-games-sunrise-on-the-reaping.webp"
+image_alt: "The Hunger Games: Sunrise on the Reaping: Sunrise on the Reaping Review: A Familiar Hunger Games"
+image_credit: "Image: <a href=\"https://www.postandcourier.com/kingstree/community-news/the-hunger-games-sunrise-on-the-reaping/article_6a28d505-e9d2-48fa-ba62-ffd99152955b.html\" rel=\"nofollow noopener\">postandcourier.com</a> (cropped)"
+wp_media_id: 4797
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-03-00-the-hunger-games-sunrise-on-the-reaping-768x432.webp"
+wp_id: 4798
+wp_link: "https://moduscarry.com/sunrise-on-the-reaping-review-roundup/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

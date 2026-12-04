@@ -5,7 +5,7 @@ seo_title: "The Take Trailer: Robert Pattinson Heist Thriller on Netflix"
 seo_description: "The Take trailer is out: Robert Pattinson and Denzel Washington plan a Manhattan bank heist. See the cast, the plot and the Netflix release date."
 focus_keyword: "The Take trailer"
 permalink: "the-take-trailer-robert-pattinson"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 20:00"
 celebrity: "Robert Pattinson"
@@ -19,6 +19,10 @@ sources:
   - "https://www.bandt.com.au/tiktok-trends-we-finally-got-gta-6-robert-pattinson-got-every-job/"
   - "https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot"
   - "https://en.wikipedia.org/wiki/The_Take_(2027_film)"
+wp_id: 4776
+wp_link: "https://moduscarry.com/?p=4776"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

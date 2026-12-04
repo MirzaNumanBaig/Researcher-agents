@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Ray Gunn Opens in 70MM Cinemas"
 seo_description: "Scarlett Johansson voices a pop star in Ray Gunn, opening in select cinemas and 70MM on 4 December before it streams on Netflix on 18 December."
 focus_keyword: "Scarlett Johansson Ray Gunn"
 permalink: "scarlett-johansson-ray-gunn-70mm"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 20:00"
 celebrity: "Scarlett Johansson"
@@ -15,6 +15,10 @@ image_prompt: "An empty vintage cinema auditorium with a glowing widescreen and 
 sources:
   - "https://screenrant.com/scarlett-johansson-ray-gunn-blade-runner-comparisons-70mm-theatrical-release/"
   - "https://www.yahoo.com/entertainment/celebrity/interviews/articles/scarlett-johansson-says-she-second-082734809.html"
+wp_id: 4780
+wp_link: "https://moduscarry.com/?p=4780"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

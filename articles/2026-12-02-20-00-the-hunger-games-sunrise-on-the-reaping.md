@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Review: Student Critics Push Back"
 seo_description: "Sunrise on the Reaping draws sharp student reviews over pacing and visuals, even as the film passes US$237 million at the box office."
 focus_keyword: "Sunrise on the Reaping review"
 permalink: "sunrise-on-the-reaping-review-student-critics"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 20:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"
@@ -16,6 +16,10 @@ sources:
   - "https://lsureveille.com/294853/entertainment/rev-rank-the-hunger-games-sunrise-on-the-reaping-francis-lawrence-joseph-zada/"
   - "https://www.ricethresher.org/article/review-the-hunger-games-sunrise-on-the-reaping-leaves-much-of-the-book-out-20261202"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+wp_id: 4783
+wp_link: "https://moduscarry.com/?p=4783"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Sylvester Stallone Rocky 50th Anniversary: Prequel Wish"
 seo_description: "Sylvester Stallone Rocky 50th anniversary: the actor, 80, talks about the premiere, a possible 1960s prequel and his Actors on Actors episode."
 focus_keyword: "Sylvester Stallone Rocky 50th anniversary"
 permalink: "sylvester-stallone-rocky-50th-anniversary"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-03 03:00"
 celebrity: "Sylvester Stallone"
@@ -18,6 +18,15 @@ sources:
   - "https://screenrant.com/sylvester-stallone-rocky-creed-movies-streaming-hbo-max/"
   - "https://www.aol.com/articles/tulsa-king-fans-see-playing-210900000.html"
   - "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/sylvester-stallone-brother-john-wayne-airport-renaming"
+image: "images/2026-12-03-03-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/7588424132\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/7588424132\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4795
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-03-03-00-sylvester-stallone-768x432.webp"
+wp_id: 4796
+wp_link: "https://moduscarry.com/sylvester-stallone-rocky-50th-anniversary-3/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

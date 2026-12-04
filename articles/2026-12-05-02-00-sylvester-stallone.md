@@ -5,7 +5,7 @@ seo_title: "Sylvester Stallone The Steps Memoir: Father's Late Advice"
 seo_description: "Sylvester Stallone talks about his father's deathbed advice on love and how writing his memoir The Steps let him revisit a difficult past."
 focus_keyword: "Sylvester Stallone The Steps"
 permalink: "sylvester-stallone-the-steps-memoir"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 02:00"
 celebrity: "Sylvester Stallone"
@@ -14,6 +14,15 @@ tags: ["Sylvester Stallone", "Rocky", "Tulsa King"]
 image_prompt: "A worn boxing gym at dawn with an empty ring, a heavy bag and a stack of hardcover books on a wooden bench."
 sources:
   - "https://www.tvline.com/2328007/quote-of-the-day-sylvester-stallone-advice-from-his-father/"
+image: "images/2026-12-05-02-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/7588440614\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/7588440614\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4827
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-02-00-sylvester-stallone-768x432.webp"
+wp_id: 4828
+wp_link: "https://moduscarry.com/sylvester-stallone-the-steps-memoir/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

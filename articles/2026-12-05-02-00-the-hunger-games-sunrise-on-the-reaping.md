@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Reviews: Zada Praised, Pacing Doubted"
 seo_description: "Sunrise on the Reaping reviews praise Joseph Zada's Haymitch but flag a rushed ending and cut friendships. Here is what viewers and critics say."
 focus_keyword: "Sunrise on the Reaping reviews"
 permalink: "sunrise-on-the-reaping-reviews"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 02:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"
@@ -17,6 +17,15 @@ sources:
   - "https://observer.case.edu/what-to-expect-from-the-hunger-games-sunrise-on-the-reaping/"
   - "https://lbknews.com/culture-key/event/the-hunger-games-sunrise-on-the-reaping-43/"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+image: "images/2026-12-05-02-00-the-hunger-games-sunrise-on-the-reaping.webp"
+image_alt: "The Hunger Games: Sunrise on the Reaping: Sunrise on the Reaping: Why Viewers Are Split on Haymitch"
+image_credit: "Image: <a href=\"https://thecentraltrend.com/175253/opinion/the-emotional-impact-of-the-hunger-games-sunrise-on-the-reaping-makes-the-movie-worth-the-watch/\" rel=\"nofollow noopener\">thecentraltrend.com</a> (cropped)"
+wp_media_id: 4829
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-02-00-the-hunger-games-sunrise-on-the-reaping-768x432.webp"
+wp_id: 4830
+wp_link: "https://moduscarry.com/sunrise-on-the-reaping-reviews/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

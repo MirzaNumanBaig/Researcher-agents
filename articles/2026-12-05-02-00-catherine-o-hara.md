@@ -15,9 +15,15 @@ image_prompt: "A softly lit auction room with rows of empty chairs, a wooden pod
 sources:
   - "https://wisevoter.com/world/us/2026/12/04/juliens-auction-catherine-ohara-collection"
 wp_id: 4713
-wp_link: "https://moduscarry.com/?p=4713"
-wp_synced: pending
+wp_link: "https://moduscarry.com/catherine-ohara-auction-julien/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-05-02-00-catherine-o-hara.webp"
+image_alt: "Catherine O'Hara: Actress Catherine O'Hara at the 81st Venice International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara-63919_(cropped).jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara-63919_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+embed_checked: 1
+wp_media_id: 4813
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-02-00-catherine-o-hara-768x432.webp"
 ---
 
 **Quick summary**

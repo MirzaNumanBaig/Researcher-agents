@@ -5,7 +5,7 @@ seo_title: "Pamela Anderson Torino Film Festival Lifetime Award"
 seo_description: "Pamela Anderson wore Vivienne Westwood in London, then walked the Torino Film Festival red carpet before her Lifetime Achievement award."
 focus_keyword: "Pamela Anderson Torino Film Festival"
 permalink: "pamela-anderson-torino-film-festival"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 20:00"
 celebrity: "Pamela Anderson"
@@ -18,6 +18,10 @@ sources:
   - "https://lifestyle.si.com/fashion-beauty/pamela-anderson-alexa-chung-more-fashion-awards-2026-looks"
   - "https://www.aol.com/articles/recreate-pamela-anderson-italian-bob-171619000.html"
   - "https://www.zoomtventertainment.com/bollywood/pamela-anderson-lily-james-elizabeth-debicki-attend-london-awards-ceremony-article-156595590"
+wp_id: 4774
+wp_link: "https://moduscarry.com/?p=4774"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

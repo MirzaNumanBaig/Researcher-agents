@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Ray Gunn: Why She Returns to Noir"
 seo_description: "Scarlett Johansson Ray Gunn interview: why she keeps returning to film noir, and how Brad Bird's animated mystery reaches Netflix on 18 December."
 focus_keyword: "Scarlett Johansson Ray Gunn"
 permalink: "scarlett-johansson-ray-gunn-film-noir"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 02:00"
 celebrity: "Scarlett Johansson"
@@ -15,6 +15,15 @@ image_prompt: "A rain-soaked retro-futuristic city street at night, neon signs g
 sources:
   - "https://www.slashfilm.com/2314316/why-ray-gunn-actress-scarlett-johansson-keeps-returning-film-noir-genre/"
   - "https://screenrant.com/scarlett-johansson-ray-gun-netflix-sci-fi-movies-trend/"
+image: "images/2026-12-05-02-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson at the 64th annual New York Film Festival at Film at Lincoln Center"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-071_(cropped).jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-071_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4823
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-02-00-scarlett-johansson-768x432.webp"
+wp_id: 4824
+wp_link: "https://moduscarry.com/scarlett-johansson-ray-gunn-film-noir/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

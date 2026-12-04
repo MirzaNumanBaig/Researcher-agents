@@ -20,9 +20,15 @@ sources:
   - "https://ew.com/chris-hemsworth-rushed-avengers-doomsday-premiere-same-fan-ariana-grande-12337066"
   - "https://www.buzzfeed.com/hanifahrahman/chris-hemsworth-rushed-avengers-doomsday-ariana"
 wp_id: 4714
-wp_link: "https://moduscarry.com/?p=4714"
-wp_synced: pending
+wp_link: "https://moduscarry.com/chris-hemsworth-avengers-doomsday/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-05-02-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/7400745598\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/7400745598\" rel=\"noopener\">Flickr</a> (cropped)"
+embed_checked: 1
+wp_media_id: 4815
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-02-00-chris-hemsworth-768x432.webp"
 ---
 
 **Quick summary**

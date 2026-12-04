@@ -16,9 +16,15 @@ sources:
   - "https://variety.com/2026/legit/features/a-kidman-carol-off-broadway-nicole-kidman-cate-blanchett-marla-mindelle-josh-sharp-1236964265/"
   - "https://twaslnews1.twaslnews.com/8834904/"
 wp_id: 4712
-wp_link: "https://moduscarry.com/?p=4712"
-wp_synced: pending
+wp_link: "https://moduscarry.com/cate-blanchett-a-kidman-carol-2/"
+wp_synced: publish
 seo_synced: 1
+image: "images/2026-12-05-02-00-cate-blanchett.webp"
+image_alt: "Cate Blanchett: Cate Blanchett"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/6795460625\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/6795460625\" rel=\"noopener\">Flickr</a> (cropped)"
+embed_checked: 1
+wp_media_id: 4811
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-02-00-cate-blanchett-768x432.webp"
 ---
 
 **Quick summary**

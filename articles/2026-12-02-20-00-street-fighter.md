@@ -5,7 +5,7 @@ seo_title: "Street Fighter Movies to Watch Next After the Digital Release"
 seo_description: "Street Fighter is now on digital. See the Street Fighter movies to watch next, how the film fared with critics and what fans are quoting."
 focus_keyword: "Street Fighter movies to watch next"
 permalink: "street-fighter-movies-to-watch-next"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-02 20:00"
 celebrity: "Street Fighter"
@@ -17,6 +17,10 @@ sources:
   - "https://www.cbr.com/best-movies-to-watch-for-2026s-street-fighter-reboot-fan-list/"
   - "https://www.comingsoon.net/movies/news/2235139-street-fighter-giveaway-digital-code-popcorn-buckets-more?amp"
   - "https://en.wikipedia.org/wiki/Street_Fighter_(2026_film)"
+wp_id: 4782
+wp_link: "https://moduscarry.com/?p=4782"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**
