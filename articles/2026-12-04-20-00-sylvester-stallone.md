@@ -25,6 +25,7 @@ wp_id: 4620
 wp_link: "https://moduscarry.com/sylvester-stallone-i-play-rocky-producer/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

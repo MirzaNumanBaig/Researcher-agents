@@ -24,6 +24,7 @@ wp_id: 4608
 wp_link: "https://moduscarry.com/pamela-anderson-town-and-country/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
