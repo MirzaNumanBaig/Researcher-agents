@@ -24,6 +24,7 @@ wp_id: 4884
 wp_link: "https://moduscarry.com/inde-navarrette-actors-night/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

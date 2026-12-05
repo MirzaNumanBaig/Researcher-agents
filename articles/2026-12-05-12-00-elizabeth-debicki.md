@@ -23,6 +23,7 @@ wp_id: 4880
 wp_link: "https://moduscarry.com/elizabeth-debicki-purple-gown/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
