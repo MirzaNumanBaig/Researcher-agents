@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Thor Doomsday: Heroism Means Facing Fear"
 seo_description: "Chris Hemsworth Thor Doomsday: the actor says heroism means facing fear, and that fatherhood shapes Thor in the new Avengers film."
 focus_keyword: "Chris Hemsworth Thor Doomsday"
 permalink: "chris-hemsworth-thor-doomsday"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 21:00"
 celebrity: "Chris Hemsworth"
@@ -15,6 +15,15 @@ image_prompt: "A green carpet leading to a large cinema entrance at dusk on a co
 sources:
   - "https://www.theaureview.com/watch/chris-hemsworth-thor-doomsday/"
   - "https://ca.style.yahoo.com/chris-hemsworth-stays-calm-while-153619877.html"
+image: "images/2026-12-05-21-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/14616106198\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/14616106198\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4905
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-21-00-chris-hemsworth-768x432.webp"
+wp_id: 4906
+wp_link: "https://moduscarry.com/chris-hemsworth-thor-doomsday/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

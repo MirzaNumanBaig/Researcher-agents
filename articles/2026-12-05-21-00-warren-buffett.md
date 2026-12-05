@@ -5,7 +5,7 @@ seo_title: "Warren Buffett Money Lessons for Everyday Investors"
 seo_description: "Warren Buffett money lessons from the BBC: invest in what you understand, stay patient, resist the herd and live within your means. Read the five key points."
 focus_keyword: "Warren Buffett money lessons"
 permalink: "warren-buffett-money-lessons"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 21:00"
 celebrity: "Warren Buffett"
@@ -15,6 +15,15 @@ image_prompt: "A quiet suburban brick house with a single old sedan in the drive
 sources:
   - "https://www.bbc.com/news/articles/ck879lwz3xl9o"
   - "https://www.thefp.com/p/warren-buffett-knew-who-to-trust"
+image: "images/2026-12-05-21-00-warren-buffett.webp"
+image_alt: "Warren Buffett: Warren Buffett's Money Lessons for Everyday Investors"
+image_credit: "Image: <a href=\"https://www.bbc.com/news/articles/ck879lwz3xl9o\" rel=\"nofollow noopener\">bbc.com</a> (cropped)"
+wp_media_id: 4925
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-21-00-warren-buffett-768x432.webp"
+wp_id: 4926
+wp_link: "https://moduscarry.com/warren-buffett-money-lessons/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

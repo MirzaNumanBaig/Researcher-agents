@@ -5,7 +5,7 @@ seo_title: "Cynthia Erivo Bond Song: Pattinson Film Theme Wish"
 seo_description: "Cynthia Erivo says she doesn't want to play 007 but would love to sing the Bond song for Robert Pattinson's film. Here is what she said on The Tonight Show."
 focus_keyword: "Cynthia Erivo Bond song"
 permalink: "cynthia-erivo-bond-song"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 21:00"
 celebrity: "Robert Pattinson"
@@ -16,6 +16,15 @@ sources:
   - "https://www.vulture.com/article/cynthia-erivo-bond-song.html"
   - "https://en.wikipedia.org/wiki/The_Take_(2027_film)"
   - "https://en.wikipedia.org/wiki/Primetime_(film)"
+image: "images/2026-12-05-21-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Actor Robert Pattinson at the 75th Berlin International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65806.jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65806.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4919
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-21-00-robert-pattinson-768x432.webp"
+wp_id: 4920
+wp_link: "https://moduscarry.com/cynthia-erivo-bond-song/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "David Walliams Room on the Broom Removed From RTÉ Player"
 seo_description: "David Walliams Room on the Broom has been removed from RTÉ Player pending a review, while the BBC has put the film back. Here is what we know."
 focus_keyword: "David Walliams Room on the Broom"
 permalink: "david-walliams-room-on-the-broom"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 21:00"
 celebrity: "David Walliams"
@@ -16,6 +16,15 @@ sources:
   - "https://www.thejournal.ie/childrens-film-featuring-voice-of-david-walliams-removed-from-rte-player-7245441-Dec2026/"
   - "https://www.edp24.co.uk/news/26786148.peter-franzen-fears-trial-tv-undermining-justice/"
   - "https://topic.ie/walliams-books-removed-shelves-of-mullingar-book-store/"
+image: "images/2026-12-05-21-00-david-walliams.webp"
+image_alt: "David Walliams: David Walliams"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/74741590@N04/6745359375\" rel=\"noopener\">Little Miss Iz</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://www.flickr.com/photos/74741590@N04/6745359375\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4907
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-21-00-david-walliams-768x432.webp"
+wp_id: 4908
+wp_link: "https://moduscarry.com/david-walliams-room-on-the-broom-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
