@@ -25,6 +25,7 @@ wp_id: 4900
 wp_link: "https://moduscarry.com/stallone-golden-globes-speech-demille/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
