@@ -25,6 +25,7 @@ wp_id: 4727
 wp_link: "https://moduscarry.com/nathan-fielder-you-can-see-everything-4/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
