@@ -1,8 +1,32 @@
 {
- "updated": "2026-12-05T09:36:29+00:00",
+ "updated": "2026-12-05T10:10:03+00:00",
  "terms": [
   {
-   "term": "australia",
+   "term": "new south wales police",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 10000,
+   "news": [
+    {
+     "title": "Latest News",
+     "url": "https://www.police.nsw.gov.au/news/news_article?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwMDgyLmh0bWwmYWxsPTE%3D",
+     "source": "NSW Police"
+    },
+    {
+     "title": "‘Hysteria’: Centre locked down after report",
+     "url": "https://www.news.com.au/national/nsw-act/crime/castle-towers-shopping-centre-locked-down-following-unconfirmed-reports-of-an-armed-person/news-story/ebd5fa7359c70d3b2e478a25edcdc52b",
+     "source": "News.com.au"
+    },
+    {
+     "title": "Castle Towers: Police patrol Sydney shopping centre over false reports of armed person",
+     "url": "https://www.nine.com.au/australia-news/nsw/castle-towers-hill-shopping-centre-lockdown-armed-person-sighting-20261205-p61k29.html",
+     "source": "Nine.com.au"
+    }
+   ]
+  },
+  {
+   "term": "two australians taken hostage",
    "countries": [
     "Australia"
    ],
@@ -19,57 +43,33 @@
      "source": "The Guardian"
     },
     {
-     "title": "Militants attack Pakistan mine and seize dozens of hostages including Australians",
-     "url": "https://www.bbc.com/news/articles/cm782xw1dw56o",
-     "source": "BBC"
+     "title": "At least 5 killed as fighters take hostages at Pakistani copper-gold mine",
+     "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
+     "source": "Al Jazeera"
     }
    ]
   },
   {
-   "term": "wbbl",
+   "term": "eric cantona",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 2000,
    "news": [
     {
-     "title": "Finals heartbreak fuels Scorchers-Sixers title clash",
-     "url": "https://www.cricket.com.au/news/4618836/perth-scorchers-sydney-sixers-final-wbbl12-womens-big-bash-preview-gardner-perry-mooney-devine",
-     "source": "cricket.com.au"
+     "title": "Éric Cantona: ‘If I regret something about the kung fu kick, it’s that I would love to kick him in another place’",
+     "url": "https://www.theguardian.com/football/2026/nov/26/eric-cantona-interview-new-documentary",
+     "source": "The Guardian"
     },
     {
-     "title": "Women's Big Bash final 2026-27 LIVE: Sydney Sixers vs Perth Scorchers - cricket score & commentary",
-     "url": "https://www.bbc.com/sport/cricket/live/ck98z80nn0d7t",
-     "source": "BBC"
+     "title": "Eric Cantona documentary Flower of Evil heads to cinemas with special live event in Manchester",
+     "url": "https://www.theupcoming.co.uk/2026/11/23/eric-cantona-documentary-flower-of-evil-heads-to-cinemas-with-special-live-event-in-manchester/",
+     "source": "The Upcoming"
     },
     {
-     "title": "The best WBBL season ever ends with a 'grudge match'. One team has a 9yr hoodoo riding on it",
-     "url": "https://www.foxsports.com.au/en-AU/news/cricket/wbbl-final-preview-sydney-sixers-perth-scorchers-alyssa-healy-analysis-ash-gardner/k33ivd0mmwwe1opb9op2bw5p7",
-     "source": "Fox Sports"
-    }
-   ]
-  },
-  {
-   "term": "gold coast",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Chris Hemsworth charged at by man at Avengers event",
-     "url": "https://www.bbc.com/news/articles/ck9q8prpge2xo",
-     "source": "BBC"
-    },
-    {
-     "title": "Man charged over Chris Hemsworth incident has a history of gatecrashing celebrity events",
-     "url": "https://www.nine.com.au/entertainment/celebrity/man-lunges-at-chris-hemsworth-at-gold-coast-event-avengers-20261204-p61k02.html",
-     "source": "Nine.com.au"
-    },
-    {
-     "title": "Red carpet drama: Notorious gatecrasher charged after dramatic Hemsworth stunt",
-     "url": "https://www.couriermail.com.au/news/queensland/avengers-doomsday-gold-coast-event-soured-as-chris-hemsworth-rushed-by-notorious-celebrity-gatecrasher-johnson-wen/news-story/e05a06e10b615e73791151e7001e2a98",
-     "source": "The Courier Mail"
+     "title": "'He's not a predictable character' - Working with Manchester United icon Eric Cantona",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/hes-not-predictable-character-working-34959149",
+     "source": "Manchester Evening News"
     }
    ]
   },
@@ -111,7 +111,7 @@
     },
     {
      "title": "For første gang: Vestnilfeber registreret i Norge | Udland | Nyheder",
-     "url": "https://www.bt.dk/udland/for-foerste-gang-vestnilfeber-registreret-i-norge?gaa_at=eafs&gaa_n=AWgc1ePALRhENzkiL3MZ8HIUp2yMpaE8XKO7cRbXPspAcy3mt5TQL_fn7OYq&gaa_ts=6b13ddc8&gaa_sig=scz3_ayB_6iY9p66r7p_s1JrDjvczt-vLL8OMbnTU4g_VrReYnxgE5Xy-uRJS-DjL_J3vxwT2cY4-Jw0r5ciQg%3D%3D",
+     "url": "https://www.bt.dk/udland/for-foerste-gang-vestnilfeber-registreret-i-norge?gaa_at=eafs&gaa_n=AWgc1eMNlZR-dnEwi48O8GfUp2K02geoVcls7rPREag-IPGFfYH_x2fSS6AS&gaa_ts=6b13e5a6&gaa_sig=QC7rsGT6bgoMw6JyWzav6BE2kTaqyzbPlTWKIf4-X0SiwFa_RPhxHuPGeaNPoJIRxdbulnKRA7dMCFJAgyjplA%3D%3D",
      "source": "B.T."
     },
     {
@@ -122,98 +122,170 @@
    ]
   },
   {
-   "term": "kai",
+   "term": "prince harry, duke of sussex",
    "countries": [
-    "Denmark"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Tiger improves slightly but still in last place in the Bahamas",
-     "url": "https://www.espn.com/golf/story/_/id/50687277/tiger-improves-slightly-last-place-bahamas",
-     "source": "ESPN"
-    },
-    {
-     "title": "Tiger Woods dead last at midway point of Hero World Challenge, but 'more comfortable' after second round in latest comeback",
-     "url": "https://sports.yahoo.com/golf/breaking-news/article/tiger-woods-dead-last-at-midway-point-of-hero-world-challenge-but-more-comfortable-after-second-round-in-latest-comeback-201513087.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Tiger Woods’ return to competition was exactly as we should have expected",
-     "url": "https://golf.com/news/tiger-woods-return-competition-expected-hero/",
-     "source": "GOLF.com"
-    }
-   ]
-  },
-  {
-   "term": "what time is the fortnite live event",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Drake Is Coming to ‘Fortnite’: Rapper Announces Video Game Concert",
-     "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-1236394744/",
-     "source": "Billboard"
-    },
-    {
-     "title": "Fortnite's Captain X has officially been unmasked",
-     "url": "https://www.polygon.com/fortnite-drake-captain-x-reveal/",
-     "source": "Polygon.com"
-    },
-    {
-     "title": "Drake to Headline Fortnite’s ‘Out of Time’ Live Event",
-     "url": "https://www.rollingstone.com/music/music-news/drake-fortnite-out-of-time-live-event-performance-1235669930/",
-     "source": "Rolling Stone"
-    }
-   ]
-  },
-  {
-   "term": "mystery illness 2026",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026",
-     "url": "https://www.cbc.ca/news/health/mystery-illness-respiratory-flu-cold-covid-19-9.7448762",
-     "source": "CBC"
-    },
-    {
-     "title": "The 'mystery illness of 2026' has the internet stumped. The cause may surprise you.",
-     "url": "https://health.yahoo.com/article/the-mystery-illness-of-2026-has-the-internet-stumped-the-cause-may-surprise-you-210936267.html",
-     "source": "Yahoo Health"
-    },
-    {
-     "title": "What To Know About 'The Mystery Illness' Everyone Is Talking About In CA",
-     "url": "https://patch.com/california/across-ca/what-know-mystery-illness-everyone-talking-ca",
-     "source": "Patch"
-    }
-   ]
-  },
-  {
-   "term": "parkering",
-   "countries": [
-    "Denmark"
+    "Australia"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "Stig betalte for parkering, men fik bøde alligevel: 'Jeg anede ikke uråd' | Samfund | Nyheder",
-     "url": "https://www.bt.dk/samfund/stig-betalte-for-parkering-men-fik-boede-alligevel-jeg-anede-ikke-uraad?gaa_at=eafs&gaa_n=AWgc1eMStWVaa5lojPT59U5qvzfUumJQ8kFaH35HW0BYKo4K8lxgi2CkcnBU&gaa_ts=6b13dd3c&gaa_sig=nf-uRRqWa8p8tIViOnQ_XBlPY0T7zMV9hdMd3funaMhXzGRJcsg7qJP17uKaUVnAIWjevkR0-_4M8RXvVNrptw%3D%3D",
-     "source": "B.T."
+     "title": "Duke and Duchess of Sussex denied extra police protection",
+     "url": "https://www.bbc.com/news/articles/c63dg0793zyvo",
+     "source": "BBC"
     },
     {
-     "title": "Parkeringsforsøg endte med ni påkørte biler",
-     "url": "https://www.tvsyd.dk/soenderborg/parkeringsforsog-endte-med-ni-pakorte-biler-484d5",
-     "source": "tvSyd"
+     "title": "‘Angry, exhausted’ Sussexes dealt major blow",
+     "url": "https://www.news.com.au/entertainment/celebrity-life/royals/angry-exhausted-harry-and-meghan-dealt-dangerous-snub/news-story/ffcefe353021ae0350fa1f104eea3abe",
+     "source": "News.com.au"
     },
     {
-     "title": "Ældre bilist påkørte ni biler under parkering",
-     "url": "https://www.sonderborgnyt.dk/aeldre-bilist-paakoerte-ni-biler-under-parkering/",
-     "source": "SønderborgNYT"
+     "title": "‘Hollywood has shut its door’: Harry and Meghan dealt another crushing blow",
+     "url": "https://www.thechronicle.com.au/lifestyle/hollywood-has-shut-its-door-harry-and-meghan-dealt-another-crushing-blow/video/bd16cfd347a229a1188f56a639dc8681",
+     "source": "Toowoomba Chronicle"
+    }
+   ]
+  },
+  {
+   "term": "home alone",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "6 Vintage Christmas Movies People Still Rewatch Every Year To Get In The Holiday Spirit",
+     "url": "https://www.yourtango.com/self/vintage-christmas-movies-people-rewatch-every-year",
+     "source": "YourTango"
+    },
+    {
+     "title": "Nielsen: US families return to favourite holiday programming",
+     "url": "https://www.advanced-television.com/2026/12/04/nielsen-us-families-return-to-favourite-holiday-programming/",
+     "source": "Advanced Television"
+    },
+    {
+     "title": "These are the 6 Christmas watches keeping us glued to the screen this December",
+     "url": "https://www.cosmopolitan.com/uk/entertainment/a74455234/festive-tv-prime-video/",
+     "source": "Cosmopolitan"
+    }
+   ]
+  },
+  {
+   "term": "mi6",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "British spies tracking 'catastrophic risks' involving AI and chemical weapons, MI6 chief warns",
+     "url": "https://news.sky.com/story/british-spies-tracking-catastrophic-risks-involving-ai-and-chemical-weapons-mi6-chief-warns-13620184",
+     "source": "Sky News"
+    },
+    {
+     "title": "MI6 chief: Brace for more AI attacks from Russia",
+     "url": "https://www.telegraph.co.uk/news/2026/12/05/head-of-mi6-speech-blaise-metreweli/",
+     "source": "The Telegraph"
+    },
+    {
+     "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+     "url": "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05/",
+     "source": "Reuters"
+    }
+   ]
+  },
+  {
+   "term": "michael waltz",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+     "url": "https://www.bbc.com/news/articles/c6894k714nelo",
+     "source": "BBC"
+    },
+    {
+     "title": "Trump names UN ambassador Mike Waltz as White House Press Secretary",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/05/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary_6795868_4.html",
+     "source": "Le Monde.fr"
+    },
+    {
+     "title": "Trump picks Mike Waltz as next White House press secretary",
+     "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+     "source": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "rolf folland",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "– Vi går et tøft år i møte",
+     "url": "https://www.forsvaretsforum.no/espen-barth-eide-hybridkrig-nato/vi-gar-et-toft-ar-i-mote/535643",
+     "source": "forsvaretsforum"
+    },
+    {
+     "title": "WSJ: Rubio mener Russland ikke vil ha fred i Ukraina",
+     "url": "https://www.aftenposten.no/verden/i/8P6jBG/wsj-rubio-mener-russland-ikke-vil-ha-fred-i-ukraina",
+     "source": "Aftenposten"
+    },
+    {
+     "title": "Nato-landene uenige om å skyte ned missiler over Ukraina",
+     "url": "https://www.vg.no/nyheter/i/mMBKn4/europa-venter-i-spenning-hvor-mange-amerikanske-soldater-blir-igjen",
+     "source": "VG"
+    }
+   ]
+  },
+  {
+   "term": "heerenveen",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Friese derby keert terug: 'Vrouw Cambuur-fan mag niet bevallen in Heerenveen'",
+     "url": "https://www.nu.nl/voetbal/6418735/friese-derby-keert-terug-vrouw-cambuur-fan-mag-niet-bevallen-in-heerenveen.html",
+     "source": "NU"
+    },
+    {
+     "title": "LIVE Eredivisie | Bewakingscamera’s bij politiebureau Heerenveen om voetbalderby",
+     "url": "https://www.telegraaf.nl/sport/voetbal/live-eredivisie-bewakingscameras-bij-politiebureau-heerenveen-om-voetbalderby/165537754.html",
+     "source": "De Telegraaf"
+    },
+    {
+     "title": "Braude en Veldman kijken uit naar Fryske Derby: ''Ik weet wat het voor de mensen betekent''",
+     "url": "https://www.sc-heerenveen.nl/nieuws/braude-en-veldman-kijken-uit-naar-fryske-derby-ik-weet-wat-het-voor-de-mensen-betekent",
+     "source": "sc Heerenveen"
+    }
+   ]
+  },
+  {
+   "term": "bitcoin elon musk",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Elon Musk agrees Bitcoin can recover from crash",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-agrees-bitcoin-recover-062837728.html",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC ‘Extremely Good Engineered Scarcity’",
+     "url": "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/",
+     "source": "unchainedcrypto.com"
+    },
+    {
+     "title": "Elon Musk Says Bitcoin Is Safe as He Pursues His ‘Reverse Cramer’ Arc",
+     "url": "https://gizmodo.com/elon-musk-says-bitcoin-is-safe-as-he-pursues-his-reverse-cramer-arc-2000849231",
+     "source": "Gizmodo"
     }
    ]
   },
@@ -242,74 +314,26 @@
    ]
   },
   {
-   "term": "prince harry, duke of sussex",
+   "term": "tony blackburn keith skues tribute",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Duke and Duchess of Sussex denied extra police protection",
-     "url": "https://www.bbc.com/news/articles/c63dg0793zyvo",
+     "title": "Tony Blackburn pays tribute to former Radio 1 DJ Keith Skues",
+     "url": "https://www.bbc.com/news/articles/cq772k00z2ggo",
      "source": "BBC"
     },
     {
-     "title": "‘Angry, exhausted’ Sussexes dealt major blow",
-     "url": "https://www.news.com.au/entertainment/celebrity-life/royals/angry-exhausted-harry-and-meghan-dealt-dangerous-snub/news-story/ffcefe353021ae0350fa1f104eea3abe",
-     "source": "News.com.au"
+     "title": "Much-loved BBC Essex presenter and Radio 1 pioneer dies aged 87",
+     "url": "https://www.essexcountynews.co.uk/news/26790066.bbc-radio-1-veteran-broadcaster-keith-skues-died-aged-87/",
+     "source": "https://www.essexcountynews.co.uk/"
     },
     {
-     "title": "‘Hollywood has shut its door’: Harry and Meghan dealt another crushing blow",
-     "url": "https://www.thechronicle.com.au/lifestyle/hollywood-has-shut-its-door-harry-and-meghan-dealt-another-crushing-blow/video/bd16cfd347a229a1188f56a639dc8681",
-     "source": "Toowoomba Chronicle"
-    }
-   ]
-  },
-  {
-   "term": "home alone",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "\"Home Alone,\" \"Elf,\" \"Klaus,\" and \"Shchedryk\": Which Movies Were the Big Hits This Christmas?",
-     "url": "https://ua.news/en/culture/sam-udoma-elf-klaus-i-shchedrik-iaki-filmi-stali-golovnimi-na-rizdvo",
-     "source": "UA.NEWS"
-    },
-    {
-     "title": "Ultra-private star breaks down in public",
-     "url": "https://www.news.com.au/entertainment/celebrity-life/ultraprivate-emma-watson-breaks-down-as-she-makes-emotional-admission-about-life-as-a-child-star/news-story/853b71aa21848a26336bfb2e3ca87360",
-     "source": "News.com.au"
-    },
-    {
-     "title": "Emma Watson Makes Rare Public Appearance to Honor Original ‘Harry Potter’ Director and Fights Back Tears: ‘I Am Who I Am as an Actor Because of You’",
-     "url": "https://variety.com/2026/film/news/emma-watson-harry-potter-director-walk-of-fame-ceremony-1236964369/",
-     "source": "Variety"
-    }
-   ]
-  },
-  {
-   "term": "bbl",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Big Bash League splits with two more clubs to join controversial private sell-off",
-     "url": "https://www.theguardian.com/sport/2026/dec/04/big-bash-league-melbourne-stars-perth-scorchers-private-sell-off-cricket",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Private equity is coming and the Big Bash will never be the same",
-     "url": "https://www.theaustralian.com.au/sport/big-bashs-renegades-first-in-line-for-privatisation-that-could-shape-future-of-cricket/news-story/8912b3a5d3898f2b29c6951d48323baf",
-     "source": "The Australian"
-    },
-    {
-     "title": "Green Bay Packers of the BBL: Hobart Hurricanes go to market",
-     "url": "https://www.espn.com.au/cricket/story/_/id/50671657/green-bay-packers-bbl-hobart-hurricanes-go-market",
-     "source": "ESPN"
+     "title": "Radio broadcasting pioneer Keith Skues dies aged 87",
+     "url": "https://radiotoday.co.uk/2026/12/radio-broadcasting-pioneer-keith-skues-dies-aged-87/",
+     "source": "RadioToday – UK"
     }
    ]
   },
@@ -324,78 +348,88 @@
      "title": "The 10 golden rules for ageing well, by Jo Brand aged 69",
      "url": "https://inews.co.uk/culture/10-golden-rules-ageing-well-jo-brand-69-4925033",
      "source": "The i Paper"
+    },
+    {
+     "title": "Jo Brand Shares 10 Rules for Ageing Well at 69",
+     "url": "https://demokratis.co.id/en/jo-brand-ageing-well-rules",
+     "source": "Demokratis.co.id"
+    },
+    {
+     "title": "Jo Brand Shares 10 Rules for Ageing Well at 69",
+     "url": "https://suaragarut.id/en/jo-brand-ageing-well-rules",
+     "source": "SuaraGarut.ID"
     }
    ]
   },
   {
-   "term": "rolf folland",
+   "term": "iran",
    "countries": [
     "Norway"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Nato møttes for å svare på angrep som dette. – Ukraina-krigen kan spre seg.",
-     "url": "https://www.aftenposten.no/verden/i/wdevdL/rubio-advarte-paa-nato-moete-i-brussel-ukraina-krigen-kan-spre-seg",
-     "source": "Aftenposten"
+     "title": "The pilot was rescued by a drone boat, US media report.",
+     "url": "https://www.bbc.com/news/articles/ck868y92xjy6o",
+     "source": "BBC"
     },
     {
-     "title": "USA roper varsko om eskalering av krigen",
-     "url": "https://klassekampen.no/artikkel/2026-12-04/usa-roper-varsko-om-eskalering-av-krigen",
-     "source": "Klassekampen"
+     "title": "Iran war live: Tehran claims another US F-16 downed US jet near Hormuz",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
+     "source": "Al Jazeera"
     },
     {
-     "title": "WSJ: Rubio tviler på Putins fredsvilje",
-     "url": "https://www.vg.no/nyheter/i/aGPq1d/wsj-rubio-tviler-paa-putins-fredsvilje",
+     "title": "US fighter jet goes down over Strait of Hormuz",
+     "url": "https://news.sky.com/story/us-fighter-jet-goes-down-over-strait-of-hormuz-13618876",
+     "source": "Sky News"
+    }
+   ]
+  },
+  {
+   "term": "calle halfvarsson",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Reglene som skulle bremse Norge – kan stoppe Halfvarsson",
+     "url": "https://www.vg.no/sport/i/kMRbeL/reglene-som-skulle-bremse-norge-kan-stoppe-halfvarsson",
      "source": "VG"
+    },
+    {
+     "title": "Blankt nei fra FIS: Får ikke gå verdenscupen i Trondheim",
+     "url": "https://www.langrenn.com/langrenn-allround/blankt-nei-fra-fis-far-ikke-ga-verdenscupen-i-trondheim/",
+     "source": "Langrenn.com"
+    },
+    {
+     "title": "Svensk langrennsstjerne mister nye renn etter sykdom – Halfvarsson vraket",
+     "url": "https://www.gauldalsposten.no/norgeogverden/n/lMEveG/svensk-langrennsstjerne-mister-nye-renn-etter-sykdom-halfvarsson-vraket",
+     "source": "gauldalsposten.no"
     }
    ]
   },
   {
-   "term": "heerenveen",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Friese derby keert terug: 'Vrouw Cambuur-fan mag niet bevallen in Heerenveen'",
-     "url": "https://www.nu.nl/voetbal/6418735/friese-derby-keert-terug-vrouw-cambuur-fan-mag-niet-bevallen-in-heerenveen.html",
-     "source": "NU"
-    },
-    {
-     "title": "LIVE Eredivisie | Bewakingscamera’s bij politiebureau Heerenveen om voetbalderby",
-     "url": "https://www.telegraaf.nl/sport/voetbal/live-eredivisie-bewakingscameras-bij-politiebureau-heerenveen-om-voetbalderby/165537754.html",
-     "source": "De Telegraaf"
-    },
-    {
-     "title": "Braude en Veldman kijken uit naar Fryske Derby: ''Ik weet wat het voor de mensen betekent''",
-     "url": "https://www.sc-heerenveen.nl/nieuws/braude-en-veldman-kijken-uit-naar-fryske-derby-ik-weet-wat-het-voor-de-mensen-betekent",
-     "source": "sc Heerenveen"
-    }
-   ]
-  },
-  {
-   "term": "tyv",
+   "term": "mauricio pochettino",
    "countries": [
     "Denmark"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Tyv stjal pantpose fra syvårigt barn",
-     "url": "https://www.tv2east.dk/soroe/tyv-stjal-pantpose-fra-syvarigt-barn-0514d",
-     "source": "TV2 ØST"
+     "title": "Manchester United ‘not in best mental state’ before ‘must-win’ visit of Coventry",
+     "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-not-in-best-mental-state-before-must-win-visit-of-coventry",
+     "source": "The Guardian"
     },
     {
-     "title": "Amatør-tyv: Filmede sig selv stjæle Meta-briller",
-     "url": "https://ekstrabladet.dk/nyheder/Udland/amatoer-tyv-filmede-sig-selv-stjaele-meta-briller/11370885",
-     "source": "Ekstra Bladet"
+     "title": "Mauricio Pochettino is missing his magic touch when Man Utd need it most",
+     "url": "https://www.independent.co.uk/sport/football/mauricio-pochettino-man-united-coventry-preview-b3097037.html",
+     "source": "The Independent"
     },
     {
-     "title": "Mistænkt filmede sig selv med stjålne Ray-Ban Meta-briller",
-     "url": "https://www.avisen.dk/mistaenkt-filmede-sig-selv-med-stjaalne-ray-ban-meta_845705.aspx",
-     "source": "Avisen.dk"
+     "title": "A season gone red for Red Devils",
+     "url": "https://indianexpress.com/article/opinion/editorials/a-season-gone-red-for-red-devils-10992325/",
+     "source": "The Indian Express"
     }
    ]
   },
@@ -448,26 +482,26 @@
    ]
   },
   {
-   "term": "ash gardner",
+   "term": "narre warren crash",
    "countries": [
     "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Sixers lock in Kerr, Bray with two-year extensions",
-     "url": "https://www.cricket.com.au/news/4618977/melie-kerr-caiomhe-bray-re-sign-sydney-sixers-wbbl-womens-big-bash",
-     "source": "cricket.com.au"
+     "title": "Police suspect car involved in street race killed pregnant woman",
+     "url": "https://www.abc.net.au/news/2026-12-05/vic-fatal-crash-narre-warren/107465132",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
-     "title": "Gardner crowned WBBL Player of the Tournament",
-     "url": "https://www.theaustralian.com.au/sport/cricket/gardner-crowned-wbbl-player-of-the-tournament/video/dc90d5288bf42cf1b7fc967b2be08052",
-     "source": "The Australian"
+     "title": "Pregnant woman, unborn baby killed as car split in two in horror, high-speed Narre Warren crash",
+     "url": "https://www.heraldsun.com.au/truecrimeaustralia/police-courts-victoria/pregnant-woman-dies-after-car-split-in-half-in-horror-narre-warren-crash/news-story/bbce8942f8865887a770e9f37f035362",
+     "source": "Herald Sun"
     },
     {
-     "title": "Gardner's WBBL blitz among greatest T20 campaigns",
-     "url": "https://www.canberratimes.com.au/story/9403108/gardners-wbbl-blitz-among-greatest-t20-campaigns/",
-     "source": "The Canberra Times"
+     "title": "Melbourne news: Pregnant woman killed in ‘catastrophic’ crash after helping sister prepare for wedding",
+     "url": "https://www.nine.com.au/australia-news/vic/pregnant-woman-unborn-baby-killed-melbourne-crash-narre-warren-20261205-p61k1g.html",
+     "source": "Nine.com.au"
     }
    ]
   },
@@ -496,6 +530,78 @@
    ]
   },
   {
+   "term": "ash gardner",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Sixers lock in Kerr, Bray with two-year extensions",
+     "url": "https://www.cricket.com.au/news/4618977/melie-kerr-caiomhe-bray-re-sign-sydney-sixers-wbbl-womens-big-bash",
+     "source": "cricket.com.au"
+    },
+    {
+     "title": "Gardner crowned WBBL Player of the Tournament",
+     "url": "https://www.theaustralian.com.au/sport/cricket/gardner-crowned-wbbl-player-of-the-tournament/video/dc90d5288bf42cf1b7fc967b2be08052",
+     "source": "The Australian"
+    },
+    {
+     "title": "Gardner's WBBL blitz among greatest T20 campaigns",
+     "url": "https://www.canberratimes.com.au/story/9403108/gardners-wbbl-blitz-among-greatest-t20-campaigns/",
+     "source": "The Canberra Times"
+    }
+   ]
+  },
+  {
+   "term": "in a holidaze cast",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "In a Holidaze review – Netflix’s time-loop Christmas romcom is a surprise winner",
+     "url": "https://www.theguardian.com/film/2026/dec/02/in-a-holidaze-review-netflix-christmas-romcom",
+     "source": "The Guardian"
+    },
+    {
+     "title": "‘In a Holidaze’ ending explained: Who does Mae end up with?",
+     "url": "https://decider.com/2026/12/02/in-a-holidaze-ending-explained-who-does-mae-end-up-with-in-a-holidaze/",
+     "source": "Decider"
+    },
+    {
+     "title": "Maddie Ziegler Says ‘It Took a Lot of Work’ to Prove Herself as an Actress",
+     "url": "https://www.teenvogue.com/story/in-a-holidaze-actress-maddie-ziegler-as-told-to-essay",
+     "source": "Teen Vogue"
+    }
+   ]
+  },
+  {
+   "term": "marc marquez retirement",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Marc Marquez reveals MotoGP retirement U-turn revelation",
+     "url": "https://www.visordown.com/news/marc-marquez-reveals-motogp-retirement-u-turn-revelation",
+     "source": "Visordown"
+    },
+    {
+     "title": "MotoGP legend Marc Marquez lauded by F1 champion Max Verstappen for retiring on “own terms”",
+     "url": "https://www.crash.net/f1/news/1111804/1/motogp-legend-marc-marquez-lauded-f1-champion-max-verstappen-retiring-own-terms",
+     "source": "Crash.net"
+    },
+    {
+     "title": "How Marc Marquez shared MotoGP retirement news with Ducati",
+     "url": "https://www.autosport.com/motogp/news/how-marquez-shared-motogp-retirement-announcement-with-ducati/10880291/",
+     "source": "Motorsport.com"
+    }
+   ]
+  },
+  {
    "term": "louise thompson",
    "countries": [
     "UK"
@@ -508,158 +614,62 @@
      "source": "Daily Mail"
     },
     {
+     "title": "Louise Thompson Announces Second Baby Through Surrogacy",
+     "url": "https://demokratis.co.id/en/louise-thompson-second-baby-surrogacy",
+     "source": "Demokratis.co.id"
+    },
+    {
      "title": "Louise Thompson expecting second baby via surrogate after traumatic birth",
      "url": "https://www.thesun.co.uk/tv/41272248/louise-thompson-expecting-baby-surrogate/",
      "source": "The Sun"
-    },
-    {
-     "title": "Louise Thompson expecting second baby via surrogate 5 years after horror first birth",
-     "url": "https://www.mirror.co.uk/3am/celebrity-news/breaking-louise-thompson-second-baby-37947491",
-     "source": "The Mirror"
     }
    ]
   },
   {
-   "term": "balochistan",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Militants storm Barrick copper mine in Pakistan, take foreign hostages",
-     "url": "https://www.cnn.com/2026/12/04/asia/pakistan-hostage-balochistan-latam-intl",
-     "source": "CNN"
-    },
-    {
-     "title": "Militants attack Pakistan mine and seize dozens of hostages including Australians",
-     "url": "https://www.bbc.com/news/articles/cm782xw1dw56o",
-     "source": "BBC"
-    },
-    {
-     "title": "Militants storm Canadian-run gold mine in Pakistan, Australians among hostages",
-     "url": "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501",
-     "source": "DW.com"
-    }
-   ]
-  },
-  {
-   "term": "manchester united relegation",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Manchester United should be relegated. It would be good for football and good for the world | Barney Ronay",
-     "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Premier League: What are Man Utd's chances of relegation?",
-     "url": "https://www.bbc.co.uk/sport/football/videos/c6n83j0vj929o",
-     "source": "BBC"
-    },
-    {
-     "title": "Will Man Utd go down? Our experts have their say",
-     "url": "https://www.telegraph.co.uk/football/2026/12/03/will-manchester-united-go-down-our-experts-have-their-say/",
-     "source": "The Telegraph"
-    }
-   ]
-  },
-  {
-   "term": "iran",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "The pilot was rescued by a drone boat, US media report.",
-     "url": "https://www.bbc.com/news/articles/ck868y92xjy6o",
-     "source": "BBC"
-    },
-    {
-     "title": "Iran claims US F-16 that crashed near Strait of Hormuz likely downed by friendly fire",
-     "url": "https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued",
-     "source": "CNN"
-    },
-    {
-     "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
-     "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
-     "source": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "calle halfvarsson",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Reglene som skulle bremse Norge – kan stoppe Halfvarsson",
-     "url": "https://www.vg.no/sport/i/kMRbeL/reglene-som-skulle-bremse-norge-kan-stoppe-halfvarsson",
-     "source": "VG"
-    },
-    {
-     "title": "Blankt nei fra FIS: Får ikke gå verdenscupen i Trondheim",
-     "url": "https://www.langrenn.com/langrenn-allround/blankt-nei-fra-fis-far-ikke-ga-verdenscupen-i-trondheim/",
-     "source": "Langrenn.com"
-    },
-    {
-     "title": "Svensk langrennsstjerne mister nye renn etter sykdom – Halfvarsson vraket",
-     "url": "https://www.gauldalsposten.no/norgeogverden/n/lMEveG/svensk-langrennsstjerne-mister-nye-renn-etter-sykdom-halfvarsson-vraket",
-     "source": "gauldalsposten.no"
-    }
-   ]
-  },
-  {
-   "term": "robot",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Swipe right on androids? China proposes rulebook on robot romance",
-     "url": "https://www.cnn.com/2026/12/04/tech/china-robot-relationship-rules-intl-hnk",
-     "source": "CNN"
-    },
-    {
-     "title": "China seeks to regulate relationships between humans and robots",
-     "url": "https://www.bbc.com/news/articles/ckpdwyxg0nn7o",
-     "source": "BBC"
-    },
-    {
-     "title": "China proposes ‘emotions kill switch’ for robot companions",
-     "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
-     "source": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "mauricio pochettino",
+   "term": "penge",
    "countries": [
     "Denmark"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Manchester United ‘not in best mental state’ before ‘must-win’ visit of Coventry",
-     "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-not-in-best-mental-state-before-must-win-visit-of-coventry",
-     "source": "The Guardian"
+     "title": "Retten i Holstebro: 31-årig kvinde dømt for mandatsvig",
+     "url": "https://anklagemyndigheden.dk/anklagerupdates/retten-i-holstebro-31-aarig-kvinde-doemt-for-mandatsvig/",
+     "source": "Anklagemyndigheden"
     },
     {
-     "title": "Mauricio Pochettino is missing his magic touch when Man Utd need it most",
-     "url": "https://www.independent.co.uk/sport/football/mauricio-pochettino-man-united-coventry-preview-b3097037.html",
-     "source": "The Independent"
+     "title": "Kødhakker, Margretheskåle og elektriske tandbørster: Tidligere kommunal leder har svindlet for 635.595 kroner",
+     "url": "https://www.tvmidtvest.dk/lemvig/kodhakker-margretheskale-og-elektriske-tandborstertidligere-kommunal-leder-har-svindlet-for-635595-kroner-b9783",
+     "source": "TV Midtvest"
     },
     {
-     "title": "A season gone red for Red Devils",
-     "url": "https://indianexpress.com/article/opinion/editorials/a-season-gone-red-for-red-devils-10992325/",
-     "source": "The Indian Express"
+     "title": "Tidligere kommunal leder får fængselsdom for mandatsvig",
+     "url": "https://www.nb-kommune.dk/2026/12/02/kommunal-leder-faar-faengselsdom-brugte-kommunens-penge-paa-at-koebe-ting-til-sig-selv",
+     "source": "NB Kommune"
+    }
+   ]
+  },
+  {
+   "term": "kristen poulsgaard",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Tidligere folketingsmedlem Kristen Poulsgaard er død",
+     "url": "https://nyheder.tv2.dk/politik/2026-12-05-tidligere-folketingsmedlem-kristen-poulsgaard-er-doed",
+     "source": "tv2.dk"
+    },
+    {
+     "title": "Tidligere folketingsmedlem for Fremskridtspartiet er død",
+     "url": "https://www.dr.dk/nyheder/indland/tidligere-folketingsmedlem-fremskridtspartiet-er-doed",
+     "source": "dr.dk"
+    },
+    {
+     "title": "Dødsfald: Kristen Poulsgaard var et farverigt medlem af Folketinget",
+     "url": "https://jyllands-posten.dk/politik/ECE19899409/nyhedsoverblik/",
+     "source": "Jyllandsposten"
     }
    ]
   },
@@ -708,30 +718,6 @@
      "title": "Motional Is Waymo’s Newest Robotaxi Rival In Las Vegas",
      "url": "https://www.forbes.com/sites/alanohnsman/2026/12/02/motional-is-waymos-newest-robotaxi-rival-in-las-vegas/",
      "source": "Forbes"
-    }
-   ]
-  },
-  {
-   "term": "xrp price",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Is XRP the Best Cryptocurrency You Can Buy Right Now?",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/9104095/is-xrp-the-best-cryptocurrency-you-can-buy-right-now/",
-     "source": "The Globe and Mail"
-    },
-    {
-     "title": "XRP Falls 10.14% In Rout By Investing.com",
-     "url": "https://ca.investing.com/news/cryptocurrency-news/xrp-falls-1014-in-rout-4996544",
-     "source": "Investing.com Canada"
-    },
-    {
-     "title": "XRP’s RSI sits at 24.7, but no reversal is confirmed",
-     "url": "https://cryptonews.net/news/analytics/33851054/",
-     "source": "Cryptonews.net"
     }
    ]
   },
@@ -808,26 +794,50 @@
    ]
   },
   {
-   "term": "violent night 2",
+   "term": "dirty business tv show",
    "countries": [
     "Australia"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Violent Night 2 review – David Harbour’s bad Santa is back but does anyone care?",
-     "url": "https://www.theguardian.com/film/2026/dec/03/violent-night-2-david-harbour-review",
-     "source": "The Guardian"
+     "title": "The Victorian election result has made this gripping British drama even more uncomfortable",
+     "url": "https://www.smh.com.au/culture/tv-and-radio/the-victorian-election-result-has-made-this-gripping-british-drama-even-more-uncomfortable-20261203-p61ids.html",
+     "source": "SMH.com.au"
     },
     {
-     "title": "Save your money, cinemagoers, this sequel is barely ho ho hum",
-     "url": "https://www.canberratimes.com.au/story/9402519/violent-night-2-review-lazy-sequel-is-barely-ho-ho-hum/",
-     "source": "The Canberra Times"
+     "title": "The Victorian election result has made this gripping British drama even more uncomfortable",
+     "url": "https://www.theage.com.au/culture/tv-and-radio/the-victorian-election-result-has-made-this-gripping-british-drama-even-more-uncomfortable-20261203-p61ids.html",
+     "source": "The Age"
     },
     {
-     "title": "Box Office: ‘Violent Night 2’ Targets $10 Million Debut, ‘Hunger Games: Sunrise on the Reaping’ to Rule Again",
-     "url": "https://variety.com/2026/film/box-office/violent-night-2-opening-weekend-hunger-games-sunrise-reaping-1236963263/",
-     "source": "Variety"
+     "title": "More privatisation is not the solution for Victoria",
+     "url": "https://www.macrobusiness.com.au/2026/11/more-privatisations-are-not-the-solution-for-victoria/",
+     "source": "MacroBusiness"
+    }
+   ]
+  },
+  {
+   "term": "tobey maguire",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "LEGO is finally giving us the minifigure I’ve wanted for 20 years – but not in the way I’d hoped",
+     "url": "https://www.brickfanatics.com/lego-finally-giving-minifigure-ive-wanted-20-years",
+     "source": "Brick Fanatics"
+    },
+    {
+     "title": "Tobey Maguire’s Spider-Man Officially Sets Return Ahead of ‘Avengers: Doomsday’",
+     "url": "https://collider.com/tobey-maguire-spider-man-sam-raimi-lego-2027-avengers-doomsday/",
+     "source": "Collider"
+    },
+    {
+     "title": "LEGO Marvel Spider-Man Winter 2027 sets revealed ahead of January release",
+     "url": "https://www.flickeringmyth.com/lego-marvel-spider-man-winter-2027-sets-revealed-ahead-of-january-release/",
+     "source": "Flickering Myth"
     }
    ]
   },
@@ -880,98 +890,74 @@
    ]
   },
   {
-   "term": "malik tillman",
+   "term": "vestnytt",
    "countries": [
-    "UK"
+    "Norway"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Man Utd’s Mauricio Pochettino ‘Offered Route’ to Sign USMNT Favorite in January",
-     "url": "https://www.si.com/soccer/man-utd-mauricio-pochettino-route-usmnt-favorite-january",
-     "source": "Sports Illustrated"
+     "title": "Han har fått ei heilt spesiell stilling",
+     "url": "https://www.vestnytt.no/nyheter/n/GPayBl/oeygarden-har-faatt-eigen-veterankontakt",
+     "source": "vestnytt.no"
     },
     {
-     "title": "Man Utd target USA attacking midfielder available for £37.5m",
-     "url": "https://www.teamtalk.com/manchester-united/manchester-united-bayer-leverkusen-malik-tillman-transfer-latest",
-     "source": "TEAMtalk"
+     "title": "Her vil dei ha gangveg, benkar og lys på kveldstid",
+     "url": "https://www.vestnytt.no/nyheter/n/Qrmr8V/her-vil-dei-ha-gangveg-benkar-og-lys-paa-kveldstid",
+     "source": "vestnytt.no"
     },
     {
-     "title": "Reporter: Tillman and Leverkusen both unhappy with current situation, winter exit possible",
-     "url": "https://m.dongqiudi.com/en/article/100069045",
-     "source": "懂球帝"
+     "title": "Christian har bygt murane du ein dag skal køyra forbi",
+     "url": "https://www.vestnytt.no/nyheter/n/KLyWrE/christian-har-bygt-murane-du-ein-dag-skal-koeyra-forbi",
+     "source": "vestnytt.no"
     }
    ]
   },
   {
-   "term": "jacky jie cai liang",
+   "term": "ta",
    "countries": [
-    "UK"
+    "Norway"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "New York City chef dies after being beaten by teens in subway station",
-     "url": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
-     "source": "The Guardian"
+     "title": "Rektor måtte ta toalettgrep: – Har kostet oss 500.000",
+     "url": "https://www.nettavisen.no/nyheter/rektor-matte-ta-toalettgrep-fjernet-dorene-har-kostet-oss-500-000-kroner/s/80-95-309728",
+     "source": "Nettavisen"
     },
     {
-     "title": "NYC chef dies from vicious subway stomping, teens expected to face murder charges",
-     "url": "https://nypost.com/2026/12/04/us-news/nyc-chef-dies-from-vicious-subway-stomping-teens-expected-to-face-murder-charges/",
-     "source": "New York Post"
+     "title": "40-åring omkom etter å ha blitt påkjørt i Skien",
+     "url": "https://www.nrk.no/norge/40-aring-omkom-etter-a-ha-blitt-pakjort-i-skien-1.18093479",
+     "source": "NRK"
     },
     {
-     "title": "Brooklyn chef dies after brutal subway attack",
-     "url": "https://edition.cnn.com/2026/12/04/us/new-york-chef-dies-after-subway-attack",
-     "source": "CNN"
+     "title": "Alvorlig ulykke i Skien",
+     "url": "https://www.varden.no/nyheter/s/JnJGoJ/alvorlig-ulykke-i-skien",
+     "source": "varden.no"
     }
    ]
   },
   {
-   "term": "west yorkshire police",
+   "term": "itromsø",
    "countries": [
-    "UK"
+    "Norway"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Officers and community members recognised for efforts at Leeds annual police awards",
-     "url": "https://www.yorkshireeveningpost.co.uk/news/people/officers-and-community-members-recognised-for-efforts-at-leeds-annual-police-awards-9436700",
-     "source": "Yorkshire Evening Post"
+     "title": "Fylkesvei stengt — fare for utglidninger",
+     "url": "https://www.folkebladet.no/nyheter/s/dJlzwX/fylkesvei-stengt-fare-for-utglidninger",
+     "source": "folkebladet.no"
     },
     {
-     "title": "Officers, staff, volunteers and members of the public recognised at Leeds District Awards",
-     "url": "https://www.westyorkshire.police.uk/news-appeals/officers-staff-volunteers-and-members-public-recognised-leeds-district-awards",
-     "source": "West Yorkshire Police"
+     "title": "– Vi sugde og spylte, men det var så store mengder at det nyttet ikke",
+     "url": "https://www.itromso.no/nyheter/n/qOAEA1/vi-sugde-og-spylte-men-det-var-saa-store-vannmengder-at-det-nyttet-ikke",
+     "source": "itromso.no"
     },
     {
-     "title": "Police Search for Missing Milnsbridge Teenagers",
-     "url": "https://demokratis.co.id/en/police-search-missing-milnsbridge-teenagers",
-     "source": "Demokratis.co.id"
-    }
-   ]
-  },
-  {
-   "term": "conor mcgregor",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Conor McGregor calls UFC 329 comeback flop ‘something I’m still dealing with traumatically’",
-     "url": "https://www.mmafighting.com/ufc/524110/conor-mcgregor-calls-ufc-329-comeback-flop-something-im-still-dealing-with-traumatically",
-     "source": "MMA Fighting"
-    },
-    {
-     "title": "Conor McGregor still haunted by ‘heartbreaking’ UFC 329 injury: ‘It’s something I’m still dealing with traumatically’",
-     "url": "https://www.mmamania.com/latest-news/489726/conor-mcgregor-still-haunted-by-heartbreaking-ufc-329-injury-its-something-im-still-dealing-with-traumatically",
-     "source": "MMA Mania"
-    },
-    {
-     "title": "Conor McGregor Opens Up About Lingering Regret From Max Holloway Loss at UFC 329",
-     "url": "https://sports.yahoo.com/mma/articles/conor-mcgregor-opens-lingering-regret-045952162.html",
-     "source": "Yahoo Sports"
+     "title": "Bydrift, Tromsø | Har brukt strøgrus for 522.000 på en uke",
+     "url": "https://www.nordlys.no/har-brukt-strogrus-for-522-000-pa-en-uke/s/80-34-55053",
+     "source": "Nordlys"
     }
    ]
   },
@@ -988,14 +974,14 @@
      "source": "fosna-folket.no"
     },
     {
-     "title": "Frykter at noen skal falle ned – fylket vet ikke når røret kan skiftes",
-     "url": "https://www.fosna-folket.no/nyheter/n/j3Bp7o/frykter-at-noen-skal-falle-ned-fylket-vet-ikke-naar-roeret-kan-skiftes",
-     "source": "fosna-folket.no"
-    },
-    {
      "title": "Luke 5: Hvem skjuler seg bak maska i dag?",
      "url": "https://www.fosna-folket.no/kultur/n/9Bv5K9/luke-5-hvem-skjuler-seg-bak-maska-i-dag",
      "source": "fosna-folket.no"
+    },
+    {
+     "title": "Klarer du å gjette hvem som gjemmer seg bak masken?",
+     "url": "https://www.saltenposten.no/nyheter/klarer-du-a-gjette-hvem-som-gjemmer-seg-bak-masken/547190",
+     "source": "Saltenposten"
     }
    ]
   },
@@ -1048,54 +1034,6 @@
    ]
   },
   {
-   "term": "oljefondet",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Oljefondet handler for 11,5 mrd.",
-     "url": "https://e24.no/boers-og-finans/i/OyQexk/oljefondet-handler-for-11-5-mrd",
-     "source": "E24"
-    },
-    {
-     "title": "Oljefondet kjøper tre britiske kjøpesentre for 11,5 milliarder",
-     "url": "https://handelswatch.no/nyheter/senter_eiendom/article19897099.ece",
-     "source": "HandelsWatch"
-    },
-    {
-     "title": "Oljefondet investerer stort i britiske kjøpesentre",
-     "url": "https://www.adressa.no/nyheter/innenriks/i/GPan4V/oljefondet-investerer-stort-i-britiske-kjoepesentre",
-     "source": "adressa.no"
-    }
-   ]
-  },
-  {
-   "term": "maria saceanu",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
-     "url": "https://www.bbc.com/news/articles/c98r7mne5pxyo",
-     "source": "BBC"
-    },
-    {
-     "title": "20-year-old former forensics student became obsessed with the TV show Dexter, now he’s been sentenced after carrying out a ‘copycat fantasy’",
-     "url": "https://www.yahoo.com/news/us/articles/20-old-former-forensics-student-073000464.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Forensics student jailed for life for killing woman in murder plot inspired by TV series \"Dexter\"",
-     "url": "https://www.cbsnews.com/news/dexter-murder-benjamin-day-maria-saceanu/",
-     "source": "CBS News"
-    }
-   ]
-  },
-  {
    "term": "formel 1",
    "countries": [
     "Denmark"
@@ -1103,19 +1041,43 @@
    "traffic": 100,
    "news": [
     {
-     "title": "Sky oder auch RTL für die Formel 1 heute live: Wer zeigt das Qualifying beim GP von Abu Dhabi?",
-     "url": "https://www.spox.com/formel-1/news/nur-sky-oder-auch-rtl-fuer-die-formel-1-heute-live-wer-zeigt-uebertraegt-das-qualifying-der-f1-beim-gp-von-abu-dhabi-im-free-tv-sowie-livestream/bltc3200ba6cbc11acd",
-     "source": "SPOX"
+     "title": "Hadjar besorgt: „Ich wäre fast gecrasht“ im FP2 von Abu Dhabi",
+     "url": "https://blog.f1livepulse.com/de/hadjar-besorgt-ich-waere-fast-gecrasht-im-fp2-von-abu-dhabi",
+     "source": "Formula Live Pulse"
     },
     {
-     "title": "Antonelli winkt Rekord: GP von Abu Dhabi verspricht Spannung",
-     "url": "https://www.blick.ch/sport/formel1/f1-gp-abu-dhabi-zeitplan-mit-allen-startzeiten/tndggp1",
-     "source": "Blick"
+     "title": "Verstappen hofft, in Abu Dhabi den Rückstand auf Mercedes zu verkürzen",
+     "url": "https://www.news.gp/de/verstappen-hofft-in-abu-dhabi-den-ruckstand-auf-mercedes-zu-verkurzen",
+     "source": "www.news.gp"
     },
     {
-     "title": "Formel 1, Qualifying heute live: Die Übertragung am Samstag",
-     "url": "https://www.dazn.com/de-DE/news/motorsport/formel-1-qualifying-heute-live-die-uebertragung-am-samstag/1ovfaeiq97h071bhj77vzjksqw",
-     "source": "DAZN"
+     "title": "Formel 1 Abu Dhabi-GP - 3. Training heute live im Ticker: Hamilton, Leclerc und Co. wollen Bestzeit - Liveticker",
+     "url": "https://www.eurosport.de/formel-1/gp-von-abu-dhabi/2026/3-freies-training_mtc1599468/live-commentary.shtml",
+     "source": "Eurosport"
+    }
+   ]
+  },
+  {
+   "term": "faceoff",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Sabres' Samuelsson out at least a month with lower-body injury",
+     "url": "https://www.sportsnet.ca/nhl/article/sabres-samuelsson-out-at-least-a-month-with-lower-body-injury/",
+     "source": "Sportsnet.ca"
+    },
+    {
+     "title": "Mattias Samuelsson To Miss At Least A Month",
+     "url": "https://www.yardbarker.com/nhl/articles/mattias_samuelsson_to_miss_at_least_a_month/s1_14825_44665789",
+     "source": "Yardbarker"
+    },
+    {
+     "title": "Mattias Samuelsson injury sidelines Buffalo Sabres defenseman for at least a month",
+     "url": "https://sabrenoise.com/mattias-samuelsson-injury-sidelines-buffalo-sabres-defenseman-for-at-least-a-month-01m91xh06jx9",
+     "source": "Sabre Noise"
     }
    ]
   },
@@ -1156,14 +1118,38 @@
      "source": "tagesschau.de"
     },
     {
+     "title": "„Die Abschaffung der Block-Altersteilzeit ist ein schwerer Fehler“",
+     "url": "https://rp-online.de/politik/deutschland/ig-metall-chefin-benner-abschaffung-der-block-altersteilzeit-ist-ein-schwerer-fehler-v1_aid-159382335",
+     "source": "RP Online"
+    },
+    {
      "title": "Rentenreform: Wie Jahrgang 1965 mit 65 abschlagsfrei in Rente könnte – Praxisbeispiel",
      "url": "https://rentenbescheid24.de/rentenreform-wie-jahrgang-1965-mit-65-abschlagsfrei-in-rente-koennte-praxisbeispiel/",
      "source": "rentenbescheid24.de"
+    }
+   ]
+  },
+  {
+   "term": "xrp price",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Is XRP the Best Cryptocurrency You Can Buy Right Now?",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/9104095/is-xrp-the-best-cryptocurrency-you-can-buy-right-now/",
+     "source": "The Globe and Mail"
     },
     {
-     "title": "„Alles wird auf die Schultern der jungen Generationen gelegt“",
-     "url": "https://www.welt.de/politik/video6b13b663d08af517bfabeb99/rentenreform-alles-wird-auf-die-schultern-der-jungen-generationen-gelegt.html",
-     "source": "WELT"
+     "title": "XRP Falls 10.14% In Rout By Investing.com",
+     "url": "https://ca.investing.com/news/cryptocurrency-news/xrp-falls-1014-in-rout-4996544",
+     "source": "Investing.com Canada"
+    },
+    {
+     "title": "XRP’s RSI sits at 24.7, but no reversal is confirmed",
+     "url": "https://cryptonews.net/news/analytics/33851054/",
+     "source": "Cryptonews.net"
     }
    ]
   },
@@ -1188,6 +1174,30 @@
      "title": "“Come Off the Bench”: Jeff Teague Gives Victor Wembanyama’s Spurs Teammate Advice Amid Struggles",
      "url": "https://www.newsbreak.com/essentially-sports-363861119/5047800581442-come-off-the-bench-jeff-teague-gives-victor-wembanyama-s-spurs-teammate-advice-amid-struggles",
      "source": "NewsBreak: Local News & Alerts"
+    }
+   ]
+  },
+  {
+   "term": "kieran culkin",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Kieran Culkin Pursued Broadway Role for Eight Years",
+     "url": "https://cwibc.co.id/en/culkin-broadway-dream-role",
+     "source": "cwibc.co.id"
+    },
+    {
+     "title": "Kieran Culkin Rejects Succession Spinoff and Plans Jesse Armstrong Film",
+     "url": "https://demokratis.co.id/en/kieran-culkin-succession-spinoff",
+     "source": "Demokratis.co.id"
+    },
+    {
+     "title": "Kieran Culkin Explains His Caesar Flickerman Role in Hunger Games",
+     "url": "https://peradaban.id/en/culkin-caesar-flickerman-hunger-games",
+     "source": "Peradaban.id"
     }
    ]
   }
