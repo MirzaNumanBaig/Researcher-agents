@@ -18,6 +18,7 @@ Structured memory index. Each entry points to a memory file with full context.
 - [project-state-2026-10.md](project-state-2026-10.md) — 2026-10-28: pipeline v2 merged (klein 4B, two Cloudflare accounts, Usage tab); unproven bits, branch cleanup left to the user, pending items
 
 - [project-state-2026-11-29.md](project-state-2026-11-29.md) — 2026-11-29: audience countries, Zernio social sharing (Pinterest + Threads), Live posts tab, dashboard speed, footer; open items
+- [project-writer-token-cut.md](project-writer-token-cut.md) — 2026-12-06: writer cost cut (one-message prompt, Sonnet, 12 turns); before/after numbers, branch not merged
 - [project-hot-people-movies.md](project-hot-people-movies.md) — 2026-11-11: Openverse + credited news photos, hot people list, movies/box office/critics tabs
 
 ## Reference

@@ -70,6 +70,15 @@ jobs:
         continue-on-error: true
         run: python agents/link_candidates.py "${{ matrix.item.brief }}"
 
+      - name: Build the writer prompt (everything in one message, so the writer needs 1-2 turns instead of about 7)
+        run: |
+          { echo "WRITER_PROMPT<<EOF_WRITER_PROMPT"
+            python agents/build_writer_prompt.py --brief "${{ matrix.item.brief }}" --sources "${{ matrix.item.sources }}" --links "${{ matrix.item.links }}" \
+              --article "$ARTICLE" --wp-status "${{ matrix.item.wp_status }}" --celebrity "${{ matrix.item.celebrity }}" --batch "${{ matrix.item.batch }}"
+            echo "EOF_WRITER_PROMPT"; } >> "$GITHUB_ENV"
+      - name: Hide the project instructions from the Claude writers (they are re-read on every turn and the writer does not need them)
+        run: mkdir -p "$RUNNER_TEMP/stash" && mv CLAUDE.md AGENTS.md .claude "$RUNNER_TEMP/stash/"
+
       - name: "Writer 1: Claude account 1"
         id: c1
         if: env.HAS_CLAUDE1 == 'true'
@@ -78,10 +87,11 @@ jobs:
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          prompt: ${{ env.PROMPT }}
+          prompt: ${{ env.WRITER_PROMPT }}
           claude_args: |
-            --max-turns 30
-            --allowedTools "Read,Write,Edit,Glob,Grep,WebFetch,WebSearch"
+            --model sonnet
+            --max-turns 12
+            --allowedTools "Read,Write,Edit"
       - id: d1
         run: |  # done = the article file exists and is no longer waiting for a rewrite
           if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE"; then echo done=true; else echo done=false; fi >> "$GITHUB_OUTPUT"
@@ -94,10 +104,11 @@ jobs:
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_2 }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          prompt: ${{ env.PROMPT }}
+          prompt: ${{ env.WRITER_PROMPT }}
           claude_args: |
-            --max-turns 30
-            --allowedTools "Read,Write,Edit,Glob,Grep,WebFetch,WebSearch"
+            --model sonnet
+            --max-turns 12
+            --allowedTools "Read,Write,Edit"
       - id: d2
         run: |  # done = the article file exists and is no longer waiting for a rewrite
           if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE"; then echo done=true; else echo done=false; fi >> "$GITHUB_OUTPUT"
@@ -110,13 +121,18 @@ jobs:
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_3 }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          prompt: ${{ env.PROMPT }}
+          prompt: ${{ env.WRITER_PROMPT }}
           claude_args: |
-            --max-turns 30
-            --allowedTools "Read,Write,Edit,Glob,Grep,WebFetch,WebSearch"
+            --model sonnet
+            --max-turns 12
+            --allowedTools "Read,Write,Edit"
       - id: d3
         run: |  # done = the article file exists and is no longer waiting for a rewrite
           if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE"; then echo done=true; else echo done=false; fi >> "$GITHUB_OUTPUT"
+
+      - name: Restore the project instructions
+        if: always()
+        run: mv "$RUNNER_TEMP"/stash/* "$RUNNER_TEMP"/stash/.claude . 2>/dev/null || true
 
       - name: "Writer 4: OpenAI Codex (if every Claude account failed)"
         if: steps.d3.outputs.done != 'true' && env.HAS_CODEX == 'true'
