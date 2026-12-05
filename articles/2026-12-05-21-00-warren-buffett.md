@@ -24,6 +24,7 @@ wp_id: 4926
 wp_link: "https://moduscarry.com/warren-buffett-money-lessons/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
