@@ -25,6 +25,7 @@ wp_id: 4908
 wp_link: "https://moduscarry.com/david-walliams-room-on-the-broom-2/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
