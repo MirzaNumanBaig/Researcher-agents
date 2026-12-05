@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-21",
-   "time": "2026-11-21T00:45:04+00:00",
-   "batch": "2026-11-21 11:00",
-   "celebrity": "Brendan Fraser",
-   "article": "2026-11-21-11-00-brendan-fraser.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 22,
-   "output_tokens": 5284,
-   "cache_read_tokens": 405049,
-   "cache_write_tokens": 28613,
-   "turns": 14,
-   "seconds": 40,
-   "cost_usd": 0.208
-  },
-  {
-   "date": "2026-11-21",
    "time": "2026-11-21T00:46:31+00:00",
    "batch": "2026-11-21 11:00",
    "celebrity": "Catherine O'Hara",
@@ -23999,6 +23983,22 @@
    "turns": 6,
    "seconds": 8,
    "cost_usd": 0.1052
+  },
+  {
+   "date": "2026-12-05",
+   "time": "2026-12-05T10:44:46+00:00",
+   "batch": "2026-12-05 21:00",
+   "celebrity": "Rebel Wilson",
+   "article": "2026-12-05-21-00-rebel-wilson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 1268,
+   "cache_read_tokens": 128154,
+   "cache_write_tokens": 26186,
+   "turns": 7,
+   "seconds": 11,
+   "cost_usd": 0.1304
   }
  ]
 }
