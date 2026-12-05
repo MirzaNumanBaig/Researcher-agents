@@ -24,6 +24,7 @@ wp_id: 4741
 wp_link: "https://moduscarry.com/denis-villeneuve-dune-part-three-oscars/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
