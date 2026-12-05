@@ -23,6 +23,7 @@ wp_id: 4945
 wp_link: "https://moduscarry.com/inde-navarrette-independent-spirit-award/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

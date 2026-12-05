@@ -23,6 +23,7 @@ wp_id: 4949
 wp_link: "https://moduscarry.com/jason-sudeikis-gta-6-richard-bastion/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

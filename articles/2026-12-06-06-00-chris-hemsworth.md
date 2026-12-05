@@ -24,6 +24,7 @@ wp_id: 4937
 wp_link: "https://moduscarry.com/johnson-wen-chris-hemsworth/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
