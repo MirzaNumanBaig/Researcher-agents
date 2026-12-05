@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-20",
-   "time": "2026-11-20T18:42:23+00:00",
-   "batch": "2026-11-21 05:00",
-   "celebrity": "Georgina Baillie",
-   "article": "2026-11-21-05-00-georgina-baillie.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 1754,
-   "cache_read_tokens": 196551,
-   "cache_write_tokens": 24274,
-   "turns": 9,
-   "seconds": 18,
-   "cost_usd": 0.1345
-  },
-  {
-   "date": "2026-11-20",
    "time": "2026-11-20T18:44:25+00:00",
    "batch": "2026-11-21 05:00",
    "celebrity": "Heath Ledger",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 29,
    "cost_usd": 0.1826
+  },
+  {
+   "date": "2026-12-05",
+   "time": "2026-12-05T02:31:03+00:00",
+   "batch": "2026-12-05 12:00",
+   "celebrity": "Seth Rogen",
+   "article": "2026-12-05-12-00-seth-rogen.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 3922,
+   "cache_read_tokens": 139613,
+   "cache_write_tokens": 35104,
+   "turns": 7,
+   "seconds": 26,
+   "cost_usd": 0.1938
   }
  ]
 }
