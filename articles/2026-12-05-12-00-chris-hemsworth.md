@@ -26,6 +26,7 @@ wp_id: 4872
 wp_link: "https://moduscarry.com/chris-hemsworth-gold-coast-lunge-charged/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
