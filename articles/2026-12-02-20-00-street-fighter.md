@@ -26,6 +26,7 @@ image_alt: "Street Fighter: Street Fighter Fans Pick Their Next Watch After Digi
 image_credit: "Image: <a href=\"https://www.sweetyhigh.com/read/27-street-fighter-2026-quotes-to-use-as-instagram-captions\" rel=\"nofollow noopener\">sweetyhigh.com</a> (cropped)"
 wp_media_id: 4861
 wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-20-00-street-fighter-768x432.webp"
+embed_checked: 1
 ---
 
 **Quick summary**

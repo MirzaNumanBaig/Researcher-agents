@@ -24,6 +24,7 @@ image_alt: "Scarlett Johansson: Scarlett Johansson at the 64th annual New York F
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-071_(cropped_II).jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-071_(cropped_II).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 wp_media_id: 4857
 wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-02-20-00-scarlett-johansson-768x432.webp"
+embed_checked: 1
 ---
 
 **Quick summary**
