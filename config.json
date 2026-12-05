@@ -99,7 +99,8 @@
     "Cobie Smulders",
     "Dan Houser",
     "Ann Hjort",
-    "Warren Buffett"
+    "Warren Buffett",
+    "Lacey Turner"
   ],
   "general_feeds": [
     "https://www.theguardian.com/au/culture/rss",
@@ -403,24 +404,7 @@
   "max_age_hours": 48,
   "headline_must_name": true,
   "ai_images": false,
-  "embed_accounts": [
-    "netflix",
-    "netflixfilm",
-    "marvel",
-    "marvelstudios",
-    "a24",
-    "hbo",
-    "max",
-    "disney",
-    "disneystudios",
-    "universalpictures",
-    "warnerbros",
-    "sonypictures",
-    "paramountpics",
-    "primevideo",
-    "applestudios",
-    "neonrated"
-  ],
+  "embed_accounts": ["netflix", "netflixfilm", "marvel", "marvelstudios", "a24", "hbo", "max", "disney", "disneystudios", "universalpictures", "warnerbros", "sonypictures", "paramountpics", "primevideo", "applestudios", "neonrated"],
   "image_pipeline": {
     "enabled": true,
     "real_photos": true,
@@ -483,7 +467,8 @@
     "Brave New Love": "2026-11-25",
     "Dan Houser": "2026-12-02",
     "Ann Hjort": "2026-12-04",
-    "Warren Buffett": "2026-12-04"
+    "Warren Buffett": "2026-12-04",
+    "Lacey Turner": "2026-12-05"
   },
   "movies": [
     "The Take",
@@ -592,7 +577,8 @@
     "Cobie Smulders": "Canada",
     "Dan Houser": "UK",
     "Ann Hjort": "Denmark",
-    "Warren Buffett": "USA"
+    "Warren Buffett": "USA",
+    "Lacey Turner": "UK"
   },
   "social": {
     "enabled": true,
