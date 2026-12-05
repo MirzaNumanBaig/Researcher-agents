@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Dunesday: Dune 3 vs Avengers Doomsday"
 seo_description: "Denis Villeneuve says he hopes the Dunesday clash of Dune: Part Three and Avengers: Doomsday on 18 December will be a celebration of cinema."
 focus_keyword: "Denis Villeneuve Dunesday"
 permalink: "denis-villeneuve-dunesday"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 12:00"
 celebrity: "Denis Villeneuve"
@@ -14,6 +14,15 @@ tags: ["Denis Villeneuve", "Marvel Studios", "Box Office"]
 image_prompt: "A grand empty cinema auditorium with two glowing screens side by side, one showing a desert dune landscape, warm light, dusk mood."
 sources:
   - "https://deadline.com/2026/12/dunesday-denis-villeneuve-dune-part-three-avengers-doomsday-releases-1237240958/"
+image: "images/2026-12-05-12-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: _MG_6742.jpg"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Tabercil from Canadian</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4875
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-12-00-denis-villeneuve-768x432.webp"
+wp_id: 4876
+wp_link: "https://moduscarry.com/denis-villeneuve-dunesday-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

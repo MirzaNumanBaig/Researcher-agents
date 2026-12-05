@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Bond: Zendaya Teases Possible Role"
 seo_description: "Robert Pattinson's Bond debut drew a playful answer from Zendaya at the Dune: Part Three premiere. Here is what she said and what comes next."
 focus_keyword: "Robert Pattinson Bond"
 permalink: "robert-pattinson-bond-zendaya"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 12:00"
 celebrity: "Robert Pattinson"
@@ -15,6 +15,15 @@ image_prompt: "An empty premiere red carpet at night under bright spotlights, wi
 sources:
   - "https://people.com/zendaya-on-possibly-joining-robert-pattinson-in-the-next-james-bond-movie-12331869"
   - "https://en.wikipedia.org/wiki/The_Take_(2027_film)"
+image: "images/2026-12-05-12-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson and director Lance Oppenheim attend the \u2018Primetime\u2019 premiere during the 83rd Venice International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Lance_Oppenheim_2026_portrait_(3x4_cropped).jpg\" rel=\"noopener\">Colleen Sturtevant</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Lance_Oppenheim_2026_portrait_(3x4_cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4893
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-12-00-robert-pattinson-768x432.webp"
+wp_id: 4894
+wp_link: "https://moduscarry.com/robert-pattinson-bond-zendaya/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

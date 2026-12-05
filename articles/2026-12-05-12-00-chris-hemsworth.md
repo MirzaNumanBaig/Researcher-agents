@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Gold Coast Lunge: Man Charged"
 seo_description: "A man has been charged with public nuisance after the Chris Hemsworth Gold Coast lunge at an Avengers: Doomsday event. Here is what police and witnesses said."
 focus_keyword: "Chris Hemsworth Gold Coast lunge"
 permalink: "chris-hemsworth-gold-coast-lunge-charged"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 12:00"
 celebrity: "Chris Hemsworth"
@@ -17,6 +17,15 @@ sources:
   - "https://www.latimes.com/entertainment-arts/story/2026-12-04/doomsday-chris-hemsworth-dodges-familiar-red-carpet-crasher"
   - "https://www.newsweek.com/entertainment/johnson-wens-past-celebrity-targets-as-lunge-at-chris-hemsworth-goes-viral-12794958"
   - "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/chris-hemsworths-avengers-doomsday-event-disrupted-as-man-jumps-barricade-serial-prankster-previously-arrested-for-same-stunt-with-ariana-grande-katy-perry-and-virat-kohli/articleshow/136466721.cms"
+image: "images/2026-12-05-12-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/14616166817\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/14616166817\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4871
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-12-00-chris-hemsworth-768x432.webp"
+wp_id: 4872
+wp_link: "https://moduscarry.com/chris-hemsworth-gold-coast-lunge-charged/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

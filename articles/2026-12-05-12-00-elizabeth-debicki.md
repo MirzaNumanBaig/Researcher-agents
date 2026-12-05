@@ -5,7 +5,7 @@ seo_title: "Elizabeth Debicki Purple Gown at Cliff Booth Paris Premiere"
 seo_description: "Elizabeth Debicki wore a custom purple Tom Ford gown to the Cliff Booth Paris premiere beside Brad Pitt. Here is what she wore and why it stood out."
 focus_keyword: "Elizabeth Debicki purple gown"
 permalink: "elizabeth-debicki-purple-gown"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 12:00"
 celebrity: "Elizabeth Debicki"
@@ -14,6 +14,15 @@ tags: ["Elizabeth Debicki", "Brad Pitt", "Red carpet", "Fashion", "Tom Ford"]
 image_prompt: "A grand Parisian cinema facade at night with a long red carpet, warm marquee lights and a soft purple glow."
 sources:
   - "https://www.redcarpet-fashionawards.com/2026/12/04/elizabeth-debicki-steps-outside-her-style-comfort-zone-at-the-cliff-booth-paris-premiere/"
+image: "images/2026-12-05-12-00-elizabeth-debicki.webp"
+image_alt: "Elizabeth Debicki: Elizabeth Debicki Wears Purple Tom Ford in Paris"
+image_credit: "Image: <a href=\"https://www.redcarpet-fashionawards.com/2026/12/04/elizabeth-debicki-steps-outside-her-style-comfort-zone-at-the-cliff-booth-paris-premiere/\" rel=\"nofollow noopener\">Red Carpet Fashion Awards</a> (cropped)"
+wp_media_id: 4879
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-12-00-elizabeth-debicki-768x432.webp"
+wp_id: 4880
+wp_link: "https://moduscarry.com/elizabeth-debicki-purple-gown/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

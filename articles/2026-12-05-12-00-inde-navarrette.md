@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette Actors Night: Cavalli Dress, Awards Buzz"
 seo_description: "Inde Navarrette Actors Night look: a sequinned Roberto Cavalli dress at the Chateau Marmont as Obsession builds awards-season momentum."
 focus_keyword: "Inde Navarrette Actors Night"
 permalink: "inde-navarrette-actors-night"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 12:00"
 celebrity: "Inde Navarrette"
@@ -15,6 +15,15 @@ image_prompt: "A candlelit courtyard at night with a glowing Christmas tree, gol
 sources:
   - "https://www.yahoo.com/entertainment/celebrity/articles/rita-ora-inde-navarrette-more-230521622.html"
   - "https://www.harpersbazaar.com/celebrity/latest/a74614408/inde-navarrette-lbd-roberto-cavalli-actors-night-red-carpet-photos/"
+image: "images/2026-12-05-12-00-inde-navarrette.webp"
+image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03_(cropped).jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4883
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-12-00-inde-navarrette-768x432.webp"
+wp_id: 4884
+wp_link: "https://moduscarry.com/inde-navarrette-actors-night/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

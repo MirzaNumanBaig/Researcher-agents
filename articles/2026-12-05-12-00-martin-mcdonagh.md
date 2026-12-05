@@ -5,7 +5,7 @@ seo_title: "Martin McDonagh Critics Choice Nominations: Wild Horse Nine"
 seo_description: "Martin McDonagh has two Critics Choice nominations, and Wild Horse Nine has seven in all. See who else is nominated and when the winners are announced."
 focus_keyword: "Martin McDonagh Critics Choice"
 permalink: "martin-mcdonagh-critics-choice"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 12:00"
 celebrity: "Martin McDonagh"
@@ -14,6 +14,15 @@ tags: ["Martin McDonagh", "Wild Horse Nine", "Sam Rockwell"]
 image_prompt: "An empty awards ceremony stage with gold curtains, a lone microphone and rows of empty seats in warm evening light."
 sources:
   - "https://www.scannain.com/irish/critics-choice-awards-2027-irish-nominees/"
+image: "images/2026-12-05-12-00-martin-mcdonagh.webp"
+image_alt: "Martin McDonagh: Martin McDonagh, director, at 82nd Venice International Film Festival in Venice, Italy for the film Wild Horse Nine."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7_(cropped_3x4).jpg\" rel=\"noopener\">LucaFazPhoto</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7_(cropped_3x4).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4889
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-12-00-martin-mcdonagh-768x432.webp"
+wp_id: 4890
+wp_link: "https://moduscarry.com/martin-mcdonagh-critics-choice/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

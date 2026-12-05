@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried SNL Host and Critics Choice Nomination"
 seo_description: "Amanda Seyfried hosts SNL for the first time on 5 December after a Critics Choice nomination for You Can See Everything. Here is what to know."
 focus_keyword: "Amanda Seyfried SNL"
 permalink: "amanda-seyfried-snl-critics-choice"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 12:00"
 celebrity: "Amanda Seyfried"
@@ -17,6 +17,15 @@ sources:
   - "https://www.usatoday.com/story/entertainment/movies/2026/12/04/critics-choice-awards-2027-nominations/93084031007/"
   - "https://www.thecut.com/article/amanda-seyfried-heard-her-ycse-lips-are-slightly-iconic.html"
   - "https://ew.com/amanda-seyfried-makes-nsfw-remark-about-billy-evans-penis-to-seth-rogen-12337902"
+image: "images/2026-12-05-12-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried, actor, at the 2025 Toronto International Film Festival (TIFF) for the movie The Testament of Ann Lee ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._03.jpg\" rel=\"noopener\">Sara Komatsu</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._03.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4867
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-12-00-amanda-seyfried-768x432.webp"
+wp_id: 4868
+wp_link: "https://moduscarry.com/amanda-seyfried-snl-critics-choice/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

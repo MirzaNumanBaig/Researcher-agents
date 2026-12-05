@@ -5,7 +5,7 @@ seo_title: "Sylvester Stallone Golden Globes Speech: DeMille Return"
 seo_description: "Sylvester Stallone returns to the Golden Globes for the DeMille Award, a decade after his Creed speech about his family. Here is what comes next."
 focus_keyword: "Sylvester Stallone Golden Globes speech"
 permalink: "stallone-golden-globes-speech-demille"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 12:00"
 celebrity: "Sylvester Stallone"
@@ -16,6 +16,15 @@ sources:
   - "https://www.womansworld.com/entertainment/celebrities/sylvester-stallones-sweetest-golden-globes-moment-was-about-his-wife"
   - "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/sylvester-stallone-cecil-demille-award"
   - "https://twaslnews1.twaslnews.com/8854353/"
+image: "images/2026-12-05-12-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/7588426252\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/7588426252\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4899
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-12-00-sylvester-stallone-768x432.webp"
+wp_id: 4900
+wp_link: "https://moduscarry.com/stallone-golden-globes-speech-demille/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

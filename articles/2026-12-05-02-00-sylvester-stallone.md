@@ -23,6 +23,7 @@ wp_id: 4828
 wp_link: "https://moduscarry.com/sylvester-stallone-the-steps-memoir/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

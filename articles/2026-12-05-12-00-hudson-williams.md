@@ -5,7 +5,7 @@ seo_title: "Hudson Williams Grindr Hottest Man 2026: Full Top Five"
 seo_description: "Hudson Williams is Grindr's Hottest Man of 2026. See who finished behind the Heated Rivalry star and what the app's Unwrapped vote does and doesn't show."
 focus_keyword: "Hudson Williams Grindr Hottest Man"
 permalink: "hudson-williams-grindr-hottest-man"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 12:00"
 celebrity: "Hudson Williams"
@@ -14,6 +14,15 @@ tags: ["Hudson Williams", "Heated Rivalry", "Connor Storrie", "Tom Holland", "Ro
 image_prompt: "A glowing phone on a dark bar table beside a golden trophy, soft neon light and city lights blurred in the background."
 sources:
   - "https://www.edgemedianetwork.com/story/172596/heated-rivalrys-hudson-williams-takes-the-crown-as-grindrs-hottest-man-of-2026"
+image: "images/2026-12-05-12-00-hudson-williams.webp"
+image_alt: "Hudson Williams: Hudson Williams during Making Waves at TIFF2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(17).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(17).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4881
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-12-00-hudson-williams-768x432.webp"
+wp_id: 4882
+wp_link: "https://moduscarry.com/hudson-williams-grindr-hottest-man-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

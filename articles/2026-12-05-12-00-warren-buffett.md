@@ -5,7 +5,7 @@ seo_title: "Warren Buffett Investment Strategy: Simple but Hard to Copy"
 seo_description: "Warren Buffett's investment strategy sounds simple, yet few matched it. See how value investing and the moat idea shaped Australian fund managers."
 focus_keyword: "Warren Buffett investment strategy"
 permalink: "warren-buffett-investment-strategy"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-05 12:00"
 celebrity: "Warren Buffett"
@@ -14,6 +14,15 @@ tags: ["Warren Buffett", "Berkshire Hathaway", "Obituary"]
 image_prompt: "A stone castle surrounded by a wide moat at dawn, soft mist over the water and a single lit window in the tower."
 sources:
   - "https://www.abc.net.au/news/2026-12-05/warren-buffet-simple-investment-strategy/107461590"
+image: "images/2026-12-05-12-00-warren-buffett.webp"
+image_alt: "Warren Buffett: Warren Buffett's Simple Strategy and Why It Was Hard to Copy"
+image_credit: "Image: <a href=\"https://www.abc.net.au/news/2026-12-05/warren-buffet-simple-investment-strategy/107461590\" rel=\"nofollow noopener\">abc.net.au</a> (cropped)"
+wp_media_id: 4903
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-05-12-00-warren-buffett-768x432.webp"
+wp_id: 4904
+wp_link: "https://moduscarry.com/warren-buffett-investment-strategy/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
