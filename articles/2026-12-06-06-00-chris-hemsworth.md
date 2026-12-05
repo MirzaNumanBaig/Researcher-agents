@@ -5,7 +5,7 @@ seo_title: "Johnson Wen Chris Hemsworth: Who He Is and What Happened"
 seo_description: "Johnson Wen rushed Chris Hemsworth at the Avengers: Doomsday event on the Gold Coast. Here is who he is, the charge he faces and his earlier stunts."
 focus_keyword: "Johnson Wen Chris Hemsworth"
 permalink: "johnson-wen-chris-hemsworth"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-06 06:00"
 celebrity: "Chris Hemsworth"
@@ -15,6 +15,15 @@ image_prompt: "A red carpet at a shopping centre at dusk, crowd barriers and cam
 sources:
   - "https://nz.news.yahoo.com/johnson-wen-chris-hemsworth-ariana-211527832.html"
   - "https://www.tmz.com/2026/12/04/chris-hemsworth-nearly-attacked-at-avengers-event/"
+image: "images/2026-12-06-06-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/14615968870\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/14615968870\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4936
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-06-06-00-chris-hemsworth-768x432.webp"
+wp_id: 4937
+wp_link: "https://moduscarry.com/johnson-wen-chris-hemsworth/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

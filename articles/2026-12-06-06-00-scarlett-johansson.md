@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Ray Gunn: Limited Release, Oscar Buzz"
 seo_description: "Scarlett Johansson's Ray Gunn is in select cinemas with an 89% Rotten Tomatoes score and Oscar buzz, ahead of its Netflix debut on 18 December."
 focus_keyword: "Scarlett Johansson Ray Gunn"
 permalink: "scarlett-johansson-ray-gunn-oscar-buzz"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-06 06:00"
 celebrity: "Scarlett Johansson"
@@ -14,6 +14,15 @@ tags: ["Scarlett Johansson", "Sam Rockwell", "Netflix"]
 image_prompt: "A neon-lit retrofuturistic city street at night with a glowing cinema marquee and rain-slick pavement, in a noir mood."
 sources:
   - "https://www.comingsoon.net/movies/news/2238258-scarlett-johansson-new-sci-fi-thriller-blade-runner"
+image: "images/2026-12-06-06-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson at the 64th annual New York Film Festival at Film at Lincoln Center"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-077.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-077.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4964
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-06-06-00-scarlett-johansson-768x432.webp"
+wp_id: 4965
+wp_link: "https://moduscarry.com/scarlett-johansson-ray-gunn-oscar-buzz/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

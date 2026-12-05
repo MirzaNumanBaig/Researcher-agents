@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Primetime Rain Scene: Three Hours to Shoot"
 seo_description: "The Robert Pattinson Primetime rain scene took three hours to get right, says its cinematographer. Plus a New York lookalike contest this Sunday."
 focus_keyword: "Robert Pattinson Primetime rain scene"
 permalink: "robert-pattinson-primetime-rain-scene"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-06 06:00"
 celebrity: "Robert Pattinson"
@@ -17,6 +17,15 @@ sources:
   - "https://www.timeout.com/newyork/news/a-robert-pattinson-lookalike-contest-is-coming-to-nyc-this-weekend-celebrating-the-bond-actors-biggest-year-yet-120526"
   - "https://en.wikipedia.org/wiki/Primetime_(film)"
   - "https://en.wikipedia.org/wiki/The_Take_(2027_film)"
+image: "images/2026-12-06-06-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Actor Robert Pattinson at the 75th Berlin International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65808.jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65808.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4960
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-06-06-00-robert-pattinson-768x432.webp"
+wp_id: 4961
+wp_link: "https://moduscarry.com/robert-pattinson-primetime-rain-scene/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

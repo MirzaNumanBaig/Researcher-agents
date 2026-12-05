@@ -5,7 +5,7 @@ seo_title: "Jason Sudeikis GTA 6 Role: Richard Bastion Explained"
 seo_description: "Jason Sudeikis GTA 6 role explained: he voices talk-show host Richard Bastion, a character he first played in GTA 4, alongside SNL colleagues."
 focus_keyword: "Jason Sudeikis GTA 6"
 permalink: "jason-sudeikis-gta-6-richard-bastion"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-06 06:00"
 celebrity: "Jason Sudeikis"
@@ -14,6 +14,15 @@ tags: ["Jason Sudeikis", "GTA 6", "Ted Lasso", "Saturday Night Live"]
 image_prompt: "A dim car interior at night with a glowing radio dial and a neon-lit coastal highway through the windscreen"
 sources:
   - "https://www.tvline.com/2332042/ted-lasso-star-jason-sudeikis-gta-6-role-explained/"
+image: "images/2026-12-06-06-00-jason-sudeikis.webp"
+image_alt: "Jason Sudeikis: Jason Sudeikis 2011 Shankbone 2"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/27865228@N06/5678575422\" rel=\"noopener\">david_shankbone</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" rel=\"noopener\">Public domain</a>, via <a href=\"https://www.flickr.com/photos/27865228@N06/5678575422\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4948
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-06-06-00-jason-sudeikis-768x432.webp"
+wp_id: 4949
+wp_link: "https://moduscarry.com/jason-sudeikis-gta-6-richard-bastion/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

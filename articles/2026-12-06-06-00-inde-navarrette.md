@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette Independent Spirit Award Nomination"
 seo_description: "Inde Navarrette earns an Independent Spirit Award nomination for Best Lead Performance in Obsession. See the rivals and when winners are announced."
 focus_keyword: "Inde Navarrette Independent Spirit Award"
 permalink: "inde-navarrette-independent-spirit-award"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-06 06:00"
 celebrity: "Inde Navarrette"
@@ -14,6 +14,15 @@ tags: ["Inde Navarrette", "X-Men", "Marvel"]
 image_prompt: "An empty awards ceremony stage at night with a golden trophy on a podium under warm spotlights and rows of empty seats"
 sources:
   - "https://www.thehorrorlounge.com/post/inde-navarrette-earns-an-independent-spirit-awards-nomination-for-obsession-while-horror-lands-seve"
+image: "images/2026-12-06-06-00-inde-navarrette.webp"
+image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_02_(cropped).jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_02_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4944
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-06-06-00-inde-navarrette-768x432.webp"
+wp_id: 4945
+wp_link: "https://moduscarry.com/inde-navarrette-independent-spirit-award/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
