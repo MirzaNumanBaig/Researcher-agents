@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-20",
-   "time": "2026-11-20T10:42:48+00:00",
-   "batch": "2026-11-20 20:00",
-   "celebrity": "Tommy Wirkola",
-   "article": "2026-11-20-20-00-tommy-wirkola.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3307,
-   "cache_read_tokens": 116736,
-   "cache_write_tokens": 24103,
-   "turns": 7,
-   "seconds": 25,
-   "cost_usd": 0.1413
-  },
-  {
-   "date": "2026-11-20",
    "time": "2026-11-20T10:43:40+00:00",
    "batch": "2026-11-19 12:00",
    "celebrity": "Dane Cook",
@@ -23999,6 +23983,22 @@
    "turns": 6,
    "seconds": 9,
    "cost_usd": 0.118
+  },
+  {
+   "date": "2026-12-05",
+   "time": "2026-12-05T02:05:20+00:00",
+   "batch": "2026-12-05 12:00",
+   "celebrity": "Justine Lupe",
+   "article": "2026-12-05-12-00-justine-lupe.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 804,
+   "cache_read_tokens": 82894,
+   "cache_write_tokens": 21608,
+   "turns": 6,
+   "seconds": 7,
+   "cost_usd": 0.1029
   }
  ]
 }
