@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-20",
-   "time": "2026-11-20T19:03:38+00:00",
-   "batch": "2026-11-21 05:00",
-   "celebrity": "Martin McDonagh",
-   "article": "2026-11-21-05-00-martin-mcdonagh.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 10,
-   "output_tokens": 3996,
-   "cache_read_tokens": 159674,
-   "cache_write_tokens": 27466,
-   "turns": 8,
-   "seconds": 31,
-   "cost_usd": 0.166
-  },
-  {
-   "date": "2026-11-20",
    "time": "2026-11-20T19:06:37+00:00",
    "batch": "2026-11-21 05:00",
    "celebrity": "Martin Short",
@@ -23999,6 +23983,22 @@
    "turns": 8,
    "seconds": 9,
    "cost_usd": 0.1243
+  },
+  {
+   "date": "2026-12-05",
+   "time": "2026-12-05T10:13:47+00:00",
+   "batch": "2026-12-05 21:00",
+   "celebrity": "Amanda Seyfried",
+   "article": "2026-12-05-21-00-amanda-seyfried.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 10,
+   "output_tokens": 1357,
+   "cache_read_tokens": 168809,
+   "cache_write_tokens": 26891,
+   "turns": 8,
+   "seconds": 12,
+   "cost_usd": 0.1382
   }
  ]
 }
