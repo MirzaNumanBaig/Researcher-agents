@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-21",
-   "time": "2026-11-21T01:08:51+00:00",
-   "batch": "2026-11-21 11:00",
-   "celebrity": "Michael J. Fox",
-   "article": "2026-11-21-11-00-michael-j-fox.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3808,
-   "cache_read_tokens": 122483,
-   "cache_write_tokens": 28149,
-   "turns": 7,
-   "seconds": 27,
-   "cost_usd": 0.1631
-  },
-  {
-   "date": "2026-11-21",
    "time": "2026-11-21T01:10:39+00:00",
    "batch": "2026-11-21 11:00",
    "celebrity": "Nathan Fielder",
@@ -23999,6 +23983,22 @@
    "turns": 7,
    "seconds": 24,
    "cost_usd": 0.1516
+  },
+  {
+   "date": "2026-12-05",
+   "time": "2026-12-05T19:08:22+00:00",
+   "batch": "2026-12-06 06:00",
+   "celebrity": "Amanda Seyfried",
+   "article": "2026-12-06-06-00-amanda-seyfried.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 1483,
+   "cache_read_tokens": 126210,
+   "cache_write_tokens": 25306,
+   "turns": 7,
+   "seconds": 13,
+   "cost_usd": 0.1288
   }
  ]
 }
