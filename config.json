@@ -392,7 +392,7 @@
   "wp_default_status": "publish",
   "article_batches_back": 2,
   "min_outlets": 2,
-  "single_source_ok": [],
+  "single_source_ok": ["Variety", "Deadline", "The Hollywood Reporter", "BBC", "The Guardian", "The Independent", "People.com", "Page Six", "USA Today", "Forbes", "Entertainment Weekly", "Nine.com.au", "The Daily Telegraph", "Rolling Stone", "Vulture", "The New York Times", "TheWrap", "Billboard", "E! News", "Us Weekly", "Herald Sun", "The Age", "7NEWS", "Vanity Fair"],
   "updates": {"enabled": true, "max_age_hours": 24, "min_new_outlets": 2, "max_per_run": 3, "max_per_article": 1},
   "max_articles_per_run": 50,
   "site": {
