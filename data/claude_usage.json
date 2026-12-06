@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-21",
-   "time": "2026-11-21T08:39:35+00:00",
-   "batch": "2026-11-21 18:00",
-   "celebrity": "Scarlett Johansson",
-   "article": "2026-11-21-18-00-scarlett-johansson.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 16,
-   "output_tokens": 4832,
-   "cache_read_tokens": 230960,
-   "cache_write_tokens": 28139,
-   "turns": 12,
-   "seconds": 53,
-   "cost_usd": 0.2003
-  },
-  {
-   "date": "2026-11-21",
    "time": "2026-11-21T08:41:52+00:00",
    "batch": "2026-11-21 18:00",
    "celebrity": "Sylvester Stallone",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 19,
    "cost_usd": 0.1113
+  },
+  {
+   "date": "2026-12-06",
+   "time": "2026-12-06T00:30:12+00:00",
+   "batch": "2026-12-06 07:00",
+   "celebrity": "Chris Hemsworth",
+   "article": "2026-12-06-07-00-chris-hemsworth.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 582,
+   "cache_read_tokens": 43341,
+   "cache_write_tokens": 16658,
+   "turns": 2,
+   "seconds": 7,
+   "cost_usd": 0.078
   }
  ]
 }
