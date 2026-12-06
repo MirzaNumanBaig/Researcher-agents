@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried SNL Monologue: Regina George Joke Explained"
 seo_description: "The Amanda Seyfried SNL monologue joked about a Regina George audition in an Elizabeth Holmes voice. See what critics made of her hosting debut."
 focus_keyword: "Amanda Seyfried SNL monologue"
 permalink: "amanda-seyfried-snl-monologue"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-07 05:00"
 celebrity: "Amanda Seyfried"
@@ -19,6 +19,15 @@ sources:
   - "https://www.avclub.com/saturday-night-live-recap-season-52-episode-7"
   - "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-amanda-seyfried-ghost-story-is-scary-bad-1235670483/"
 outlets_n: 6
+image: "images/2026-12-07-05-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried, model, actrs, at 83rd Venice International Film Festival in Venice, Italy for the film Miu Miu Women's Tales ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-1.jpg\" rel=\"noopener\">LucaFazPhoto</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-1.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5010
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-07-05-00-amanda-seyfried-768x432.webp"
+wp_id: 5011
+wp_link: "https://moduscarry.com/amanda-seyfried-snl-monologue/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Dunesday: Jumanji Director Responds"
 seo_description: "Denis Villeneuve Dunesday concerns get a calm reply from Jumanji director Jake Kasdan, as Dune: Part Three meets Avengers: Doomsday on 18 December."
 focus_keyword: "Denis Villeneuve Dunesday"
 permalink: "denis-villeneuve-dunesday-jumanji"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-07 05:00"
 celebrity: "Denis Villeneuve"
@@ -16,6 +16,15 @@ sources:
   - "https://www.cinemablend.com/movies/jumanji-open-world-director-responds-dunesday-amid-denis-villeneuve-concerns"
   - "https://www.imdb.com/news/ni66142754/?ref_=nmnw_art_perm"
 outlets_n: 4
+image: "images/2026-12-07-05-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5014
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-07-05-00-denis-villeneuve-768x432.webp"
+wp_id: 5015
+wp_link: "https://moduscarry.com/denis-villeneuve-dunesday-jumanji/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

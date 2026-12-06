@@ -5,7 +5,7 @@ seo_title: "Sylvester Stallone Anthony Ippolito: 'Surreal' I Play Rocky"
 seo_description: "Sylvester Stallone Anthony Ippolito meet for Variety's Actors on Actors, where Stallone calls watching I Play Rocky 'surreal'. Read what he said."
 focus_keyword: "Sylvester Stallone Anthony Ippolito"
 permalink: "sylvester-stallone-anthony-ippolito"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-07 05:00"
 celebrity: "Sylvester Stallone"
@@ -17,6 +17,15 @@ sources:
   - "https://variety.com/2026/film/features/sylvester-stallone-rocky-anthony-ippolito-interview-1236962040/"
   - "https://www.flickeringmyth.com/daylight-at-30-the-last-time-stallone-led-a-big-budget-studio-blockbuster-in-the-90s/"
 outlets_n: 5
+image: "images/2026-12-07-05-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/4840620570\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/4840620570\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5020
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-07-05-00-sylvester-stallone-768x432.webp"
+wp_id: 5021
+wp_link: "https://moduscarry.com/sylvester-stallone-anthony-ippolito/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
