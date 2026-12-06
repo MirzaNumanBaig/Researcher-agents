@@ -26,6 +26,7 @@ wp_id: 5021
 wp_link: "https://moduscarry.com/sylvester-stallone-anthony-ippolito/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
