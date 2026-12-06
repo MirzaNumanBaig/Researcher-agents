@@ -1,12 +1,20 @@
-"""Print the article queue as JSON (for the GitHub Actions matrix): briefs in the latest batches with no article yet.
+"""Print the article queue as JSON (for the GitHub Actions matrix): briefs in the latest batches with no article yet, then updates for live posts.
 
-config.json: article_batches_back (default 2), max_articles_per_run (default 8), wp_default_status (default "pending").
+config.json: article_batches_back (default 2), max_articles_per_run (default 8), wp_default_status (default "pending"),
+min_outlets (default 2: a story needs this many different outlets before it is written; `single_source_ok` lists outlets allowed alone),
+updates {enabled, max_age_hours 24, min_new_outlets 2, max_per_run 3, max_per_article 1}.
 An article file of any status (including skipped/rejected) counts as done, so nothing is written twice,
 except `status: rewrite` (set by the dashboard's Rewrite button): those are queued first, from any batch.
+Update: a live post (status sent, published) written from a brief with N outlets (front matter `outlets_n`, stamped by stamp_article.py) is queued again with
+"update": "1" when the brief now has at least N + min_new_outlets outlets, the post is not older than max_age_hours and was not updated max_per_article times yet.
 """
 import json
 import re
+import sys
+from datetime import datetime
 from pathlib import Path
+
+import outlets
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -15,20 +23,41 @@ def slug(text):
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
 
+def front_of(text):
+    return text.split("\n---", 1)[0]
+
+
+def fm(front, key):
+    m = re.search(rf"^{key}: ?(.*)$", front, re.M)
+    v = m.group(1).strip() if m else ""
+    return json.loads(v) if v.startswith('"') else v
+
+
+def hours_between(a, b):
+    f = "%Y-%m-%d %H:%M"
+    try:
+        return (datetime.strptime(b, f) - datetime.strptime(a, f)).total_seconds() / 3600
+    except ValueError:
+        return 10**6
+
+
 def main():
     cfg = json.loads((ROOT / "config.json").read_text())
-    batches = sorted((p for p in (ROOT / "briefs").glob("*") if p.is_dir()), reverse=True)[: cfg.get("article_batches_back", 2)]
-    queue, seen = [], set()
+    all_batches = sorted((p for p in (ROOT / "briefs").glob("*") if p.is_dir()), reverse=True)
+    batches = all_batches[: cfg.get("article_batches_back", 2)]
+    queue, seen, waiting = [], set(), 0
+
+    def item(batch_dir, brief, article, data, update=""):
+        return {"brief": str(brief.relative_to(ROOT)), "article": article, "batch": data["batch"], "celebrity": data["celebrity"],
+                "sources": f"work/{batch_dir.name}-{brief.stem}/sources.md", "links": f"work/{batch_dir.name}-{brief.stem}/links.md",
+                "wp_status": cfg.get("wp_default_status", "pending"), "update": update}
 
     def add(batch_dir, brief, article):
-        data = json.loads(brief.read_text())
-        queue.append({"brief": str(brief.relative_to(ROOT)), "article": article, "batch": data["batch"],
-                      "celebrity": data["celebrity"], "sources": f"work/{batch_dir.name}-{brief.stem}/sources.md", "links": f"work/{batch_dir.name}-{brief.stem}/links.md",
-                      "wp_status": cfg.get("wp_default_status", "pending")})
+        queue.append(item(batch_dir, brief, article, json.loads(brief.read_text())))
         seen.add(article)
 
     for f in sorted((ROOT / "articles").glob("*.md"), reverse=True):
-        if re.search(r"^status: ?rewrite\s*$", f.read_text().split("\n---", 1)[0], re.M):
+        if re.search(r"^status: ?rewrite\s*$", front_of(f.read_text()), re.M):
             for batch_dir in (p for p in (ROOT / "briefs").glob("*") if p.is_dir()):
                 brief = batch_dir / (f.stem[len(batch_dir.name) + 1:] + ".json")
                 if f.stem.startswith(batch_dir.name + "-") and brief.exists():
@@ -39,7 +68,32 @@ def main():
             article = f"articles/{batch_dir.name}-{brief.stem}.md"
             if article in seen or (ROOT / article).exists():
                 continue
+            if not outlets.worth_writing(json.loads(brief.read_text()), cfg):
+                waiting += 1  # one outlet only: it waits for a second one (a later run adds outlets to the brief) until it leaves the window
+                continue
             add(batch_dir, brief, article)
+
+    up = cfg.get("updates", {})
+    if up.get("enabled") and all_batches:
+        newest, updates = json.loads(next(all_batches[0].glob("*.json")).read_text())["batch"] if any(all_batches[0].glob("*.json")) else "", []
+        for f in sorted((ROOT / "articles").glob("*.md"), reverse=True):
+            if len(updates) >= up.get("max_per_run", 3):
+                break
+            front = front_of(f.read_text())
+            if fm(front, "status") != "sent" or not fm(front, "wp_id").isdigit() or fm(front, "wp_synced") != "publish" or not fm(front, "outlets_n").isdigit():
+                continue
+            if int(fm(front, "updates") or 0) >= up.get("max_per_article", 1) or fm(front, "update_pending") == "1":
+                continue
+            if hours_between(fm(front, "batch"), newest) > up.get("max_age_hours", 24):
+                continue
+            brief = next((b / f"{f.stem[len(b.name) + 1:]}.json" for b in all_batches if f.stem.startswith(b.name + "-")), None)
+            if not brief or not brief.exists():
+                continue
+            data = json.loads(brief.read_text())
+            if len(outlets.all_names(data)) >= int(fm(front, "outlets_n")) + up.get("min_new_outlets", 2):
+                updates.append(item(brief.parent, brief, f"articles/{f.name}", data, "1"))
+        queue += updates
+    print(f"{waiting} single-source brief(s) waiting for a second outlet; {len(queue)} queued", file=sys.stderr)
     print(json.dumps(queue[: cfg.get("max_articles_per_run", 8)]))
 
 

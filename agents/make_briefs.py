@@ -50,8 +50,14 @@ def main():
                 brief["google_trends"] = hot  # searched a lot right now in the audience countries
             have = next((x for x in brief["stories"] if x["url"] == s["url"]), None)
             if have:
+                changed = False
                 if s.get("image") and not have.get("image"):  # image links found after the brief was first written
                     have.update(image=s["image"], image_source=s["image_source"], outlets=s["outlets"])
+                    changed = True
+                if len(s["outlets"]) > len(have.get("outlets", [])):  # a later run found more outlets for the same story: the brief follows
+                    have["outlets"] = s["outlets"]
+                    changed = True
+                if changed:
                     path.write_text(json.dumps(brief, indent=2, ensure_ascii=False))
                 continue
             brief["stories"].append({k: s.get(k, "") for k in ("title", "url", "published", "outlets", "image", "image_source")})

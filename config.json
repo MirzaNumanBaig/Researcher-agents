@@ -390,7 +390,10 @@
   "interval_hours": 3,
   "auto_send": true,
   "wp_default_status": "publish",
-  "article_batches_back": 20,
+  "article_batches_back": 2,
+  "min_outlets": 2,
+  "single_source_ok": [],
+  "updates": {"enabled": true, "max_age_hours": 24, "min_new_outlets": 2, "max_per_run": 3, "max_per_article": 1},
   "max_articles_per_run": 50,
   "site": {
     "name": "Modus Carry",

@@ -391,7 +391,40 @@ def main():
             print(f"skip {f.name}: bad wp_status {want!r}")
             continue
         try:
-            if status == "approved" and not field(front, "wp_id"):
+            if status == "sent" and wid.isdigit() and field(front, "update_pending") == "1":
+                # a live post whose text was rewritten because more outlets covered the story (stamp_article.py): change its content, keep its URL and picture
+                if live and live.get(int(wid), {}).get("status") in (None, "trash"):
+                    f.write_text(f"---\n{set_field(front, 'update_pending', '0')}\n---\n\n{body}")
+                    print(f"update dropped for {f.name}: the post no longer exists in WordPress")
+                    continue
+                content = to_html(body)
+                try:
+                    import embeds
+                    emb = json.loads(field(front, "embed") or "null")
+                    if emb:
+                        content = embeds.insert(content, emb)
+                except Exception as e:
+                    print(f"  embed not re-inserted for {f.name}: {e}", file=sys.stderr)
+                payload = {"title": field(front, "title"), "content": content}
+                if field(front, "description"):
+                    payload["excerpt"] = field(front, "description")
+                cats, tags = items(front, "categories"), items(front, "tags")
+                if cats:
+                    payload["categories"] = term_ids("categories", cats, False)
+                if tags:
+                    payload["tags"] = term_ids("tags", tags, True)
+                try:
+                    post = wp(f"posts/{wid}", payload)
+                except urllib.error.HTTPError as e:
+                    if e.code != 400 or not ({"categories", "tags"} & payload.keys()):
+                        raise
+                    payload.pop("categories", None)
+                    payload.pop("tags", None)
+                    post = wp(f"posts/{wid}", payload)
+                front = set_field(front, "update_pending", "0")
+                want = field(front, "wp_synced") or want
+                print(f"updated the live post of {f.name} (WordPress #{wid})")
+            elif status == "approved" and not field(front, "wp_id"):
                 content = to_html(body)
                 try:  # an official post from the person (or the studio) shown as the original picture; never blocks sending
                     import embeds

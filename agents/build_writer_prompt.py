@@ -9,6 +9,7 @@ Nothing is shortened: the same text the writer used to read is in the prompt. Mi
 import argparse
 import json
 import re
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -52,6 +53,11 @@ NOBROWSE = "Do not browse."
 WEB = ("The downloaded sources for this story are thin (only one readable page). You SHOULD use WebSearch (and WebFetch to read the best hit), at most 3 calls in total, "
        "to find and read one or two more reputable outlets on the SAME news (broadcaster, trade press, the studio's or brand's own release). "
        "Only facts you actually read may go in; add those pages to `sources`. If the first search finds nothing useful, stop searching and write from what you have.")
+UPDATE = ("This is an UPDATE of an article that is ALREADY LIVE (its current text is at the end of the sources below). Since it was published, more outlets covered the same news. "
+          "Read that file first (a file must be read before it can be overwritten), then Write the improved full article to the same path in the usual format with `status: pending`. "
+          "Keep the headline's meaning, the `focus_keyword` and the `permalink`; keep every fact that is still right; add only NEW verified facts from the sources and attribute them. "
+          "Directly under the Quick summary add one short italic line: *Updated {today}: <what is new>.* Keep the length rules (600-800 words). "
+          "If the sources contain nothing new and worth adding, write the file with `status: skipped` and a one-line `skip_reason:` instead, and the live version stays as it is.")
 CHECKLIST = """# FINAL CHECKLIST (check before you save; each item failed in recent articles)
 1. `focus_keyword` (2-4 words) appears word for word in: `seo_title`, `seo_description`, the FIRST paragraph of the body (the lead right after the Quick summary), one `##` heading and `permalink`.
 2. Body is 600-800 words (never above 850).
@@ -79,9 +85,11 @@ def build(a):
     ]
     if a.web:
         parts.insert(1, WEB)
+    if a.update:
+        parts.insert(1, UPDATE.format(today=datetime.now(timezone.utc).strftime("%-d %B %Y")))
     old = _read(a.article)
     if old:
-        parts.append("# EXISTING ARTICLE FILE (rewrite request: follow its rewrite_note)\n\n" + old)
+        parts.append("# EXISTING ARTICLE FILE (" + ("live version to update" if a.update else "rewrite request: follow its rewrite_note") + ")\n\n" + old)
     text = "\n\n".join(p for p in parts if p.strip())
     raw = text.encode("utf-8")
     if len(raw) > LIMIT - len(CHECKLIST) - 200:  # a runner environment variable holds at most 128 KB; the sources are the only long part, so cut their tail
@@ -94,4 +102,5 @@ if __name__ == "__main__":
     for k in ("brief", "sources", "links", "article", "wp-status", "celebrity", "batch"):
         ap.add_argument("--" + k, default="")
     ap.add_argument("--web", action="store_true")
+    ap.add_argument("--update", action="store_true")
     print(build(ap.parse_args()))

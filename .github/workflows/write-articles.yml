@@ -74,10 +74,11 @@ jobs:
         run: |
           n=$(grep -o 'Readable sources: [0-9]*' "${{ matrix.item.sources }}" 2>/dev/null | grep -o '[0-9]*$' || true)
           if [ "${n:-0}" = "1" ]; then WEB=--web; TOOLS="Read,Write,Edit,WebSearch,WebFetch"; TURNS=16; else WEB=; TOOLS="Read,Write,Edit"; TURNS=12; fi
-          echo "Readable sources: ${n:-0}; web tools: ${WEB:-off}"
+          UPD=; if [ "${{ matrix.item.update }}" = "1" ]; then UPD=--update; mkdir -p work && cp "$ARTICLE" work/previous-article.md; fi
+          echo "Readable sources: ${n:-0}; web tools: ${WEB:-off}; update: ${UPD:-no}"
           { echo "WRITER_TOOLS=$TOOLS"; echo "WRITER_TURNS=$TURNS"
             echo "WRITER_PROMPT<<EOF_WRITER_PROMPT"
-            python agents/build_writer_prompt.py $WEB --brief "${{ matrix.item.brief }}" --sources "${{ matrix.item.sources }}" --links "${{ matrix.item.links }}" \
+            python agents/build_writer_prompt.py $WEB $UPD --brief "${{ matrix.item.brief }}" --sources "${{ matrix.item.sources }}" --links "${{ matrix.item.links }}" \
               --article "$ARTICLE" --wp-status "${{ matrix.item.wp_status }}" --celebrity "${{ matrix.item.celebrity }}" --batch "${{ matrix.item.batch }}"
             echo "EOF_WRITER_PROMPT"; } >> "$GITHUB_ENV"
       - name: Hide the project instructions from the Claude writers (they are re-read on every turn and the writer does not need them)
@@ -98,7 +99,7 @@ jobs:
             --allowedTools "${{ env.WRITER_TOOLS }}"
       - id: d1
         run: |  # done = the article file exists and is no longer waiting for a rewrite
-          if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE"; then echo done=true; else echo done=false; fi >> "$GITHUB_OUTPUT"
+          if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE" && { [ "${{ matrix.item.update }}" != "1" ] || ! grep -q '^status: *sent' "$ARTICLE"; }; then echo done=true; else echo done=false; fi >> "$GITHUB_OUTPUT"
 
       - name: "Writer 2: Claude account 2 (if account 1 failed or hit its limit)"
         id: c2
@@ -115,7 +116,7 @@ jobs:
             --allowedTools "${{ env.WRITER_TOOLS }}"
       - id: d2
         run: |  # done = the article file exists and is no longer waiting for a rewrite
-          if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE"; then echo done=true; else echo done=false; fi >> "$GITHUB_OUTPUT"
+          if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE" && { [ "${{ matrix.item.update }}" != "1" ] || ! grep -q '^status: *sent' "$ARTICLE"; }; then echo done=true; else echo done=false; fi >> "$GITHUB_OUTPUT"
 
       - name: "Writer 3: Claude account 3"
         id: c3
@@ -132,7 +133,7 @@ jobs:
             --allowedTools "${{ env.WRITER_TOOLS }}"
       - id: d3
         run: |  # done = the article file exists and is no longer waiting for a rewrite
-          if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE"; then echo done=true; else echo done=false; fi >> "$GITHUB_OUTPUT"
+          if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE" && { [ "${{ matrix.item.update }}" != "1" ] || ! grep -q '^status: *sent' "$ARTICLE"; }; then echo done=true; else echo done=false; fi >> "$GITHUB_OUTPUT"
 
       - name: Restore the project instructions
         if: always()
@@ -146,6 +147,10 @@ jobs:
           openai-api-key: ${{ secrets.OPENAI_API_KEY }}
           prompt: ${{ env.PROMPT }}
 
+      - name: Stamp the article (outlet count; finish an update of a live post)
+        run: |
+          PREV=; [ "${{ matrix.item.update }}" = "1" ] && PREV="--previous work/previous-article.md"
+          python agents/stamp_article.py "$ARTICLE" "${{ matrix.item.brief }}" $PREV
       - name: Record the Claude token usage of this article (shown in the dashboard's Usage view)
         if: always()
         continue-on-error: true
@@ -168,7 +173,7 @@ jobs:
           git diff --cached --quiet || { git commit -m "Draft: ${{ matrix.item.celebrity }} (${{ matrix.item.batch }})" && bash scripts/push_retry.sh; }
       - name: Fail if no writer produced the article
         run: |
-          if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE"; then exit 0; fi
+          if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE" && { [ "${{ matrix.item.update }}" != "1" ] || ! grep -q '^status: *sent' "$ARTICLE"; }; then exit 0; fi
           if [ "$HAS_CLAUDE1$HAS_CLAUDE2$HAS_CLAUDE3$HAS_CODEX" = "falsefalsefalsefalse" ]; then
             echo "::error::No article written: no writer secret is set. Add CLAUDE_CODE_OAUTH_TOKEN (see the dashboard Setup, tab 2)."
           else
