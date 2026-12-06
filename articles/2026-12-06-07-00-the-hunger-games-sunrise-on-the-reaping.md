@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Truth: What the Film Says"
 seo_description: "A university essay says Sunrise on the Reaping truth is the film's core theme: propaganda, edited footage and the idea that nothing is inevitable."
 focus_keyword: "Sunrise on the Reaping truth"
 permalink: "sunrise-on-the-reaping-truth"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-06 07:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"
@@ -15,6 +15,15 @@ image_prompt: "An empty broadcast studio at dusk with a single glowing monitor, 
 sources:
   - "https://observer.case.edu/what-does-the-hunger-games-sunrise-on-the-reaping-teach-about-the-truth/"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games%3A_Sunrise_on_the_Reaping"
+image: "images/2026-12-06-07-00-the-hunger-games-sunrise-on-the-reaping.webp"
+image_alt: "The Hunger Games: Sunrise on the Reaping: Sunrise on the Reaping and the Fight Over Truth"
+image_credit: "Image: <a href=\"https://observer.case.edu/what-does-the-hunger-games-sunrise-on-the-reaping-teach-about-the-truth/\" rel=\"nofollow noopener\">observer.case.edu</a> (cropped)"
+wp_media_id: 4988
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-06-07-00-the-hunger-games-sunrise-on-the-reaping-768x432.webp"
+wp_id: 4989
+wp_link: "https://moduscarry.com/sunrise-on-the-reaping-truth/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Dune Part Three Villeneuve: Zendaya's Tap Dance Text"
 seo_description: "Dune Part Three Villeneuve news: Zendaya reveals the surprising tap dance text that shaped Chani's sandwalk before the 18 December release."
 focus_keyword: "Dune Part Three Villeneuve"
 permalink: "dune-part-three-villeneuve"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-06 07:00"
 celebrity: "Denis Villeneuve"
@@ -14,6 +14,15 @@ tags: ["Denis Villeneuve", "Robert Pattinson", "Box Office"]
 image_prompt: "A lone set of footprints crossing vast golden desert dunes under a blazing sun, with a faint heat haze on the horizon."
 sources:
   - "https://www.goldderby.com/film/2026/dune-part-three-zendaya-denis-villeneuve-timothee-chalamet-anya-taylor-joy/"
+image: "images/2026-12-06-07-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4974
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-06-07-00-denis-villeneuve-768x432.webp"
+wp_id: 4975
+wp_link: "https://moduscarry.com/dune-part-three-villeneuve/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

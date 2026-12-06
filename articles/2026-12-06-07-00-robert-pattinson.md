@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Golden Globes Nominations: Hat Trick Tipped"
 seo_description: "Robert Pattinson Golden Globes nominations: Variety tips a rare three-film hat trick for The Odyssey, Primetime and The Drama. Here is what it would mean."
 focus_keyword: "Robert Pattinson Golden Globes"
 permalink: "robert-pattinson-golden-globes-hat-trick"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-06 07:00"
 celebrity: "Robert Pattinson"
@@ -15,6 +15,15 @@ image_prompt: "An empty awards-night stage at dusk with golden statuettes on a t
 sources:
   - "https://variety.com/2026/film/awards/golden-globes-nominations-final-predictions-odyssey-pattinson-1236966623/"
   - "https://malaysia.news.yahoo.com/robert-pattinson-says-therapist-once-153000596.html"
+image: "images/2026-12-06-07-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson at Berlinale 2025"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_at_Berlinale_2025.jpg\" rel=\"noopener\">Elena Ternovaja</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_at_Berlinale_2025.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4986
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-06-07-00-robert-pattinson-768x432.webp"
+wp_id: 4987
+wp_link: "https://moduscarry.com/robert-pattinson-golden-globes-hat-trick/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

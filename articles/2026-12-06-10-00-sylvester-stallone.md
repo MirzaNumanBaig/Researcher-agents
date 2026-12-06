@@ -5,7 +5,7 @@ seo_title: "Frisco King Sylvester Stallone: New Clip and Premiere Date"
 seo_description: "Frisco King with Sylvester Stallone and Samuel L. Jackson shows a first clip at CCXP and sets a 18 December Paramount+ premiere. See what we know."
 focus_keyword: "Frisco King Sylvester Stallone"
 permalink: "frisco-king-sylvester-stallone"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-06 10:00"
 celebrity: "Sylvester Stallone"
@@ -14,6 +14,15 @@ tags: ["Sylvester Stallone", "Paramount+"]
 image_prompt: "A quiet Texas suburban street at dusk with a vintage luxury car parked outside a boutique hotel, warm neon sign glowing"
 sources:
   - "https://deadline.com/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone-paramount-plus-1237241325/"
+image: "images/2026-12-06-10-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/7588422376\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/7588422376\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4992
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-06-10-00-sylvester-stallone-768x432.webp"
+wp_id: 4993
+wp_link: "https://moduscarry.com/frisco-king-sylvester-stallone/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

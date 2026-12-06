@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Thor tears: Doomsday scene was real"
 seo_description: "Chris Hemsworth says his Thor tears in Avengers: Doomsday came from real homesickness. Here is what he told the SMH about the scene and his daughter."
 focus_keyword: "Chris Hemsworth Thor tears"
 permalink: "chris-hemsworth-thor-tears"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-06 10:00"
 celebrity: "Chris Hemsworth"
@@ -14,6 +14,15 @@ tags: ["Chris Hemsworth", "Marvel Studios", "Marvel"]
 image_prompt: "A giant battleaxe planted in a rain-soaked stone floor beneath storm clouds, with distant lightning and a faint golden glow at dusk"
 sources:
   - "https://www.smh.com.au/culture/movies/he-s-playing-the-god-that-made-him-famous-but-chris-hemsworth-s-tears-were-real-20261206-p61jw7.html"
+image: "images/2026-12-06-10-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/7400859836\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/7400859836\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4990
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-06-10-00-chris-hemsworth-768x432.webp"
+wp_id: 4991
+wp_link: "https://moduscarry.com/chris-hemsworth-thor-tears/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

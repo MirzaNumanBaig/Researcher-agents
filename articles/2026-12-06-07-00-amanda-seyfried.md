@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried SNL Promo Revives Mean Girls Gag"
 seo_description: "Amanda Seyfried's SNL promo revives her Mean Girls 'ESPN' joke ahead of her first hosting gig. Here's what was said and what comes next."
 focus_keyword: "Amanda Seyfried SNL promo"
 permalink: "amanda-seyfried-snl-promo"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-06 07:00"
 celebrity: "Amanda Seyfried"
@@ -14,6 +14,15 @@ tags: ["Amanda Seyfried", "You Can See Everything"]
 image_prompt: "An empty late-night television studio stage with a lone microphone, warm spotlights and a glowing red curtain backdrop"
 sources:
   - "https://www.today.com/popculture/tv/amanda-seyfried-nsfw-mean-girls-snl-promo-rcna612998"
+image: "images/2026-12-06-07-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried attends Miu Miu Women's Tales during the 83rd Venice International Film Festival at on September 05, 2026 in Venice, Italy"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_Venice_Film_Festival.jpg\" rel=\"noopener\">Colleen Sturtevant</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_Venice_Film_Festival.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4968
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-06-07-00-amanda-seyfried-768x432.webp"
+wp_id: 4969
+wp_link: "https://moduscarry.com/amanda-seyfried-snl-promo/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
