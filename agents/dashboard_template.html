@@ -615,7 +615,7 @@ const hint=r.status===401?" (bad credentials: expired, revoked or mistyped)":r.s
 return{ok:false,msg:"GitHub answered "+r.status+": "+m+hint}}
 function token(){const t=store.get("gh_token");if(!t){askToken();throw Error("Add your GitHub token under Schedule & access first.")}return t}
 async function gh(path,opt={}){const t=token(),{raw,...o}=opt;const r=await fetch("https://api.github.com/repos/"+REPO+path,{cache:"no-store",...o,headers:{Authorization:"Bearer "+t,Accept:raw?"application/vnd.github.raw+json":"application/vnd.github+json",...(o.headers||{})}});
-if(!r.ok)throw Error(r.status+" "+(await r.text()).slice(0,120));return r.status===204?null:raw?r.text():r.json()}
+if(!r.ok){const x=await r.text();if(r.status===403&&/not accessible by personal access token/i.test(x))throw Error("Your saved GitHub token is missing a permission. Make a new token for this repo with Contents = Read and write AND Actions = Read and write, then paste it in Setup → Schedule & access.");throw Error(r.status+" "+x.slice(0,120))}return r.status===204?null:raw?r.text():r.json()}
 async function editCfg(fn){const f=await gh("/contents/config.json");const c=JSON.parse(b64dec(f.content));fn(c);
 await gh("/contents/config.json",{method:"PUT",body:JSON.stringify({message:"Update config from dashboard",sha:f.sha,content:b64enc(JSON.stringify(c,null,2)+"\n")})})}
 const dispatch=(wf,inputs)=>gh("/actions/workflows/"+wf+"/dispatches",{method:"POST",body:JSON.stringify(inputs?{ref:"main",inputs}:{ref:"main"})});
