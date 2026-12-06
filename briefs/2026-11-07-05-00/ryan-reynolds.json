@@ -12,6 +12,12 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLUl0anRHTlRJWGw5WWFRMVFjeVF2RGprTDk4Z0lPMmRSaUxmUFBoZzBONWpXR2xSODdJQ0I4bmhPbWlyWHg4Ry1NYXBRV0FXNnZYdnp2dzQ1clpaVmtvTFBLSkNvMXp4WHpvdElWcHNMOGNKVjNzaURhOGRsREszay1mZmw?oc=5",
           "article_url": "https://sports.yahoo.com/articles/ryan-reynolds-rob-mac-address-180936847.html",
           "image": "https://s.yimg.com/lo/mysterio/api/77e9de8e6553b2dbd89647baf5712b973d7696d78826eca04613d058a0255994/lightyear_networkapi/resizefill_w810_h539%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fall_out_soccer_276%2F293808a58bd315abf6657b0c3370c961.jpg"
+        },
+        {
+          "source": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY3lDdS1nN0xRMWpUMUExenMzYmhPR3NxRG5MTUJTaHlubm15VHpsNEpKckFVUW5iTlhxa2U5aklkaU43QlFlVkFkVDJ4ZVJiamZndUpONVVDdVJncFZJSzR6NkZKNEc4ZGdRNE9yVUdlT0RUUW8zMWJ2dV9JSHY2WDF3?oc=5",
+          "article_url": "https://malaysia.news.yahoo.com/ryan-reynolds-rob-mac-address-180936847.html",
+          "image": "https://s.yimg.com/lo/mysterio/api/f5cf0c41eebc97c9ca6858902ed6485f1c2cb69d920e928093bfc69903893685/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fall_out_soccer_276%2F293808a58bd315abf6657b0c3370c961.jpg"
         }
       ],
       "image": "https://s.yimg.com/lo/mysterio/api/77e9de8e6553b2dbd89647baf5712b973d7696d78826eca04613d058a0255994/lightyear_networkapi/resizefill_w810_h539%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fall_out_soccer_276%2F293808a58bd315abf6657b0c3370c961.jpg",
@@ -130,6 +136,36 @@
       ],
       "image": "https://photobooth-api.onefootball.com/api/screenshot/%2Fv2%2Fphotobooth%2Fcms%2Fen%2F43737204%3Fdate=2026-11-06",
       "image_source": "https://onefootball.com/en/news/ryan-reynolds-confirms-wrexham-ceo-michael-williamsons-exit-as-shaun-harvey-steps-in-43737204"
+    }
+  ],
+  "film_facts": [
+    {
+      "title": "Mayday",
+      "release": "2026-09-04",
+      "director": [
+        "Jonathan Goldstein",
+        "John Francis Daley"
+      ],
+      "cast": [
+        "Ryan Reynolds",
+        "Kenneth Branagh",
+        "Maria Bakalova",
+        "Marcin Dorociński",
+        "Lovell Adams-Gray"
+      ],
+      "budget_usd": null,
+      "box_office_usd": null,
+      "scope": "",
+      "verdict": "No figures yet",
+      "gross_vs_budget": null,
+      "rotten_tomatoes": "83%",
+      "metacritic": "60/100 from 24 critics",
+      "critics_consensus": "A spirited adventure that gets a lot of mileage from clever quips and Kenneth Branagh's extremely amusing performance, Mayday thaws Cold War tensions with good-natured aplomb.",
+      "critics_overview": "Archived from the original on October 3, 2026.",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q124743667",
+        "wikipedia": "https://en.wikipedia.org/wiki/Mayday_(2026_film)"
+      }
     }
   ]
 }

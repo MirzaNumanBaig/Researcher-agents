@@ -15,10 +15,15 @@ image_prompt: "A 1970s costume workshop at golden hour, white silk blouses and f
 sources:
   - "https://variety.com/2026/artisans/features/cliff-booth-costumes-elizabeth-debicki-brad-pitt-1236958542/"
 wp_id: 4028
-wp_link: "https://moduscarry.com/?p=4028"
-wp_synced: pending
+wp_link: "https://moduscarry.com/elizabeth-debicki-cliff-booth-costume/"
+wp_synced: publish
 seo_synced: 1
 embed_checked: 1
+image: "images/2026-11-29-07-00-elizabeth-debicki.webp"
+image_alt: "Elizabeth Debicki: Elizabeth Debicki's 70s Look in Cliff Booth Explained"
+image_credit: "Image: <a href=\"https://www.wtyefm.com/2026/11/28/cliff-booth-costume-designer-trish-summerville-on-lauren-hutton-inspiring-elizabeth-debickis-70s-look-and-why-she-needed-68-duplicates-for-one-brad-pitt-shirt/\" rel=\"nofollow noopener\">wtyefm.com</a> (cropped)"
+wp_media_id: 4994
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-11-29-07-00-elizabeth-debicki-768x432.webp"
 ---
 
 **Quick summary**

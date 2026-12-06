@@ -24,6 +24,7 @@ wp_id: 4987
 wp_link: "https://moduscarry.com/robert-pattinson-golden-globes-hat-trick/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

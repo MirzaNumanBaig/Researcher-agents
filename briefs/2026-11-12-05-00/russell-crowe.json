@@ -12,6 +12,12 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40QkR1d01TOE5PeXFEaTJGV0w1UndLSEU0dzBrRm9rREktNW9OaFJkOU91TjVvUzlja0VyYXFmZkFJdDkwWVlfZTBuOGtPYWxaMW5WaHBsay1sNTRQVFFaM0NReVdYWDUwbk9KUUVuYVp0a2F6aTQtTHI4TUNCX3c?oc=5",
           "article_url": "https://www.aol.com/articles/2003-film-ranked-among-russell-141302000.html",
           "image": "https://hermes.media.static.aol.com/media/2026/11/11/40a183c7-5dbc-3855-b120-270c83ec6c68/9acfb357-6431-464f-97ca-09b4438a523d.jpg"
+        },
+        {
+          "source": "Men's Journal",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT2NzclJXcDRwQlFFU3VKVV9ORHBQbVNDZk0wMmI1b2JwaDhBOGdoY2lFbm1yM2hXYUpmQnhTSzNjUHpJTkxURlZKRmkwRzBKcG80cjk5SHFmQUpSS3FiTW1EUkNVaGlScUpQNXJPZFRQek9yWWUtS0xueWh3SDhFZkxSSjZLVDEyX01ONlhVMzdxWG90RnJCREtOMHo4YVgyQm5fUWwzSDhGQno0NklMbA?oc=5",
+          "article_url": "",
+          "image": ""
         }
       ],
       "image": "https://hermes.media.static.aol.com/media/2026/11/11/40a183c7-5dbc-3855-b120-270c83ec6c68/9acfb357-6431-464f-97ca-09b4438a523d.jpg",
@@ -130,6 +136,35 @@
       ],
       "image": "https://www.livemint.com/lm-img/img/2026/11/13/1600x900/logo/PCJ_1794551659591_pcUY_1794551663587_7vsg_8476eadb-1eae-4868-b953-8814f36fb376_HHaP.jpg",
       "image_source": "https://www.livemint.com/entertainment/bluefly-priyanka-chopra-jonas-to-star-with-oscar-winner-russell-crowe-in-amazon-mgm-studios-thriller-details-inside-11794551174316.html"
+    }
+  ],
+  "film_facts": [
+    {
+      "title": "Unabomber",
+      "release": "2026-09-25",
+      "director": [
+        "Janus Metz Pedersen"
+      ],
+      "cast": [
+        "Jacob Tremblay",
+        "Russell Crowe",
+        "Shailene Woodley",
+        "Annabelle Wallis",
+        "Alexander Ludwig"
+      ],
+      "budget_usd": null,
+      "box_office_usd": null,
+      "scope": "",
+      "verdict": "No figures yet",
+      "gross_vs_budget": null,
+      "rotten_tomatoes": "25%",
+      "metacritic": "46/100 from 18 critics",
+      "critics_consensus": "Playing armchair psychologist to one of America's most infamous killers, Unabomber's fine acting can't compensate for an unconvincing thesis.",
+      "critics_overview": "Robert Daniels of RogerEbert.com gave the film a two out of four stars rating, criticizing its use of tropes from the biopic genre and saying that it felt like a television film. Richard Lawson of The Hollywood Reporter criticized both Crowe's and Tremblay's performances, calling the former \"phone[d] in\".",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q139596561",
+        "wikipedia": "https://en.wikipedia.org/wiki/Unabomber_(film)"
+      }
     }
   ]
 }

@@ -14,6 +14,12 @@
           "image": "https://www.montereyherald.com/wp-content/uploads/2026/11/NY_Premiere_of__Project_Hail_Mary__14294-1.jpg?w=2000&h=1333"
         },
         {
+          "source": "Vallejo Times Herald",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc283MmJ4Z0VxVkVUY29wcXRCZTlPX1AxX2lTR0xSVGNzUzRnU0xpRG1wbXlwUEpFVGF3R3dqVmRaSVhmQmRUTTBGQ19ocGd1d3MwallUNkZPeHdoUFhQdmw2MjVNZlVaV0pVZzk3ZnhzNXFfSTFDTmZFUHVseEZIVTRqUGFtQ25RdmMySndfWWdXMFE5X2ZiR0syTElwMElrTXNqZUhuREdybGRtTElnZkR3?oc=5",
+          "article_url": "",
+          "image": ""
+        },
+        {
           "source": "The Mercury News",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb0xLWE5LOTBPZlU0dWJZTXBQVVdaWUpHUU84ZTVIXzJXNnl5WDNpWU9EejBTUng4aEtfbVFtZjBGLWZWVFlWQzFSR2VCR2NSSHlZcXVwb1NCR0xDbXdUOGpaRHJoOXpITDMxQ1NVeXFKU2YxZFhRTkRZRC1mLWYzNTFsUFg1WHUzVUhWcWs5Znk1OFVNLWJlXzFucFZ0VFZFSGNUOEJDbzNQZw?oc=5",
           "article_url": "",
@@ -114,6 +120,12 @@
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUVUxdUVMYjVQZE9xUmZaWXl3NVZDSFdDbGI1TFFzbEg3YWRKNjZUNzVpY29YVTVjX0xtX1l1TEJMTGJuZEowS1Vpbk1ucTM5OU15bWtHU3BUbDBObkRNRVFKX3l1V2NSMXFwNVZnSmRLTkFLX1RLOGFCUHp6dHkyV0tJYW8xZmd3bHJvb1M5TWlmeTk2ekszUGQ0cXlhTVBnZ216ZGJoREo0cmdCbkEzOFFINVVFNUt5dko0Y05YU2JPN0IxY2FxV0I2RDJpVFFNTHdrbXg3dk5Fcm9kVW5VMEJXWjdQZWtBOE1yZWRFcS0zTV9CNWc?oc=5",
           "article_url": "",
           "image": ""
+        },
+        {
+          "source": "Netflix Junkie",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUllDTUlEUFhxcFpuVlU5VVNFdmlxWHQ0Q2k3ODZqMEc2eXFhNkJwZHZnc0o3cVlzamNtQVVIUFdTQXZWQmg5WDBjbEVEWThIUzdSdmIxUWtpd3pyQ3NlY3JpLWZJdG16UkpuR0NIY2VSZlZMV0x3Z0pxTFpBTE9QRHJlOC1RUjlvNzhNbUFuMnZWSG9zVzFoNHhSNUUyRzZkaXdRcFJESGRUQWxXT1ZCb2RUSzZ5WEhOQXRNc2VrWTJUV0RTVHFRUGhpU3hYWHYyT2hySFQwOA?oc=5",
+          "article_url": "",
+          "image": ""
         }
       ],
       "image": "",
@@ -139,6 +151,35 @@
       ],
       "image": "",
       "image_source": ""
+    }
+  ],
+  "film_facts": [
+    {
+      "title": "Love of Your Life",
+      "release": "2026-09-13",
+      "director": [
+        "Rachel Morrison"
+      ],
+      "cast": [
+        "Margaret Qualley",
+        "Patrick Schwarzenegger",
+        "Aaron Pierre",
+        "Gabriel Basso",
+        "Catherine Keener"
+      ],
+      "budget_usd": null,
+      "box_office_usd": null,
+      "scope": "",
+      "verdict": "No figures yet",
+      "gross_vs_budget": null,
+      "rotten_tomatoes": "79% from 58 reviews",
+      "metacritic": "62/100 from 14 critics",
+      "critics_consensus": "A winsome travelogue enlivened by Margaret Qualley's terrific performance, Love of Your Life is an attractive drama that finds the grace notes in heartbreak.",
+      "critics_overview": null,
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q136428318",
+        "wikipedia": "https://en.wikipedia.org/wiki/Love_of_Your_Life_(film)"
+      }
     }
   ]
 }

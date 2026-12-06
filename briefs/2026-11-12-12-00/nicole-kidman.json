@@ -27,10 +27,45 @@
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeVNUUkhrbnZuaW8zQ24xbXNXS3NROVhTMlZ1UkN0emx5ajRsbHk4dHU2VVVpcFZGQVBjSjFBR2NMT0RGVkxHYWY4SzJZSEp5V1hBRFNUQjFtMFFRZkU1VVY3Mk5aWDAxczdwSkpZLXR6UHBIREhYUlMwSTZta1JTOTRfU1BYY0JiRmdUbDVQNWtkNHc2TnVoLWJBdC1Gc2lxb0YtTjk2RFA?oc=5",
           "article_url": "https://www.yahoo.com/entertainment/music/new-albums/articles/viral-nicole-kidman-pop-star-195225649.html",
           "image": "https://s.yimg.com/lo/mysterio/api/1adc342fc4dd5aa6e0c4a33c073dba987d8a490c840514bf430326f43a20649e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fentertainment_weekly_785%2F450ad1edf1ea2e7dced010cf0615b9c5.jpg"
+        },
+        {
+          "source": "Entertainment Weekly",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNGl0bDZ1THFFc3VBRE9PNjBuc2hWVE40SGhvV3pQODFuYmU5VjlrSmxYMUItNUNuQjdac2VJZzN1RWwtRVVmTmNodmREaWYwZmRzcEtOckd4Q2lWRTdUaExoa1oxQUJSX21HeUg2ak90ZzIyOGNBeXdDd21EM050OU5pOVBJbVU?oc=5",
+          "article_url": "",
+          "image": ""
         }
       ],
       "image": "https://s.yimg.com/lo/mysterio/api/1adc342fc4dd5aa6e0c4a33c073dba987d8a490c840514bf430326f43a20649e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fentertainment_weekly_785%2F450ad1edf1ea2e7dced010cf0615b9c5.jpg",
       "image_source": "https://www.yahoo.com/entertainment/music/new-albums/articles/viral-nicole-kidman-pop-star-195225649.html"
+    }
+  ],
+  "film_facts": [
+    {
+      "title": "Practical Magic 2",
+      "release": "2026-08-26",
+      "director": [
+        "Susanne Bier"
+      ],
+      "cast": [
+        "Sandra Bullock",
+        "Nicole Kidman",
+        "Stockard Channing",
+        "Dianne Wiest",
+        "Joey King"
+      ],
+      "budget_usd": 75000000,
+      "box_office_usd": 106000000,
+      "scope": "Big studio",
+      "verdict": "Weak",
+      "gross_vs_budget": 1.41,
+      "rotten_tomatoes": "35%",
+      "metacritic": "44/100 from 41 critics",
+      "critics_consensus": "Nostalgic and inert, Practical Magic 2 has charms thanks to Sandra Bullock and Nicole Kidman's sisterly rapport, but its mechanical plotting is a whole lot of toil that's not worth the trouble.",
+      "critics_overview": "Despite its moderate production and marketing costs, Variety wrongly estimated the film would lose Warner Bros. Nikki Gemmell of The Australian gave it a three-out-of-five review and wrote, \"Fans will still be fans.",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q131901398",
+        "wikipedia": "https://en.wikipedia.org/wiki/Practical_Magic_2"
+      }
     }
   ]
 }
