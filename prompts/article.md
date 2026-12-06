@@ -41,6 +41,11 @@ Write the file with front matter `status: skipped` and a one-line `skip_reason:`
 - Structure: the body MUST open with a **Quick summary** (the very first thing under the headline, before the lead paragraph): the bold label `**Quick summary**` on its own line, then 3-5 `-` bullets, each one short, complete and verifiable (what happened, when, who confirmed it, what is next). Then the hook lead (who, what, when in the first 40-60 words), 3-4 sections under descriptive `##` headings, a `## What happens next`, a `## Frequently asked questions` (2-4 questions, each a `###` heading followed by a 1-3 sentence answer), then `## Sources`.
 - Use the statistics and figures that appear in your sources (dates, box office, ratings, counts) and put each next to a comparison or context. Never invent a number, quote, person or study.
 - Headline: clear, specific, no clickbait, under 70 characters, names the celebrity. Add a one-sentence `description` (meta description, under 155 characters).
+- Google Discover (the site's biggest free traffic source; Google shows it to people who follow the topic, so it rewards a trustworthy, fresh, human story):
+  - Headline: the person's name plus the ONE specific new fact or quote (a detail, a number, a date), written like a news editor. A question headline is fine only if the article answers it. Never all caps, never "you won't believe", never a promise the article does not keep (Google demotes misleading headlines).
+  - Lead: the newest fact in plain words in the first sentence, then why a fan cares. Use a short sourced quote when the sources have one.
+  - Freshness: only news from the last day or two. If the news is older, skip the article or frame it around what is new today.
+  - Keep the body easy to read on a phone: short paragraphs, no walls of text, no filler.
 - Lead with the news in the first paragraph (who, what, when). Then context, then what happens next. Keep the reader moving: end sections on a true, sourced detail that earns the next section. Suspense comes from structure, never from invented drama.
 - Attribute every non-trivial claim ("according to The Daily Telegraph"). Link the outlet in the text with a markdown link.
 - Label rumours and unconfirmed reports as such; never state gossip about real people as fact. No claims about health, sexuality,
