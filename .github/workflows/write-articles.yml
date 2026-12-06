@@ -70,10 +70,14 @@ jobs:
         continue-on-error: true
         run: python agents/link_candidates.py "${{ matrix.item.brief }}"
 
-      - name: Build the writer prompt (everything in one message, so the writer needs 1-2 turns instead of about 7)
+      - name: "Build the writer prompt (everything in one message; web tools only when the sources are thin, i.e. one readable page)"
         run: |
-          { echo "WRITER_PROMPT<<EOF_WRITER_PROMPT"
-            python agents/build_writer_prompt.py --brief "${{ matrix.item.brief }}" --sources "${{ matrix.item.sources }}" --links "${{ matrix.item.links }}" \
+          n=$(grep -o 'Readable sources: [0-9]*' "${{ matrix.item.sources }}" 2>/dev/null | grep -o '[0-9]*$' || true)
+          if [ "${n:-0}" = "1" ]; then WEB=--web; TOOLS="Read,Write,Edit,WebSearch,WebFetch"; TURNS=16; else WEB=; TOOLS="Read,Write,Edit"; TURNS=12; fi
+          echo "Readable sources: ${n:-0}; web tools: ${WEB:-off}"
+          { echo "WRITER_TOOLS=$TOOLS"; echo "WRITER_TURNS=$TURNS"
+            echo "WRITER_PROMPT<<EOF_WRITER_PROMPT"
+            python agents/build_writer_prompt.py $WEB --brief "${{ matrix.item.brief }}" --sources "${{ matrix.item.sources }}" --links "${{ matrix.item.links }}" \
               --article "$ARTICLE" --wp-status "${{ matrix.item.wp_status }}" --celebrity "${{ matrix.item.celebrity }}" --batch "${{ matrix.item.batch }}"
             echo "EOF_WRITER_PROMPT"; } >> "$GITHUB_ENV"
       - name: Hide the project instructions from the Claude writers (they are re-read on every turn and the writer does not need them)
@@ -90,8 +94,8 @@ jobs:
           prompt: ${{ env.WRITER_PROMPT }}
           claude_args: |
             --model sonnet
-            --max-turns 12
-            --allowedTools "Read,Write,Edit"
+            --max-turns ${{ env.WRITER_TURNS }}
+            --allowedTools "${{ env.WRITER_TOOLS }}"
       - id: d1
         run: |  # done = the article file exists and is no longer waiting for a rewrite
           if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE"; then echo done=true; else echo done=false; fi >> "$GITHUB_OUTPUT"
@@ -107,8 +111,8 @@ jobs:
           prompt: ${{ env.WRITER_PROMPT }}
           claude_args: |
             --model sonnet
-            --max-turns 12
-            --allowedTools "Read,Write,Edit"
+            --max-turns ${{ env.WRITER_TURNS }}
+            --allowedTools "${{ env.WRITER_TOOLS }}"
       - id: d2
         run: |  # done = the article file exists and is no longer waiting for a rewrite
           if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE"; then echo done=true; else echo done=false; fi >> "$GITHUB_OUTPUT"
@@ -124,8 +128,8 @@ jobs:
           prompt: ${{ env.WRITER_PROMPT }}
           claude_args: |
             --model sonnet
-            --max-turns 12
-            --allowedTools "Read,Write,Edit"
+            --max-turns ${{ env.WRITER_TURNS }}
+            --allowedTools "${{ env.WRITER_TOOLS }}"
       - id: d3
         run: |  # done = the article file exists and is no longer waiting for a rewrite
           if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE"; then echo done=true; else echo done=false; fi >> "$GITHUB_OUTPUT"

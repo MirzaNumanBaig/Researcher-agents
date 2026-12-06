@@ -48,10 +48,21 @@ def _profile(celebrity):
     return f"Country: {c.get('country', '')}. Site: {(c.get('site') or {}).get('name', '')}.\nProfile of {celebrity}: {json.dumps(p)}"
 
 
+NOBROWSE = "Do not browse."
+WEB = ("The downloaded sources for this story are thin (only one readable page). You SHOULD use WebSearch (and WebFetch to read the best hit), at most 3 calls in total, "
+       "to find and read one or two more reputable outlets on the SAME news (broadcaster, trade press, the studio's or brand's own release). "
+       "Only facts you actually read may go in; add those pages to `sources`. If the first search finds nothing useful, stop searching and write from what you have.")
+CHECKLIST = """# FINAL CHECKLIST (check before you save; each item failed in recent articles)
+1. `focus_keyword` (2-4 words) appears word for word in: `seo_title`, `seo_description`, the FIRST paragraph of the body (the lead right after the Quick summary), one `##` heading and `permalink`.
+2. Body is 600-800 words (never above 850).
+3. Internal links: 2 to 4 from the link menu. When the menu lists earlier posts about this person that fit the story, link 1 or 2 of them where they help the reader (descriptive anchor text, never "click here"); skip any that do not fit.
+4. Every named person linked once at first mention, only with URLs from the link menu. No em dashes. `status: pending`. One Write call."""
+
+
 def build(a):
     parts = [
         "Everything you need is in this message: the instructions, the writing skills, the site's categories and tags, the profile, the brief, "
-        "the link menu and the downloaded source texts. Do NOT read other files and do not browse. Where the instructions say to read a skill "
+        "the link menu and the downloaded source texts. Do NOT read other files. " + ("Web tools are allowed for this one, see the next paragraph." if a.web else NOBROWSE) + " Where the instructions say to read a skill "
         "file, `data/wp_site.json`, `config.json`, the brief, the sources file or the links file, use the copy below instead. "
         "Work in the fewest turns possible: plan in your head, then save the finished article with ONE Write call to the path given, and stop. "
         "(Only if that file already exists with `status: rewrite`, Read it first, then Write the new version.)",
@@ -66,18 +77,21 @@ def build(a):
         "# LINK MENU\n\n" + _read(a.links),
         "# SOURCE TEXTS\n\n" + _read(a.sources),
     ]
+    if a.web:
+        parts.insert(1, WEB)
     old = _read(a.article)
     if old:
         parts.append("# EXISTING ARTICLE FILE (rewrite request: follow its rewrite_note)\n\n" + old)
     text = "\n\n".join(p for p in parts if p.strip())
     raw = text.encode("utf-8")
-    if len(raw) > LIMIT:  # a runner environment variable holds at most 128 KB; the sources are the only long part, so cut their tail
-        text = raw[:LIMIT].decode("utf-8", "ignore") + "\n\n[The rest of the source texts was cut to fit.]"
-    return text
+    if len(raw) > LIMIT - len(CHECKLIST) - 200:  # a runner environment variable holds at most 128 KB; the sources are the only long part, so cut their tail
+        text = raw[:LIMIT - len(CHECKLIST) - 200].decode("utf-8", "ignore") + "\n\n[The rest of the source texts was cut to fit.]"
+    return text + "\n\n" + CHECKLIST
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     for k in ("brief", "sources", "links", "article", "wp-status", "celebrity", "batch"):
         ap.add_argument("--" + k, default="")
+    ap.add_argument("--web", action="store_true")
     print(build(ap.parse_args()))

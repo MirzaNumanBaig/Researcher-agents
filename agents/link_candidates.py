@@ -79,6 +79,19 @@ def score(post, terms):
     return sum(1 for t in terms if t and t in hay)
 
 
+def earlier_posts(slug, batch, limit=5):
+    """[(title, wp_link)] of the newest live articles of this person from earlier batches (articles/*-<slug>.md with a wp_link, status publish)."""
+    out = []
+    for f in sorted((ROOT / "articles").glob(f"*-{slug}.md"), reverse=True):
+        head = f.read_text(encoding="utf-8", errors="replace").split("\n---", 2)[0]
+        g = lambda k: (re.search(rf'^{k}:\s*"?(.*?)"?\s*$', head, re.M) or [None, ""])[1]
+        if g("wp_link") and g("wp_synced") == "publish" and g("batch") != batch and g("title"):
+            out.append((g("title").replace("\\\"", '"'), g("wp_link")))
+        if len(out) >= limit:
+            break
+    return out
+
+
 def main():
     brief_path = ROOT / sys.argv[1]
     brief = json.loads(brief_path.read_text())
@@ -130,6 +143,12 @@ def main():
     for p in related:
         lines.append(f"- Related post: [{p['title']}]({p['link']})")
         found = True
+    seen = {p["link"] for p in related}
+    for title, link in earlier_posts(brief_path.stem, brief["batch"]):  # our own earlier live posts about this person (the site snapshot only holds the newest posts)
+        if link not in seen and len(seen) < 9:
+            lines.append(f"- Related post: [{title}]({link})")
+            seen.add(link)
+            found = True
     if base:
         lines.append(f"- Home page: [{(cfg.get('site') or {}).get('name') or 'Home'}]({base}/)")
         found = True
