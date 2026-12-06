@@ -23,6 +23,7 @@ wp_id: 4993
 wp_link: "https://moduscarry.com/frisco-king-sylvester-stallone/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
