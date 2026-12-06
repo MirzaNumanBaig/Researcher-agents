@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-21",
-   "time": "2026-11-21T21:45:10+00:00",
-   "batch": "2026-11-22 08:00",
-   "celebrity": "Chris Hemsworth",
-   "article": "2026-11-22-08-00-chris-hemsworth.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4184,
-   "cache_read_tokens": 130106,
-   "cache_write_tokens": 31738,
-   "turns": 7,
-   "seconds": 30,
-   "cost_usd": 0.182
-  },
-  {
-   "date": "2026-11-21",
    "time": "2026-11-21T21:47:03+00:00",
    "batch": "2026-11-22 08:00",
    "celebrity": "Connor Storrie",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 30,
    "cost_usd": 0.1629
+  },
+  {
+   "date": "2026-12-06",
+   "time": "2026-12-06T01:20:37+00:00",
+   "batch": "2026-12-06 12:00",
+   "celebrity": "Cate Blanchett",
+   "article": "2026-12-06-12-00-cate-blanchett.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 3123,
+   "cache_read_tokens": 80408,
+   "cache_write_tokens": 22893,
+   "turns": 3,
+   "seconds": 22,
+   "cost_usd": 0.1324
   }
  ]
 }
