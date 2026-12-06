@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-21",
-   "time": "2026-11-21T08:41:52+00:00",
-   "batch": "2026-11-21 18:00",
-   "celebrity": "Sylvester Stallone",
-   "article": "2026-11-21-18-00-sylvester-stallone.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3581,
-   "cache_read_tokens": 123674,
-   "cache_write_tokens": 28273,
-   "turns": 7,
-   "seconds": 27,
-   "cost_usd": 0.1614
-  },
-  {
-   "date": "2026-11-21",
    "time": "2026-11-21T08:42:56+00:00",
    "batch": "2026-11-21 18:00",
    "celebrity": "The Kid LAROI",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 7,
    "cost_usd": 0.078
+  },
+  {
+   "date": "2026-12-06",
+   "time": "2026-12-06T00:31:33+00:00",
+   "batch": "2026-12-06 07:00",
+   "celebrity": "Dane Cook",
+   "article": "2026-12-06-07-00-dane-cook.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3187,
+   "cache_read_tokens": 44202,
+   "cache_write_tokens": 19921,
+   "turns": 2,
+   "seconds": 24,
+   "cost_usd": 0.1173
   }
  ]
 }
