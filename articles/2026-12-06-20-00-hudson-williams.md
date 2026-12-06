@@ -5,7 +5,7 @@ seo_title: "Hudson Williams Forbes 30 Under 30: From Waiter to Honouree"
 seo_description: "Hudson Williams Forbes 30 Under 30 honour confirmed: the Heated Rivalry star joins Connor Storrie on the 2027 Entertainment list. Read the details."
 focus_keyword: "Hudson Williams Forbes 30 Under 30"
 permalink: "hudson-williams-forbes-30-under-30-heated-rivalry"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-06 20:00"
 celebrity: "Hudson Williams"
@@ -16,6 +16,15 @@ sources:
   - "https://www.yahoo.com/entertainment/celebrity/articles/heated-rivalry-stars-connor-storrie-060830285.html"
   - "https://www.celebritynetworth.com/richest-celebrities/actors/hudson-williams-net-worth/"
 outlets_n: 3
+image: "images/2026-12-06-20-00-hudson-williams.webp"
+image_alt: "Hudson Williams: Hudson Williams during Making Waves at TIFF2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(18).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(18).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5006
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-06-20-00-hudson-williams-768x432.webp"
+wp_id: 5007
+wp_link: "https://moduscarry.com/hudson-williams-forbes-30-under-30-heated-rivalry/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Connor Storrie Forbes 30 Under 30: Heated Rivalry Duo Honoured"
 seo_description: "Connor Storrie Forbes 30 Under 30 honour: the Heated Rivalry star and Hudson Williams join the 2027 Entertainment list after years waiting tables."
 focus_keyword: "Connor Storrie Forbes 30 Under 30"
 permalink: "connor-storrie-forbes-30-under-30"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-06 20:00"
 celebrity: "Connor Storrie"
@@ -16,6 +16,15 @@ sources:
   - "https://www.yahoo.com/entertainment/celebrity/articles/heated-rivalry-stars-connor-storrie-060830285.html"
   - "https://www.celebritynetworth.com/richest-celebrities/actors/hudson-williams-net-worth/"
 outlets_n: 3
+image: "images/2026-12-06-20-00-connor-storrie.webp"
+image_alt: "Connor Storrie: Connor Storrie at the Toronto premier of Heated Rivalry on November 24, 2025. Photo by Tara_taralynn"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn_(cropped).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5004
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-06-20-00-connor-storrie-768x432.webp"
+wp_id: 5005
+wp_link: "https://moduscarry.com/connor-storrie-forbes-30-under-30/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

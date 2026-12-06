@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried SNL Debut: Mamma Mia 3 Pitch, Mean Girls"
 seo_description: "Amanda Seyfried SNL debut saw her sing Mamma Mia, pitch a third film and joke about auditioning for Regina George in an Elizabeth Holmes voice."
 focus_keyword: "Amanda Seyfried SNL debut"
 permalink: "amanda-seyfried-snl-debut"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-06 20:00"
 celebrity: "Amanda Seyfried"
@@ -20,6 +20,15 @@ sources:
   - "https://pagesix.com/2026/12/06/celebrity-news/snl-host-amanda-seyfried-channels-mean-girls-to-roast-elizabeth-holmes-during-monologue/"
   - "https://www.avclub.com/amanda-seyfried-saturday-night-live-mean-girls"
 outlets_n: 7
+image: "images/2026-12-06-20-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried, model, actress , at 83rd Venice International Film Festival in Venice, Italy for the film Miu Miu Women's Tales ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-2.jpg\" rel=\"noopener\">LucaFazPhoto</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-2.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5002
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-06-20-00-amanda-seyfried-768x432.webp"
+wp_id: 5003
+wp_link: "https://moduscarry.com/amanda-seyfried-snl-debut/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
