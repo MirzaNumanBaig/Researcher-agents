@@ -29,6 +29,7 @@ wp_id: 5003
 wp_link: "https://moduscarry.com/amanda-seyfried-snl-debut/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

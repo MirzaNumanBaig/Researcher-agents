@@ -25,6 +25,7 @@ wp_id: 5007
 wp_link: "https://moduscarry.com/hudson-williams-forbes-30-under-30-heated-rivalry/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
