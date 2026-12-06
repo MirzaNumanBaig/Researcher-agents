@@ -26,6 +26,7 @@ wp_id: 4961
 wp_link: "https://moduscarry.com/robert-pattinson-primetime-rain-scene/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
