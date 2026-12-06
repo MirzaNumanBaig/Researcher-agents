@@ -9,7 +9,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1602,
+      "count": 1605,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -39,7 +39,7 @@
     {
       "id": 28,
       "name": "TV & Dramas",
-      "count": 296,
+      "count": 299,
       "link": "https://moduscarry.com/category/tv-dramas/"
     },
     {
@@ -141,6 +141,12 @@
       "link": "https://moduscarry.com/tag/nicole-kidman/"
     },
     {
+      "id": 171,
+      "name": "Heated Rivalry",
+      "count": 64,
+      "link": "https://moduscarry.com/tag/heated-rivalry/"
+    },
+    {
       "id": 431,
       "name": "Sam Rockwell",
       "count": 64,
@@ -153,12 +159,6 @@
       "link": "https://moduscarry.com/tag/joseph-zada/"
     },
     {
-      "id": 171,
-      "name": "Heated Rivalry",
-      "count": 62,
-      "link": "https://moduscarry.com/tag/heated-rivalry/"
-    },
-    {
       "id": 201,
       "name": "Ryan Reynolds",
       "count": 62,
@@ -167,20 +167,20 @@
     {
       "id": 446,
       "name": "Amanda Seyfried",
-      "count": 57,
+      "count": 58,
       "link": "https://moduscarry.com/tag/amanda-seyfried/"
+    },
+    {
+      "id": 172,
+      "name": "Hudson Williams",
+      "count": 57,
+      "link": "https://moduscarry.com/tag/hudson-williams/"
     },
     {
       "id": 461,
       "name": "David Walliams",
       "count": 56,
       "link": "https://moduscarry.com/tag/david-walliams/"
-    },
-    {
-      "id": 172,
-      "name": "Hudson Williams",
-      "count": 55,
-      "link": "https://moduscarry.com/tag/hudson-williams/"
     },
     {
       "id": 43,
@@ -213,6 +213,12 @@
       "link": "https://moduscarry.com/tag/keanu-reeves/"
     },
     {
+      "id": 170,
+      "name": "Connor Storrie",
+      "count": 47,
+      "link": "https://moduscarry.com/tag/connor-storrie/"
+    },
+    {
       "id": 62,
       "name": "Cate Blanchett",
       "count": 46,
@@ -237,21 +243,15 @@
       "link": "https://moduscarry.com/tag/ebenezer/"
     },
     {
-      "id": 170,
-      "name": "Connor Storrie",
-      "count": 45,
-      "link": "https://moduscarry.com/tag/connor-storrie/"
-    },
-    {
       "id": 206,
       "name": "Seth Rogen",
-      "count": 44,
+      "count": 45,
       "link": "https://moduscarry.com/tag/seth-rogen/"
     },
     {
       "id": 447,
       "name": "You Can See Everything",
-      "count": 44,
+      "count": 45,
       "link": "https://moduscarry.com/tag/you-can-see-everything/"
     },
     {
@@ -658,6 +658,45 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Hudson Williams Joins Forbes 30 Under 30 After Waiting Tables",
+      "link": "https://moduscarry.com/hudson-williams-forbes-30-under-30-heated-rivalry/",
+      "categories": [
+        31,
+        28
+      ],
+      "tags": [
+        170,
+        171,
+        172
+      ]
+    },
+    {
+      "title": "Connor Storrie Named to Forbes 30 Under 30 With Hudson Williams",
+      "link": "https://moduscarry.com/connor-storrie-forbes-30-under-30/",
+      "categories": [
+        31,
+        28
+      ],
+      "tags": [
+        170,
+        171,
+        172
+      ]
+    },
+    {
+      "title": "Amanda Seyfried SNL debut: Mamma Mia 3 pitch and Mean Girls twist",
+      "link": "https://moduscarry.com/amanda-seyfried-snl-debut/",
+      "categories": [
+        31,
+        28
+      ],
+      "tags": [
+        446,
+        206,
+        447
+      ]
+    },
     {
       "title": "Lacey Turner’s Strictly Run: 39 Points and Nerves",
       "link": "https://moduscarry.com/lacey-turner-strictly-come-dancing/",
@@ -1926,44 +1965,6 @@
         1020,
         1078,
         509
-      ]
-    },
-    {
-      "title": "Tom Hardy Teases Taboo Season 2 With a Cryptic Instagram Post",
-      "link": "https://moduscarry.com/tom-hardy-taboo-season-2-6/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        108,
-        482,
-        538,
-        508,
-        507
-      ]
-    },
-    {
-      "title": "The Take: Netflix Teaser for Pattinson and Washington Heist",
-      "link": "https://moduscarry.com/the-take-netflix-teaser/",
-      "categories": [
-        29
-      ],
-      "tags": [
-        70,
-        383
-      ]
-    },
-    {
-      "title": "Sunrise on the Reaping Review: A Familiar Hunger Games",
-      "link": "https://moduscarry.com/sunrise-on-the-reaping-review-roundup/",
-      "categories": [
-        29
-      ],
-      "tags": [
-        331,
-        591,
-        668
       ]
     }
   ]
