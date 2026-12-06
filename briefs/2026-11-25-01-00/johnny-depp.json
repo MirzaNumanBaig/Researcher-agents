@@ -27,6 +27,12 @@
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56Zk9Bcmd0OS1tb1JydGp4ME5haG5SZnlSc3d1SUpGVFl4NkdxTnlGZ3BrcTdHSDZ1WFFfQUFWUV92U2UyTldJUmhGYTYyU2xFOTNpNmUzRGNiWEZUelZsX1F3TWhTMXc?oc=5",
           "article_url": "https://www.imdb.com/news/ni66125861/?ref_=ttnw_art_perm",
           "image": ""
+        },
+        {
+          "source": "Koimoi",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRUZoNHJMTC1LLXdxV19CczB1ZUh4b2l6ZExpTGdKWnFLNGFBb1dnWVFyLU03cnhqdEEwc21taVJCM3hjQ3FBOW5OdzUwcy1fdXRnczRVY3kxUnV0eTJVU3k4VFlteE9NWkdhWWsxaWxpMEw4QTBMV2R4NnB4OXIyUmctY3ZNZkdfZE8zVlE3NEtJSHJ0TmxUYXZoNkpwRUcwbkNSZm1fQXlHTFItMTlpYkdmWFE1RmoyWkl0WEc0aTRqSVJ5TUUwbg?oc=5",
+          "article_url": "",
+          "image": ""
         }
       ],
       "image": "",
@@ -46,6 +52,35 @@
       ],
       "image": "https://s26162.pcdn.co/wp-content/uploads/2026/11/Kylie-Cheung.png",
       "image_source": "https://lithub.com/kylie-cheung-on-the-fake-victimhood-of-abusers-from-johnny-depp-to-israel/"
+    }
+  ],
+  "film_facts": [
+    {
+      "title": "Ebenezer",
+      "release": "2026-11-12",
+      "director": [
+        "Ti West"
+      ],
+      "cast": [
+        "Johnny Depp",
+        "Andrea Riseborough",
+        "Tramell Tillman",
+        "Ian McKellen",
+        "Rupert Grint"
+      ],
+      "budget_usd": 38000000,
+      "box_office_usd": 79600000,
+      "scope": "Mid-budget",
+      "verdict": "Too early",
+      "gross_vs_budget": 2.09,
+      "rotten_tomatoes": "55%",
+      "metacritic": "46/100 from 38 critics",
+      "critics_consensus": "Decking its halls with evocative production design while Johnny Depp is filled with the 'bah humbug!' spirit, Ebenezer doesn't scrooge Dickens' classic tale up but plays things too safe to stand out amongst its long line of remakes.",
+      "critics_overview": "Peter Bradshaw, in a review for The Guardian, gave the film 3 out of 5 stars, calling it a \"perfectly serviceable, faithful adaptation... as Scrooge himself, Depp is pretty good.\" Brandon Wu of The New York Times called the film bland and said of Depp's performance, \"at his worst, Depp appears as if he is in a Scrooge costume in a Christmas-season ad campaign for Verizon.",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q136650058",
+        "wikipedia": "https://en.wikipedia.org/wiki/Ebenezer_(2026_film)"
+      }
     }
   ]
 }

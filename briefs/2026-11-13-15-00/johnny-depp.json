@@ -24,6 +24,12 @@
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWkduUGktU2JCTkNTcXlUdUJqZkxnWXU0Q2xkazMxa284THNSVE1vT0JESUE3Y0NmbTQ5Uml2bExXVjVIdlF1WERPdUlmZl9fNThReGdzRnpoRmNYcndnUWJJbXVSODV2Ui12c2M2SmFyNjNCN2loZ3NjVFdBOXNVRk9vU0Jpakc4aF9UV3pDQjRrajZGRGlsMXZIc3UwekZOVUltcGNzNHN6MW83TWExQjZpSG5tVy1GeUhJaHNoNkthazg?oc=5",
           "article_url": "https://www.smh.com.au/culture/movies/a-christmas-miracle-how-ebenezer-could-revive-johnny-depp-s-career-20261113-p61d5g.html",
           "image": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_17/t_crop_custom/q_86%2Cf_auto/48cb015bf19ab84932b6166a126417d03290c8f1"
+        },
+        {
+          "source": "WAtoday",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOEcyaHdUS1FQbEFpUXFqbTBfVUNIcXlqSWNIWFNFNVlNNWJyalZpeDlqcU5xcnZPaGxnWmZTbTJrWTlmblkwZVRYbVgzZnlSMGlVMXcxOTdXZ3B2bGhZcC1RRVRmVl80M0h2djg0LS1LZXc5aHd6ZkZCTlBtbmY2Ykg2c0YtLTdvYXNZRTlReGdvUFkwa3FnRXlNbnVzdFFvZnltNlJmeGpkSXNOVlF6bVhqdHltQk5RdkNJTnB1MEJacVN5cFBRQw?oc=5",
+          "article_url": "",
+          "image": ""
         }
       ],
       "image": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_17/t_crop_custom/q_86%2Cf_auto/48cb015bf19ab84932b6166a126417d03290c8f1",
@@ -121,6 +127,35 @@
       ],
       "image": "",
       "image_source": ""
+    }
+  ],
+  "film_facts": [
+    {
+      "title": "Ebenezer",
+      "release": "2026-11-12",
+      "director": [
+        "Ti West"
+      ],
+      "cast": [
+        "Johnny Depp",
+        "Andrea Riseborough",
+        "Tramell Tillman",
+        "Ian McKellen",
+        "Rupert Grint"
+      ],
+      "budget_usd": 38000000,
+      "box_office_usd": 79600000,
+      "scope": "Mid-budget",
+      "verdict": "Too early",
+      "gross_vs_budget": 2.09,
+      "rotten_tomatoes": "55%",
+      "metacritic": "46/100 from 38 critics",
+      "critics_consensus": "Decking its halls with evocative production design while Johnny Depp is filled with the 'bah humbug!' spirit, Ebenezer doesn't scrooge Dickens' classic tale up but plays things too safe to stand out amongst its long line of remakes.",
+      "critics_overview": "Peter Bradshaw, in a review for The Guardian, gave the film 3 out of 5 stars, calling it a \"perfectly serviceable, faithful adaptation... as Scrooge himself, Depp is pretty good.\" Brandon Wu of The New York Times called the film bland and said of Depp's performance, \"at his worst, Depp appears as if he is in a Scrooge costume in a Christmas-season ad campaign for Verizon.",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q136650058",
+        "wikipedia": "https://en.wikipedia.org/wiki/Ebenezer_(2026_film)"
+      }
     }
   ]
 }
