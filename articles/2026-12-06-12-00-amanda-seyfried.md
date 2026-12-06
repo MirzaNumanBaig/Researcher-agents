@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried SNL Debut: Why She Said No Before"
 seo_description: "Amanda Seyfried SNL hosting debut: she turned down the show 'quite a bit of times' over a fear of live TV. Here's what she said and what's next."
 focus_keyword: "Amanda Seyfried SNL"
 permalink: "amanda-seyfried-snl-hosting-debut"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-06 12:00"
 celebrity: "Amanda Seyfried"
@@ -18,6 +18,15 @@ sources:
   - "https://pagesix.com/2026/12/05/entertainment/amanda-seyfried-hosts-snl-tonight-heres-where-to-watch-for-free/"
   - "https://malaysia.news.yahoo.com/amanda-seyfried-felt-worst-actor-184505097.html"
 outlets_n: 5
+image: "images/2026-12-06-12-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried attends Miu Miu Women's Tales during the 83rd Venice International Film Festival at on September 05, 2026 in Venice, Italy"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_Venice_Film_Festival_2.jpg\" rel=\"noopener\">Colleen Sturtevant</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_Venice_Film_Festival_2.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 4996
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-06-12-00-amanda-seyfried-768x432.webp"
+wp_id: 4997
+wp_link: "https://moduscarry.com/amanda-seyfried-snl-hosting-debut/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

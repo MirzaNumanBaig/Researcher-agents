@@ -5,7 +5,7 @@ seo_title: "Cate Blanchett The Missing: Why the 2003 Western Flopped"
 seo_description: "Cate Blanchett The Missing revisited: SlashFilm looks at why Ron Howard's 2003 Western with Tommy Lee Jones made $38.4 million on a $60 million budget."
 focus_keyword: "Cate Blanchett The Missing"
 permalink: "cate-blanchett-the-missing"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-06 12:00"
 celebrity: "Cate Blanchett"
@@ -15,6 +15,15 @@ image_prompt: "A dusty New Mexico desert trail at dusk with an abandoned wooden 
 sources:
   - "https://www.slashfilm.com/2333005/tommy-lee-jones-cate-blanchett-western-flop-the-missing/"
 outlets_n: 2
+image: "images/2026-12-06-12-00-cate-blanchett.webp"
+image_alt: "Cate Blanchett: Cate Blanchett"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/14785941791\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/14785941791\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 4998
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-06-12-00-cate-blanchett-768x432.webp"
+wp_id: 4999
+wp_link: "https://moduscarry.com/cate-blanchett-the-missing/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
