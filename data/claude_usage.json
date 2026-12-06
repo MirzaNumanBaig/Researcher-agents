@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-21",
-   "time": "2026-11-21T08:46:27+00:00",
-   "batch": "2026-11-21 18:00",
-   "celebrity": "Zara Larsson",
-   "article": "2026-11-21-18-00-zara-larsson.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 1100,
-   "cache_read_tokens": 80125,
-   "cache_write_tokens": 21547,
-   "turns": 6,
-   "seconds": 10,
-   "cost_usd": 0.1054
-  },
-  {
-   "date": "2026-11-21",
    "time": "2026-11-21T08:48:16+00:00",
    "batch": "2026-11-19 06:00",
    "celebrity": "Callina Liang",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 26,
    "cost_usd": 0.1311
+  },
+  {
+   "date": "2026-12-06",
+   "time": "2026-12-06T00:36:40+00:00",
+   "batch": "2026-12-06 07:00",
+   "celebrity": "Hugh Jackman",
+   "article": "2026-12-06-07-00-hugh-jackman.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3380,
+   "cache_read_tokens": 45556,
+   "cache_write_tokens": 21509,
+   "turns": 2,
+   "seconds": 24,
+   "cost_usd": 0.1258
   }
  ]
 }
