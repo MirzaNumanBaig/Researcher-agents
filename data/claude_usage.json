@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-21",
-   "time": "2026-11-21T22:12:27+00:00",
-   "batch": "2026-11-22 08:00",
-   "celebrity": "Kylie Minogue",
-   "article": "2026-11-22-08-00-kylie-minogue.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 1487,
-   "cache_read_tokens": 118960,
-   "cache_write_tokens": 23673,
-   "turns": 7,
-   "seconds": 14,
-   "cost_usd": 0.1216
-  },
-  {
-   "date": "2026-11-21",
    "time": "2026-11-21T22:13:41+00:00",
    "batch": "2026-11-22 08:00",
    "celebrity": "Liam Hemsworth",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 27,
    "cost_usd": 0.1683
+  },
+  {
+   "date": "2026-12-07",
+   "time": "2026-12-07T00:59:53+00:00",
+   "batch": "2026-12-07 11:00",
+   "celebrity": "Chris Hemsworth",
+   "article": "2026-12-07-11-00-chris-hemsworth.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 582,
+   "cache_read_tokens": 44063,
+   "cache_write_tokens": 17345,
+   "turns": 2,
+   "seconds": 6,
+   "cost_usd": 0.0809
   }
  ]
 }
