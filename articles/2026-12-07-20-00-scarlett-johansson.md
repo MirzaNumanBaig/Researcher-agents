@@ -25,6 +25,7 @@ wp_id: 5052
 wp_link: "https://moduscarry.com/scarlett-johansson-ray-gunn-noir-interview/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
