@@ -1,0 +1,194 @@
+{
+ "name": "Tom Hardy",
+ "qid": "Q208026",
+ "description": "British actor (born 1977)",
+ "wikipedia_editions": 89,
+ "born": "1977-09-15",
+ "birthplace": "Hammersmith",
+ "occupations": [
+  "screenwriter",
+  "stage actor",
+  "film actor",
+  "model",
+  "executive producer",
+  "film producer",
+  "television actor",
+  "actor"
+ ],
+ "relationships": [
+  {
+   "name": "Sarah Ward",
+   "qid": "Q22910723",
+   "kind": "spouse",
+   "start": "1999-00-00",
+   "end": "2004-00-00",
+   "ended_by": "",
+   "fame": 0
+  },
+  {
+   "name": "Charlotte Riley",
+   "qid": "Q441078",
+   "kind": "spouse",
+   "start": "2014-00-00",
+   "end": "",
+   "ended_by": "",
+   "fame": 27
+  }
+ ],
+ "family": {
+  "children_recorded": 0,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [
+  {
+   "title": "Havoc",
+   "qid": "Q107584295",
+   "date": "2025-04-25",
+   "type": "film",
+   "directors": [
+    "Gareth Evans"
+   ]
+  },
+  {
+   "title": "Venom: The Last Dance",
+   "qid": "Q113371337",
+   "date": "2024-10-30",
+   "type": "film",
+   "directors": [
+    "Kelly Marcel"
+   ]
+  },
+  {
+   "title": "The Bikeriders",
+   "qid": "Q113668560",
+   "date": "2024-08-23",
+   "type": "film",
+   "directors": [
+    "Jeff Nichols"
+   ]
+  },
+  {
+   "title": "Capone",
+   "qid": "Q51093046",
+   "date": "2022-04-13",
+   "type": "film",
+   "directors": [
+    "Josh Trank"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Gareth Evans",
+   "projects": 1
+  },
+  {
+   "name": "Kelly Marcel",
+   "projects": 1
+  },
+  {
+   "name": "Jeff Nichols",
+   "projects": 1
+  },
+  {
+   "name": "Josh Trank",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Gary Oldman",
+   "qid": "Q83492",
+   "projects": 4,
+   "fame": 103
+  },
+  {
+   "name": "Stephen Graham",
+   "qid": "Q442547",
+   "projects": 4,
+   "fame": 40
+  },
+  {
+   "name": "Q123351",
+   "qid": "Q123351",
+   "projects": 3,
+   "fame": 112
+  },
+  {
+   "name": "Cillian Murphy",
+   "qid": "Q202589",
+   "projects": 3,
+   "fame": 89
+  },
+  {
+   "name": "Marion Cotillard",
+   "qid": "Q8927",
+   "projects": 2,
+   "fame": 94
+  },
+  {
+   "name": "Leonardo DiCaprio",
+   "qid": "Q38111",
+   "projects": 2,
+   "fame": 150
+  },
+  {
+   "name": "Joseph Gordon-Levitt",
+   "qid": "Q177311",
+   "projects": 2,
+   "fame": 70
+  },
+  {
+   "name": "Lukas Haas",
+   "qid": "Q532169",
+   "projects": 2,
+   "fame": 30
+  },
+  {
+   "name": "Juno Temple",
+   "qid": "Q234434",
+   "projects": 2,
+   "fame": 49
+  },
+  {
+   "name": "Wade Williams",
+   "qid": "Q275658",
+   "projects": 2,
+   "fame": 38
+  },
+  {
+   "name": "Michael Papajohn",
+   "qid": "Q948751",
+   "projects": 2,
+   "fame": 16
+  },
+  {
+   "name": "John Nolan",
+   "qid": "Q12858652",
+   "projects": 2,
+   "fame": 17
+  },
+  {
+   "name": "Jason Clarke",
+   "qid": "Q402764",
+   "projects": 2,
+   "fame": 40
+  },
+  {
+   "name": "Jenny Slate",
+   "qid": "Q744166",
+   "projects": 2,
+   "fame": 68
+  },
+  {
+   "name": "Tara Fitzgerald",
+   "qid": "Q272174",
+   "projects": 2,
+   "fame": 27
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-07"
+}

@@ -1,0 +1,248 @@
+{
+ "name": "Robert Pattinson",
+ "qid": "Q36767",
+ "description": "English actor and film producer (born 1986)",
+ "wikipedia_editions": 95,
+ "born": "1986-05-13",
+ "birthplace": "London",
+ "occupations": [
+  "actor",
+  "film actor",
+  "stage actor",
+  "television actor",
+  "film producer",
+  "singer",
+  "musician",
+  "voice actor"
+ ],
+ "relationships": [
+  {
+   "name": "Kristen Stewart",
+   "qid": "Q126599",
+   "kind": "partner",
+   "start": "2009-00-00",
+   "end": "2012-00-00",
+   "ended_by": "",
+   "fame": 103
+  },
+  {
+   "name": "FKA twigs",
+   "qid": "Q15291033",
+   "kind": "partner",
+   "start": "2014-09-00",
+   "end": "2017-00-00",
+   "ended_by": "",
+   "fame": 39
+  },
+  {
+   "name": "Suki Waterhouse",
+   "qid": "Q16235151",
+   "kind": "partner",
+   "start": "2018-00-00",
+   "end": "",
+   "ended_by": "",
+   "fame": 35
+  }
+ ],
+ "family": {
+  "children_recorded": 1,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [
+  {
+   "title": "The Take",
+   "qid": "Q136231215",
+   "date": "2027-01-15",
+   "type": "film",
+   "directors": [
+    "Fernando Meirelles"
+   ]
+  },
+  {
+   "title": "The Batman: Part II",
+   "qid": "Q111187129",
+   "date": "2208-02-17",
+   "type": "film project",
+   "directors": [
+    "Matt Reeves"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "title": "Primetime",
+   "qid": "Q133273688",
+   "date": "2026-12-03",
+   "type": "film",
+   "directors": [
+    "Lance Oppenheim"
+   ]
+  },
+  {
+   "title": "The Drama",
+   "qid": "Q130590402",
+   "date": "2026-04-03",
+   "type": "film",
+   "directors": [
+    "Kristoffer Borgli"
+   ]
+  },
+  {
+   "title": "Die My Love",
+   "qid": "Q117745793",
+   "date": "2026-02-05",
+   "type": "film",
+   "directors": [
+    "Lynne Ramsay"
+   ]
+  },
+  {
+   "title": "Mickey 17",
+   "qid": "Q112977213",
+   "date": "2025-04-18",
+   "type": "film",
+   "directors": [
+    "Bong Joon-ho"
+   ]
+  },
+  {
+   "title": "Damsel",
+   "qid": "Q27959221",
+   "date": "2022-02-10",
+   "type": "film",
+   "directors": [
+    "David Zellner",
+    "Nathan Zellner"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Matt Reeves",
+   "projects": 1
+  },
+  {
+   "name": "Fernando Meirelles",
+   "projects": 1
+  },
+  {
+   "name": "Lance Oppenheim",
+   "projects": 1
+  },
+  {
+   "name": "Kristoffer Borgli",
+   "projects": 1
+  },
+  {
+   "name": "Lynne Ramsay",
+   "projects": 1
+  },
+  {
+   "name": "Bong Joon-ho",
+   "projects": 1
+  },
+  {
+   "name": "David Zellner",
+   "projects": 1
+  },
+  {
+   "name": "Nathan Zellner",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Taylor Lautner",
+   "qid": "Q23359",
+   "projects": 3,
+   "fame": 114
+  },
+  {
+   "name": "Elizabeth Reaser",
+   "qid": "Q60802",
+   "projects": 3,
+   "fame": 42
+  },
+  {
+   "name": "Anna Kendrick",
+   "qid": "Q67701",
+   "projects": 3,
+   "fame": 76
+  },
+  {
+   "name": "Dakota Fanning",
+   "qid": "Q115541",
+   "projects": 3,
+   "fame": 87
+  },
+  {
+   "name": "Kristen Stewart",
+   "qid": "Q126599",
+   "projects": 3,
+   "fame": 103
+  },
+  {
+   "name": "Ashley Greene",
+   "qid": "Q189992",
+   "projects": 3,
+   "fame": 58
+  },
+  {
+   "name": "Peter Facinelli",
+   "qid": "Q192052",
+   "projects": 3,
+   "fame": 41
+  },
+  {
+   "name": "Jackson Rathbone",
+   "qid": "Q223854",
+   "projects": 3,
+   "fame": 41
+  },
+  {
+   "name": "Sarah Clarke",
+   "qid": "Q234809",
+   "projects": 3,
+   "fame": 34
+  },
+  {
+   "name": "Nikki Reed",
+   "qid": "Q234847",
+   "projects": 3,
+   "fame": 54
+  },
+  {
+   "name": "Kellan Lutz",
+   "qid": "Q235707",
+   "projects": 3,
+   "fame": 50
+  },
+  {
+   "name": "Christian Serratos",
+   "qid": "Q235719",
+   "projects": 3,
+   "fame": 42
+  },
+  {
+   "name": "Justin Chon",
+   "qid": "Q236086",
+   "projects": 3,
+   "fame": 27
+  },
+  {
+   "name": "Michael Welch",
+   "qid": "Q236463",
+   "projects": 3,
+   "fame": 28
+  },
+  {
+   "name": "Julia Jones",
+   "qid": "Q239240",
+   "projects": 3,
+   "fame": 28
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-07"
+}

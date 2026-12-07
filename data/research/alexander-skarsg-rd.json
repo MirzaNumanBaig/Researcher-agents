@@ -1,0 +1,263 @@
+{
+ "name": "Alexander Skarsgård",
+ "qid": "Q310637",
+ "description": "Swedish actor (born 1976)",
+ "wikipedia_editions": 57,
+ "born": "1976-08-25",
+ "birthplace": "Vällingby församling",
+ "occupations": [
+  "actor",
+  "film director",
+  "film actor",
+  "screenwriter",
+  "television actor"
+ ],
+ "relationships": [
+  {
+   "name": "Evan Rachel Wood",
+   "qid": "Q229230",
+   "kind": "partner",
+   "start": "2009-00-00",
+   "end": "2009-00-00",
+   "ended_by": "",
+   "fame": 61
+  },
+  {
+   "name": "Kate Bosworth",
+   "qid": "Q236822",
+   "kind": "partner",
+   "start": "2009-11-00",
+   "end": "2011-00-00",
+   "ended_by": "",
+   "fame": 58
+  },
+  {
+   "name": "Alexa Chung",
+   "qid": "Q236520",
+   "kind": "partner",
+   "start": "2015-05-00",
+   "end": "2017-07-00",
+   "ended_by": "",
+   "fame": 31
+  },
+  {
+   "name": "",
+   "qid": "Q468499",
+   "kind": "partner",
+   "start": "",
+   "end": "",
+   "ended_by": "",
+   "fame": 24
+  }
+ ],
+ "family": {
+  "children_recorded": 0,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [
+  {
+   "title": "Wicker",
+   "qid": "Q136428321",
+   "date": "2027-02-11",
+   "type": "film",
+   "directors": [
+    "Eleanor Wilson",
+    "Alex Huston Fischer"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "title": "The Wolf Will Tear Your Immaculate Hands",
+   "qid": "Q137301684",
+   "date": "2026-05-01",
+   "type": "film",
+   "directors": [
+    "Nathalie Álvarez Mesén"
+   ]
+  },
+  {
+   "title": "Pillion",
+   "qid": "Q125975336",
+   "date": "2026-03-19",
+   "type": "film",
+   "directors": [
+    "Harry Lighton"
+   ]
+  },
+  {
+   "title": "The Moment",
+   "qid": "Q133341560",
+   "date": "2026-01-30",
+   "type": "film",
+   "directors": [
+    "Aidan Zamiri"
+   ]
+  },
+  {
+   "title": "Eric Larue",
+   "qid": "Q114364101",
+   "date": "2025-04-04",
+   "type": "film",
+   "directors": [
+    "Michael Shannon"
+   ]
+  },
+  {
+   "title": "Lee",
+   "qid": "Q111705663",
+   "date": "2024-11-14",
+   "type": "film",
+   "directors": [
+    "Ellen Kuras"
+   ]
+  },
+  {
+   "title": "Infinity Pool",
+   "qid": "Q109312634",
+   "date": "2023-09-21",
+   "type": "film",
+   "directors": [
+    "Brandon Cronenberg"
+   ]
+  },
+  {
+   "title": "The Northman",
+   "qid": "Q87126244",
+   "date": "2022-05-19",
+   "type": "film",
+   "directors": [
+    "Robert Eggers"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Eleanor Wilson",
+   "projects": 1
+  },
+  {
+   "name": "Alex Huston Fischer",
+   "projects": 1
+  },
+  {
+   "name": "Nathalie Álvarez Mesén",
+   "projects": 1
+  },
+  {
+   "name": "Harry Lighton",
+   "projects": 1
+  },
+  {
+   "name": "Aidan Zamiri",
+   "projects": 1
+  },
+  {
+   "name": "Michael Shannon",
+   "projects": 1
+  },
+  {
+   "name": "Ellen Kuras",
+   "projects": 1
+  },
+  {
+   "name": "Brandon Cronenberg",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Andrea Riseborough",
+   "qid": "Q289545",
+   "projects": 3,
+   "fame": 38
+  },
+  {
+   "name": "Hamish Linklater",
+   "qid": "Q558301",
+   "projects": 2,
+   "fame": 32
+  },
+  {
+   "name": "James Marsden",
+   "qid": "Q485901",
+   "projects": 2,
+   "fame": 60
+  },
+  {
+   "name": "Kiefer Sutherland",
+   "qid": "Q103946",
+   "projects": 2,
+   "fame": 76
+  },
+  {
+   "name": "John Hurt",
+   "qid": "Q200405",
+   "projects": 2,
+   "fame": 66
+  },
+  {
+   "name": "Marc Jacobs",
+   "qid": "Q313108",
+   "projects": 2,
+   "fame": 39
+  },
+  {
+   "name": "Kristen Wiig",
+   "qid": "Q231382",
+   "projects": 2,
+   "fame": 60
+  },
+  {
+   "name": "Tessa Thompson",
+   "qid": "Q271500",
+   "projects": 2,
+   "fame": 59
+  },
+  {
+   "name": "Justin Theroux",
+   "qid": "Q316596",
+   "projects": 2,
+   "fame": 44
+  },
+  {
+   "name": "Rihanna",
+   "qid": "Q36844",
+   "projects": 1,
+   "fame": 159
+  },
+  {
+   "name": "Liam Neeson",
+   "qid": "Q58444",
+   "projects": 1,
+   "fame": 98
+  },
+  {
+   "name": "Peter Berg",
+   "qid": "Q183141",
+   "projects": 1,
+   "fame": 33
+  },
+  {
+   "name": "Brooklyn Decker",
+   "qid": "Q230282",
+   "projects": 1,
+   "fame": 42
+  },
+  {
+   "name": "Peter MacNicol",
+   "qid": "Q299309",
+   "projects": 1,
+   "fame": 38
+  },
+  {
+   "name": "Taylor Kitsch",
+   "qid": "Q335880",
+   "projects": 1,
+   "fame": 38
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-07"
+}

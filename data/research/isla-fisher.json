@@ -1,0 +1,213 @@
+{
+ "name": "Isla Fisher",
+ "qid": "Q228638",
+ "description": "Australian actress and author (born 1976)",
+ "wikipedia_editions": 62,
+ "born": "1976-02-03",
+ "birthplace": "Muscat",
+ "occupations": [
+  "actor",
+  "writer",
+  "model",
+  "film actor",
+  "novelist"
+ ],
+ "relationships": [
+  {
+   "name": "Sacha Baron Cohen",
+   "qid": "Q29055",
+   "kind": "spouse",
+   "start": "2010-01-01",
+   "end": "2026-00-00",
+   "ended_by": "Q93190",
+   "fame": 79
+  }
+ ],
+ "family": {
+  "children_recorded": 0,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [
+  {
+   "title": "Spa Weekend",
+   "qid": "Q135285630",
+   "date": "2026-09-24",
+   "type": "film",
+   "directors": [
+    "Jon Lucas",
+    "Scott Moore"
+   ]
+  },
+  {
+   "title": "Jay Kelly",
+   "qid": "Q124829697",
+   "date": "2025-12-05",
+   "type": "film",
+   "directors": [
+    "Noah Baumbach"
+   ]
+  },
+  {
+   "title": "Playdate",
+   "qid": "Q126209905",
+   "date": "2025-11-12",
+   "type": "film",
+   "directors": [
+    "Luke Greenfield"
+   ]
+  },
+  {
+   "title": "Bridget Jones: Mad About the Boy",
+   "qid": "Q124706420",
+   "date": "2025-02-27",
+   "type": "film",
+   "directors": [
+    "Michael Morris"
+   ]
+  },
+  {
+   "title": "The Present",
+   "qid": "Q125750443",
+   "date": "2024-01-01",
+   "type": "film",
+   "directors": [
+    "Christian Ditter"
+   ]
+  },
+  {
+   "title": "Strays",
+   "qid": "Q111340524",
+   "date": "2023-09-01",
+   "type": "film",
+   "directors": [
+    "Josh Greenbaum"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Jon Lucas",
+   "projects": 1
+  },
+  {
+   "name": "Scott Moore",
+   "projects": 1
+  },
+  {
+   "name": "Noah Baumbach",
+   "projects": 1
+  },
+  {
+   "name": "Luke Greenfield",
+   "projects": 1
+  },
+  {
+   "name": "Michael Morris",
+   "projects": 1
+  },
+  {
+   "name": "Christian Ditter",
+   "projects": 1
+  },
+  {
+   "name": "Josh Greenbaum",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Jon Hamm",
+   "qid": "Q313107",
+   "projects": 2,
+   "fame": 50
+  },
+  {
+   "name": "Annabelle Wallis",
+   "qid": "Q258220",
+   "projects": 2,
+   "fame": 46
+  },
+  {
+   "name": "Rebel Wilson",
+   "qid": "Q442897",
+   "projects": 2,
+   "fame": 45
+  },
+  {
+   "name": "Leslie Mann",
+   "qid": "Q229011",
+   "projects": 2,
+   "fame": 52
+  },
+  {
+   "name": "Morgan Freeman",
+   "qid": "Q48337",
+   "projects": 2,
+   "fame": 128
+  },
+  {
+   "name": "Woody Harrelson",
+   "qid": "Q201279",
+   "projects": 2,
+   "fame": 79
+  },
+  {
+   "name": "Jesse Eisenberg",
+   "qid": "Q219512",
+   "projects": 2,
+   "fame": 69
+  },
+  {
+   "name": "Lizzy Caplan",
+   "qid": "Q236578",
+   "projects": 2,
+   "fame": 47
+  },
+  {
+   "name": "Dave Franco",
+   "qid": "Q383930",
+   "projects": 2,
+   "fame": 52
+  },
+  {
+   "name": "Will Forte",
+   "qid": "Q1319744",
+   "projects": 2,
+   "fame": 34
+  },
+  {
+   "name": "Jamie Demetriou",
+   "qid": "Q55106304",
+   "projects": 2,
+   "fame": 15
+  },
+  {
+   "name": "Mark Ruffalo",
+   "qid": "Q41422",
+   "projects": 2,
+   "fame": 89
+  },
+  {
+   "name": "Jim Broadbent",
+   "qid": "Q185079",
+   "projects": 2,
+   "fame": 58
+  },
+  {
+   "name": "Stephen Merchant",
+   "qid": "Q23814",
+   "projects": 1,
+   "fame": 28
+  },
+  {
+   "name": "Leonardo DiCaprio",
+   "qid": "Q38111",
+   "projects": 1,
+   "fame": 150
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-07"
+}

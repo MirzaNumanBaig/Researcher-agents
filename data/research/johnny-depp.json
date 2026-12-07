@@ -1,0 +1,265 @@
+{
+ "name": "Johnny Depp",
+ "qid": "Q37175",
+ "description": "American actor (born 1963)",
+ "wikipedia_editions": 149,
+ "born": "1963-06-09",
+ "birthplace": "Owensboro",
+ "occupations": [
+  "film director",
+  "film producer",
+  "television actor",
+  "film actor",
+  "voice actor",
+  "guitarist",
+  "actor",
+  "musician",
+  "director",
+  "producer"
+ ],
+ "relationships": [
+  {
+   "name": "Lori Allison",
+   "qid": "Q20971283",
+   "kind": "spouse",
+   "start": "1983-00-00",
+   "end": "1985-00-00",
+   "ended_by": "Q93190",
+   "fame": 0
+  },
+  {
+   "name": "Sherilyn Fenn",
+   "qid": "Q229993",
+   "kind": "partner",
+   "start": "1985-00-00",
+   "end": "1988-00-00",
+   "ended_by": "",
+   "fame": 43
+  },
+  {
+   "name": "Jennifer Grey",
+   "qid": "Q232927",
+   "kind": "partner",
+   "start": "1989-01-01",
+   "end": "1989-01-01",
+   "ended_by": "",
+   "fame": 40
+  },
+  {
+   "name": "Winona Ryder",
+   "qid": "Q101797",
+   "kind": "partner",
+   "start": "1989-01-01",
+   "end": "1993-01-01",
+   "ended_by": "",
+   "fame": 101
+  },
+  {
+   "name": "Tally Chanel",
+   "qid": "Q109577550",
+   "kind": "partner",
+   "start": "1990-00-00",
+   "end": "1990-00-00",
+   "ended_by": "",
+   "fame": 0
+  },
+  {
+   "name": "Kate Moss",
+   "qid": "Q212531",
+   "kind": "partner",
+   "start": "1994-01-01",
+   "end": "1998-01-01",
+   "ended_by": "",
+   "fame": 67
+  },
+  {
+   "name": "Vanessa Paradis",
+   "qid": "Q51023",
+   "kind": "partner",
+   "start": "1998-01-01",
+   "end": "2012-00-00",
+   "ended_by": "",
+   "fame": 74
+  },
+  {
+   "name": "Amber Heard",
+   "qid": "Q229166",
+   "kind": "spouse",
+   "start": "2015-02-03",
+   "end": "2017-05-23",
+   "ended_by": "Q93190",
+   "fame": 85
+  },
+  {
+   "name": "Polina Glen",
+   "qid": "Q109577571",
+   "kind": "partner",
+   "start": "2017-00-00",
+   "end": "2019-00-00",
+   "ended_by": "",
+   "fame": 0
+  }
+ ],
+ "family": {
+  "children_recorded": 2,
+  "adult_children_public": [
+   {
+    "name": "Lily-Rose Depp",
+    "qid": "Q20670730"
+   }
+  ],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [
+  {
+   "title": "Day Drinker",
+   "qid": "Q132127467",
+   "date": "2027-03-26",
+   "type": "film project",
+   "directors": [
+    "Marc Webb"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "title": "Ebenezer",
+   "qid": "Q136650058",
+   "date": "2026-11-13",
+   "type": "film",
+   "directors": [
+    "Ti West"
+   ]
+  },
+  {
+   "title": "When You're Strange",
+   "qid": "Q1577115",
+   "date": "2025-12-04",
+   "type": "film",
+   "directors": [
+    "Tom DiCillo"
+   ]
+  },
+  {
+   "title": "Jeanne du Barry",
+   "qid": "Q111209845",
+   "date": "2023-10-12",
+   "type": "film",
+   "directors": [
+    "Maïwenn"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Marc Webb",
+   "projects": 1
+  },
+  {
+   "name": "Ti West",
+   "projects": 1
+  },
+  {
+   "name": "Tom DiCillo",
+   "projects": 1
+  },
+  {
+   "name": "Maïwenn",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Helena Bonham Carter",
+   "qid": "Q170428",
+   "projects": 5,
+   "fame": 87
+  },
+  {
+   "name": "Anne Hathaway",
+   "qid": "Q36301",
+   "projects": 3,
+   "fame": 114
+  },
+  {
+   "name": "Mia Wasikowska",
+   "qid": "Q228865",
+   "projects": 3,
+   "fame": 59
+  },
+  {
+   "name": "Penélope Cruz",
+   "qid": "Q39666",
+   "projects": 3,
+   "fame": 120
+  },
+  {
+   "name": "Geoffrey Rush",
+   "qid": "Q166272",
+   "projects": 3,
+   "fame": 78
+  },
+  {
+   "name": "Kevin McNally",
+   "qid": "Q335376",
+   "projects": 3,
+   "fame": 37
+  },
+  {
+   "name": "Paul Bettany",
+   "qid": "Q242707",
+   "projects": 3,
+   "fame": 65
+  },
+  {
+   "name": "Christopher Lee",
+   "qid": "Q180338",
+   "projects": 2,
+   "fame": 113
+  },
+  {
+   "name": "Frances de la Tour",
+   "qid": "Q233457",
+   "projects": 2,
+   "fame": 29
+  },
+  {
+   "name": "Lindsay Duncan",
+   "qid": "Q242504",
+   "projects": 2,
+   "fame": 32
+  },
+  {
+   "name": "Matt Lucas",
+   "qid": "Q317251",
+   "projects": 2,
+   "fame": 36
+  },
+  {
+   "name": "Geraldine James",
+   "qid": "Q440926",
+   "projects": 2,
+   "fame": 32
+  },
+  {
+   "name": "Paul Whitehouse",
+   "qid": "Q1343140",
+   "projects": 2,
+   "fame": 21
+  },
+  {
+   "name": "Leo Bill",
+   "qid": "Q1387747",
+   "projects": 2,
+   "fame": 16
+  },
+  {
+   "name": "Judi Dench",
+   "qid": "Q28054",
+   "projects": 2,
+   "fame": 98
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-07"
+}
