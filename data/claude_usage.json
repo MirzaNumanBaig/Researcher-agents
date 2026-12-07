@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-21",
-   "time": "2026-11-21T22:27:18+00:00",
-   "batch": "2026-11-22 08:00",
-   "celebrity": "Renate Reinsve",
-   "article": "2026-11-22-08-00-renate-reinsve.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 1136,
-   "cache_read_tokens": 79825,
-   "cache_write_tokens": 21294,
-   "turns": 6,
-   "seconds": 10,
-   "cost_usd": 0.1047
-  },
-  {
-   "date": "2026-11-21",
    "time": "2026-11-21T22:29:30+00:00",
    "batch": "2026-11-22 08:00",
    "celebrity": "Robert Pattinson",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 27,
    "cost_usd": 0.1733
+  },
+  {
+   "date": "2026-12-07",
+   "time": "2026-12-07T09:33:56+00:00",
+   "batch": "2026-12-07 20:00",
+   "celebrity": "Hugh Jackman",
+   "article": "2026-12-07-20-00-hugh-jackman.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3947,
+   "cache_read_tokens": 51698,
+   "cache_write_tokens": 28205,
+   "turns": 2,
+   "seconds": 26,
+   "cost_usd": 0.1595
   }
  ]
 }
