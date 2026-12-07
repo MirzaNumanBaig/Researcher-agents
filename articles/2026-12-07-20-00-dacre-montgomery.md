@@ -5,7 +5,7 @@ seo_title: "Dacre Montgomery John Wick: Cast of Caine Spin-off"
 seo_description: "Dacre Montgomery John Wick news: he is in the cast of Caine, Donnie Yen's spin-off without Keanu Reeves, due before the end of 2027. Read the details."
 focus_keyword: "Dacre Montgomery John Wick"
 permalink: "dacre-montgomery-john-wick-caine"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-07 20:00"
 celebrity: "Dacre Montgomery"
@@ -16,6 +16,15 @@ sources:
   - "https://peradaban.id/en/john-wick-caine-spin-off-film"
   - "https://cwibc.co.id/en/john-wick-caine-spin-off"
 outlets_n: 2
+image: "images/2026-12-07-20-00-dacre-montgomery.webp"
+image_alt: "Dacre Montgomery: Dacre Montgomery"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/82924988@N05/28750167272\" rel=\"noopener\">iDominick</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/82924988@N05/28750167272\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5039
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-07-20-00-dacre-montgomery-768x432.webp"
+wp_id: 5040
+wp_link: "https://moduscarry.com/dacre-montgomery-john-wick-caine/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

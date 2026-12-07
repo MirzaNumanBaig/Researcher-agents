@@ -26,9 +26,10 @@ wp_id: 5015
 wp_link: "https://moduscarry.com/denis-villeneuve-dunesday-jumanji/"
 wp_synced: publish
 embed_checked: 1
-update_pending: 1
+update_pending: 0
 updates: 1
 updated_at: 2026-12-07T09:50:11Z
+seo_synced: 1
 ---
 
 **Quick summary**
