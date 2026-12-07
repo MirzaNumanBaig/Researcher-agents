@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson James Bond: Villeneuve on Florence Pugh"
 seo_description: "Robert Pattinson James Bond casting: Denis Villeneuve says he is 'meditating' on Florence Pugh's request to join the film. Here is what is confirmed."
 focus_keyword: "Robert Pattinson James Bond"
 permalink: "robert-pattinson-james-bond"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-07 05:00"
 celebrity: "Robert Pattinson"
@@ -15,6 +15,15 @@ image_prompt: "A dimly lit private screening room with empty velvet seats, a tux
 sources:
   - "https://screenrant.com/robert-pattinson-james-bond-movie-florence-pugh-potential-reunion-villeneuve/"
 outlets_n: 2
+image: "images/2026-12-07-05-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson attends the \"Primetime\" Screening during the 83rd Venice International Film Festival at Sala Grande on September 05, 2026 in Venice, Italy"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival_(cropped).jpg\" rel=\"noopener\">Colleen Sturtevant</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5024
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-07-05-00-robert-pattinson-768x432.webp"
+wp_id: 5025
+wp_link: "https://moduscarry.com/robert-pattinson-james-bond-3/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

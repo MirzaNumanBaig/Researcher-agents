@@ -5,7 +5,7 @@ seo_title: "Florence Pugh Bond Villain: Villeneuve Is 'Meditating' on It"
 seo_description: "Denis Villeneuve responds to the Florence Pugh Bond villain request, saying he is 'meditating' on it. Here is what he said and what comes next."
 focus_keyword: "Florence Pugh Bond villain"
 permalink: "florence-pugh-bond-villain"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-07 11:00"
 celebrity: "Denis Villeneuve"
@@ -15,6 +15,15 @@ image_prompt: "A dimly lit private cinema with a single red velvet seat, a vinta
 sources:
   - "https://variety.com/2026/film/news/denis-villeneuve-florence-pugh-bond-villain-1236967213/"
 outlets_n: 3
+image: "images/2026-12-07-11-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: _MG_6742.jpg"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Tabercil from Canadian</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5030
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-07-11-00-denis-villeneuve-768x432.webp"
+wp_id: 5031
+wp_link: "https://moduscarry.com/florence-pugh-bond-villain-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Ray Gunn Hits 96% Audience Score"
 seo_description: "Scarlett Johansson Ray Gunn debuts with a 96% Rotten Tomatoes audience score, while Paper Tiger loses 382 screens. See the numbers and what's next."
 focus_keyword: "Scarlett Johansson Ray Gunn"
 permalink: "scarlett-johansson-ray-gunn-audience-score"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-07 05:00"
 celebrity: "Scarlett Johansson"
@@ -16,6 +16,15 @@ sources:
   - "https://screenrant.com/ray-gunn-rotten-tomatoes-audience-score-scarlett-johansson/"
   - "https://screenrant.com/scarlett-johansson-paper-tiger-box-office-theater-removal-week-4/"
 outlets_n: 2
+image: "images/2026-12-07-05-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson at the 64th annual New York Film Festival at Film at Lincoln Center"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-071_(cropped_II).jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-071_(cropped_II).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5026
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-07-05-00-scarlett-johansson-768x432.webp"
+wp_id: 5027
+wp_link: "https://moduscarry.com/scarlett-johansson-ray-gunn-audience-score/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

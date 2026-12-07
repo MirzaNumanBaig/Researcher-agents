@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried SNL: Mamma Mia 3 Hope and Regina George Joke"
 seo_description: "Amanda Seyfried SNL debut: she sang Mamma Mia, said she hopes for a third film and joked about auditioning for Regina George. Here's what's true."
 focus_keyword: "Amanda Seyfried SNL"
 permalink: "amanda-seyfried-snl-horse-girl-sketch"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-07 11:00"
 celebrity: "Amanda Seyfried"
@@ -18,6 +18,15 @@ sources:
   - "https://www.today.com/popculture/tv/amanda-seyfried-snl-debut-horse-girl-dream-rcna613083"
   - "https://mashable.com/entertainment/amanda-seyfried-channels-elizabeth-holmes-snl-monologue"
 outlets_n: 4
+image: "images/2026-12-07-11-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried , 83rd Venice International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried-1.jpg\" rel=\"noopener\">CaseyJNewell</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried-1.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5028
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-07-11-00-amanda-seyfried-768x432.webp"
+wp_id: 5029
+wp_link: "https://moduscarry.com/amanda-seyfried-snl-horse-girl-sketch/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
