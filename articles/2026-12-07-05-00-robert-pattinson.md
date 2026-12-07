@@ -24,6 +24,7 @@ wp_id: 5025
 wp_link: "https://moduscarry.com/robert-pattinson-james-bond-3/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
