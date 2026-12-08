@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-08T09:43:07+00:00",
+ "updated": "2026-12-08T09:45:34+00:00",
  "terms": [
+  {
+   "term": "electricity",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 20000,
+   "news": [
+    {
+     "title": "Grid operator issues power supply alert in Great Britain for second day in a row",
+     "url": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Scandal-hit grid operator warns over power supplies for second day in a row",
+     "url": "https://www.telegraph.co.uk/business/2026/12/08/scandal-hit-grid-operator-warns-power-supplies-second-day/",
+     "source": "The Telegraph"
+    },
+    {
+     "title": "National grid operator issues fresh warning over energy supplies",
+     "url": "https://www.independent.co.uk/news/uk/home-news/national-grid-operator-neso-energy-warning-b3097961.html",
+     "source": "The Independent"
+    }
+   ]
+  },
   {
    "term": "penge",
    "countries": [
@@ -46,6 +70,30 @@
      "title": "‘Sincerely apologise’: Australia Post hack exposes personal information of more than five million Australians",
      "url": "https://www.heraldsun.com.au/technology/online/australia-post-hack-exposes-personal-information-of-more-than-five-million-australians/news-story/b737a508f28bf9018c3bd25ca538d177",
      "source": "Herald Sun"
+    }
+   ]
+  },
+  {
+   "term": "kieron bowie red card sassuolo",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Bowie scores and sent off in opening 18 minutes of Sassuolo loss",
+     "url": "https://www.bbc.co.uk/sport/football/live/c6y4979ex28nt",
+     "source": "BBC"
+    },
+    {
+     "title": "Scotland star shown straight red card eight minutes after scoring in Serie A",
+     "url": "https://www.scotsman.com/sport/football/international/scotland-star-shown-straight-red-card-eight-minutes-after-scoring-in-serie-a-9491732",
+     "source": "The Scotsman"
+    },
+    {
+     "title": "Kieron Bowie scores, taunts Venezia fans, then is sent off",
+     "url": "https://www.tufutbolero.com/en/news/kieron-bowie-scores-taunts-venezia-fans-then-is-sent-off-44f921",
+     "source": "Tu Futbolero"
     }
    ]
   },
@@ -98,50 +146,26 @@
    ]
   },
   {
-   "term": "luke humphries",
+   "term": "delia smith",
    "countries": [
     "UK"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "Luke Humphries denied 'dream final' with Luke Littler at World Darts Championships but focused on making history",
-     "url": "https://www.skysports.com/darts/news/13619194/luke-humphries-denied-dream-final-with-luke-littler-at-world-darts-championships-but-focused-on-making-history",
-     "source": "Sky Sports"
+     "title": "The festive recipes Delia Smith couldn't imagine Christmas without",
+     "url": "https://www.edp24.co.uk/news/26747924.recipes-delia-smith-couldnt-imagine-christmas-without/",
+     "source": "EDP24"
     },
     {
-     "title": "Humphries Targets Second World Title After Littler Draw",
-     "url": "https://demokratis.co.id/en/humphries-second-world-title-littler",
-     "source": "Demokratis.co.id"
+     "title": "Hark, Nigella and Delia: the best Christmas cookbooks, picked by Felicity Cloake",
+     "url": "https://www.theguardian.com/food/2026/dec/07/the-best-christmas-cookbooks-reviewed-felicity-cloake",
+     "source": "The Guardian"
     },
     {
-     "title": "Luke Humphries reacts to 'bad' World Darts Championship draw that will deny 'dream final'",
-     "url": "https://www.sportbible.com/darts/luke-humphries-bad-world-darts-championship-draw-deny-dream-final-503783-20261208",
-     "source": "SPORTbible"
-    }
-   ]
-  },
-  {
-   "term": "cyclist",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "E-Bike Rider Critically Injured in Collision with Vehicle on Santa Barbara’s Westside",
-     "url": "https://www.noozhawk.com/bicyclist-critically-injured-in-collision-with-vehicle-on-santa-barbaras-westside/",
-     "source": "Noozhawk"
-    },
-    {
-     "title": "E-Bicyclist Seriously Injured in Collision at West Mission and San Andres Streets",
-     "url": "https://www.edhat.com/news/e-bicyclist-seriously-injured-in-collision-at-west-mission-and-san-andres-streets/",
-     "source": "edhat"
-    },
-    {
-     "title": "Cyclist Hit By Vehicle on West Mission Sunday Dies From Injuries Monday",
-     "url": "https://keyt.com/news/santa-barbara-s-county/2026/12/07/cyclist-transported-with-serious-injuries-after-being-hit-by-vehicle-on-west-mission/",
-     "source": "News Channel 3-12"
+     "title": "‘One of my very favourite storecupboard recipes’: Delia Smith’s warming winter curry is protein-rich & under £2 a bowl",
+     "url": "https://www.goodhousekeeping.com/uk/health/a74610939/delia-smiths-warming-winter-curry/",
+     "source": "Good Housekeeping"
     }
    ]
   },
@@ -266,27 +290,26 @@
    ]
   },
   {
-   "term": "teamviewer",
+   "term": "uk personal allowance freeze economics",
    "countries": [
-    "UK",
-    "Norway"
+    "UK"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
-     "url": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
-     "source": "The Register"
+     "title": "HENRYs face £11,800 tax squeeze due to continued frozen thresholds",
+     "url": "https://ifamagazine.com/henrys-face-11800-tax-squeeze-due-to-continued-frozen-thresholds/",
+     "source": "IFA Magazine"
     },
     {
-     "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-     "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-     "source": "The Hacker News"
+     "title": "Britain’s super-tax that’s quietly draining your salary",
+     "url": "https://www.telegraph.co.uk/money/tax/income/how-britains-secret-super-tax-makes-you-poorer/",
+     "source": "The Telegraph"
     },
     {
-     "title": "Update TeamViewer right now, or risk a zero-click attack",
-     "url": "https://appleinsider.com/articles/26/12/07/update-teamviewer-right-now-or-risk-a-zero-click-attack",
-     "source": "AppleInsider"
+     "title": "HMRC little-known loophole increases tax allowance to £20,070",
+     "url": "https://www.express.co.uk/finance/personalfinance/2271767/hmrc-little-known-loophole-increases-tax",
+     "source": "Daily Express"
     }
    ]
   },
@@ -435,30 +458,6 @@
    ]
   },
   {
-   "term": "wheelchair user",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Wheelchair user felt like 'second-class citizen' after taxi snub",
-     "url": "https://www.bbc.com/news/articles/cr3wg3zveln4o",
-     "source": "BBC"
-    },
-    {
-     "title": "The wheelchair camera that helps keep a baby safe",
-     "url": "https://www.bbc.com/news/articles/cwjd7jg9ep29o",
-     "source": "BBC"
-    },
-    {
-     "title": "Mother gets custom wheelchair camera to keep watch on crawling son",
-     "url": "https://www.basingstokegazette.co.uk/news/26764226.wheelchair-camera-helps-basingstoke-mum-watch-baby/",
-     "source": "Basingstoke Gazette"
-    }
-   ]
-  },
-  {
    "term": "construction",
    "countries": [
     "UK"
@@ -483,6 +482,30 @@
    ]
   },
   {
+   "term": "wheelchair user",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Wheelchair user felt like 'second-class citizen' after taxi snub",
+     "url": "https://www.bbc.com/news/articles/cr3wg3zveln4o",
+     "source": "BBC"
+    },
+    {
+     "title": "I was stranded in Paris so Booking.com offered a ‘cosy’ alternative … in Italy | Consumer affairs",
+     "url": "https://www.theguardian.com/money/2026/dec/07/i-was-stranded-in-paris-so-bookingcom-offered-a-cosy-alternative-in-italy",
+     "source": "The Guardian"
+    },
+    {
+     "title": "I was stranded in Paris so Booking.com offered a ‘cosy’ alternative … in Italy",
+     "url": "https://www.inkl.com/news/i-was-stranded-in-paris-so-booking-com-offered-a-cosy-alternative-in-italy",
+     "source": "inkl"
+    }
+   ]
+  },
+  {
    "term": "christmas music",
    "countries": [
     "UK"
@@ -490,43 +513,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Royal radio: Meghan’s Perfect Christmas Playlist warmed the airwaves with (mostly) good tunes",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/07/royal-radio-meghans-perfect-christmas-playlist-warmed-the-airwaves-with-mostly-good-tunes",
-     "source": "The Guardian"
+     "title": "I Bet You Can't Finish The Lyrics To These Modern Christmas Songs Without Singing Out Loud",
+     "url": "https://www.buzzfeed.com/jennaguillaume/modern-christmas-songs-lyric-quiz",
+     "source": "BuzzFeed"
     },
     {
-     "title": "Meghan shares rare Christmas message from Prince Archie and Princess Lilibet",
-     "url": "https://www.bbc.co.uk/news/videos/cve87jz4e2d8o",
-     "source": "BBC"
+     "title": "‘Welcome Christmas!’ Concert Returns to Glen Ridge Dec. 13",
+     "url": "https://montclairlocal.news/2026/12/welcome-christmas-concert-returns-to-glen-ridge-dec-13/",
+     "source": "Montclair Local News"
     },
     {
-     "title": "Did Meghan’s Magic Radio show put me in a festive mood? Not quite",
-     "url": "https://www.thetimes.com/life-style/celebrity/article/meghan-markle-magic-radio-christmas-special-show-prince-harry-n3zr056s7",
-     "source": "The Times"
-    }
-   ]
-  },
-  {
-   "term": "uk personal allowance freeze economics",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Britain’s super-tax that’s quietly draining your salary",
-     "url": "https://www.telegraph.co.uk/money/tax/income/how-britains-secret-super-tax-makes-you-poorer/",
-     "source": "The Telegraph"
-    },
-    {
-     "title": "HMRC little-known loophole increases tax allowance to £20,070",
-     "url": "https://www.express.co.uk/finance/personalfinance/2271767/hmrc-little-known-loophole-increases-tax",
-     "source": "Daily Express"
-    },
-    {
-     "title": "Martin Lewis HMRC loophole increases Personal Allowance to £18,570",
-     "url": "https://www.swindonadvertiser.co.uk/news/26790394.hmrc-loophole-increases-personal-allowance-18-570/",
-     "source": "Swindon Advertiser"
+     "title": "Community Concert to bring Christmas music",
+     "url": "https://www.essexunionnews.com/the-glen-ridge-paper/community-concert-to-bring-christmas-music/article_e83bc842-8705-4427-b890-ca3d1dd99398.html",
+     "source": "www.essexunionnews.com"
     }
    ]
   },
@@ -669,7 +668,7 @@
     },
     {
      "title": "Får du julekort fra Beijing? Europa holder Kinas økonomi flydende | Økonomi | Business",
-     "url": "https://www.berlingske.dk/oekonomi/faar-du-julekort-fra-beijing-europa-holder-kinas-oekonomi-flydende?gaa_at=eafs&gaa_n=AWgc1eMRgBRvY4pzTvE7CSGnZOrQT9Wu00sndi9_HSzXHEFnYj3-J6Hd-0VN&gaa_ts=6b17d44d&gaa_sig=3mnhLeMrMbz7qrqCHw_J5y7OfRceUVdRgVpCWIIWiSCEvwwyBoDl8g2EwgLPqTU52mO68qul-cihvetQ6wWvyg%3D%3D",
+     "url": "https://www.berlingske.dk/oekonomi/faar-du-julekort-fra-beijing-europa-holder-kinas-oekonomi-flydende?gaa_at=eafs&gaa_n=AWgc1eMZpWQ5CqdiVTqnNIH3XjO_CANUEJ78gVskImd6nshSBRdGhtRVAPgS&gaa_ts=6b17d41a&gaa_sig=YhH5e7pxDwBgg_QeRHAMNBTw758NhQDHY1uYRc15OAqqWxA7VC10ygfGkO7n0Z9tDZHLy0Ojc6IAqUr4Cwcr0Q%3D%3D",
      "source": "Berlingske"
     }
    ]
@@ -688,7 +687,7 @@
     },
     {
      "title": "På bare få år: Ét skib har tjent milliarder til Putin | Udland | Nyheder",
-     "url": "https://www.bt.dk/udland/paa-bare-faa-aar-et-skib-har-tjent-milliarder-til-putin?gaa_at=eafs&gaa_n=AWgc1eMxjUIZpincKWVV8L1rs1y-3QKF1c3N41B76Y6kAAAGmPNrj5mERfwo&gaa_ts=6b17d4ae&gaa_sig=7gufeyQpeh48ZY_CbuzISCwj-D4ibf01xADNqhhMajhquy4ly9IPsYZyLkjejr4-X7joIdCpkdJqMxVjfMga2Q%3D%3D",
+     "url": "https://www.bt.dk/udland/paa-bare-faa-aar-et-skib-har-tjent-milliarder-til-putin?gaa_at=eafs&gaa_n=AWgc1eNHR9lmj_xuBAxxT3Xwr9RZ_eIXE8A8OkzaqiQwS6kWMHUvfYgO9bRW&gaa_ts=6b17d541&gaa_sig=QdiLwaUQLWcs47fYUKO9UQ7HAJ_u9eOPBze1ASsMSiyNI0J9JICdKS4BDfWCLY0vXdPwS6-9I8itqMVmoj7LFQ%3D%3D",
      "source": "B.T."
     },
     {
@@ -939,6 +938,30 @@
    ]
   },
   {
+   "term": "fbi",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Rights groups seek transparency law coverage for UK police body set to oversee AI",
+     "url": "https://superpowerdaily.com/posts/rights-groups-seek-transparency-law-coverage-for-uk-police-body-set-to-oversee-ai",
+     "source": "Superpower Daily"
+    },
+    {
+     "title": "Ex-FBI Chicago agent gets a year in prison for hoarding top secret records",
+     "url": "https://www.chicagotribune.com/2026/12/07/ex-fbi-chicago-agent-sentencing/",
+     "source": "Chicago Tribune"
+    }
+   ]
+  },
+  {
    "term": "britain true public debt analysis",
    "countries": [
     "UK"
@@ -958,26 +981,26 @@
    ]
   },
   {
-   "term": "rb leipzig",
+   "term": "teamviewer",
    "countries": [
-    "UK"
+    "Norway"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Man Utd XI vs RB Leipzig: Predicted lineup, confirmed team news",
-     "url": "https://www.standard.co.uk/sport/football/man-utd-xi-vs-rb-leipzig-predicted-lineup-confirmed-team-news-injury-latest-champions-league-today-b1308031.html",
-     "source": "London Evening Standard"
+     "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+     "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+     "source": "The Hacker News"
     },
     {
-     "title": "Football Bet of the Day: Goals galore at Old Trafford on Tuesday",
-     "url": "https://footballgroundguide.com/mrfixitstips/football/bet-of-the-day/football-bet-of-the-day-goals-galore-at-old-trafford-on-tuesday.html",
-     "source": "Football Ground Guide"
+     "title": "TeamViewer urges customers to patch max severity RCE chain",
+     "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+     "source": "BleepingComputer"
     },
     {
-     "title": "Manchester United midfielder Kobbie Mainoo missed Coventry City game due to illness",
-     "url": "https://onefootball.com/en/news/manchester-united-midfielder-kobbie-mainoo-missed-coventry-city-game-due-to-illness-43912470",
-     "source": "OneFootball"
+     "title": "TeamViewer’s worst-case vulnerability sparks urgent update warning",
+     "url": "https://cybernews.com/security/teamviewer-remote-code-execution-vulnerability/",
+     "source": "Cybernews"
     }
    ]
   },
@@ -1019,7 +1042,7 @@
     },
     {
      "title": "Froholdt forlænger sin kontrakt i Porto | Fodbold | Sport",
-     "url": "https://www.bt.dk/fodbold/froholdt-forlaenger-sin-kontrakt-i-porto?gaa_at=eafs&gaa_n=AWgc1ePSvtCzNPf6zXPLtSM62AwcHTItf_bIsmujd38qxEQFeWklmbXTSi_G&gaa_ts=6b17d4ae&gaa_sig=Ln-6WmnlUk6eqbxO8e9TL6wwQQo-3hEB3No6wu_psFHlqdfdc3tQDyPdHZxkhzt74MAXuiZEd95zT8SS86kQUQ%3D%3D",
+     "url": "https://www.bt.dk/fodbold/froholdt-forlaenger-sin-kontrakt-i-porto?gaa_at=eafs&gaa_n=AWgc1eMS2QEj7VYIVz6bC7u9xo_rzq3Z6XXMysSrqjyV_LLEnfIRP-93dSK6&gaa_ts=6b17d508&gaa_sig=a1bxadiYqjCOT8FpwhbXdMbWLJIwOf4f3vHvhskJVLv-V8xpe9VQMWRcnd_ejANAVnlXYy6PXwQwFva5Ggwxdg%3D%3D",
      "source": "B.T."
     },
     {
