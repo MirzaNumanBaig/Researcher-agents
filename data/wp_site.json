@@ -9,7 +9,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1641,
+      "count": 1648,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -21,7 +21,7 @@
     {
       "id": 29,
       "name": "Movies",
-      "count": 946,
+      "count": 954,
       "link": "https://moduscarry.com/category/movies/"
     },
     {
@@ -33,7 +33,7 @@
     {
       "id": 27,
       "name": "News",
-      "count": 125,
+      "count": 126,
       "link": "https://moduscarry.com/category/news/"
     },
     {
@@ -59,7 +59,7 @@
     {
       "id": 70,
       "name": "Netflix",
-      "count": 218,
+      "count": 219,
       "link": "https://moduscarry.com/tag/netflix/"
     },
     {
@@ -95,13 +95,13 @@
     {
       "id": 441,
       "name": "Russell Brand",
-      "count": 101,
+      "count": 102,
       "link": "https://moduscarry.com/tag/russell-brand/"
     },
     {
       "id": 196,
       "name": "Marvel Studios",
-      "count": 91,
+      "count": 93,
       "link": "https://moduscarry.com/tag/marvel-studios/"
     },
     {
@@ -113,14 +113,20 @@
     {
       "id": 73,
       "name": "Marvel",
-      "count": 87,
+      "count": 89,
       "link": "https://moduscarry.com/tag/marvel/"
     },
     {
       "id": 591,
       "name": "Hunger Games",
-      "count": 81,
+      "count": 82,
       "link": "https://moduscarry.com/tag/hunger-games/"
+    },
+    {
+      "id": 48,
+      "name": "Hugh Jackman",
+      "count": 75,
+      "link": "https://moduscarry.com/tag/hugh-jackman/"
     },
     {
       "id": 197,
@@ -129,28 +135,22 @@
       "link": "https://moduscarry.com/tag/ryan-gosling/"
     },
     {
-      "id": 48,
-      "name": "Hugh Jackman",
-      "count": 73,
-      "link": "https://moduscarry.com/tag/hugh-jackman/"
-    },
-    {
       "id": 53,
       "name": "Nicole Kidman",
       "count": 69,
       "link": "https://moduscarry.com/tag/nicole-kidman/"
     },
     {
+      "id": 201,
+      "name": "Ryan Reynolds",
+      "count": 68,
+      "link": "https://moduscarry.com/tag/ryan-reynolds/"
+    },
+    {
       "id": 431,
       "name": "Sam Rockwell",
       "count": 67,
       "link": "https://moduscarry.com/tag/sam-rockwell/"
-    },
-    {
-      "id": 201,
-      "name": "Ryan Reynolds",
-      "count": 66,
-      "link": "https://moduscarry.com/tag/ryan-reynolds/"
     },
     {
       "id": 171,
@@ -177,28 +177,34 @@
       "link": "https://moduscarry.com/tag/hudson-williams/"
     },
     {
+      "id": 43,
+      "name": "Chris Hemsworth",
+      "count": 56,
+      "link": "https://moduscarry.com/tag/chris-hemsworth/"
+    },
+    {
       "id": 461,
       "name": "David Walliams",
       "count": 56,
       "link": "https://moduscarry.com/tag/david-walliams/"
     },
     {
-      "id": 43,
-      "name": "Chris Hemsworth",
-      "count": 54,
-      "link": "https://moduscarry.com/tag/chris-hemsworth/"
+      "id": 485,
+      "name": "Katy Perry",
+      "count": 55,
+      "link": "https://moduscarry.com/tag/katy-perry/"
     },
     {
       "id": 490,
       "name": "Nathan Fielder",
-      "count": 54,
+      "count": 55,
       "link": "https://moduscarry.com/tag/nathan-fielder/"
     },
     {
-      "id": 485,
-      "name": "Katy Perry",
-      "count": 53,
-      "link": "https://moduscarry.com/tag/katy-perry/"
+      "id": 331,
+      "name": "Box Office",
+      "count": 52,
+      "link": "https://moduscarry.com/tag/box-office/"
     },
     {
       "id": 179,
@@ -215,20 +221,14 @@
     {
       "id": 447,
       "name": "You Can See Everything",
-      "count": 49,
+      "count": 50,
       "link": "https://moduscarry.com/tag/you-can-see-everything/"
     },
     {
       "id": 206,
       "name": "Seth Rogen",
-      "count": 48,
+      "count": 49,
       "link": "https://moduscarry.com/tag/seth-rogen/"
-    },
-    {
-      "id": 331,
-      "name": "Box Office",
-      "count": 48,
-      "link": "https://moduscarry.com/tag/box-office/"
     },
     {
       "id": 170,
@@ -353,7 +353,7 @@
     {
       "id": 107,
       "name": "Jacob Elordi",
-      "count": 33,
+      "count": 34,
       "link": "https://moduscarry.com/tag/jacob-elordi/"
     },
     {
@@ -429,16 +429,16 @@
       "link": "https://moduscarry.com/tag/elizabeth-debicki/"
     },
     {
+      "id": 377,
+      "name": "Sydney",
+      "count": 25,
+      "link": "https://moduscarry.com/tag/sydney/"
+    },
+    {
       "id": 199,
       "name": "Ghost Rider",
       "count": 23,
       "link": "https://moduscarry.com/tag/ghost-rider/"
-    },
-    {
-      "id": 377,
-      "name": "Sydney",
-      "count": 23,
-      "link": "https://moduscarry.com/tag/sydney/"
     },
     {
       "id": 415,
@@ -479,8 +479,14 @@
     {
       "id": 529,
       "name": "Justin Trudeau",
-      "count": 20,
+      "count": 21,
       "link": "https://moduscarry.com/tag/justin-trudeau/"
+    },
+    {
+      "id": 268,
+      "name": "The Hunger Games",
+      "count": 20,
+      "link": "https://moduscarry.com/tag/the-hunger-games/"
     },
     {
       "id": 46,
@@ -489,10 +495,10 @@
       "link": "https://moduscarry.com/tag/extraction-3/"
     },
     {
-      "id": 268,
-      "name": "The Hunger Games",
+      "id": 603,
+      "name": "Sunrise on the Reaping",
       "count": 19,
-      "link": "https://moduscarry.com/tag/the-hunger-games/"
+      "link": "https://moduscarry.com/tag/sunrise-on-the-reaping/"
     },
     {
       "id": 176,
@@ -505,12 +511,6 @@
       "name": "The Studio",
       "count": 17,
       "link": "https://moduscarry.com/tag/the-studio/"
-    },
-    {
-      "id": 603,
-      "name": "Sunrise on the Reaping",
-      "count": 17,
-      "link": "https://moduscarry.com/tag/sunrise-on-the-reaping/"
     },
     {
       "id": 188,
@@ -658,6 +658,127 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Tommy Wirkola: Dead Snow 3 Would Be ‘Very Weird’ Without Hoel",
+      "link": "https://moduscarry.com/dead-snow-3-tommy-wirkola/",
+      "categories": [
+        29
+      ],
+      "tags": [
+        603,
+        773
+      ]
+    },
+    {
+      "title": "Sunrise on the Reaping tops UK and Ireland charts a third week",
+      "link": "https://moduscarry.com/sunrise-on-the-reaping-box-office-5/",
+      "categories": [
+        29
+      ],
+      "tags": [
+        331,
+        591,
+        603,
+        268
+      ]
+    },
+    {
+      "title": "Ryan Reynolds Is in Sydney for Thursday’s Show With Hugh Jackman",
+      "link": "https://moduscarry.com/ryan-reynolds-sydney-show/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        48,
+        73,
+        1095,
+        201,
+        377
+      ]
+    },
+    {
+      "title": "Nathan Fielder named Time’s Entertainer of the Year",
+      "link": "https://moduscarry.com/nathan-fielder-time-entertainer/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        331,
+        39,
+        490,
+        447
+      ]
+    },
+    {
+      "title": "Jacob Elordi’s The Dog Stars Outranks Home Alone on Disney+",
+      "link": "https://moduscarry.com/jacob-elordi-the-dog-stars/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        331,
+        107,
+        70,
+        206
+      ]
+    },
+    {
+      "title": "Hugh Jackman and Ryan Reynolds take the Seymour Centre stage on 10 December",
+      "link": "https://moduscarry.com/hugh-jackman-seymour-centre/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        48,
+        201,
+        437,
+        377
+      ]
+    },
+    {
+      "title": "Chris Hemsworth: Thor’s Doomsday speech was written a day before",
+      "link": "https://moduscarry.com/chris-hemsworth-avengers-doomsday-2/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        331,
+        43,
+        73,
+        196
+      ]
+    },
+    {
+      "title": "Russell Brand’s Wife Describes His Days in Prison Ahead of Christmas",
+      "link": "https://moduscarry.com/russell-brand-prison-routine/",
+      "categories": [
+        31,
+        27
+      ],
+      "tags": [
+        529,
+        485,
+        441
+      ]
+    },
+    {
+      "title": "Chris Hemsworth and Johnson Wen: What We Know After Gold Coast Rush",
+      "link": "https://moduscarry.com/chris-hemsworth-johnson-wen/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        43,
+        485,
+        196
+      ]
+    },
     {
       "title": "Sylvester Stallone on I Play Rocky: ‘Volcanic jealousy’ joke",
       "link": "https://moduscarry.com/i-play-rocky-stallone-golden-globes/",
@@ -1830,126 +1951,6 @@
         513,
         197,
         200
-      ]
-    },
-    {
-      "title": "Zendaya Teases a Bond Role Opposite Robert Pattinson",
-      "link": "https://moduscarry.com/robert-pattinson-bond-zendaya/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        111,
-        108,
-        383
-      ]
-    },
-    {
-      "title": "Nicole Kidman Adds New Alpacas to Her Australian Farm",
-      "link": "https://moduscarry.com/nicole-kidman-alpacas/",
-      "categories": [
-        31
-      ],
-      "tags": [
-        93,
-        53,
-        157
-      ]
-    },
-    {
-      "title": "Martin McDonagh Earns Two Critics Choice Nods for Wild Horse Nine",
-      "link": "https://moduscarry.com/martin-mcdonagh-critics-choice/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        486,
-        431,
-        487
-      ]
-    },
-    {
-      "title": "Margot Robbie and Bradley Cooper Film Ocean’s Eleven Prequel",
-      "link": "https://moduscarry.com/margot-robbie-oceans-eleven-prequel/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        82,
-        81,
-        83
-      ]
-    },
-    {
-      "title": "Jim Carrey Was Called a Loser by a Co-Star in 1991",
-      "link": "https://moduscarry.com/jim-carrey-1991-co-star/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        1085,
-        176,
-        1086
-      ]
-    },
-    {
-      "title": "Inde Navarrette Wears Roberto Cavalli to Actors Night",
-      "link": "https://moduscarry.com/inde-navarrette-actors-night/",
-      "categories": [
-        31,
-        32
-      ],
-      "tags": [
-        274,
-        547,
-        147
-      ]
-    },
-    {
-      "title": "Hudson Williams Named Grindr’s Hottest Man of 2026",
-      "link": "https://moduscarry.com/hudson-williams-grindr-hottest-man-2/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        170,
-        171,
-        172,
-        383,
-        1035
-      ]
-    },
-    {
-      "title": "Elizabeth Debicki Wears Purple Tom Ford in Paris",
-      "link": "https://moduscarry.com/elizabeth-debicki-purple-gown/",
-      "categories": [
-        31,
-        32
-      ],
-      "tags": [
-        658,
-        519,
-        274,
-        147,
-        1084
-      ]
-    },
-    {
-      "title": "Druski Drops Collect & Praise Soundtrack, Joins GameDay",
-      "link": "https://moduscarry.com/druski-collect-praise-soundtrack-gameday/",
-      "categories": [
-        31,
-        30
-      ],
-      "tags": [
-        466,
-        790,
-        70
       ]
     }
   ]
