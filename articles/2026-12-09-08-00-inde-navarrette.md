@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette Golden Globe Nod: GTA 6, Obsession, X-Men"
 seo_description: "Inde Navarrette Golden Globe nomination for Obsession: how she reacted, who she's up against, and her X-Men role as Rogue. Read the full story."
 focus_keyword: "Inde Navarrette Golden Globe"
 permalink: "inde-navarrette-golden-globe-gta-6"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-09 08:00"
 celebrity: "Inde Navarrette"
@@ -18,6 +18,15 @@ sources:
   - "https://mashable.com/entertainment/x-men-cast-marvel-reveal-adam-driver-inde-naverette"
   - "https://mashable.com/life/inde-navarrette-bbc-radio-unpopular-opinion"
 outlets_n: 4
+image: "images/2026-12-09-08-00-inde-navarrette.webp"
+image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03.jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5121
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-09-08-00-inde-navarrette-768x432.webp"
+wp_id: 5122
+wp_link: "https://moduscarry.com/inde-navarrette-golden-globe-gta-6/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

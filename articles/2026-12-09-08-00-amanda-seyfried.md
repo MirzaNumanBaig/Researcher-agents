@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried Great Performers: Holmes Role Revisited"
 seo_description: "Amanda Seyfried Great Performers interview: The New York Times asks why she played Elizabeth Holmes again in You Can See Everything. Here's what we know."
 focus_keyword: "Amanda Seyfried Great Performers"
 permalink: "amanda-seyfried-great-performers"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-09 08:00"
 celebrity: "Amanda Seyfried"
@@ -17,6 +17,15 @@ sources:
   - "https://www.cosmopolitan.com/entertainment/celebs/a74623113/amanda-seyfrieds-full-a-list-dating-history/"
   - "https://www.hollywoodreporter.com/tv/tv-features/amanda-seyfried-emmys-the-dropout-elizabeth-holmes-1235187841/"
 outlets_n: 3
+image: "images/2026-12-09-08-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried , 83rd Venice International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried-4.jpg\" rel=\"noopener\">CaseyJNewell</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried-4.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5115
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-09-08-00-amanda-seyfried-768x432.webp"
+wp_id: 5116
+wp_link: "https://moduscarry.com/amanda-seyfried-great-performers/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

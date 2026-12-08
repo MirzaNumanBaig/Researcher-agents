@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Instagram: Secret Account Revealed"
 seo_description: "Robert Pattinson Instagram account revealed: the actor tells Esquire it is only for Christmas gifts, as Villeneuve says Bond's format is still open."
 focus_keyword: "Robert Pattinson Instagram"
 permalink: "robert-pattinson-instagram"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-09 08:00"
 celebrity: "Robert Pattinson"
@@ -18,6 +18,15 @@ sources:
   - "https://en.wikipedia.org/wiki/Primetime_(film)"
   - "https://en.wikipedia.org/wiki/The_Take_(2027_film)"
 outlets_n: 3
+image: "images/2026-12-09-08-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson attends the \"Primetime\" Screening during the 83rd Venice International Film Festival at Sala Grande on September 05, 2026 in Venice, Italy"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival.jpg\" rel=\"noopener\">Colleen Sturtevant</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5131
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-09-08-00-robert-pattinson-768x432.webp"
+wp_id: 5132
+wp_link: "https://moduscarry.com/robert-pattinson-instagram/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
