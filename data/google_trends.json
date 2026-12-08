@@ -1,1175 +1,1083 @@
 {
- "updated": "2026-12-08T15:43:38+00:00",
+ "updated": "2026-12-08T18:41:03+00:00",
  "terms": [
   {
-   "term": "elselskab",
+   "term": "champions league",
    "countries": [
-    "Denmark"
-   ],
-   "traffic": 10000,
-   "news": [
-    {
-     "title": "Energidrift får påbud om at tilbagebetale kunder",
-     "url": "https://www.doi.dk/havenergi/artikel/energidrift-faar-paabud-om-at-tilbagebetale-kunder",
-     "source": "Danish Offshore Industry"
-    },
-    {
-     "title": "Tilsyn: Elselskab opkrævede ulovligt penge fra 30.000 kunder",
-     "url": "https://www.dr.dk/nyheder/penge/tilsyn-elselskab-opkraevede-ulovligt-penge-fra-30-000-kunder",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Nyt påbud til elselskab: Advarer kunder",
-     "url": "https://ekstrabladet.dk/forbrug/Teknologi/nyt-paabud-til-udskaeldt-elselskab-skal-betale-penge-tilbage/11375849",
-     "source": "Ekstra Bladet"
-    }
-   ]
-  },
-  {
-   "term": "theft",
-   "countries": [
-    "Australia"
+    "Australia",
+    "Norway",
+    "Canada"
    ],
    "traffic": 2000,
    "news": [
     {
-     "title": "At least 10 arrested in electricity theft raids",
-     "url": "https://www.ekathimerini.com/news/1323849/at-least-10-arrested-in-electricity-theft-raids/",
-     "source": "eKathimerini.com"
+     "title": "Champions League live updates: Barcelona host Manchester City in huge clash",
+     "url": "https://www.espn.com.au/football/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
+     "source": "ESPN"
     },
     {
-     "title": "Repeat Offenders Behind Crime Gang Arrested 45 Times Since 2015",
-     "url": "https://www.tovima.com/society/repeat-offenders-behind-crime-gang-arrested-45-times-since-2015/",
-     "source": "tovima.com"
-    },
-    {
-     "title": "Fraudsters targeted elderly, sick and bereaved, recordings reveal",
-     "url": "https://www.ekathimerini.com/news/1323389/fraudsters-targeted-elderly-sick-and-bereaved-recordings-reveal/",
-     "source": "eKathimerini.com"
-    }
-   ]
-  },
-  {
-   "term": "astrid, fru ferner",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Minnes prinsesse Astrid på Slottet – dronning Sonja uteblir",
-     "url": "https://www.vg.no/rampelys/i/7PKAq3/kongen-minnes-prinsesse-astrid-paa-slottet",
-     "source": "VG"
-    },
-    {
-     "title": "Uteblir",
-     "url": "https://www.dagbladet.no/studio/72797-kjendisstudio/13001835-uteblir",
-     "source": "Dagbladet"
-    },
-    {
-     "title": "Dronning Sonja forkjølet – uteble fra minnestund for prinsesse Astrid",
-     "url": "https://www.aftenposten.no/norge/i/ezKL74/dronning-sonja-forkjoelet-uteble-fra-minnestund-for-prinsesse-astrid",
-     "source": "Aftenposten"
-    }
-   ]
-  },
-  {
-   "term": "mia svele",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Mia dytter pappa ut: –⁠ Ingen sympati",
-     "url": "https://www.vg.no/sport/i/wde5R5/mia-solberg-svele-dytter-pappa-bent-ut-ingen-sympati",
-     "source": "VG"
-    },
-    {
-     "title": "TV 2 rykker ut: – Verst tenkelig situasjon",
-     "url": "https://www.nettavisen.no/sport/tv-2-melding-om-egen-handballekspert-verst-tenkelige-situasjon/s/80-95-318650",
-     "source": "Nettavisen"
-    },
-    {
-     "title": "Datteren ute av troppen - dette gjør TV 2 nå",
-     "url": "https://www.tv2.no/sport/datteren-ute-av-troppen-dette-gjor-tv-2-na/19513711/",
-     "source": "TV 2"
-    }
-   ]
-  },
-  {
-   "term": "polen",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Polen: Bisons aus Moor-Loch gerettet - Panorama - SZ.de",
-     "url": "https://www.sueddeutsche.de/panorama/polen-bisons-aus-moor-loch-gerettet-li.3593115",
-     "source": "SZ.de"
-    },
-    {
-     "title": "Ganze Wisent-Herde im Moor gefangen: So wurden die neun Tiere gerettet",
-     "url": "https://ostdeutscheallgemeine.com/article/ganze-wisent-herde-im-moor-gefangen-so-wurden-die-neun-tiere-gerettet-10679130",
-     "source": "Ostdeutsche Allgemeine"
-    },
-    {
-     "title": "Retter kämpfen in Polen um Wisentherde",
-     "url": "https://web.de/magazine/panorama/videos/aus-aller-welt/retter-kaempfen-polen-wisentherde-43029266",
-     "source": "WEB.DE"
-    }
-   ]
-  },
-  {
-   "term": "andreas maxsø",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Afsløring: Bombe – FCM giver Andreas Maxsø lang kontrakt",
-     "url": "https://www.tipsbladet.dk/nyhed/superliga/afsloering-bombe-fcm-giver-andreas-maxsoe-lang-kontrakt",
-     "source": "Tipsbladet.dk"
-    },
-    {
-     "title": "FCM har fundet guld: 'Hvordan kan det lade sig gøre?'",
-     "url": "https://www.viaplaysportnews.dk/sport/fodbold/fcm-har-fundet-guld-hvordan-kan-det-lade-sig-gore",
-     "source": "Viaplay Sport News"
-    },
-    {
-     "title": "Medie: Maxsø forlænger i FCM",
-     "url": "https://bold.dk/fodbold/klubber/fc-midtjylland/nyheder/medie-maxso-forlaenger-i-fcm",
-     "source": "Bold"
-    }
-   ]
-  },
-  {
-   "term": "severe thunderstorm warning",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "WARNING: Flash flood, heavy hail alert issued for WA",
-     "url": "https://www.perthnow.com.au/wa/weather/severe-thunderstorm-warning-bom-warns-south-west-of-damaging-winds-large-hail-and-flash-flood-c-23270725",
-     "source": "PerthNow"
-    },
-    {
-     "title": "ACT NOW: Severe thunderstorm warning issued for parts of WA",
-     "url": "https://www.perthnow.com.au/wa/weather/severe-thunderstorm-warning-narrogin-corrigin-hyden-residents-told-to-act-now-as-storms-hit-amid-heatwave-c-23265417",
-     "source": "PerthNow"
-    },
-    {
-     "title": "Southern Queensland local news briefing: Tuesday, December 8, 2026",
-     "url": "https://www.abc.net.au/news/2026-12-08/southern-queensland-local-news-briefing/107473144",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-    }
-   ]
-  },
-  {
-   "term": "hacker",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
-     "url": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
+     "title": "Barcelona v Manchester City: Champions League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/08/barcelona-v-manchester-city-champions-league-live",
      "source": "The Guardian"
     },
     {
-     "title": "Nestle probes possible cyberattack, says operations unaffected",
-     "url": "https://www.reuters.com/business/retail-consumer/nestle-probes-possible-cyberattack-says-operations-unaffected-2026-12-07/",
-     "source": "Reuters"
-    },
-    {
-     "title": "Nestlé faces $80m ransom demand over alleged data theft",
-     "url": "https://www.thetimes.com/world/europe/article/nestle-ransom-hackers-cyberattack-p6gfkgg6p",
-     "source": "The Times"
+     "title": "Barcelona vs Manchester City LIVE: UEFA Champions League",
+     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/8/barcelona-vs-manchester-city-live-uefa-champions",
+     "source": "Al Jazeera"
     }
    ]
   },
   {
-   "term": "ulrich siegmund",
-   "countries": [
-    "Denmark",
-    "Canada"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Liveblog: ++ Merz sieht \"Demokratie nicht abgewählt\" ++",
-     "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
-     "source": "tagesschau.de"
-    },
-    {
-     "title": "Siegmund gewählt – erster rechtsextremer Ministerpräsident in Deutschland seit 1945",
-     "url": "https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-ulrich-siegmund-zum-ministerpraesidenten-gewaehlt-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6",
-     "source": "Spiegel"
-    },
-    {
-     "title": "Wahl Sachsen-Anhalt: Siegmund regiert, Proteste und Reaktionen | Liveticker",
-     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-afd-ministerpraesident-reaktionen-berlin,liveticker-ministerpraesident-wahl-106.html",
-     "source": "MDR.de"
-    }
-   ]
-  },
-  {
-   "term": "gta vi update",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Did Rockstar Downgrade GTA 6's Visuals? We Put the Game to the Test",
-     "url": "https://www.digitalfoundry.net/news/2026/12/did-rockstar-downgrade-gta-6s-visuals-we-put-the-game-to-the-test",
-     "source": "Digital Foundry"
-    },
-    {
-     "title": "New GTA VI Update Released, Full 1.0.3.1 Patch Notes Revealed",
-     "url": "https://rockstarintel.com/new-gta-vi-update-released-full-1-0-3-1-patch-notes-revealed/",
-     "source": "RockstarINTEL"
-    },
-    {
-     "title": "GTA 6 Latest Patch Released, Addresses Autosave Issues and Critical Mission Progression Bugs",
-     "url": "https://www.ign.com/articles/gta-6-latest-patch-released-addresses-autosave-issues-and-critical-mission-progression-bugs",
-     "source": "IGN"
-    }
-   ]
-  },
-  {
-   "term": "twitch recap",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Your 2026 Twitch Recap Is Here",
-     "url": "https://blog.twitch.tv/en/2026/12/08/your-2026-twitch-recap-is-here/",
-     "source": "Twitch Blog"
-    },
-    {
-     "title": "Twitch Unveils 2026 Recap, Now Offers Paid Sponsorships for DJs",
-     "url": "https://www.digitalmusicnews.com/2026/12/08/twitch-2026-recap-dj-sponsorships/",
-     "source": "Digital Music News"
-    },
-    {
-     "title": "Twitch’s 2026 Recap has arrived—and GTA VI is front and center",
-     "url": "https://www.tubefilter.com/2026/12/08/twitchs-2026-recap-has-arrived-and-gta-vi-is-front-and-center/",
-     "source": "Tubefilter"
-    }
-   ]
-  },
-  {
-   "term": "telenor",
+   "term": "viking kamp",
    "countries": [
     "Norway"
    ],
-   "traffic": 500,
+   "traffic": 2000,
    "news": [
     {
-     "title": "Roaming-feil rammer mobilkunder hos Telenor",
-     "url": "https://www.vg.no/nyheter/i/JnJ5g7/roaming-feil-rammer-mobilkunder-hos-telenor",
+     "title": "Få alt om Viking - Feyenoord her",
+     "url": "https://www.aftenbladet.no/sport/i/dJl09j/faa-alt-om-viking-feyenoord-her",
+     "source": "Stavanger Aftenblad"
+    },
+    {
+     "title": "Viking bøtter inn mål – nå venter nederlendere helt ute av form",
+     "url": "https://www.norsk-tipping.no/artikler/viking-botter-inn-mal-na-venter-nederlendere-helt-ute-av-form",
+     "source": "Norsk Tipping"
+    },
+    {
+     "title": "Dette må du vite før Viking – Feyenoord",
+     "url": "https://www.vikingfotball.no/nyheter/dette-ma-du-vite-for-viking-feyenoord",
+     "source": "Viking Fotball"
+    }
+   ]
+  },
+  {
+   "term": "al-gharafa vs al-nassr",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Al Nassr boss Postecoglou on facing Al Gharafa in AFC Champions League",
+     "url": "https://www.thechronicle.com.au/sport/al-nassr-boss-postecoglou-on-facing-al-gharafa-in-afc-champions-league/video/cc069408714c56a6bc647a921fde9a99",
+     "source": "Toowoomba Chronicle"
+    },
+    {
+     "title": "Al Nassr train with Cristiano Ronaldo ahead of AFC Champions League Elite clash against Al Gharafa",
+     "url": "https://www.news.com.au/sport/al-nassr-train-with-cristiano-ronaldo-ahead-of-afc-champions-league-elite-clash-against-al-gharafa/video/481085b3e26cdfe5d7d93f03d1d28a77",
+     "source": "News.com.au"
+    },
+    {
+     "title": "Ronaldo Arrives In Doha As Al Nassr Gear Up For Al Gharafa Clash",
+     "url": "https://menafn.com/1112081278/Ronaldo-Arrives-In-Doha-As-Al-Nassr-Gear-Up-For-Al-Gharafa-Clash",
+     "source": "MENAFN.com"
+    }
+   ]
+  },
+  {
+   "term": "jonas gahr støre",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Støre om rødgrønt samarbeid: –⁠ Ikke en sosial klubb",
+     "url": "https://www.vg.no/nyheter/i/Ebpgjo/statsminister-jonas-gahr-stoere-om-budsjettforhandlingene-det-var-naa-eller-ikke",
      "source": "VG"
     },
     {
-     "title": "Telenor bekrefter trøbbel",
-     "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b1820d5bec38cd76774fb32",
-     "source": "TV 2"
+     "title": "Jonas Gahr Støre svarer på kritikken fra Søreide.",
+     "url": "https://tv.vg.no/nyheter/siste-nytt-store-om-budsjettkaoset?id=420241",
+     "source": "VGTV"
     },
     {
-     "title": "Telenor bekrefter trøbbel",
-     "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b1820d5bec38cd76774fb32/telenor-bekrefter-trobbel",
-     "source": "TV 2"
+     "title": "Enighet om statsbudsjettet for 2027: MDGs flytting av iskantsonen hindrer ikke oljeaktivitet",
+     "url": "https://www.nrk.no/artikkel/mdgs-flytting-av-iskantsonen-hindrer-ikke-oljeaktivitet-1535172",
+     "source": "NRK"
     }
    ]
   },
   {
-   "term": "formuesskatt",
+   "term": "viking",
    "countries": [
     "Norway"
    ],
-   "traffic": 500,
+   "traffic": 1000,
    "news": [
     {
-     "title": "Kilder til DN: Stoltenberg foreslår formuesskatt på 0,75 prosent (+)",
-     "url": "https://www.dn.no/politikk/kilder-til-dn-stoltenberg-foreslar-formuesskatt-pa-075-prosent/2-1-2085590",
-     "source": "Dagens Næringsliv"
+     "title": "Viking vs Feyenoord: UEFA Champions League stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cwlym15k0rd7t",
+     "source": "BBC"
     },
     {
-     "title": "Toppsjefen sier det ikke blir BDO-lønnsfest i EY",
-     "url": "https://e24.no/naeringsliv/i/mMByEL/toppsjefen-sier-det-ikke-blir-bdo-loennsfest-i-ey",
-     "source": "E24"
+     "title": "Viking-Feyenoord on Tuesday: Feyenoord arrive with six absences",
+     "url": "https://www.tufutbolero.com/en/news/viking-feyenoord-on-tuesday-feyenoord-arrive-with-six-86519c",
+     "source": "Tu Futbolero"
     },
     {
-     "title": "Skatt, Skattelister | Roger (48), Marius (37) og Aleksander (38) tjente stort på milliardsalg",
-     "url": "https://www.an.no/roger-48-marius-37-og-aleksander-38-tjente-stort-pa-milliardsalg/s/80-4-78215",
-     "source": "Avisa Nordland"
+     "title": "Villarreal & Viking lead early games; Build up to big night of CL action",
+     "url": "https://onefootball.com/en/news/villarreal-viking-lead-early-games-build-up-to-big-night-of-cl-action-43922671",
+     "source": "OneFootball"
     }
    ]
   },
   {
-   "term": "overvågning",
+   "term": "odense boldklub",
    "countries": [
     "Denmark"
    ],
-   "traffic": 500,
+   "traffic": 1000,
    "news": [
     {
-     "title": "Politiet har infiltreret hemmelige grupper på Signal: 'Tror du, at du er anonym?'",
-     "url": "https://www.dr.dk/nyheder/indland/politiet-har-infiltreret-hemmelige-grupper-paa-signal-tror-du-du-er-anonym",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Overvågning af krypterede tjenester fører til landsdækkende narkoaktion",
-     "url": "https://nyheder.tv2.dk/krimi/2026-12-08-overvaagning-af-krypterede-tjenester-foerer-til-landsdaekkende-narkoaktion",
+     "title": "Fynsk fodboldfan død efter faldulykke",
+     "url": "https://nyheder.tv2.dk/live/kort-nyt/fynsk-fodboldfan-doed-efter-faldulykke?entry=2c3b7be1-407a-4006-8377-9070dff3bc6f",
      "source": "tv2.dk"
     },
     {
-     "title": "Slog til i Nordjylland: Landsdækkende aktion mod narkohandel på sociale medier",
-     "url": "https://www.tv2nord.dk/aalborg/landsdaekkende-aktion-mod-narkohandel-pa-sociale-medier-2a728",
-     "source": "TV2 Nord"
+     "title": "En loyal stribe er gået bort",
+     "url": "https://ob.dk/nyheder/2026/december/en-loyal-stribe-er-gaet-bort",
+     "source": "Odense Boldklub"
+    },
+    {
+     "title": "Tragisk ulykke: OB i sorg over afdød fan",
+     "url": "https://www.tv2fyn.dk/odense/ob-i-sorg-over-afdod-fan-31a1f",
+     "source": "TV 2 Fyn"
     }
    ]
   },
   {
-   "term": "vaccine",
+   "term": "vingt55",
    "countries": [
+    "Canada"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Collision sur le boulevard Saint-Joseph : l’alcool pourrait être en cause",
+     "url": "https://vingt55.ca/collision-sur-le-boulevard-saint-joseph-lalcool-pourrait-etre-en-cause/",
+     "source": "Vingt55"
+    },
+    {
+     "title": "Collision face à La Ballounerie (photos)",
+     "url": "https://www.journalexpress.ca/faits-divers/collision-face-a-la-ballounerie-photos/",
+     "source": "L'Express de Drummondville"
+    },
+    {
+     "title": "Son gagne-pain s’envole en fumée (photos)",
+     "url": "https://www.journalexpress.ca/faits-divers/son-gagne-pain-senvole-en-fumee-photos/",
+     "source": "L'Express de Drummondville"
+    }
+   ]
+  },
+  {
+   "term": "childcare",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Mamdani unveils how he plans to ‘tax the rich’",
+     "url": "https://www.cnn.com/2026/12/08/us/nyc-mayor-mamdani-tax-rich-plan-hnk",
+     "source": "CNN"
+    },
+    {
+     "title": "Hochul wants to raise taxes. Mamdani’s allies say she isn’t going far enough.",
+     "url": "https://www.politico.com/news/2026/12/07/hochul-wants-to-raise-taxes-mamdanis-allies-say-she-isnt-going-far-enough-01196742",
+     "source": "Politico"
+    },
+    {
+     "title": "Mayor Zohran Mamdani proposes tax increase on wealthy New Yorkers",
+     "url": "https://abc7ny.com/post/mayor-zohran-mamdani-proposes-tax-increase-wealthy-new-yorkers/20130996/",
+     "source": "ABC7 New York"
+    }
+   ]
+  },
+  {
+   "term": "frank miller",
+   "countries": [
+    "Australia",
+    "Norway",
     "Denmark"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Gathering for Thanksgiving? Help Keep Flu Off the Guest List",
-     "url": "https://www.asurampage.com/online_features/health_and_wellness/gathering-for-thanksgiving-help-keep-flu-off-the-guest-list/article_fe4edadc-f590-5c1c-b1b4-216126e5e1ed.html",
-     "source": "www.asurampage.com"
+     "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+     "url": "https://www.bbc.com/news/articles/crgj3p5z121eo",
+     "source": "BBC"
     },
     {
-     "title": "Getting a flu or COVID shot before the holidays? Here's when to schedule",
-     "url": "https://www.delawareonline.com/story/news/2026/12/08/is-it-too-late-to-get-a-flu-shot-covid-vaccine-christmas-new-years/93128717007/",
-     "source": "Delawareonline.com"
+     "title": "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300', dies at 69",
+     "url": "https://apnews.com/article/frank-miller-dies-comics-300-sin-city-95ec60928078cc269048ab5b41ad311e",
+     "source": "AP News"
     },
     {
-     "title": "Keep the holidays healthy with a flu shot at VMH Community & Home Care - County Public Health",
-     "url": "https://www.waukonstandard.com/articles/2026/12/02/keep-holidays-healthy-flu-shot-vmh-community-home-care-county-public-health",
-     "source": "Waukon Standard Newspaper"
+     "title": "Frank Miller, comics creator behind 'Dark Knight' and 'Sin City,' dies at 69",
+     "url": "https://www.usatoday.com/story/entertainment/books/2026/12/08/frank-miller-dead-batman-dark-knight-sin-city-300-comics/93145539007/",
+     "source": "USA Today"
     }
    ]
   },
   {
-   "term": "catherine, princess of wales",
+   "term": "wielka brytania",
    "countries": [
-    "Canada"
+    "UK"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Princess of Wales dedicates rose at London cancer memorial garden",
-     "url": "https://www.bbc.com/news/articles/cj7529w523p7o",
-     "source": "BBC"
+     "title": "Brytyjskie dzieci stracą dostęp do TikToka i YouTube'a. Rząd podał termin",
+     "url": "https://www.o2.pl/informacje/brytyjskie-dzieci-straca-dostep-do-tiktoka-i-youtubea-rzad-podal-termin-7359354887510400a",
+     "source": "o2"
     },
     {
-     "title": "Kate Middleton Steps Out for Rare Late Night Appearance at Remembrance Garden Days After Emotional Revelations",
-     "url": "https://people.com/kate-middleton-steps-out-for-appearance-at-remembrance-garden-days-after-emotional-revelations-12353863",
-     "source": "People.com"
+     "title": "Wielka Brytania: Limit wieku dla korzystania z mediów społecznościowych wejdzie w życie 26 maja 2027 r.",
+     "url": "https://www.vietnam.vn/pl/anh-gioi-han-tuoi-su-dung-mang-xa-hoi-tu-ngay-26-5-2027",
+     "source": "Vietnam.vn"
     },
     {
-     "title": "Kate Middleton Makes a Surprise Late Night Appearance at Hospital Where She Received Cancer Treatment",
-     "url": "https://www.townandcountrymag.com/society/tradition/a74633367/kate-middleton-royal-marsden-ever-after-garden-2026-photos/",
-     "source": "Town & Country Magazine"
+     "title": "Facebook będzie bezpieczniejszy dla nastolatków? Zmiany po naciskach z UK",
+     "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/facebook-bedzie-bezpieczniejszy-dla-nastolatkow-zmiany-po-naciskach-z-uk",
+     "source": "CyberDefence24"
     }
    ]
   },
   {
-   "term": "cyberpunk 2077",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Patch 2.51 hits Cyberpunk 2077 across all platforms!",
-     "url": "https://www.cyberpunk.net/en/news/52183/patch-2-51-hits-cyberpunk-2077-across-all-platforms",
-     "source": "cyberpunk.net"
-    },
-    {
-     "title": "Cyberpunk 2077 Update Improves Switch 2 Performance, Here Are The Full Patch Notes",
-     "url": "https://www.nintendolife.com/news/2026/12/cyberpunk-2077-update-improves-switch-2-performance-here-are-the-full-patch-notes",
-     "source": "Nintendo Life"
-    },
-    {
-     "title": "Cyberpunk 2077 patch 2.51 brings over 70 new mods and a speed limit for dual-wielding",
-     "url": "https://digg.com/gaming/soeid5l2",
-     "source": "Digg"
-    }
-   ]
-  },
-  {
-   "term": "greg jericho rba rate criticism",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Economist rubbishes RBA rate call",
-     "url": "https://www.news24.com.au/business/finance/australian-institute-economist-rubbishes-rba-rate-call-as-rba-holds-cash-rate-steady-following-five-rises-in-2026/news-story/c9cda27fc3e645da09864774bb61db4a",
-     "source": "News24"
-    },
-    {
-     "title": "Inflation won’t hit target until late 2027 – what that means for your mortgage rate",
-     "url": "https://www.theaustralian.com.au/nation/politics/jim-chalmers-and-michele-bullock-trade-blame-as-rising-inflation-delays-rate-cuts/news-story/0996b6cbba74ffbeee9f1220c62dc26d",
-     "source": "The Australian"
-    },
-    {
-     "title": "Latest labour market data exposes just how badly the RBA has misread the economy",
-     "url": "https://www.thenewdaily.com.au/opinion/2026/12/07/labor-data-rba",
-     "source": "The New Daily"
-    }
-   ]
-  },
-  {
-   "term": "university",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "‘Particularly competitive’: The universities attracting the most students in 2027",
-     "url": "https://www.smh.com.au/national/nsw/particularly-competitive-the-universities-attracting-the-most-students-in-2027-20261208-p61klz.html",
-     "source": "SMH.com.au"
-    },
-    {
-     "title": "‘Particularly competitive’: The universities attracting the most students in 2027",
-     "url": "https://www.theage.com.au/national/nsw/particularly-competitive-the-universities-attracting-the-most-students-in-2027-20261208-p61klz.html",
-     "source": "The Age"
-    },
-    {
-     "title": "‘Disgrace’ but no misconduct finding for Sydney students who used ‘globalise the intifada’ slogan",
-     "url": "https://www.smh.com.au/national/nsw/disgrace-but-no-misconduct-finding-for-sydney-students-who-used-globalise-the-intifada-slogan-20261207-p61kft.html",
-     "source": "SMH.com.au"
-    }
-   ]
-  },
-  {
-   "term": "thunderball",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Winning National Lottery and Thunderball numbers for Saturday 5 December",
-     "url": "https://www.independent.co.uk/bulletin/news/national-lottery-thunderball-results-saturday-5-december-b3097393.html",
-     "source": "The Independent"
-    },
-    {
-     "title": "Live Lotto results for Wednesday, December 2: National Lottery winning numbers from tonight's draw",
-     "url": "https://www.walesonline.co.uk/news/uk-news/live-lotto-results-wednesday-december-34996222",
-     "source": "Wales Online"
-    },
-    {
-     "title": "Winning Lotto numbers tonight: National Lottery results with Thunderball on Saturday, December 5, 2026",
-     "url": "https://www.gloucestershirelive.co.uk/news/uk-world-news/winning-lotto-numbers-tonight-national-11268590",
-     "source": "Gloucestershire Live"
-    }
-   ]
-  },
-  {
-   "term": "gta 6 update",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Did Rockstar Downgrade GTA 6's Visuals? We Put the Game to the Test",
-     "url": "https://www.digitalfoundry.net/news/2026/12/did-rockstar-downgrade-gta-6s-visuals-we-put-the-game-to-the-test",
-     "source": "Digital Foundry"
-    },
-    {
-     "title": "New GTA VI Update Released, Full 1.0.3.1 Patch Notes Revealed",
-     "url": "https://rockstarintel.com/new-gta-vi-update-released-full-1-0-3-1-patch-notes-revealed/",
-     "source": "RockstarINTEL"
-    },
-    {
-     "title": "GTA 6 Latest Patch Released, Addresses Autosave Issues and Critical Mission Progression Bugs",
-     "url": "https://www.ign.com/articles/gta-6-latest-patch-released-addresses-autosave-issues-and-critical-mission-progression-bugs",
-     "source": "IGN"
-    }
-   ]
-  },
-  {
-   "term": "arkheron xbox game pass closure",
+   "term": "villarreal",
    "countries": [
     "UK"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
-     "title": "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
-     "url": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
-     "source": "GamesIndustry.biz"
+     "title": "Villarreal - Sabah, hoy en directo: última hora de la Champions League en vivo",
+     "url": "https://as.com/futbol/villarreal-sabah-hoy-en-directo-ultima-hora-de-la-champions-league-en-vivo-f202612-d/",
+     "source": "Diario AS"
     },
     {
-     "title": "Ex-Blizzard Veteran's Isometric Battle Royale Game Will Shut Down Just 35 Days After Launch, Following $80 Million Raised And Six Years In Development",
-     "url": "https://kotaku.com/ex-blizzard-veterans-isometric-battle-royale-game-will-shut-down-just-35-days-after-launch-following-80-million-raised-and-six-years-in-development-2001005709",
-     "source": "Kotaku"
+     "title": "Villarreal - Sabah en directo | Última hora de Champions League en vivo hoy",
+     "url": "https://www.marca.com/futbol/champions-league/villarreal-sabah/2026/12/08/01_0103_20261208_449_13645-directo.html",
+     "source": "MARCA"
     },
     {
-     "title": "A Brand-New Xbox Game Pass Title Is Suddenly Shutting Down Forever",
-     "url": "https://www.purexbox.com/news/2026/12/a-brand-new-xbox-game-pass-title-is-suddenly-shutting-down-forever",
-     "source": "Pure Xbox"
-    }
-   ]
-  },
-  {
-   "term": "weather forecasting",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Adelaide weather forecast for Tuesday December 8th and the days ahead",
-     "url": "https://glamadelaide.com.au/adelaide-weather-forecast-for-tuesday-december-8th-and-the-days-ahead/",
-     "source": "Glam Adelaide"
-    },
-    {
-     "title": "Weather report for Kensington Gardens",
-     "url": "https://www.adelaidenow.com.au/messenger/east-hills/hyperlocal/heres-what-you-can-expect-with-todays-kensington-gardens-weather/news-story/5ac0b2ab48569f54a7355c07738e0dc2",
-     "source": "Adelaide Now"
-    },
-    {
-     "title": "Weather report for Adelaide",
-     "url": "https://www.adelaidenow.com.au/messenger/city/hyperlocal/heres-what-you-can-expect-with-todays-adelaide-weather/news-story/f911997a7633fc0571521efcc9349c99",
-     "source": "Adelaide Now"
-    }
-   ]
-  },
-  {
-   "term": "lee harding braintree town resignation",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Braintree Town: Lee Harding resigns after players report going unpaid",
-     "url": "https://www.bbc.com/sport/football/articles/cv4gn0pdr67do?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
-     "source": "BBC"
-    },
-    {
-     "title": "Braintree Town Heading For Crisis Amidst Wage Issues",
-     "url": "https://footballlowdown.com/braintree-town-heading-for-crisis-amidst-wage-issues/",
-     "source": "Football Lowdown"
-    },
-    {
-     "title": "Braintree Town chairman resigns after players allege unpaid wages",
-     "url": "https://uk.sports.yahoo.com/news/braintree-town-chairman-resigns-players-132841011.html",
+     "title": "Gerard Moreno y Ayoze regresan al ataque en un renovado Villarreal ante el Sabah",
+     "url": "https://es-us.noticias.yahoo.com/deportes/gerard-moreno-ayoze-regresan-ataque-172930936.html",
      "source": "Yahoo"
     }
    ]
   },
   {
-   "term": "m53",
+   "term": "eventing",
    "countries": [
     "UK"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
-     "title": "M53 blocked northbound after two-vehicle collision near Bebington",
-     "url": "https://www.chesterstandard.co.uk/news/26799440.m53-northbound-blocked-two-vehicle-collision/",
-     "source": "Chester Standard"
-    },
-    {
-     "title": "M53 incident LIVE as all traffic held after crash",
-     "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/live-m53-traffic-and-travel-35026672",
-     "source": "Liverpool Echo"
-    },
-    {
-     "title": "Three-car crash partially blocks M53 at junction 2",
-     "url": "https://www.wirralglobe.co.uk/news/26780782.crash-partially-blocks-m53-southbound-junction-2/",
-     "source": "Wirral Globe"
-    }
-   ]
-  },
-  {
-   "term": "racingnews365",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "F1 Q&A: Piastri and Verstappen in Abu Dhabi, Ferrari and 2027 cars",
-     "url": "https://www.bbc.co.uk/sport/formula1/articles/c63dglvg12e5o",
+     "title": "Horse rider's death prompts British Eventing pledge to review 999 protocol",
+     "url": "https://www.bbc.co.uk/news/articles/cxvg2zp5q2j9o",
      "source": "BBC"
     },
     {
-     "title": "Why stopping sooner may not have helped Piastri's Abu Dhabi GP victory hopes",
-     "url": "https://www.autosport.com/f1/news/why-stopping-sooner-may-not-have-helped-piastris-abu-dhabi-victory-hopes/10881346/",
-     "source": "Autosport"
-    },
-    {
-     "title": "MONDAY MORNING DEBRIEF: Did McLaren throw away a shot at victory in Abu Dhabi?",
-     "url": "https://www.formula1.com/en/latest/article/did-mclaren-throw-away-a-shot-at-victory-in-abu-dhabi.6ib7FaqaHJUvQpmab96U0C",
-     "source": "Formula 1"
-    }
-   ]
-  },
-  {
-   "term": "frifagbevegelse.no",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "EU avdekker nytt våpen i handelskrigen",
-     "url": "https://www.finansavisen.no/politikk/2026/12/08/8401624/eu-avdekker-nytt-vapen-i-handelskrigen",
-     "source": "Finansavisen"
-    },
-    {
-     "title": "EU legger om handelspolitikken for å redusere avhengigheten av Kina",
-     "url": "https://tradersunion.com/nb/news/geopolitics-trade/show/4590767-eu-plans-major-trade/",
-     "source": "Traders Union"
-    },
-    {
-     "title": "EU vil redusere avhengigheten av Kina",
-     "url": "https://www.abcnyheter.no/nyheter/eu-vil-redusere-avhengigheten-av-kina/1757229",
-     "source": "ABC Nyheter"
-    }
-   ]
-  },
-  {
-   "term": "ice",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "San Antonio ICE Shooting Tests Texas Democrats on Immigration",
-     "url": "https://www.nytimes.com/2026/12/08/us/san-antonio-ice-shooting-texas-democrats.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Wife of man shot by ICE says she thought 'he was going to die'",
-     "url": "https://abcnews.com/US/wife-man-shot-ice-thought-die/story?id=138734917",
-     "source": "ABC News - Breaking News, Latest News and Videos"
-    },
-    {
-     "title": "Attorney questions ICE’s account of San Antonio shooting as investigation continues",
-     "url": "https://www.kxan.com/news/texas-politics/attorney-questions-ices-account-of-san-antonio-shooting-as-investigation-continues/",
-     "source": "KXAN Austin"
-    }
-   ]
-  },
-  {
-   "term": "romsdals budstikke",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Fikk førerkortet beslaglagt",
-     "url": "https://www.smp.no/nyheter/n/0vKAP2/rykker-ut-til-utforkjoering",
-     "source": "smp.no"
-    },
-    {
-     "title": "Mista førarkortet etter utforkøyring",
-     "url": "https://bygdebladet.com/mista-forarkortet-etter-utforkoyring/19.16441",
-     "source": "Bygdebladet"
-    },
-    {
-     "title": "Åpnet ny kantine på fabrikken",
-     "url": "https://www.rbnett.no/nyheter/n/6PzA9o/mindre-paa-hjemmekontor",
-     "source": "rbnett.no"
-    }
-   ]
-  },
-  {
-   "term": "nets",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Nets blow out Bulls to avenge loss for season’s sweetest win",
-     "url": "https://nypost.com/2026/12/07/sports/nets-blow-out-bulls-to-avenge-loss-for-seasons-sweetest-win/",
-     "source": "New York Post"
-    },
-    {
-     "title": "Licensable picture: NBA: Brooklyn Nets at Chicago Bulls",
-     "url": "https://www.reutersconnect.com/item/nba-brooklyn-nets-at-chicago-bulls/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1Mzk2ODg",
-     "source": "Reuters Connect"
-    },
-    {
-     "title": "Julius Randle scores 24 points Monday",
-     "url": "https://www.fantasypros.com/nba/news/625067/julius-randle-scores-24-points-monday.php",
-     "source": "FantasyPros"
-    }
-   ]
-  },
-  {
-   "term": "fort lauderdale-hollywood international airport",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "CBP finds $110,000 in cash at Fort Lauderdale airport after traveler from Brazil declares $8,000",
-     "url": "https://www.cbsnews.com/miami/news/fort-lauderdale-airport-cbp-undeclared-cash-seizure-brazil/",
-     "source": "CBS News"
-    },
-    {
-     "title": "CBP officers seize $110K in undeclared money at FLL",
-     "url": "https://wsvn.com/news/local/broward/cbp-seized-currency-fort-lauderdale/",
-     "source": "WSVN"
-    },
-    {
-     "title": "CBP Officers Seize $110,000 in Undeclared Currency at Fort Lauderdale-Hollywood International Airport",
-     "url": "https://www.cbp.gov/newsroom/local-media-release/cbp-officers-seize-110000-undeclared-currency-fort-lauderdale",
-     "source": "U.S. Customs and Border Protection (.gov)"
-    }
-   ]
-  },
-  {
-   "term": "population decline",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "W.Va’s Declining Population Driven By High Death Rate",
-     "url": "https://wvpublic.org/story/health-science/w-vas-declining-population-driven-by-high-death-rate/",
-     "source": "West Virginia Public Broadcasting"
-    },
-    {
-     "title": "A Hard Look At The State’s Declining Population, This West Virginia Morning",
-     "url": "https://wvpublic.org/wvpb-podcast/podcast-west-virginia-morning/a-hard-look-at-the-states-declining-population-this-west-virginia-morning/",
-     "source": "West Virginia Public Broadcasting"
-    },
-    {
-     "title": "Japan’s AI Robots Don’t Need to Dance, They Need to Work",
-     "url": "https://www.bloomberg.com/opinion/articles/2026-12-06/japan-s-ai-robots-don-t-need-to-dance-they-need-to-work",
-     "source": "Bloomberg.com"
-    }
-   ]
-  },
-  {
-   "term": "melissa mccarthy",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "The Murder of JonBenet Ramsey (Netflix)",
-     "url": "https://www.thenationalnews.com/magazine/2026/12/08/the-murder-of-jonbenet-ramsey-netflix/",
-     "source": "www.thenationalnews.com"
-    },
-    {
-     "title": "See Melissa McCarthy and Clive Owen in the Trailer for Netflix's 'The Murder of JonBenét Ramsey'",
-     "url": "https://www.big1021.com/2026/12/07/see-melissa-mccarthy-and-clive-owen-in-the-trailer-for-netflixs-the-murder-of-jonbenet-ramsey/",
-     "source": "Big 102.1"
-    },
-    {
-     "title": "Lights, camera, action!",
-     "url": "https://www.mtroyal.ca/AboutMountRoyal/MediaRoom/Stories/2026/12/filming-location-netflix.htm",
-     "source": "Mount Royal University"
-    }
-   ]
-  },
-  {
-   "term": "malakai champion",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Malakai Champion update",
-     "url": "https://www.westcoasteagles.com.au/news/2173629/malakai-champion-update",
-     "source": "westcoasteagles.com.au"
-    },
-    {
-     "title": "West Coast youngster the latest to suffer injury setback",
-     "url": "https://www.zerohanger.com/west-coast-youngster-the-latest-to-suffer-injury-setback-187993/",
-     "source": "Zero Hanger"
-    }
-   ]
-  },
-  {
-   "term": "beef",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Beef Origin Labeling Mandate Returns to Congress and White House",
-     "url": "https://legis1.com/news/beef-country-of-origin-labeling-mandate-returns",
-     "source": "Legis1"
-    },
-    {
-     "title": "NCBA Statement on Senate Farm Bill Agreement",
-     "url": "https://www.foodmarket.com/News/A/1361966/0/NCBA-Statement-on-Senate-Farm-Bill-Agreement",
-     "source": "www.foodmarket.com"
-    },
-    {
-     "title": "New Economic Report Shows $1.19 Billion Benefit for Consumers in Bringing Back Country of Origin Labeling for Beef",
-     "url": "https://oklahomafarmreport.com/ag-news-blog/969878",
-     "source": "Oklahoma Farm Report"
-    }
-   ]
-  },
-  {
-   "term": "tyson fury bbc media boycott",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Tyson Fury v Anthony Joshua: Watch earliest BBC interviews",
-     "url": "https://www.bbc.co.uk/sport/boxing/videos/c5kg7v7vpw7yo",
-     "source": "BBC"
-    },
-    {
-     "title": "Tyson Fury boycotts BBC before Anthony Joshua fight",
-     "url": "https://www.telegraph.co.uk/boxing/2026/12/08/tyson-furys-feud-ban-bbc-anthony-joshua-fight-cardiff-spoty/",
-     "source": "The Telegraph"
-    },
-    {
-     "title": "Tyson Fury’s Message To Anthony Joshua Back In 2013 💭",
-     "url": "https://www.boxingnews24.com/boxing-shorts/watch/cnuun6tnbuk/",
-     "source": "Boxing News 24"
-    }
-   ]
-  },
-  {
-   "term": "lee ryan",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Blue star Lee Ryan avoids jail for racially aggravated assault on plane | ITV News",
-     "url": "https://www.itv.com/news/2026-12-08/blue-star-lee-ryan-avoids-jail-for-racially-aggravated-assault-on-plane",
-     "source": "ITVX"
-    },
-    {
-     "title": "Blue singer Lee Ryan AVOIDS jail for racially abusing BA cabin crew in port-fuelled drunken rant",
-     "url": "https://www.thesun.co.uk/tvandshowbiz/41303287/lee-ryan-sentenced-racist-rant/",
+     "title": "Rider, 42, died when horse somersaulted on top of her after hitting fence during competition",
+     "url": "https://www.thesun.co.uk/sport/41308586/rider-died-when-horse-somersaulted/",
      "source": "The Sun"
     },
     {
-     "title": "Kent pop star avoids jail after racially abusing flight attendant",
-     "url": "https://www.kentonline.co.uk/medway/news/kent-pop-star-avoids-jail-after-telling-black-flight-attenda-348221/",
-     "source": "Kent Online"
+     "title": "British Eventing Reviews Emergency Response After Rider Death",
+     "url": "https://demokratis.co.id/en/british-eventing-emergency-review",
+     "source": "Demokratis.co.id"
     }
    ]
   },
   {
-   "term": "princess beatrice",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Beatrice and Eugenie face a ticking time bomb - and William won't forgive the wrong move",
-     "url": "https://www.aol.co.uk/articles/beatrice-eugenie-face-ticking-time-190000000.html",
-     "source": "AOL.co.uk"
-    },
-    {
-     "title": "Princess Beatrice and Princess Eugenie face fresh upset after huge snub",
-     "url": "https://www.express.co.uk/news/royal/2272380/princess-beatrice-eugenie-huge-snub",
-     "source": "Daily Express"
-    },
-    {
-     "title": "Sarah Ferguson’s time in the sun comes to a pause",
-     "url": "https://www.thenews.com.pk/latest/1426841-sarah-fergusons-time-in-the-sun-comes-to-a-pause",
-     "source": "The News International"
-    }
-   ]
-  },
-  {
-   "term": "adolescence",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Skipping Breakfast or Dinner? Weight Loss Is Similar",
-     "url": "https://www.medscape.com/viewarticle/skipping-breakfast-or-dinner-weight-loss-similar-2026a1001bh0",
-     "source": "Medscape"
-    },
-    {
-     "title": "Early or late eating? What a six-month trial reveals about adolescent obesity",
-     "url": "https://www.news-medical.net/news/20261208/Early-or-late-eating-What-a-six-month-trial-reveals-about-adolescent-obesity.aspx",
-     "source": "News-Medical"
-    },
-    {
-     "title": "Intermittent fasting helps teens safely combat obesity, study finds",
-     "url": "https://medicalxpress.com/news/2026-12-intermittent-fasting-teens-safely-combat.html",
-     "source": "Medical Xpress"
-    }
-   ]
-  },
-  {
-   "term": "jakob ingebrigtsen",
+   "term": "magdeburg",
    "countries": [
     "Norway"
    ],
-   "traffic": 100,
+   "traffic": 500,
    "news": [
     {
-     "title": "Slutt med stjernemanager: –⁠ Vi har hatt en utrolig fin tid",
-     "url": "https://www.vg.no/sport/i/0vKrMg/slutt-mellom-jakob-ingebrigtsen-og-daniel-wessfeldt-etter-rundt-ti-aar-vi-har-hatt-en-utrolig-fin-tid",
-     "source": "VG"
+     "title": "Liveblog Sachsen-Anhalt: ++ Acht Minister im Landtag vereidigt ++",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+     "source": "tagesschau.de"
     },
     {
-     "title": "Sport, Friidrett | Uenigheter i Sandnes IL etter Ingebrigtsen-exit",
-     "url": "https://www.sandnesposten.no/uenigheter-i-sandnes-il-etter-ingebrigtsen-exit/s/80-105-32282",
-     "source": "Sandnesposten"
+     "title": "Wahl in Magdeburg im Liveticker: +++ 19:26 Hunderte strömen in den Magdeburger Dom +++",
+     "url": "https://www.n-tv.de/politik/19-26-Hunderte-stroemen-in-den-Magdeburger-Dom-id31620212.html",
+     "source": "n-tv.de"
     },
     {
-     "title": "Frivilligheten fortjener bedre, Jakob Ingebrigtsen",
-     "url": "https://www.aftenbladet.no/meninger/debatt/i/4E1Gmg/frivilligheten-fortjener-bedre-jakob-ingebrigtsen",
-     "source": "Stavanger Aftenblad"
+     "title": "Sachsen-Anhalt: Kanzler Merz gratuliert Siegmund und erinnert an »hohe Verantwortung«",
+     "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-ulrich-siegmund-magdeburg-live",
+     "source": "DIE ZEIT"
     }
    ]
   },
   {
-   "term": "nrk møre og romsdal",
+   "term": "håndball em kvinner 2026",
    "countries": [
     "Norway"
    ],
-   "traffic": 100,
+   "traffic": 500,
    "news": [
     {
-     "title": "Bil har kollidert med buss i Haram",
-     "url": "https://www.nrk.no/mr/bil-har-kollidert-med-buss-i-haram-1.18094857",
-     "source": "NRK"
+     "title": "Dette vil Dyhre Breivang se av Norge framover",
+     "url": "https://www.norsk-tipping.no/artikler/dette-vil-dyhre-breivang-se-av-norge-framover-handball-em",
+     "source": "Norsk Tipping"
     },
     {
-     "title": "Melding om trafikkulykke i Ålesund – trolig alvorlig",
-     "url": "https://www.vg.no/nyheter/i/z0gJk4/melding-om-trafikkulykke-i-aalesund-trolig-alvorlig",
+     "title": "Torsdag starter EM-alvoret: –⁠ Gøy at det smeller",
+     "url": "https://www.vg.no/sport/i/qOAMa0/torsdag-starter-em-alvoret-for-norge-goey-at-det-smeller",
      "source": "VG"
     },
     {
-     "title": "Ulykke, Trafikk | Personbil kolliderte i bussen - førte til forsinkelser",
-     "url": "https://www.gjengangeren.no/bussulykke-forte-til-forsinkelser/s/80-60-33542",
-     "source": "Gjengangeren"
+     "title": "Håndballjentene banket Sveits: – Plankekjøring",
+     "url": "https://www.aftenposten.no/sport/i/z0gwoq/haandballjentene-banket-sveits-plankekjoering",
+     "source": "Aftenposten"
     }
    ]
   },
   {
-   "term": "billund",
+   "term": "mette frederiksen",
    "countries": [
     "Denmark"
    ],
-   "traffic": 100,
+   "traffic": 500,
    "news": [
     {
-     "title": "Nu kan jyderne flyve direkte fra Billund til Thailand",
-     "url": "https://via.ritzau.dk/pressemeddelelse/15336989/nu-kan-jyderne-flyve-direkte-fra-billund-til-thailand?publisherId=13561121&lang=da",
-     "source": "Via Ritzau"
+     "title": "Må du have et kors om halsen? Se, hvilke andre religiøse symboler et tørklædeforbud kan ramme",
+     "url": "https://www.dr.dk/nyheder/indland/maa-du-have-et-kors-om-halsen-se-hvilke-andre-religioese-symboler-et-toerklaedeforbud-kan-ramme",
+     "source": "dr.dk"
     },
     {
-     "title": "TUI vil afprøve direkte flyvninger fra Billund til Thailand",
-     "url": "https://billundonline.dk/tui-vil-afproeve-direkte-flyvninger-fra-billund-til-thailand/",
-     "source": "Billundonline.dk"
+     "title": "S og DF i heftig debat om nyt tørklæde-forslag: 'Det er simpelthen for skørt!' | Debat | Nyheder",
+     "url": "https://www.bt.dk/debat/s-og-df-i-heftig-debat-om-nyt-toerklaede-forslag-det-er-simpelthen-for-skoert?gaa_at=eafs&gaa_n=AWgc1eMnSY71oJlYX1PrpeCclblQ1Ta_NOplS37XXU1NqU61-GnPomNFYqFb&gaa_ts=6b185104&gaa_sig=EMgLjVS66Y7_mdaPXyOtR-6Bzq08ZW-JqDDTA-Di7wpjAvKgXGofXrOsknkYAxOER60c7M77O9EkmZ6-NXfS_A%3D%3D",
+     "source": "B.T."
     },
     {
-     "title": "TUI sender Dreamliner direkte fra Billund til Thailand",
-     "url": "https://avisen.nu/tui-sender-dreamliner-direkte-fra-billund-til-thailand",
-     "source": "avisen.nu"
+     "title": "Bag tørklædet",
+     "url": "https://www.weekendavisen.dk/ideer/bag-toerklaedet?gaa_at=eafs&gaa_n=AWgc1eOMoKXo4FdA2e0IMbUhfNrB9kBSDas_OoIZP0VTNU-h5y3c6VLSz9ZL&gaa_ts=6b185104&gaa_sig=77YTFW0D4B7FvWjgKY9gznC0EezoGq56r1ccpl-3TNJYeRiPXN0nJW-GpueYyMxpy5pe8Lh3pgExML1YRqO3GQ%3D%3D",
+     "source": "Weekendavisen"
     }
    ]
   },
   {
-   "term": "kevin de bruyne",
+   "term": "mtg star wars",
    "countries": [
-    "Denmark"
+    "Canada"
    ],
-   "traffic": 100,
+   "traffic": 500,
    "news": [
     {
-     "title": "Transfer: De Bruyne to leave Napoli for new club in January",
-     "url": "https://dailypost.ng/2026/12/08/transfer-de-bruyne-to-leave-napoli-for-new-club-in-january/",
-     "source": "Daily Post Nigeria"
+     "title": "Star Wars and Magic: The Gathering Unite Fandoms with Upcoming Trading Card Game Set Collaboration",
+     "url": "https://www.starwars.com/news/star-wars-magic-the-gathering",
+     "source": "StarWars.com"
     },
     {
-     "title": "Kevin De Bruyne eyes Napoli exit as PSV Eindhoven push for January transfer deal",
-     "url": "https://www.footballmuse.com/transfers/kevin-de-bruyne-eyes-napoli-exit-as-psv-eindhoven-push-for-january-transfer-deal",
-     "source": "https://www.footballmuse.com/"
+     "title": "MTG Star Wars is on the way in 2027, and it looks as though this is the first crossover of many",
+     "url": "https://www.gamesradar.com/tabletop-gaming/mtg-star-wars-is-on-the-way-in-2027-and-it-looks-as-though-this-is-the-first-crossover-of-many/",
+     "source": "GamesRadar+"
     },
     {
-     "title": "Van Bommel sees De Bruyne likely to leave Napoli in January",
-     "url": "https://www.tufutbolero.com/en/news/van-bommel-sees-de-bruyne-likely-to-leave-napoli-in-january-1c358b",
+     "title": "Wizards Announces MTG Star Wars Set Coming in 2027",
+     "url": "https://mtgrocks.com/mtg-star-wars-announcement/",
+     "source": "MTG Rocks"
+    }
+   ]
+  },
+  {
+   "term": "daycare",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Police arrest seven women over suspected assaults on toddlers at Haifa daycare",
+     "url": "https://www.yahoo.com/news/world/articles/police-arrest-seven-women-over-113638108.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Mothers, put down your careers. One Nation called and the evolutionary assignment is calling.",
+     "url": "https://womensagenda.com.au/latest/mothers-put-down-your-careers-one-nation-called-and-the-evolutionary-assignment-is-calling/",
+     "source": "Women's Agenda"
+    }
+   ]
+  },
+  {
+   "term": "villarreal vs sabah",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Football Live Scores: Villarreal CF vs Sabah FC, UEFA Champions League, 2026-27 | Nine Wide World of Sports",
+     "url": "https://www.nine.com.au/sport/football/live-scores/villarreal-cf-v-sabah-fc/chlg/194040",
+     "source": "Nine.com.au"
+    },
+    {
+     "title": "Licensable picture: Soccer 2026: UEFA Champions League: Villarreal CF - Sabah FK",
+     "url": "https://www.reutersconnect.com/item/soccer-2026-uefa-champions-league-villarreal-cf-sabah-fk/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBPS1kxQ1o",
+     "source": "Reuters Connect"
+    },
+    {
+     "title": "Villarreal-Sabah and Viking-Feyenoord: official Champions lineups",
+     "url": "https://www.tufutbolero.com/en/news/villarreal-sabah-and-viking-feyenoord-official-champions-5ad713",
      "source": "Tu Futbolero"
     }
    ]
   },
   {
-   "term": "frehiwot gesese",
+   "term": "gta vi patch notes",
    "countries": [
-    "Denmark"
+    "Australia"
    ],
-   "traffic": 100,
+   "traffic": 200,
    "news": [
     {
-     "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-     "url": "https://www.bbc.com/news/articles/c9ly4rkzg0d8o",
+     "title": "Did Rockstar Downgrade GTA 6's Visuals? We Put the Game to the Test",
+     "url": "https://www.digitalfoundry.net/news/2026/12/did-rockstar-downgrade-gta-6s-visuals-we-put-the-game-to-the-test",
+     "source": "Digital Foundry"
+    },
+    {
+     "title": "New GTA VI Update Released, Full 1.0.3.1 Patch Notes Revealed",
+     "url": "https://rockstarintel.com/new-gta-vi-update-released-full-1-0-3-1-patch-notes-revealed/",
+     "source": "RockstarINTEL"
+    },
+    {
+     "title": "Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That",
+     "url": "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155",
+     "source": "Kotaku"
+    }
+   ]
+  },
+  {
+   "term": "chesterfield vs oldham athletic",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Chesterfield vs Oldham Athletic: EFL Trophy stats & head-to-head",
+     "url": "https://www.bbc.co.uk/sport/football/live/cqm2lx19r3xlt",
      "source": "BBC"
     },
     {
-     "title": "Ethiopian steeplechase star Frehiwot Gesese dies aged 20",
-     "url": "https://www.olympics.com/en/news/ethiopian-steeplechase-star-frehiwot-gesese-dies-aged-20",
-     "source": "Olympics"
+     "title": "Chesterfield take EFL Trophy clash with Latics seriously despite league priority",
+     "url": "https://www.theoldhamtimes.co.uk/sport/26799352.chesterfield-take-oldham-athletic-efl-trophy-clash-seriously/",
+     "source": "Oldham Times"
     },
     {
-     "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
-     "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
-     "source": "The Guardian"
+     "title": "Chesterfield vs Oldham Athletic: Where to Watch, TV Channel and Live Stream Info",
+     "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-chesterfield-v-oldham-athletic/bltb42ae8d290c1086c",
+     "source": "Goal.com"
     }
    ]
   },
   {
-   "term": "vestas wind systems",
+   "term": "huddersfield vs newcastle u-21",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Huddersfield Town vs Newcastle United U21: EFL Trophy stats & head-to-head",
+     "url": "https://www.bbc.co.uk/sport/football/live/c893r1nqep99t",
+     "source": "BBC"
+    },
+    {
+     "title": "Huddersfield Town press conference ahead of EFL Trophy clash with Newcastle U21s",
+     "url": "https://www.weareterriers.com/p/huddersfield-town-press-conference-577",
+     "source": "We Are Terriers"
+    },
+    {
+     "title": "Academy. Charlton targeting Jersey Mike's Trophy last 16 spot",
+     "url": "https://www.newcastleunited.com/en/news/charlton-targeting-jersey-mikes-trophy-last-16-spot",
+     "source": "Newcastle United"
+    }
+   ]
+  },
+  {
+   "term": "stockport vs port vale",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Stockport County vs Port Vale: EFL Trophy stats & head-to-head",
+     "url": "https://www.bbc.co.uk/sport/football/live/c6x2ep5kdn4xt",
+     "source": "BBC"
+    },
+    {
+     "title": "Stockport County v Port Vale live: Valiants in Jersey Mike's Trophy action at Edgeley Park",
+     "url": "https://www.sixtownsdaily.co.uk/stoke/stockport-county-v-port-vale-live-valiants-in-jersey-mikes-trophy-action-at-edgeley-park",
+     "source": "www.sixtownsdaily.co.uk"
+    },
+    {
+     "title": "Stockport County vs Port Vale Prediction, Correct Score & Betting Tips | EFL Trophy",
+     "url": "https://m.dongqiudi.com/en/prediction/54664476",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "term": "pride and prejudice new ending change",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Pride and Prejudice just got given a new ending – and it changes everything",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/pride-and-prejudice-just-got-given-a-new-ending-and-it-changes-everything",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Every Generation Gets the “Pride and Prejudice” It Deserves",
+     "url": "https://www.newyorker.com/culture/on-television/every-generation-gets-the-pride-and-prejudice-it-deserves",
+     "source": "The New Yorker"
+    },
+    {
+     "title": "Talking Love, Lust and the Sweaty Filming of the New ‘Pride and Prejudice’",
+     "url": "https://www.nytimes.com/2026/12/04/style/pride-and-prejudice-netflix-emma-corrin-jack-lowden.html",
+     "source": "The New York Times"
+    }
+   ]
+  },
+  {
+   "term": "gukesh vs sindarov",
+   "countries": [
+    "UK",
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Gukesh claims first career win over Sindarov to revive world title defense",
+     "url": "https://www.theguardian.com/sport/2026/dec/07/gukesh-sindarov-world-chess-championship-game-11-win",
+     "source": "The Guardian"
+    },
+    {
+     "title": "How To Watch FIDE World Championship 2026 Game 12",
+     "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-12",
+     "source": "Chess.com"
+    },
+    {
+     "title": "Daniel King analyses Gukesh's first victory in Geneva",
+     "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-10",
+     "source": "ChessBase"
+    }
+   ]
+  },
+  {
+   "term": "manchester united fc",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Saudis explore Man Utd takeover",
+     "url": "https://www.telegraph.co.uk/football/2026/12/08/saudi-interest-in-buying-manchester-united-grows/",
+     "source": "The Telegraph"
+    },
+    {
+     "title": "Man United's would-be Saudi owners told to take different approach to Newcastle",
+     "url": "https://sports.yahoo.com/articles/man-uniteds-saudi-owners-told-194311704.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Manchester United set for monster takeover following demonstration: report",
+     "url": "https://www.fourfourtwo.com/team/manchester-united-set-for-monster-takeover-following-demonstration-report",
+     "source": "FourFourTwo"
+    }
+   ]
+  },
+  {
+   "term": "august holmgren",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Topseedede danskere hylder københavnsk tennisturnering | Tennis | Sport",
+     "url": "https://www.bt.dk/tennis/topseedede-danskere-hylder-koebenhavnsk-tennisturnering?gaa_at=eafs&gaa_n=AWgc1eNwO326HXUkmkQpssDL817AiPL-QMZKDEeLqNyjuTfq1CZ3BlIzb8nG&gaa_ts=6b18522c&gaa_sig=d08GJNgWS_nSjuiq3GSOX413XL6niv2mWS5wwh8pnUyQmphcKRuUWnmkK2UTP56qSXpHLryizqiov8gsHr3y4w%3D%3D",
+     "source": "B.T."
+    },
+    {
+     "title": "Direktør afslører – prøvede at lokke Rune til dansk turnering",
+     "url": "https://sport.tv2.dk/live/tennis/2026-08-26-seneste-nyt-om-tennis-og-de-danske-spillere/direktoer-afsloerer---proevede-at-lokke-rune-til-dansk-turnering?entry=316adad9-f63f-46a0-9d0b-3014abd2f47b",
+     "source": "tv2.dk"
+    },
+    {
+     "title": "Dansker overlever sætbolde og avancerer i Kjøbenhavn Open",
+     "url": "https://www.berlingske.dk/sport/dansker-overlever-saetbolde-og-avancerer-i-kjoebenhavn-open?gaa_at=eafs&gaa_n=AWgc1eN2QfScSExEKG_nw2olZnPwQ72lcUXKwHFEzz9UY3p2wIA61_RJCaB3&gaa_ts=6b18522c&gaa_sig=Wz9C6IGizrKpfxA65f8O3EWf1qytUP0SVti5Tutqja5sfzTdxOvBawPGzsGn5IesjrDpOcGF9b4tn0bv3aSMqg%3D%3D",
+     "source": "Berlingske"
+    }
+   ]
+  },
+  {
+   "term": "liverpool f.c.",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Liverpool: Jeff Bezos consortium gets approval to buy stake in club",
+     "url": "https://www.bbc.com/sport/football/articles/cmy0e1yrx3n5o",
+     "source": "BBC"
+    },
+    {
+     "title": "Strategic minority investment in Liverpool FC receives regulatory approvals",
+     "url": "https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals",
+     "source": "Liverpool FC"
+    },
+    {
+     "title": "Liverpool's 38% Stake Sale Comes With an Option on Control Within 12 Months",
+     "url": "https://www.sportscapemagazine.com/blog/liverpool-sale-option-control-within-12-months",
+     "source": "Sportscape Magazine"
+    }
+   ]
+  },
+  {
+   "term": "mike doustdar",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Forsker frygter, at ny Wegovy-pille vil lokke raske danskere",
+     "url": "https://www.dr.dk/nyheder/indland/forsker-frygter-ny-wegovy-pille-vil-lokke-raske-danskere",
+     "source": "dr.dk"
+    },
+    {
+     "title": "»Hvis Mike Doustdar lykkes med at få det ud som håndkøbsmedicin, hold da op, så bliver det vildt«",
+     "url": "https://politiken.dk/danmark/sundhed/art11088197/%C2%BBHvis-Mike-Doustdar-lykkes-med-at-f%C3%A5-det-ud-som-h%C3%A5ndk%C3%B8bsmedicin-hold-da-op-s%C3%A5-bliver-det-vildt%C2%AB",
+     "source": "Politiken"
+    },
+    {
+     "title": "Danskerne står på venteliste: Sælges fra 21. december | Sundhed | Penge",
+     "url": "https://www.bt.dk/sundhed/danskerne-staar-paa-venteliste-saelges-fra-21-december?gaa_at=eafs&gaa_n=AWgc1eMUVsTjLjEmomzvuzPe9K05SqI_8ovg_TcZsziNY1q9GXl_NEaX7RkK&gaa_ts=6b185277&gaa_sig=G544oAPU2ybwk1UwhLLiStCheufRb04GhnPz3COQ_OASJEDUo0xpDwtFbD8viR47C8mLsk_0_EDJW4WpgqSRaw%3D%3D",
+     "source": "B.T."
+    }
+   ]
+  },
+  {
+   "term": "pama grødris",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Grødris tilbagekaldes - risiko for biller på afveje",
+     "url": "https://www.dr.dk/nyheder/seneste/groedris-tilbagekaldes-risiko-biller-paa-afveje",
+     "source": "dr.dk"
+    },
+    {
+     "title": "Grødris kaldes tilbage",
+     "url": "https://www.tv2east.dk/region-sjaelland/grodris-kaldes-tilbage-269fa",
+     "source": "TV2 ØST"
+    },
+    {
+     "title": "Tilbagekalder klassisk julespise: Der er fundet biler i den",
+     "url": "https://www.tvsyd.dk/syd-og-soenderjylland/tilbagekalder-klassisk-julespise-der-er-fundet-biler-i-den-a530f",
+     "source": "tvSyd"
+    }
+   ]
+  },
+  {
+   "term": "badminton",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Tze Yong wins his first match in 34 months",
+     "url": "https://www.nst.com.my/sports/badminton/2026/12/1595063/tze-yong-wins-his-first-match-34-months",
+     "source": "NST Online"
+    },
+    {
+     "title": "Badminton: Tze Yong one win away from reaching main draw of Egypt International",
+     "url": "https://www.thestar.com.my/sport/badminton/2026/12/08/tze-yong-one-win-away-from-reaching-main-draw-of-egypt-international",
+     "source": "The Star"
+    },
+    {
+     "title": "Badminton: Soong backs Tze Yong to be on song again in Algeria",
+     "url": "https://www.thestar.com.my/sport/badminton/2026/12/02/soong-backs-tze-yong-to-be-on-song-again-in-algeria",
+     "source": "The Star"
+    }
+   ]
+  },
+  {
+   "term": "downdetector",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Is Fidelity Down? Users Report Problems, According to Downdetector : 서비스 장애 : JKN",
+     "url": "https://news.jkn.co.kr/editions/english/post/1151204",
+     "source": "재경일보"
+    },
+    {
+     "title": "Is Datto Down? Users Report Problems, According to Downdetector",
+     "url": "https://news.jkn.co.kr/editions/english/post/1152542",
+     "source": "재경일보"
+    },
+    {
+     "title": "‘Worst App in the History of Mankind,’ ‘Where Do I Get My Money Back?’ — Fans Slam NFL App Over Technical Issues During Cowboys-Seahawks MNF Game",
+     "url": "https://sports.yahoo.com/nfl/articles/worst-app-history-mankind-where-050951394.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "term": "discord checkpoint 2026",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "When is Discord Checkpoint 2026 Coming Out? Discord Wrapped 2026 Expected Release Date",
+     "url": "https://insider-gaming.com/discord-checkpoint-2026-date/",
+     "source": "Insider Gaming"
+    },
+    {
+     "title": "When will Discord Checkpoint 2026 drop? Here's what we know",
+     "url": "https://www.russh.com/when-will-discord-checkpoint-2026-drop/",
+     "source": "RUSSH"
+    },
+    {
+     "title": "Discord Prepares Checkpoint 2026 With Custom Avatar Features",
+     "url": "https://demokratis.co.id/en/discord-checkpoint-2026-avatar-features",
+     "source": "Demokratis.co.id"
+    }
+   ]
+  },
+  {
+   "term": "godzilla x kong supernova",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "‘Godzilla x Kong: Supernova’ Trailer: Godzilla Fights SpaceGodzilla as King Kong Turns Evil From Infection",
+     "url": "https://variety.com/2026/film/news/godzilla-x-kong-supernova-trailer-spacegodzilla-king-kong-1236852243/",
+     "source": "Variety"
+    },
+    {
+     "title": "First poster and creature looks for Godzilla x Kong: Supernova, per FilmUpdates and DiscussingFilm",
+     "url": "https://digg.com/entertainment/5245r6hq",
+     "source": "Digg"
+    },
+    {
+     "title": "Sam Neill Reprises One of His Final Roles Before His Death in First Godzilla x Kong: Supernova Trailer",
+     "url": "https://people.com/godzilla-x-kong-supernova-trailer-12354770",
+     "source": "People.com"
+    }
+   ]
+  },
+  {
+   "term": "discord",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Up to 200 platforms face UK under-16 social media ban, unless they remove addictive features",
+     "url": "https://www.reuters.com/business/media-telecom/britains-sweeping-social-media-ban-under-16s-begin-may-2027-2026-12-07/",
+     "source": "Reuters"
+    },
+    {
+     "title": "UK supersizes social media ban for under-16s: will it work? - The Latest",
+     "url": "https://www.theguardian.com/news/video/2026/dec/08/uk-supersizes-social-media-ban-for-under-16s-the-latest",
+     "source": "The Guardian"
+    },
+    {
+     "title": "UK to ban social media for under 16s from May",
+     "url": "https://apnews.com/article/uk-social-media-ban-under-16s-8aefbba81860ccdf65ad6d771938ce84",
+     "source": "AP News"
+    }
+   ]
+  },
+  {
+   "term": "pink",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Pink and Carey Hart Still ‘Very Often Together’ Despite Divorce: ‘Good at Putting on a United Front’ (Exclusive Source)",
+     "url": "https://people.com/pink-carey-hart-putting-on-united-front-amid-divorce-exclusive-12337805",
+     "source": "People.com"
+    },
+    {
+     "title": "Exclusive | Pink’s husband Carey Hart spotted on private, members-only dating app months after divorce rumors",
+     "url": "https://pagesix.com/2026/11/30/celebrity-news/pinks-husband-carey-hart-spotted-on-members-only-dating-app-months-after-divorce-rumors/",
+     "source": "Page Six"
+    },
+    {
+     "title": "Pink Officially Files to Divorce Husband Carey Hart",
+     "url": "https://www.tmz.com/2026/12/08/pink-files-for-divorce-from-carey-hart/",
+     "source": "TMZ"
+    }
+   ]
+  },
+  {
+   "term": "football scores",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "2026-27 college football bowl game schedule, scores, TV channels, times",
+     "url": "https://www.ncaa.com/news/football/article/2026-12-06/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+     "source": "NCAA.com"
+    },
+    {
+     "title": "2026-27 college football bowl game schedule, scores, TV channels, times",
+     "url": "https://www.ncaa.com/news/football/article/2026-10-31/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+     "source": "NCAA.com"
+    },
+    {
+     "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap",
+     "url": "https://www.espn.com/nfl/recap/_/gameId/401873108",
+     "source": "ESPN"
+    }
+   ]
+  },
+  {
+   "term": "al-ahli vs shabab alahli",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Al Ahli vs Shabab Al Ahli Preview & Prediction | 2026-27 AFC Champions League Elite | League Stage",
+     "url": "https://www.thestatszone.com/al-ahli-vs-shabab-al-ahli-preview-prediction-2026-27-afc-champions-league-elite-league-stage-247263",
+     "source": "The Stats Zone"
+    },
+    {
+     "title": "Al-Ahli Jeddah vs Shabab Al Ahli Dubai Prediction: A Hot Spot in the Top Race",
+     "url": "https://www.vietnam.vn/en/nhan-dinh-al-ahli-jeddah-vs-shabab-al-ahli-dubai-diem-nong-cuoc-dua-top-dau",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "Today's match schedule and broadcast channels: Shabab Al Ahli faces an Asian test against Al Ahli Saudi, and Barcelona clashes with Manchester City",
+     "url": "https://www.voiceofemirates.com/en/emirates/2026/12/08/todays-match-schedule-and-broadcast-channels-shabab-al-ahli-faces-an-asian-test-against-al-ahli-saudi-and-barcelona-clashes-with-manchester-city/",
+     "source": "صوت الإمارات"
+    }
+   ]
+  },
+  {
+   "term": "sussex police",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Man arrested after alleged robbery at York convenience store",
+     "url": "https://www.yorkpress.co.uk/news/26798058.man-arrested-alleged-robbery-one-stop-york/",
+     "source": "The York Press"
+    },
+    {
+     "title": "Wirral man accused of setting fire to £9,000 BMW sent to Crown Court",
+     "url": "https://www.wirralglobe.co.uk/news/26798088.wirral-man-sent-crown-court-bmw-arson-charge/",
+     "source": "Wirral Globe"
+    },
+    {
+     "title": "Three men arrested at Oxford Chinese restaurant after woman 'murdered'",
+     "url": "https://www.oxfordmail.co.uk/news/26796058.three-men-arrested-oxford-restaurant-woman-murdered/",
+     "source": "Oxford Mail"
+    }
+   ]
+  },
+  {
+   "term": "dof",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Skandi Buzios, Skandi Olinda, And Skandi Recife Secure Four-Year Petrobras Deals",
+     "url": "https://oceannews.com/news/subsea-and-survey/skandi-buzios-skandi-olinda-and-skandi-recife-secure-four-year-petrobras-deals/",
+     "source": "Ocean News & Technology"
+    },
+    {
+     "title": "DOF Group Wins Long-term Contracts with Petrobras for Pipe-laying Support Vessels",
+     "url": "https://www.marketscreener.com/news/dof-group-wins-long-term-contracts-with-petrobras-for-pipe-laying-support-vessels-ce7850dadb8cf626",
+     "source": "marketscreener.com"
+    },
+    {
+     "title": "DOF Group backlog climbs to record levels following Petrobras deal",
+     "url": "https://www.tradewindsnews.com/offshore/dof-group-backlog-climbs-to-record-levels-following-petrobras-deal/2-1-2085789",
+     "source": "TradeWinds News"
+    }
+   ]
+  },
+  {
+   "term": "ruby rose",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Katy Perry sexual assault investigation tied to Ruby Rose accusations is officially closed",
+     "url": "https://pagesix.com/2026/12/06/celebrity-news/katy-perry-sexual-assault-investigation-tied-to-ruby-rose-accusations-is-officially-closed/",
+     "source": "Page Six"
+    },
+    {
+     "title": "Licensable video: Police end their inquiry into Ruby Rose’s sexual assault allegation against Katy Perry",
+     "url": "https://www.reutersconnect.com/item/police-end-their-inquiry-into-ruby-roses-sexual-assault-allegation-against-katy-perry/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTQ3Njg",
+     "source": "Reuters Connect"
+    },
+    {
+     "title": "#TSRUpdatez: #RubyRose is pushing back against reports that the investigation into her sexual assault allegations against #KatyPerry has been closed. _____________________________________ Rose says she spoke with Victoria Police and was told th",
+     "url": "https://www.instagram.com/p/DgqRWfiATFY/",
+     "source": "Instagram"
+    }
+   ]
+  },
+  {
+   "term": "villarreal - sabah fk",
    "countries": [
     "Denmark"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "AlphaValue/Baader Europe Upgrades Vestas Wind Systems to Buy",
-     "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-upgrades-vestas-wind-systems-to-buy-ce7850dadb8cf020",
-     "source": "www.marketscreener.com"
+     "title": "Licensable picture: Soccer 2026: UEFA Champions League: Villarreal CF - Sabah FK",
+     "url": "https://www.reutersconnect.com/item/soccer-2026-uefa-champions-league-villarreal-cf-sabah-fk/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBPS1kxQzA",
+     "source": "Reuters Connect"
     },
     {
-     "title": "Vestas V236 blade breaks at Hollandse Kust West",
-     "url": "https://www.renews.biz/offshore-wind/vestas-v236-blade-breaks-at-hollandse-kust-west/",
-     "source": "reNEWS"
+     "title": "Villarreal-Sabah and Viking-Feyenoord: official Champions lineups",
+     "url": "https://www.tufutbolero.com/en/news/villarreal-sabah-and-viking-feyenoord-official-champions-5ad713",
+     "source": "Tu Futbolero"
     },
     {
-     "title": "Blade Breaks on Vestas Turbine at Hollandse Kust West Offshore Wind Farm",
-     "url": "https://www.offshorewind.biz/2026/12/07/blade-breaks-on-vestas-turbine-at-hollandse-kust-west-offshore-wind-farm",
-     "source": "Offshore Wind"
+     "title": "Valdas Dambrauskas: \"We Will Have a Different Game Plan Against Villarreal\"",
+     "url": "https://offsideplus.az/en/category/champions-league/33945/valdas-dambrauskas-we-will-have-a-different-game-plan-against-villarreal",
+     "source": "Offsideplus."
     }
    ]
   },
   {
-   "term": "lawsuit",
+   "term": "inger støjberg",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Elon Musk bakker op om forslag fra Inger Støjberg",
+     "url": "https://www.dr.dk/nyheder/udland/elon-musk-bakker-op-om-forslag-fra-inger-stoejberg",
+     "source": "dr.dk"
+    },
+    {
+     "title": "Med høj skørhedsfaktor",
+     "url": "https://www.weekendavisen.dk/samfund/med-hoej-skoerhedsfaktor?gaa_at=eafs&gaa_n=AWgc1eMajW2-pUHKxtYWeQRAHE6MC57jj7WM3AwBjkAUj-5Wiefb1RuVNkbT&gaa_ts=6b185104&gaa_sig=6IZEO_WLBB8HW333giOTslC91DbOQ3cfoRDUHI16YagDJ0PEF1Jl8hsOuhyYrP-3-LJ7brE6OC9Dw_ALkTTLBw%3D%3D",
+     "source": "Weekendavisen"
+    },
+    {
+     "title": "Seneste nyt om dansk politik – følg med her | Politik | Samfund",
+     "url": "https://www.berlingske.dk/politik/seneste-nyt-om-dansk-politik--foelg-med-her-123?gaa_at=eafs&gaa_n=AWgc1eMRFBjrqMSzwRpcdWGwTBVFrSY2Z3tF7tZ1aUKjCKMxsjutGgSaAHT_&gaa_ts=6b185104&gaa_sig=PGyAlXTaSRh7aRXPjyD-A7UM4a11R8LR5kUpLc8PoikIeyGQG6UZDAiE7BIdZsjAiYjjWkyAXmR9gJ2QpDyh7Q%3D%3D",
+     "source": "Berlingske"
+    }
+   ]
+  },
+  {
+   "term": "nano banana 3",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Wisconsin lawsuit over public school funding will move forward",
-     "url": "https://www.wpr.org/news/wisconsin-lawsuit-over-public-school-funding-will-move-forward",
-     "source": "WPR"
+     "title": "Nano Banana 3 brings precise creative control to your images",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+     "source": "blog.google"
     },
     {
-     "title": "Eau Claire County judge rules school funding challenge will move forward",
-     "url": "https://wisconsinexaminer.com/2026/12/08/eau-claire-county-judge-rules-school-funding-challenge-will-move-forward/",
-     "source": "Wisconsin Examiner"
+     "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+     "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+     "source": "Ars Technica"
     },
     {
-     "title": "ECASD lawsuit moves forward through motion to dismiss hearing",
-     "url": "https://www.leadertelegram.com/news/ecasd-lawsuit-moves-forward-through-motion-to-dismiss-hearing/article_6caa76c3-391f-4f13-b352-daaf605f88fd.html",
-     "source": "Leader-Telegram"
+     "title": "Google Debuts Updated AI Model for Generating, Editing Images",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images",
+     "source": "Bloomberg.com"
     }
    ]
   },
   {
-   "term": "robot",
+   "term": "zach collaros",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Innovating the delivery experience with new, collaborative technology",
-     "url": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
-     "source": "About Amazon"
+     "title": "Collaros mum on playing future, acknowledges potential tough choice between Bombers, Redblacks",
+     "url": "https://www.tsn.ca/cfl/article/collaros-mum-on-playing-future-acknowledges-potential-tough-choice-between-bombers-redblacks/",
+     "source": "TSN"
     },
     {
-     "title": "An Amazon delivery robot has a human at the controls, Tjernlund reports",
-     "url": "https://digg.com/ai/gn3pu7hd",
-     "source": "Digg"
+     "title": "Zach Collaros on his CFL future",
+     "url": "https://bvmsports.com/2026/12/08/zach-collaros-on-his-cfl-future/",
+     "source": "BVM Sports"
     },
     {
-     "title": "Amazon’s new stair-climbing robot can deliver packages anywhere",
-     "url": "https://www.independent.co.uk/tech/amazon-delivery-robot-stairs-rivr-b3098605.html",
-     "source": "The Independent"
+     "title": "Film Never Lies: Zach Collaros on his CFL future",
+     "url": "https://www.tsn.ca/video/2026/12/08/film-never-lies-zach-collaros-on-his-cfl-future/",
+     "source": "TSN"
     }
    ]
   },
   {
-   "term": "montreal canadiens third period struggles",
+   "term": "viking vs feyenoord",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "The Montreal Canadiens’ offense has dried up. Is it time to worry yet?",
-     "url": "https://www.nytimes.com/athletic/7845696/2026/12/08/montreal-canadiens-scoring-woes/",
-     "source": "The New York Times"
+     "title": "Champions League LIVE: Feyenoord travel to Viking & Villarreal host Sabah in early games",
+     "url": "https://www.flashscore.com/news/champions-league-matchday-six-live-updates-december-08-09-2026/SYEzQwse/",
+     "source": "Flashscore.com"
     },
     {
-     "title": "Canadiens Short On Answers",
-     "url": "https://sports.yahoo.com/nhl/articles/canadiens-short-answers-113828256.html",
-     "source": "Yahoo Sports"
+     "title": "Feyenoord line-up: Giovanni van Bronckhorst starts Jerayno Schaken and Reiss Nelson on the wings",
+     "url": "https://www.goal.com/en-in/news/feyenoord-line-up-giovanni-van-bronckhorst-starts-jerayno-schaken-and-reiss-nelson-on-the-wings/blt6cc61534e49f81b8",
+     "source": "Goal.com"
     },
     {
-     "title": "What the Puck: The Habs are losing and the Martyisms are driving me crazy",
-     "url": "https://montrealgazette.com/sports/hockey/montreal-canadiens/what-the-puck-habs-ted-lasso/",
-     "source": "Montreal Gazette"
-    }
-   ]
-  },
-  {
-   "term": "teamviewer",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-     "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
-     "url": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
-     "source": "The Register"
-    },
-    {
-     "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
-     "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
-     "source": "TechCrunch"
+     "title": "The odyssey of Viking FK and their two captains",
+     "url": "https://twaslnews1.twaslnews.com/9119894/",
+     "source": "شبكة تواصل الإخبارية"
     }
    ]
   }
