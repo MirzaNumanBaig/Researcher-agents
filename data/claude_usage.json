@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-22",
-   "time": "2026-11-22T09:30:50+00:00",
-   "batch": "2026-11-22 20:00",
-   "celebrity": "Johnny Depp",
-   "article": "2026-11-22-20-00-johnny-depp.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 1241,
-   "cache_read_tokens": 151732,
-   "cache_write_tokens": 21656,
-   "turns": 10,
-   "seconds": 10,
-   "cost_usd": 0.1144
-  },
-  {
-   "date": "2026-11-22",
    "time": "2026-11-22T09:33:37+00:00",
    "batch": "2026-11-22 20:00",
    "celebrity": "Katy Perry",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 23,
    "cost_usd": 0.1338
+  },
+  {
+   "date": "2026-12-08",
+   "time": "2026-12-08T22:00:09+00:00",
+   "batch": "2026-12-09 08:00",
+   "celebrity": "Jim Carrey",
+   "article": "2026-12-09-08-00-jim-carrey.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 10,
+   "output_tokens": 3532,
+   "cache_read_tokens": 157775,
+   "cache_write_tokens": 26855,
+   "turns": 5,
+   "seconds": 39,
+   "cost_usd": 0.1726
   }
  ]
 }
