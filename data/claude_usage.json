@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-22",
-   "time": "2026-11-22T09:49:24+00:00",
-   "batch": "2026-11-22 20:00",
-   "celebrity": "Sylvester Stallone",
-   "article": "2026-11-22-20-00-sylvester-stallone.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 10,
-   "output_tokens": 4015,
-   "cache_read_tokens": 161584,
-   "cache_write_tokens": 27773,
-   "turns": 8,
-   "seconds": 30,
-   "cost_usd": 0.1676
-  },
-  {
-   "date": "2026-11-22",
    "time": "2026-11-22T09:50:03+00:00",
    "batch": "2026-11-22 20:00",
    "celebrity": "The Take",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 26,
    "cost_usd": 0.1615
+  },
+  {
+   "date": "2026-12-08",
+   "time": "2026-12-08T22:25:08+00:00",
+   "batch": "2026-12-08 10:00",
+   "celebrity": "Seth Rogen",
+   "article": "2026-12-08-10-00-seth-rogen.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 5275,
+   "cache_read_tokens": 112504,
+   "cache_write_tokens": 40730,
+   "turns": 3,
+   "seconds": 30,
+   "cost_usd": 0.2301
   }
  ]
 }
