@@ -1,0 +1,100 @@
+---
+title: "Pamela Anderson Tells Variety Liam Neeson Was No Press Stunt"
+description: "Pamela Anderson says her brief romance with Liam Neeson was real, they still keep in touch, and The Naked Gun chemistry was not a publicity ploy."
+seo_title: "Pamela Anderson Liam Neeson: 'Not a Press Stunt'"
+seo_description: "Pamela Anderson Liam Neeson update: she tells Variety their Naked Gun romance was real, not a press stunt, and that they still keep in touch."
+focus_keyword: "Pamela Anderson Liam Neeson"
+permalink: "pamela-anderson-liam-neeson-update"
+status: pending
+wp_status: publish
+batch: "2026-12-08 10:00"
+celebrity: "Pamela Anderson"
+categories: ["Celebrities", "Movies"]
+tags: ["Pamela Anderson", "Fashion"]
+image_prompt: "An empty red carpet at night outside a grand cinema, warm lights glowing and a lone coat draped over a velvet rope."
+sources:
+  - "https://www.nine.com.au/entertainment/celebrity/pamela-anderson-liam-neeson-dating-truth-about-romance-pr-stunt-20261208-p61kl6.html"
+  - "https://www.yahoo.com/entertainment/celebrity/articles/pamela-anderson-reveals-where-she-213100301.html"
+  - "https://www.yahoo.com/entertainment/celebrity/articles/pamela-anderson-shares-rare-relationship-162644696.html"
+  - "https://www.hellomagazine.com/us/939456/pamela-anderson-complete-transformation-unrecognizable/"
+  - "https://www.elle.com/uk/beauty/hair/a74627359/pamela-anderson-shaggy-fringe/"
+outlets_n: 6
+---
+
+**Quick summary**
+
+- Pamela Anderson, 59, told Variety her brief romance with Liam Neeson, 74, was not a publicity stunt.
+- She said they still keep in touch and that their chemistry "carried on from the film".
+- The pair starred together in The Naked Gun, released in July 2025.
+- Anderson first confirmed the short romance to People in December 2025.
+- Anderson also spoke to Variety about her role in Michael Cera's directorial debut, Love is Not the Answer.
+
+[Pamela Anderson](https://en.wikipedia.org/wiki/Pamela_Anderson) has again rejected the idea that her romance with [Liam Neeson](https://en.wikipedia.org/wiki/Liam_Neeson) was staged to sell The Naked Gun. In a Variety interview, reported this week by Nine and Yahoo, she said the Pamela Anderson Liam Neeson story was simply chemistry that outlasted filming.
+
+So what exactly did she say, and where do they stand now?
+
+## What Pamela Anderson told Variety
+
+"We had such a great experience together. We were a couple in the film, and that grew, because it's just inevitable as human beings," Anderson told Variety, as quoted by [Nine](https://www.nine.com.au/entertainment/celebrity/pamela-anderson-liam-neeson-dating-truth-about-romance-pr-stunt-20261208-p61kl6.html).
+
+She said the two "still keep in touch". On the press-stunt theory she was blunt: "It's too complicated to do that, and I don't think we did."
+
+Her explanation was practical. "It was just our chemistry, and it carried on from the film. That just means we did our job."
+
+Yahoo, citing Page Six, reported that Neeson's representative did not immediately respond to a request for comment.
+
+## How the rumours started
+
+The talk began well before the film opened. In October 2024 Neeson told People he was "madly in love" with his co-star, adding that she was "terrific to work with".
+
+By July 2025 the pair were on a promotional run for the film. Anderson kissed his cheek on the London red carpet, and when the Today show asked whether they were an item, she replied, "I don't understand the question."
+
+In September 2025, at the Deauville American Film Festival, she said she would never "feed into PR stunts". Nine reports she described herself as superstitious about love and uncomfortable sharing her romantic life.
+
+That position shifted a few months later.
+
+## The December confirmation
+
+In December 2025 Anderson told People: "If you must know, Liam and I were romantically involved for a short while but only after we finished filming."
+
+She described a week at his home and a dinner at a French restaurant where, she said, he introduced her as the "future Mrs. Neeson". They went off to other projects, then slipped back into that dynamic while promoting the film.
+
+Her verdict was cheerful rather than wistful. "I adore Liam, but we are better friends, in full honesty. I'm sure we will always be in each other's lives."
+
+Page Six reported that an insider at the time described the feelings as sincere, though the "instant chemistry" never became an intimate relationship. That account differs from Anderson's own, so treat it as an unconfirmed source. For the earlier version of events, see our report that the [Liam Neeson romance was real, not a stunt](https://moduscarry.com/pamela-anderson-liam-neeson-romance/).
+
+## A different kind of role
+
+The same Variety interview covered her acting. According to [HELLO!](https://www.hellomagazine.com/us/939456/pamela-anderson-complete-transformation-unrecognizable/), Anderson plays an ageing actress grappling with loneliness in Michael Cera's directorial debut, Love is Not the Answer.
+
+"I'm unrecognizable, which I really love," she said of the transformation. She called the shoot "so intense, but really incredible".
+
+She also said her two sons call her chosen parts "incredibly torturous, demanding roles", and that she tells them she has "had all the fun I need". Our earlier piece covers what she said about [Michael Cera's film](https://moduscarry.com/pamela-anderson-michael-cera-film/).
+
+## What happens next
+
+No new project with Neeson has been announced in the sources. Neeson's side has not yet commented on the Variety remarks, according to Page Six via Yahoo.
+
+Anderson was recently photographed leaving dinner in Toronto with a shaggy fringe bob, according to [ELLE UK](https://www.elle.com/uk/beauty/hair/a74627359/pamela-anderson-shaggy-fringe/). Love is Not the Answer is her next screen release, though the sources give no date. More is on our [Pamela Anderson page](https://moduscarry.com/tag/pamela-anderson/) and in [Celebrities](https://moduscarry.com/category/celebrities/).
+
+## Frequently asked questions
+
+### Was the Pamela Anderson and Liam Neeson romance a publicity stunt?
+
+No, according to Anderson. She told Variety it was "too complicated" to fake and that the chemistry simply carried on from The Naked Gun.
+
+### Are Pamela Anderson and Liam Neeson still together?
+
+No. Anderson told People in December 2025 that their romance was brief and that they are "better friends". She told Variety they still keep in touch.
+
+### When did the Neeson romance rumours begin?
+
+They grew in July 2025 during The Naked Gun press tour, after Neeson said in October 2024 that he was "madly in love" with his co-star.
+
+## Sources
+
+- [Nine.com.au](https://www.nine.com.au/entertainment/celebrity/pamela-anderson-liam-neeson-dating-truth-about-romance-pr-stunt-20261208-p61kl6.html)
+- [Yahoo: timeline of the friendship](https://www.yahoo.com/entertainment/celebrity/articles/pamela-anderson-reveals-where-she-213100301.html)
+- [Yahoo: rare update](https://www.yahoo.com/entertainment/celebrity/articles/pamela-anderson-shares-rare-relationship-162644696.html)
+- [HELLO!](https://www.hellomagazine.com/us/939456/pamela-anderson-complete-transformation-unrecognizable/)
+- [ELLE UK](https://www.elle.com/uk/beauty/hair/a74627359/pamela-anderson-shaggy-fringe/)
