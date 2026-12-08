@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-08T00:42:14+00:00",
+ "updated": "2026-12-08T03:42:28+00:00",
  "terms": [
+  {
+   "term": "woolworths",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 10000,
+   "news": [
+    {
+     "title": "Hackers advertising data of 10.3 million Woolworths customers on dark web",
+     "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "Woolworths app and website now down days after major cyber hack",
+     "url": "https://www.nine.com.au/lifestyle/money/woolworths-app-website-down-after-cyber-attack-20261208-p61krq.html",
+     "source": "Nine.com.au"
+    },
+    {
+     "title": "‘Nobody is safe’: Woolworths hack exposes cyber flaws",
+     "url": "https://www.theaustralian.com.au/business/technology/serious-damage-hastie-demands-cyber-overhaul-after-massive-woolworths-data-breach/news-story/855606bec35868e8234d95a373760edb",
+     "source": "The Australian"
+    }
+   ]
+  },
   {
    "term": "viborg f.f. mod sønderjyske fodbold stillinger",
    "countries": [
@@ -19,9 +43,33 @@
      "source": "tv2.dk"
     },
     {
-     "title": "Optakt til Viborg FF - Sønderjyske",
-     "url": "https://www.tipsbladet.dk/nyhed/superliga/viborg-ff-soenderjyske-5",
-     "source": "Tipsbladet.dk"
+     "title": "5 i fokus: Du må glæde dig til der kommer ny cheftræner, Poulsen",
+     "url": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/5-i-fokus-du-maa-glaede-dig-til-der-kommer-ny-cheftraener-poulsen/11377819",
+     "source": "Ekstra Bladet"
+    }
+   ]
+  },
+  {
+   "term": "brisbane",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Man remanded in custody over alleged DV murder in Brisbane CBD",
+     "url": "https://www.abc.net.au/news/2026-12-08/qld-domestic-violence-murder-court/107473796",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "Couple walked into casino at 4.30am. By 6.40am, she was being stomped to death in street",
+     "url": "https://www.couriermail.com.au/news/three-fighting-for-life-after-brisbane-cbd-crash/news-story/1b3316aafe63b5affc3b79d2aa208930",
+     "source": "The Courier Mail"
+    },
+    {
+     "title": "Update: Homicide investigation, Brisbane City",
+     "url": "https://mypolice.qld.gov.au/news/2026/12/07/update-homicide-investigation-brisbane-city/",
+     "source": "Queensland Police News"
     }
    ]
   },
@@ -33,24 +81,24 @@
    "traffic": 2000,
    "news": [
     {
+     "title": "Stars of Avengers: Doomsday keep it spoiler-free at UK fan event",
+     "url": "https://www.bbc.com/news/articles/cqy4j193jz18o",
+     "source": "BBC"
+    },
+    {
+     "title": "CAST AND FILMMAKERS OF MARVEL STUDIOS’ “AVENGERS: DOOMSDAY” ASSEMBLE IN LONDON FOR EPIC UK FAN EVENT",
+     "url": "https://press.disney.co.uk/news/cast-and-filmmakers-of-marvel-studios-avengers-doomsday-assemble-in-london-for-epic-uk-fan-event",
+     "source": "Disney UK"
+    },
+    {
      "title": "‘Avengers: Doomsday’ London premiere: See pics of Florence Pugh, Robert Downey Jr. and more on the red carpet",
      "url": "https://pagesix.com/2026/12/07/photos/avengers-doomsday-london-premiere-see-red-carpet-pics-of-florence-pugh-robert-downey-jr-and-more/",
      "source": "Page Six"
-    },
-    {
-     "title": "‘Avengers: Doomsday’ UK Fan Event Photos: Robert Downey Jr., Florence Pugh, Pedro Pascal & More",
-     "url": "https://deadline.com/gallery/avengers-doomsday-uk-event-photos/",
-     "source": "Deadline"
-    },
-    {
-     "title": "Robert Downey Jr. and Wife Susan Are All Smiles at Avengers: Doomsday Fan Event in London",
-     "url": "https://people.com/robert-downey-jr-and-wife-susan-are-all-smiles-at-avengers-event-12353091",
-     "source": "People.com"
     }
    ]
   },
   {
-   "term": "danmark grækenland håndbold",
+   "term": "håndbold",
    "countries": [
     "Denmark"
    ],
@@ -62,14 +110,110 @@
      "source": "tv2.dk"
     },
     {
-     "title": "Danmark vinder stort",
-     "url": "https://www.dr.dk/sporten/haandbold/em/dansk-assistent-inden-sidste-gruppekamp-vi-skal-vinde-stort",
+     "title": "KARAKTERER Én spiller er tæt på at dumpe trods storsejr",
+     "url": "https://www.dr.dk/sporten/haandbold/karakterer-en-spiller-er-taet-paa-dumpe-trods-storsejr",
      "source": "dr.dk"
     },
     {
-     "title": "5 i fokus: 'Rystende - hun må ligge søvnløs'",
-     "url": "https://ekstrabladet.dk/sport/haandbold/5-i-fokus-rystende-hun-maa-ligge-soevnloes/11377693",
+     "title": "Helle Thomsen efter skidt kamp: - Svært at forstå for folk",
+     "url": "https://ekstrabladet.dk/sport/haandbold/helle-thomsen-efter-skidt-kamp-svaert-at-forstaa-for-folk/11377810",
      "source": "Ekstra Bladet"
+    }
+   ]
+  },
+  {
+   "term": "canucks",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Capitals at Canucks projected lineups",
+     "url": "https://www.nhl.com/news/washington-capitals-vancouver-canucks-game-preview-december-7-2026",
+     "source": "NHL.com"
+    },
+    {
+     "title": "Capitals Look To Build Off Dominant Win, Sweep Vancouver Season Series",
+     "url": "https://ca.sports.yahoo.com/news/capitals-look-build-off-dominant-021910586.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Capitals visit reeling Canucks after 10-goal outburst",
+     "url": "https://www.cbssports.com/nhl/news/capitals-visit-reeling-canucks-after-10-goal-outburst/",
+     "source": "CBS Sports"
+    }
+   ]
+  },
+  {
+   "term": "asx 200",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "ASX 200 LIVE: ASX to rise; Northern Star rejects Gold Fields’ revised bid",
+     "url": "https://www.afr.com/markets/equity-markets/asx-poised-to-defy-wall-street-selling-pressure-20261208-p61kjz",
+     "source": "AFR"
+    },
+    {
+     "title": "Megaport Limited Securities Temporarily Paused on 8 December 2026 Pending Further Announcement",
+     "url": "https://kalkine.com.au/news/announcements/megaport-limited-securities-temporarily-paused-on-8-december-2026-pending-further-announcement",
+     "source": "Kalkine"
+    },
+    {
+     "title": "Megaport Enters Trading Halt Pending Security Incident Announcement",
+     "url": "https://kalkine.com.au/news/announcements/megaport-enters-trading-halt-pending-security-incident-announcement",
+     "source": "Kalkine"
+    }
+   ]
+  },
+  {
+   "term": "seahawks vs cowboys",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Dallas Cowboys at Seattle Seahawks predictions, odds and 13-2 Bet Builder tip",
+     "url": "https://www.racingpost.com/sport/nfl-tips/dallas-cowboys-at-seattle-seahawks-betting-tips-bet-builder-predictions-aHWkO8l7GUxT/",
+     "source": "Racing Post"
+    },
+    {
+     "title": "Kalshi Promo Code ACTION55: Last Chance to Net $80 Bonus for Cowboys vs. Seahawks",
+     "url": "https://www.actionnetwork.com/news/kalshi-promo-code-action55-last-chance-to-net-80-bonus-for-cowboys-vs-seahawks",
+     "source": "Action Network"
+    },
+    {
+     "title": "Fanatics Sportsbook promo code CBSFAN26: Get up to $1,000 FanCash for Cowboys vs. Seahawks, MNF picks",
+     "url": "https://www.cbssports.com/betting/news/fanatics-sportsbook-promo-code-cbsfan26-get-up-to-1000-fancash-cowboys-vs-seahawks-mnf-picks/",
+     "source": "CBS Sports"
+    }
+   ]
+  },
+  {
+   "term": "pacers vs heat",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Injury Notes: Giannis, Curry, Grizzlies, Barrett, Giddey",
+     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-giannis-curry-grizzlies-barrett-giddey.html",
+     "source": "Hoops Rumors"
+    },
+    {
+     "title": "NBA injury report: Curry, Giannis listed on Monday, December 7",
+     "url": "https://www.talkbasket.net/232590-nba-injury-report-curry-giannis-listed-on-monday-december-7",
+     "source": "TalkBasket.net"
+    },
+    {
+     "title": "Pelle Larsson And Heat Face Pacers On Dec. 7",
+     "url": "https://www.fanduel.com/research/nba/player-news/game-updates/pelle-larsson-and-heat-play-pacers-on-december-7-2026",
+     "source": "FanDuel"
     }
    ]
   },
@@ -98,98 +242,74 @@
    ]
   },
   {
-   "term": "cowboys vs seahawks",
+   "term": "chinese spy",
    "countries": [
-    "Canada"
+    "Australia"
    ],
-   "traffic": 1000,
+   "traffic": 500,
    "news": [
     {
-     "title": "How To Watch, Listen And Follow Seahawks vs. Cowboys In Week 13 On Monday, December 7",
-     "url": "https://www.seahawks.com/news/how-to-watch-listen-and-follow-seahawks-vs-cowboys-in-week-13-on-monday-december-7",
-     "source": "Seattle Seahawks"
+     "title": "Federal politics live: Accused spy for China allegedly compiled dossiers on leaders, Hong Kong activists",
+     "url": "https://www.abc.net.au/news/2026-12-08/federal-politics-live-blog-andrew-charlton-cgt/107472796",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
-     "title": "FanDuel Primetime: Best Bet for Monday Night Football",
-     "url": "https://www.tsn.ca/betting/video/2026/12/07/fanduel-primetime-best-bet-for-monday-night-football/",
-     "source": "TSN"
+     "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+     "source": "The Guardian"
     },
     {
-     "title": "Seahawks vs. Cowboys live updates: Dallas looks to gain ground in NFC East",
-     "url": "https://www.cbssports.com/nfl/news/cowboys-vs-seahawks-live-updates-dallas-looks-to-gain-ground-in-nfc-east/live/",
-     "source": "CBS Sports"
+     "title": "Australia news LIVE: Man arrested on suspicion of spying for China; Labor will not grandfather discretionary trusts, says Anne Aly",
+     "url": "https://www.afr.com/politics/federal/australia-news-live-updates-tesla-and-spacex-abandon-merger-20261208-p61kjv",
+     "source": "AFR"
+    }
+   ]
+  },
+  {
+   "term": "covid australia",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Older Australians bear the brunt as COVID cases jump 50 per cent",
+     "url": "https://www.abc.net.au/news/2026-12-08/covid-cases-up-51-per-cent/107471672",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "Australian COVID-19 cases jumped by more than 50 per cent last month",
+     "url": "https://www.nine.com.au/australia-news/australian-covid-19-cases-double-cdc-report-finds-20261208-p61koa.html",
+     "source": "Nine.com.au"
+    },
+    {
+     "title": "One virus has had an unusually quiet year in Australia. Here's what summer could bring",
+     "url": "https://www.sbs.com.au/news/article/covid-australia-summer-cases-experts-weigh-in/szvecg0sp",
+     "source": "SBS"
     }
    ]
   },
   {
    "term": "pelicans vs warriors",
    "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
-     "url": "https://www.espn.com.au/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
-     "source": "ESPN"
-    },
-    {
-     "title": "Warriors' Steph Curry Believes He Can Still Be 'Best Player' on Championship Contender",
-     "url": "https://bleacherreport.com/articles/25542699-warriors-steph-curry-believes-he-can-still-be-best-player-championship-contender",
-     "source": "Bleacher Report"
-    },
-    {
-     "title": "Steph Curry breaks down rehab for ‘weird' oblique injury, hopes to play Monday",
-     "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-return-oblique-injury/1985804/",
-     "source": "NBC Sports Bay Area & California"
-    }
-   ]
-  },
-  {
-   "term": "prison",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
-     "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Belgian murderer swaps clothes with daughter to escape prison",
-     "url": "https://www.bbc.com/news/articles/cw23j99l87y8o",
-     "source": "BBC"
-    },
-    {
-     "title": "Mother jailed for murder escapes prison by swapping clothes with daughter",
-     "url": "https://www.smh.com.au/world/europe/mother-jailed-for-murder-escapes-prison-by-swapping-clothes-with-daughter-20261208-p61kk4.html",
-     "source": "SMH.com.au"
-    }
-   ]
-  },
-  {
-   "term": "pacers vs heat",
-   "countries": [
     "UK"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Heat rule Antetokounmpo out vs. Pacers with toe soreness",
-     "url": "https://www.espn.co.uk/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness",
-     "source": "ESPN"
+     "title": "Steph Curry returning Monday against Pelicans",
+     "url": "https://www.goldenstateofmind.com/warriors-news/113910/steph-curry-returning-monday-against-pelicans",
+     "source": "Golden State Of Mind"
     },
     {
-     "title": "Injury Notes: Giannis, Curry, Grizzlies, Barrett, Giddey",
-     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-giannis-curry-grizzlies-barrett-giddey.html",
-     "source": "Hoops Rumors"
+     "title": "Warriors News: Draymond Green Reveals Team’s Plan for Stephen Curry’s Playing Time on His Injury Return",
+     "url": "https://www.basketballnews.com/news/basketballnews-nba-active-news-golden-state-warriors-news-draymond-green-reveals-teams-plan-for-stephen-currys-playing-time-on-his-injury-return/",
+     "source": "BasketballNews.com"
     },
     {
-     "title": "Heat vs. Pacers prediction, odds, time: 2026 NBA picks for Monday, Dec. 7 from advanced model",
-     "url": "https://www.cbssports.com/betting/news/heat-pacers-prediction-odds-time-2026-nba-picks-best-bets-monday-december-7/",
-     "source": "CBS Sports"
+     "title": "NBA Prop Ladders, Escalators for Steph Curry (+390), Mikel Brown (+235) on Monday, Dec. 7",
+     "url": "https://sports.yahoo.com/fantasy/articles/nba-prop-ladders-escalators-steph-183012355.html",
+     "source": "Yahoo Sports"
     }
    ]
   },
@@ -249,9 +369,9 @@
    "traffic": 500,
    "news": [
     {
-     "title": "Her er Helle Thomsens store kærlighed",
-     "url": "https://www.alt.dk/kendte/helle-thomsen-hele-vejen/5857176",
-     "source": "Alt.dk"
+     "title": "Thomsen smider præstation i skraldespanden og kigger frem",
+     "url": "https://sportherning.dk/artikel/1742a51d-74f9-4bd9-a583-5fa09e4548bf",
+     "source": "Sport Herning"
     },
     {
      "title": "Danmark vinder stort igen – men ikke alt er godt",
@@ -290,194 +410,170 @@
    ]
   },
   {
-   "term": "warriors vs pelicans",
+   "term": "kawhi leonard",
    "countries": [
     "Canada"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Warriors vs. Pelicans Prediction, Odds and Best NBA Prop Bets for Monday, Dec. 7",
-     "url": "https://www.si.com/betting/warriors-vs-pelicans-prediction-odds-and-best-nba-prop-bets-for-monday-dec-7-2026",
-     "source": "Sports Illustrated"
+     "title": "New NBA Rumors on Kawhi Leonard-Scottie Barnes Duo, Raptors' Trade Interest in Brook Lopez",
+     "url": "https://bleacherreport.com/articles/25542327-new-nba-rumors-kawhi-leonard-scottie-barnes-duo-raptors-trade-interest-brook-lopez",
+     "source": "Bleacher Report"
     },
     {
-     "title": "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on Golden State Warriors at New Orleans Pelicans",
-     "url": "https://www.oddschecker.com/us/insight/nba/cng205-20261207-polymarket-promo-code-deposit-$10-get-a-$25-bonus-on-golden-state-warriors-at-new-orleans-pelicans",
-     "source": "Oddschecker"
-    },
-    {
-     "title": "December 7, 2026: New Orleans vs Golden State: 1st Quarter Total Men's Pro Basketball Prediction Market",
-     "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/a360c3a0-b30c-4cbd-8c72-c48590405d9a/",
-     "source": "Robinhood"
-    }
-   ]
-  },
-  {
-   "term": "seahawks vs cowboys",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Seahawks vs. Cowboys on 'MNF': Who will come out on top as Seattle, Dallas aim to bounce back",
-     "url": "https://www.cbssports.com/nfl/news/seahawks-vs-cowboys-how-to-watch-odds-preview-prediction/",
-     "source": "CBS Sports"
-    },
-    {
-     "title": "NFL Monday Night Football preview: Seahawks QB Sam Darnold tries to rebound against a shoddy Cowboys defense",
-     "url": "https://sports.yahoo.com/nfl/article/nfl-monday-night-football-preview-seahawks-qb-sam-darnold-tries-to-rebound-against-a-shoddy-cowboys-defense-144901761.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "'GMFB' previews Cowboys-Seahawks Week 13 'MNF' matchup",
-     "url": "https://www.nfl.com/videos/gmfb-previews-cowboys-seahawks-week-13-mnf-matchup",
-     "source": "NFL.com"
-    }
-   ]
-  },
-  {
-   "term": "blaize talagi",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Blaize Talagi confirms new club for 2028",
-     "url": "https://www.zerotackle.com/blaize-talagi-confirms-new-club-for-2028-262384/",
-     "source": "Zero Tackle"
-    },
-    {
-     "title": "Cowboys poach Panthers cub as NRL signing spree continues",
-     "url": "https://www.theaustralian.com.au/sport/nrl/north-queensland-cowboys-poach-penrith-panthers-cub-blaize-talagi-as-nrl-signing-spree-continues/news-story/9594f4c63e8dbf81067e02c8d18e62a5",
-     "source": "The Australian"
-    },
-    {
-     "title": "Talagi to depart Panthers following 2027",
-     "url": "https://www.penrithpanthers.com.au/news/2026/12/08/talagi-to-depart-panthers-following-2027/",
-     "source": "Penrith Panthers"
-    }
-   ]
-  },
-  {
-   "term": "donald trump congressional budget standoff",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down",
-     "url": "https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress",
-     "source": "CNN"
-    },
-    {
-     "title": "Trump threatens troop, Ukraine cuts if US govt shuts down",
-     "url": "https://www.yahoo.com/news/politics/articles/trump-threatens-troop-ukraine-cuts-235412482.html",
+     "title": "Toronto Raptors Could Make Another Deal with the Clippers to Address Key Roster Need",
+     "url": "https://ca.sports.yahoo.com/news/toronto-raptors-could-another-deal-213842501.html",
      "source": "Yahoo"
     },
     {
-     "title": "Trump threatens to withdraw troops and halt foreign aid if government funding lapses – US politics live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-     "source": "The Guardian"
+     "title": "Brook Lopez trade rumors put Raptors’ lack of mid-sized contracts under the spotlight",
+     "url": "https://raptorsrapture.com/brook-lopez-trade-rumors-put-raptors-lack-of-mid-sized-contracts-under-the-spotlight",
+     "source": "Raptors Rapture"
+    }
+   ]
+  },
+  {
+   "term": "iran news",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Iran says U.S. has signaled interest in Hormuz plan despite Trump’s rhetoric",
+     "url": "https://www.ms.now/news/us-iran-war-talks-strait-of-hormuz-doha",
+     "source": "MS NOW"
+    },
+    {
+     "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+     "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944",
+     "source": "ABC News - Breaking News, Latest News and Videos"
+    }
+   ]
+  },
+  {
+   "term": "canadian armed forces",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Operation KOBOLD Concludes After 18 Years of NATO Service",
+     "url": "https://canadiandefencereview.com/operation-kobold-concludes-after-18-years-of-nato-service/",
+     "source": "Canadian Defence Review"
+    },
+    {
+     "title": "As peacekeeping missions end, CAF leadership says Canada should prepare for larger conflict",
+     "url": "https://www.theglobeandmail.com/canada/article-as-peacekeeping-missions-end-canada-should-prepare-for-larger-conflict/",
+     "source": "The Globe and Mail"
+    },
+    {
+     "title": "Canada ends nearly 2 decades of military deployment in Kosovo under NATO",
+     "url": "https://www.turkiyetoday.com/region/canada-ends-nearly-2-decades-of-military-deployment-in-kosovo-under-nato-3234053",
+     "source": "Türkiye Today"
+    }
+   ]
+  },
+  {
+   "term": "aj barner",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Seahawks vs. Cowboys live updates: Dallas' defense getting embarrassed in Seattle",
+     "url": "https://www.cbssports.com/nfl/news/seahawks-vs-cowboys-live-updates-highlights-score/live/",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "AJ Barner scores his second rushing TD to put Seahawks up 27-10 over the Cowboys",
+     "url": "https://www.nfl.com/videos/aj-barner-scores-his-second-rushing-td-to-put-seahawks-up-27-10-over-the-cowboys",
+     "source": "NFL.com"
+    },
+    {
+     "title": "Monday Night Football: Seahawks pummel Cowboys in first half, lead 30-10",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-seahawks-pummel-cowboys-in-first-half-lead-30-10",
+     "source": "NBC Sports"
     }
    ]
   },
   {
    "term": "bulls vs nets",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Nets vs. Bulls (8 Dec, 2026) Pregame",
-     "url": "https://www.espn.com.au/nba/preview/_/gameId/401937105",
-     "source": "ESPN"
-    },
-    {
-     "title": "Nets vs. Bulls Preview: Can Brooklyn get it right the second time?",
-     "url": "https://www.netsdaily.com/nets-game-previews/117079/nets-bulls-preview-brooklyn-chicago-nba-mikel-brown-jr",
-     "source": "NetsDaily"
-    },
-    {
      "title": "Nets vs. Bulls Prediction, Odds and Best NBA Prop Bets for Monday, Dec. 7",
      "url": "https://www.si.com/betting/nets-vs-bulls-prediction-odds-and-best-nba-prop-bets-for-monday-dec-7-2026",
      "source": "Sports Illustrated"
+    },
+    {
+     "title": "Kalshi Promo Code: Claim a $15 Bonus on Brooklyn Nets at Chicago Bulls",
+     "url": "https://www.oddschecker.com/us/insight/nba/cng205-20261207-kalshi-promo-code-claim-a-$15-bonus-on-brooklyn-nets-at-chicago-bulls",
+     "source": "Oddschecker"
+    },
+    {
+     "title": "Nets Bulls Basketball",
+     "url": "https://www.corsicanadailysun.com/sports/national_sports/nets-bulls-basketball/image_bba2c807-37e1-5713-87ef-688fbd8e554a.html",
+     "source": "Corsicana Daily Sun"
     }
    ]
   },
   {
    "term": "raptors vs hornets",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Hornets vs. Raptors (Dec 7, 2026) Pregame",
-     "url": "https://www.espn.com/nba/preview/_/gameId/401937104",
-     "source": "ESPN"
-    },
-    {
      "title": "Licensable picture: NBA: Charlotte Hornets at Toronto Raptors",
-     "url": "https://www.reutersconnect.com/item/nba-charlotte-hornets-at-toronto-raptors/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1Mzg5MzI",
+     "url": "https://www.reutersconnect.com/item/nba-charlotte-hornets-at-toronto-raptors/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1MzkzOTA",
      "source": "Reuters Connect"
     },
     {
-     "title": "Raptors vs. Hornets Injury Report: Barrett Unavailable to Return, Two More Out",
-     "url": "https://roundtable.io/sports/nba/raptors/news/raptors-vs-hornets-injury-report-barrett-unavailable-to-return-two-more-out",
-     "source": "roundtable.io"
+     "title": "Hornets vs Raptors Gallery ‑ 12/07/26",
+     "url": "https://www.nba.com/hornets/photos/hornets-vs-raptors-gallery-12-07-26",
+     "source": "NBA.com"
+    },
+    {
+     "title": "Collin Murray-Boyles And Raptors Play Hornets On Dec. 7",
+     "url": "https://www.fanduel.com/research/nba/player-news/game-updates/collin-murray-boyles-and-raptors-play-hornets-on-december-7-2026",
+     "source": "FanDuel"
     }
    ]
   },
   {
-   "term": "doomsday release date",
+   "term": "trafikk",
    "countries": [
-    "UK"
+    "Norway"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Avengers: Doomsday Beats Ramayana, Dhurandhar 2 In Opening-Day Advance Bookings",
-     "url": "https://www.ndtv.com/entertainment/avengers-doomsday-beats-ramayana-dhurandhar-2-in-opening-day-advance-bookings-12429065",
-     "source": "NDTV"
+     "title": "E6 i Saltdal åpen for trafikk igjen",
+     "url": "https://www.saltenposten.no/nyheter/e6-i-saltdal-apen-for-trafikk-igjen/548198",
+     "source": "Saltenposten"
     },
     {
-     "title": "'Avengers: Doomsday' becomes first Hollywood film to cross ₹100 crore in India advance bookings, worldwide sales top $300 million",
-     "url": "https://www.theweek.in/news/entertainment/2026/12/07/avengers-doomsday-advance-ticket-sales-record.html",
-     "source": "The Week"
+     "title": "Ulyder i Kråkerøybrua – stenges for all trafikk",
+     "url": "https://www.f-b.no/stenger-krakeroybrua-for-all-trafikk/s/80-59-135822",
+     "source": "Fredriksstad Blad"
     },
     {
-     "title": "Here's your chance to score free 'Avengers: Doomsday' tickets for an exclusive block screening",
-     "url": "https://philstarlife.com/geeky/750709-free-avengers-doomsday-tickets",
-     "source": "Philstar Life"
-    }
-   ]
-  },
-  {
-   "term": "ivan toney",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Sunderland full-time chant after Jaissle's Newcastle claim comes back to haunt him",
-     "url": "https://www.thenorthernecho.co.uk/sport/26793100.matthias-jaissles-newcastle-sunderland-claim-comes-back-haunt/",
-     "source": "The Northern Echo"
-    },
-    {
-     "title": "Matthias Jaissle makes Newcastle United striker claim after Sunderland as January transfer decision looms",
-     "url": "https://www.shieldsgazette.com/sport/football/newcastle-united/matthias-jaissle-newcastle-united-sunderland-wissa-osula-9489970",
-     "source": "Shields Gazette"
-    },
-    {
-     "title": "Toney Alternative: Newcastle Join Tresoldi Race Ahead of January Window",
-     "url": "https://www.yardbarker.com/soccer/articles/toney_alternative_newcastle_join_tresoldi_race_ahead_of_january_window/s1_17898_44669745",
-     "source": "Yardbarker"
+     "title": "Slik slapp Elizabeth unna køen til Askøy",
+     "url": "https://www.bt.no/hendelser/i/qOAMwm/elizabeth-ventet-med-aa-dra-fra-jobb-det-var-jo-roedt-paa-kartet",
+     "source": "Bergens Tidende"
     }
    ]
   },
@@ -499,8 +595,8 @@
      "source": "Glåmdalen"
     },
     {
-     "title": "Jobber videre med kammeropera om Erik Werenskiold – nå er styrelederen klar",
-     "url": "https://www.glomdalen.no/jobber-videre-med-kammeropera-om-erik-werenskiold-na-er-styrelederen-klar/s/80-19-413375",
+     "title": "Arbeidsliv, Offentlig søkerliste | 33 vil bli rådgiver i SSB",
+     "url": "https://www.glomdalen.no/33-vil-bli-radgiver-i-ssb/s/80-19-416919",
      "source": "Glåmdalen"
     }
    ]
@@ -513,6 +609,11 @@
    "traffic": 200,
    "news": [
     {
+     "title": "Geilo-overraskelsen Ytterhus får sjansen i verdenscupen",
+     "url": "https://www.vg.no/sport/i/KLyR9e/geilo-overraskelsen-ytterhus-faar-sjansen-i-verdenscupen",
+     "source": "VG"
+    },
+    {
      "title": "Følg sportsdøgnet",
      "url": "https://www.t-a.no/hedegart-far-fornyet-tillit-i-verdenscupen/x/80-116-63403",
      "source": "Trønder-Avisa"
@@ -521,11 +622,30 @@
      "title": "Skiskytternes siste uttak før jul: Ytterhus får muligheten i verdenscupen",
      "url": "https://kommunikasjon.ntb.no/pressemelding/19166753/skiskytternes-siste-uttak-for-jul-ytterhus-far-muligheten-i-verdenscupen?publisherId=17849318&lang=no",
      "source": "NTB Kommunikasjon"
+    }
+   ]
+  },
+  {
+   "term": "2027",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Golden Globes Snubs and Surprises: ‘Dune: Part Three,’ ‘You Can See Everything’ and More",
+     "url": "https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surprises-2027-dune.html",
+     "source": "The New York Times"
     },
     {
-     "title": "Hentes opp til verdenscupen etter knallhelg",
-     "url": "https://www.opp.no/sport/n/JnJgg7/hentes-opp-til-verdenscupen-etter-knallhelg",
-     "source": "opp.no"
+     "title": "2027 Golden Globes Nominations: Complete List of Nominees",
+     "url": "https://editorial.rottentomatoes.com/article/2027-golden-globe-nominations/",
+     "source": "Rotten Tomatoes"
+    },
+    {
+     "title": "Cara Delevingne and Mike Colter to Present Nominees in All Categories for the 84th Annual Golden Globes",
+     "url": "https://goldenglobes.com/articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-categories-for-the-84th-annual-golden-globes/",
+     "source": "Golden Globes"
     }
    ]
   },
@@ -544,146 +664,194 @@
    ]
   },
   {
-   "term": "nets vs bulls",
+   "term": "yorkton-melville",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Nets vs. Bulls (Dec 7, 2026) Pregame",
-     "url": "https://www.espn.com/nba/preview/_/gameId/401937105",
-     "source": "ESPN"
+     "title": "Voters head to the polls in Yorkton-Melville byelection",
+     "url": "https://www.cbc.ca/news/canada/saskatchewan/yorkton-melville-2026-byelection-9.7448056",
+     "source": "CBC"
     },
     {
-     "title": "BULLS PREGAME: Can Josh Giddey, Matas Buzelis Repeat Success in Nets Rematch? | CHGO Bulls Podcast",
-     "url": "https://bvmsports.com/2026/12/07/bulls-pregame-can-josh-giddey-matas-buzelis-repeat-success-in-nets-rematch-chgo-bulls-podcast/",
-     "source": "BVM Sports"
+     "title": "CP NewsAlert: Conservatives hold onto Saskatchewan riding of Yorkton-Melville",
+     "url": "https://www.thestar.com/news/canada/saskatchewan/cp-newsalert-conservatives-hold-onto-saskatchewan-riding-of-yorkton-melville/article_e5b8ddba-ce1a-5c89-9a23-c10637dc8224.html",
+     "source": "Toronto Star"
     },
     {
-     "title": "Fade the Points in Nets vs. Bulls Pace-Down Spot",
-     "url": "https://sports.yahoo.com/general/videos/fade-points-nets-vs-bulls-152916399.html",
-     "source": "Yahoo Sports"
+     "title": "Speaking to voters as Yorkton-Melville casts their ballots",
+     "url": "https://www.ctvnews.ca/regina/video/2026/12/08/speaking-to-voters-as-yorkton-melville-casts-their-ballots/",
+     "source": "CTV News"
     }
    ]
   },
   {
-   "term": "air canada seasonal vancouver bangkok",
+   "term": "gsw",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Air Canada Slashes Flights On 16-Hour Nonstop Route: See Map Now",
-     "url": "https://simpleflying.com/air-canada-slashes-flights-on-16-hour-nonstop-route/",
-     "source": "Simple Flying"
+     "title": "Eberle, Montour each has goal to help Kraken hold off Stars",
+     "url": "https://www.nhl.com/news/dallas-stars-seattle-kraken-game-recap-december-3-2026",
+     "source": "NHL.com"
     },
     {
-     "title": "Air Canada exits entire market until next fall",
-     "url": "https://www.thestreet.com/travel/air-canada-exits-bangkok-thailand-market-until-next-fall",
-     "source": "TheStreet"
+     "title": "Johnston has hat trick, Stars fend off Kraken's late push",
+     "url": "https://www.nhl.com/news/dallas-stars-seattle-kraken-game-recap-december-1-2026",
+     "source": "NHL.com"
     },
     {
-     "title": "Air Canada Cuts 787 Flights To Asia",
-     "url": "https://djsaviation.net/air-canada-cuts-787-flights-to-asia/",
-     "source": "Dj's Aviation"
-    }
-   ]
-  },
-  {
-   "term": "bomb threat",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Zagreb Airport reopens after several hours",
-     "url": "https://www.exyuaviation.com/2026/12/zagreb-airport-closed-amid-bomb-threat.html",
-     "source": "EX-YU Aviation News"
-    },
-    {
-     "title": "Video. Croatia airport closed for several hours over threat to Turkish flight",
-     "url": "https://www.euronews.com/video/2026/12/07/bomb-threat-against-turkish-airlines-flight-forces-temporary-closure-of-airport-in-croatia",
-     "source": "Euronews.com"
-    },
-    {
-     "title": "Licensable picture: Turkish Airlines bomb plane",
-     "url": "https://www.reutersconnect.com/item/turkish-airlines-bomb-plane/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAwTFlXWlA",
+     "title": "Licensable picture: NBA: Charlotte Hornets at Toronto Raptors",
+     "url": "https://www.reutersconnect.com/item/nba-charlotte-hornets-at-toronto-raptors/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1Mzk1MjA",
      "source": "Reuters Connect"
     }
    ]
   },
   {
-   "term": "top shelf charters barwon heads",
+   "term": "golden state warriors vs new orleans pelicans match player stats",
    "countries": [
-    "Australia"
+    "Canada"
    ],
-   "traffic": 100,
+   "traffic": 200,
    "news": [
     {
-     "title": "Twenty-three-year-old man one of two dead in Barwon Heads boating tragedy",
-     "url": "https://www.abc.net.au/news/2026-12-07/23-year-old-man-one-of-two-dead-in-barwon-heads-boating-tragedy/107471174",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+     "title": "Golden State Warriors at New Orleans Pelicans - NBA Game Summary - Dec 07, 2026",
+     "url": "https://www.usatoday.com/sports/nba/event/2026/3038761/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=3",
+     "source": "USA Today"
     },
     {
-     "title": "‘Tragic incident’: Man, 23, among dead after boat capsizes near Barwon Heads",
-     "url": "https://www.theage.com.au/national/victoria/tragic-incident-man-23-among-dead-after-boat-capsizes-near-barwon-heads-20261207-p61kh8.html",
-     "source": "The Age"
+     "title": "Steph Curry to return for Warriors vs. Pelicans on Monday night: ‘He’s ready to go’",
+     "url": "https://www.nytimes.com/athletic/7845815/2026/12/07/steph-curry-warriors-return-pelicans-monday/",
+     "source": "The New York Times"
     },
     {
-     "title": "Two killed, six rescued after charter boat capsizes",
-     "url": "https://www.thenewdaily.com.au/news/state/vic/2026/12/07/barwon-heads-fatal-boat-capsize",
-     "source": "The New Daily"
+     "title": "Stephen Curry Returns And The NBA Is A Better Place For It",
+     "url": "https://sports.yahoo.com/nba/articles/stephen-curry-returns-nba-better-024148647.html",
+     "source": "Yahoo Sports"
     }
    ]
   },
   {
-   "term": "brendan fevola",
+   "term": "super bowl halftime show 2027",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Mariah Carey, Lainey Wilson and John Legend to perform ahead of Super Bowl LXI kickoff",
+     "url": "https://www.nfl.com/news/mariah-carey-lainey-wilson-and-john-legend-to-perform-ahead-of-super-bowl-lxi-kickoff",
+     "source": "NFL.com"
+    },
+    {
+     "title": "Mariah Carey to sing national anthem at Super Bowl; John Legend, Lainey Wilson to join pregame",
+     "url": "https://abc7.com/story/is-performing-super-bowl-2027-mariah-carey-sing-national-anthem/20130167/",
+     "source": "ABC7 Los Angeles"
+    },
+    {
+     "title": "Mariah Carey will sing the national anthem at Super Bowl LXI",
+     "url": "https://www.latimes.com/entertainment-arts/music/story/2026-12-07/mariah-carey-national-anthem-super-bowl-sofi-stadium",
+     "source": "Los Angeles Times"
+    }
+   ]
+  },
+  {
+   "term": "sur le fil",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Un coup de feu achève le dernier épisode de Sur le fil",
+     "url": "https://ici.radio-canada.ca/article/culture/2305618/sur-le-fil-finale-dernier-episode",
+     "source": "Radio-Canada"
+    },
+    {
+     "title": "Une finale de saison crève-coeur pour «Sur le fil »",
+     "url": "https://showbizz.net/tele/une-finale-de-saison-creve-coeur-pour-sur-le-fil",
+     "source": "Showbizz.net"
+    },
+    {
+     "title": "« 80 % réaliste, 20 % télé » : créer Sur le fil",
+     "url": "https://ici.radio-canada.ca/en-bref/1-10829420/80-realiste-20-tele-creer-sur-fil",
+     "source": "Radio-Canada"
+    }
+   ]
+  },
+  {
+   "term": "new orleans pelicans vs golden state warriors match player stats",
    "countries": [
     "Australia"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "‘In a bad way’: Radio star’s worrying update after emergency surgery",
-     "url": "https://www.nine.com.au/entertainment/celebrity/brendan-fevola-update-hospital-bed-after-emergency-surgery-20261207-p61ke3.html",
-     "source": "Nine.com.au"
+     "title": "Golden State Warriors at New Orleans Pelicans - NBA Game Summary - Dec 07, 2026",
+     "url": "https://www.usatoday.com/sports/nba/event/2026/3038761/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=3",
+     "source": "USA Today"
     },
     {
-     "title": "Brendan Fevola says he’s a ‘broken human’ after emergency surgery",
-     "url": "https://www.couriermail.com.au/sport/afl/brendan-fevola-says-hes-a-broken-human-after-emergency-surgery/news-story/2fe07c38e4c024314057cdec821471c4",
-     "source": "The Courier Mail"
+     "title": "Nets vs. Bulls (Dec 7, 2026) Live Score",
+     "url": "https://www.espn.com/nba/game/_/gameId/401937105",
+     "source": "ESPN"
     },
     {
-     "title": "Brendan Fevola ‘in a bad way’ after emergency surgery on troublesome finger",
-     "url": "https://7news.com.au/sport/afl/brendan-fevola-in-a-bad-way-after-emergency-surgery-on-troublesome-finger-c-23262624",
+     "title": "Nets vs. Bulls (Dec 7, 2026) Box Score",
+     "url": "https://www.espn.com/nba/boxscore/_/gameId/401937105",
+     "source": "ESPN"
+    }
+   ]
+  },
+  {
+   "term": "manly",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Emergency services respond to man found in water at Manly Beach after paraglider crash",
+     "url": "https://7news.com.au/news/emergency-services-work-desperately-to-save-man-found-in-water-at-manly-beach-after-paraglider-crash-c-23268049",
      "source": "7NEWS"
+    },
+    {
+     "title": "‘Sneaky’: Beloved Manly ferry taken to graveyard under cover of darkness",
+     "url": "https://www.smh.com.au/national/nsw/sneaky-beloved-manly-ferry-taken-to-graveyard-under-cover-of-darkness-20261208-p61863.html",
+     "source": "SMH.com.au"
+    },
+    {
+     "title": "‘Sneaky’: Beloved Manly ferry taken to graveyard under cover of darkness",
+     "url": "https://www.theage.com.au/national/nsw/sneaky-beloved-manly-ferry-taken-to-graveyard-under-cover-of-darkness-20261208-p61863.html",
+     "source": "The Age"
     }
    ]
   },
   {
-   "term": "amal clooney",
+   "term": "seattle seahawks",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Amal Clooney proves a festive red knit can look sophisticated as she makes new career announcement",
-     "url": "https://www.harpersbazaar.com/uk/fashion/shopping/a74630625/amal-clooney-red-knitwear/",
-     "source": "Harper's BAZAAR"
+     "title": "Zach Charbonnet stretches for his first TD of 2026",
+     "url": "https://www.nfl.com/videos/zach-charbonnet-stretches-for-his-first-td-of-2026",
+     "source": "NFL.com"
     },
     {
-     "title": "Amal Clooney leaves Keir Starmer’s old chambers after 16 years",
-     "url": "https://www.thetimes.com/uk/law/article/amal-clooney-keir-starmer-sm83q7rrs",
-     "source": "The Times"
+     "title": "CeeDee Lamb scores on third play from scrimmage for 7-0 Dallas lead",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ceedee-lamb-scores-on-third-play-from-scrimmage-for-7-0-dallas-lead",
+     "source": "NBC Sports"
     },
     {
-     "title": "Amal Clooney to co-lead global disputes practice at Foley Hoag law firm",
-     "url": "https://www.bostonglobe.com/2026/12/02/metro/amal-clooney-foley-hoag-law-firm/",
-     "source": "The Boston Globe"
+     "title": "Cowboys strike fast as Prescott connects with Lamb on 67-yard score",
+     "url": "https://www.sportsnet.ca/nfl/video/cowboys-strike-fast-as-prescott-connects-with-lamb-on-67-yd-score/",
+     "source": "Sportsnet.ca"
     }
    ]
   },
@@ -700,14 +868,14 @@
      "source": "ScreenRant"
     },
     {
-     "title": "How James Marsden Feels About The OG X-Men Movies (Now That He’s Comics Accurate In Doomsday)",
-     "url": "https://www.cinemablend.com/movies/james-marsden-feelings-og-x-men-movies-after-comics-accurate-cyclops-doomsday",
-     "source": "Cinemablend"
-    },
-    {
      "title": "James Marsden on stepping into to the MCU and reprising his role as Cyclops in #AvengersDoomsday: “I’ve loved this character for so many years.”",
      "url": "https://www.facebook.com/deadline/videos/james-marsden-on-stepping-into-to-the-mcu-and-reprising-his-role-as-cyclops-in-a/2533191277167575/",
      "source": "Facebook"
+    },
+    {
+     "title": "Cyclops Launches on Optic Blasts in Avengers Doomsday Teaser: Pure Light Would Need 235 Gigawatts",
+     "url": "https://www.techtimes.com/articles/332312/20261207/cyclops-launches-optic-blasts-avengers-doomsday-teaser-pure-light-would-need-235-gigawatts.htm",
+     "source": "Tech Times"
     }
    ]
   },
@@ -749,109 +917,13 @@
     },
     {
      "title": "'Avengers: Doomsday' UK Fan Event in London",
-     "url": "https://www.reutersconnect.com/item/avengers-doomsday-uk-fan-event-in-london/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwQ1JITlpX",
+     "url": "https://www.reutersconnect.com/item/avengers-doomsday-uk-fan-event-in-london/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwQ1JJNFdM",
      "source": "Reuters Connect"
     },
     {
      "title": "'Avengers: Doomsday' UK Fan Event in London",
-     "url": "https://www.reutersconnect.com/item/avengers-doomsday-uk-fan-event-in-london/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwQ1JJNDZN",
+     "url": "https://www.reutersconnect.com/item/avengers-doomsday-uk-fan-event-in-london/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwQ1JJNEIy",
      "source": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "term": "katherine ryan",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Katherine Ryan brands I'm A Celeb's Mariella Frostrup a cow",
-     "url": "https://www.newsbreak.com/daily-mail-560402/5051428417721-katherine-ryan-brands-i-m-a-celeb-s-mariella-frostrup-a-cow",
-     "source": "NewsBreak: Local News & Alerts"
-    },
-    {
-     "title": "Katherine Ryan Mocks Mariella Frostrup on Have I Got News For You",
-     "url": "https://demokratis.co.id/en/katherine-ryan-mocks-mariella-frostrup",
-     "source": "Demokratis.co.id"
-    },
-    {
-     "title": "I'm A Celeb star Mariella Frostrup branded 'biggest cow in Australia' by Katherine Ryan",
-     "url": "https://www.mirror.co.uk/tv/tv-news/im-celeb-star-mariella-frostrup-37949976",
-     "source": "The Mirror"
-    }
-   ]
-  },
-  {
-   "term": "game awards 2026",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "The Game Awards 2026: All the Confirmed Game Announcements at This Year’s Show",
-     "url": "https://www.imdb.com/news/ni66143080/?ref_=ttnw_art_perm",
-     "source": "IMDb"
-    },
-    {
-     "title": "All six Game of the Year 2026 nominees – and the three you need to play",
-     "url": "https://www.independent.co.uk/extras/indybest/gadgets-tech/video-games-consoles/game-awards-2026-nominees-b3098198.html",
-     "source": "The Independent"
-    },
-    {
-     "title": "Ocarina Of Time Makes Final Round Of The Game Awards: Players' Voice",
-     "url": "https://www.nintendolife.com/news/2026/12/ocarina-of-time-makes-final-round-of-the-game-awards-players-voice",
-     "source": "Nintendo Life"
-    }
-   ]
-  },
-  {
-   "term": "liam neeson",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Pamela Anderson shuts down longstanding rumour about Liam Neeson romance",
-     "url": "https://www.nine.com.au/entertainment/celebrity/pamela-anderson-liam-neeson-dating-truth-about-romance-pr-stunt-20261208-p61kl6.html",
-     "source": "Nine.com.au"
-    },
-    {
-     "title": "Pamela Anderson shares rare update on relationship with Liam Neeson after brief romance",
-     "url": "https://pagesix.com/2026/12/07/celebrity-news/pamela-anderson-shares-rare-update-on-relationship-with-liam-neeson-after-brief-romance/",
-     "source": "Page Six"
-    },
-    {
-     "title": "Pamela Anderson reveals romance with Liam Neeson was genuine after Naked Gun film",
-     "url": "https://www.lbc.co.uk/article/pamela-anderson-reveals-romance-with-liam-neeson-was-genuine-after-naked-gun-fil-5Hjdp2W_2/",
-     "source": "LBC"
-    }
-   ]
-  },
-  {
-   "term": "trafikk",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Flere veier stengt: – Det har vært ganske hektisk",
-     "url": "https://www.nrk.no/artikkel/flere-veier-stengt-det-har-vart-ganske-hektisk-1535243",
-     "source": "NRK"
-    },
-    {
-     "title": "E6 i Saltdal åpen for trafikk igjen",
-     "url": "https://www.saltenposten.no/nyheter/e6-i-saltdal-apen-for-trafikk-igjen/548198",
-     "source": "Saltenposten"
-    },
-    {
-     "title": "Stengt vei, E6 | Stengte E6 ved Seines – speilholka og lange køer",
-     "url": "https://www.fremover.no/e6-stengt-lange-koer-ved-seines/s/80-17-36597",
-     "source": "Fremover"
     }
    ]
   },
@@ -893,7 +965,7 @@
     },
     {
      "title": "New Brad Pitt Movie Suffers 58% Box Office Drop in Second Week Despite IMAX Push",
-     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/brad-pitt-movie-suffers-58-214332354.html",
+     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/brad-pitt-movie-suffers-58-214243560.html",
      "source": "Yahoo"
     },
     {
@@ -945,9 +1017,9 @@
      "source": "Aftenposten"
     },
     {
-     "title": "Budsjettforhandlinger, MDG | MDG hasteavlyser Politisk kvarter på NRK",
-     "url": "https://www.nettavisen.no/nyheter/mdg-hasteavlyser-politisk-kvarter-pa-nrk/s/80-95-314957",
-     "source": "Nettavisen"
+     "title": "«Fjord» nominert til Golden Globes-pris",
+     "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b16af05bec38cd767695f7c/fjord-nominert-til-golden-globespris",
+     "source": "TV 2"
     }
    ]
   },
@@ -959,45 +1031,29 @@
    "traffic": 100,
    "news": [
     {
-     "title": "Inger Støjberg smider bombe: Danmark skal melde sig helt ud af europæisk konvention | Politik | Samfund",
-     "url": "https://www.berlingske.dk/politik/inger-stoejberg-smider-bombe-danmark-skal-melde-sig-helt-ud-af-europaeisk-konvention?gaa_at=eafs&gaa_n=AWgc1ePTx-dr-096EWMSbt7n3f3uO3b7hMDCuUOwfGPrDq4SvzrF1P4sUtuS&gaa_ts=6b1755cf&gaa_sig=uMTrrlIeLDeqccD9FimWvPrAz4gqxETgIi3ZkvPVy97XqRCL9LCWTSqOlXMx8WjkmtBGLWYGcyodQB8affphFQ%3D%3D",
-     "source": "Berlingske"
+     "title": "Elon Musk bakker op om Inger Støjberg",
+     "url": "https://nyheder.tv2.dk/live/politik/2025-08-11-dansk-politik/elon-musk-bakker-op-om-inger-stoejberg?entry=a1850323-4631-4aeb-8d42-7c4480ac9d7d",
+     "source": "tv2.dk"
     },
     {
      "title": "Med høj skørhedsfaktor",
-     "url": "https://www.weekendavisen.dk/samfund/med-hoej-skoerhedsfaktor?gaa_at=eafs&gaa_n=AWgc1eMFRpe5AKYCm4bchN01ivJfK5x8XDvU5o_pE0QLGGYATnoIvg456y0G&gaa_ts=6b1755cf&gaa_sig=R-OHjpcXxwi_UOAUFdS_UjFTzuYwvpdEHj9EruYWRyEnykLwFXSwqTabwpqw-enfVjRWFhUALx9JSQkiXhWhBg%3D%3D",
+     "url": "https://www.weekendavisen.dk/samfund/med-hoej-skoerhedsfaktor?gaa_at=eafs&gaa_n=AWgc1ePWMCe0M1LRTvjIh-gGiUYSgMavzcc-DDvZymazst24kMEM-fhIgz58&gaa_ts=6b177e79&gaa_sig=AjdkVz8PK0nQ8KJuMmNz3IXWwIvdLo0edvM-vMHPt8mQsl8cLI3udG8GWRV6qcpWCuucX6TJWF6FECq-AdHq3A%3D%3D",
      "source": "Weekendavisen"
     },
     {
-     "title": "Lidegaard pander Støjbergs forslag i jorden: - Det giver ingen mening",
-     "url": "https://nyheder.tv2.dk/live/politik/2025-08-11-dansk-politik/lidegaard-pander-stoejbergs-forslag-i-jorden--det-giver-ingen-mening?entry=e990ab4e-2249-4274-a248-41c4ccd4e098",
-     "source": "tv2.dk"
+     "title": "Støjberg: Danmark skal helt ud af Menneskerettighedskonventionen",
+     "url": "https://ekstrabladet.dk/nyheder/politik/stoejberg-danmark-skal-helt-ud-af-menneskerettighedskonventionen/11376805",
+     "source": "Ekstra Bladet"
     }
    ]
   },
   {
-   "term": "2027",
+   "term": "helle thomsen landstræner",
    "countries": [
     "Denmark"
    ],
    "traffic": 100,
-   "news": [
-    {
-     "title": "Golden Globes Snubs and Surprises: ‘Dune: Part Three,’ ‘You Can See Everything’ and More",
-     "url": "https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surprises-2027-dune.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "'The Odyssey' leads 84th Golden Globe nominations with 9 nods, Nikki Glaser returns as host",
-     "url": "https://www.yahoo.com/news/videos/odyssey-leads-84th-golden-globe-234051396.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Cara Delevingne and Mike Colter to Present Nominees in All Categories for the 84th Annual Golden Globes",
-     "url": "https://goldenglobes.com/articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-categories-for-the-84th-annual-golden-globes/",
-     "source": "Golden Globes"
-    }
-   ]
+   "news": []
   },
   {
    "term": "red",
@@ -1007,19 +1063,19 @@
    "traffic": 100,
    "news": [
     {
-     "title": "Edvinsson back with Red Wings, intends to play ‘with a lot of heart’",
-     "url": "https://www.nhl.com/news/simon-edvinsson-back-with-detroit-red-wings-intends-to-play-with-a-lot-of-heart",
-     "source": "NHL.com"
-    },
-    {
-     "title": "Todd McLellan Reveals Message He Delivered to Simon Edvinsson During Private Meeting",
-     "url": "https://sports.yahoo.com/nhl/articles/todd-mclellan-reveals-message-delivered-232955001.html",
-     "source": "Yahoo Sports"
+     "title": "Simon Edvinsson says dispute with Red Wings was personal",
+     "url": "https://www.espn.com/nhl/story/_/id/50715118/simon-edvinsson-says-dispute-red-wings-was-personal",
+     "source": "ESPN"
     },
     {
      "title": "'Happy to be in Detroit': Edvinsson talks trade request, signing saga",
      "url": "https://www.sportsnet.ca/nhl/article/happy-to-be-in-detroit-edvinsson-talks-trade-request-signing-saga/",
      "source": "Sportsnet.ca"
+    },
+    {
+     "title": "Red Wings will welcome Edvinsson with ‘open arms,’ Seider says",
+     "url": "https://www.nhl.com/news/detroit-red-wings-will-welcome-simon-edvinsson-with-open-arms",
+     "source": "NHL.com"
     }
    ]
   },
@@ -1043,146 +1099,74 @@
    ]
   },
   {
-   "term": "brooks nader",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "‘Baywatch’ star Brooks Nader flashes side boob in very risque see-through dress during Miami trip",
-     "url": "https://pagesix.com/2026/12/07/celebrity-news/baywatch-star-brooks-nader-turns-heads-with-incredibly-sheer-dress-as-she-steps-out-in-miami/",
-     "source": "Page Six"
-    },
-    {
-     "title": "Brooks Nader steps out at Playboy party in Miami Beach. (There was art, too)",
-     "url": "https://www.miamiherald.com/miami-com/miami-com-news/article318396611.html",
-     "source": "Miami Herald"
-    },
-    {
-     "title": "Brooks Nader's Boobs And Nipples On Full Display As She Ditches Her Bra For A Sheer Dress In Miami",
-     "url": "https://www.therichest.com/brooks-naders-boobs-and-nipples-on-full-display-as-she-ditches-her-bra-for-a-sheer-dress-in-miami/",
-     "source": "TheRichest"
-    }
-   ]
-  },
-  {
-   "term": "idris elba",
+   "term": "kate middleton",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Idris Elba Says Prince William Was the Best Dancer at Prince Harry and Meghan Markle’s Wedding Reception",
-     "url": "https://people.com/idris-elba-says-prince-william-was-the-best-dancer-at-prince-harry-and-meghan-markles-wedding-reception-12323344",
+     "title": "Kate Middleton Steps Out for Rare Late Night Appearance at Remembrance Garden Days After Emotional Revelations",
+     "url": "https://people.com/kate-middleton-steps-out-for-appearance-at-remembrance-garden-days-after-emotional-revelations-12353863",
      "source": "People.com"
     },
     {
-     "title": "Idris Elba makes surprising admission about Prince Harry ‘friendship’",
-     "url": "https://pagesix.com/2026/12/07/royal-family/idris-elba-makes-surprising-admission-about-prince-harry-friendship/",
-     "source": "Page Six"
+     "title": "Kate Middleton Makes a Surprise Late Night Appearance at Hospital Where She Received Cancer Treatment",
+     "url": "https://www.townandcountrymag.com/society/tradition/a74633367/kate-middleton-royal-marsden-ever-after-garden-2026-photos/",
+     "source": "Town & Country Magazine"
     },
     {
-     "title": "Meghan Markle Fans Question Idris Elba's Changing Wedding Story Amid King Charles Partnership",
-     "url": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/meghan-markle-idris-elba-fans",
-     "source": "Complex"
+     "title": "Kate Middleton Pens Poignant Message About Cancer During Late Night Visit to London Memorial",
+     "url": "https://www.usmagazine.com/celebrity-news/news/kate-middleton-leaves-poignant-message-about-cancer-at-memorial/",
+     "source": "Us Weekly"
     }
    ]
   },
   {
-   "term": "east potomac golf links",
+   "term": "ice",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "DOJ seeks to close East Potomac golf course with new law despite judge’s temporary block",
-     "url": "https://www.nbcnews.com/politics/trump-administration/trump-doj-permitting-law-east-potomac-golf-course-rcna613301",
+     "title": "San Antonio ICE shooting: Man in serious condition after being shot by ICE officer during pursuit, police say",
+     "url": "https://abcnews.com/US/san-antonio-ice-shooting-man-critical-condition-after/story?id=138679554",
+     "source": "ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+     "title": "San Antonio man shot by ICE is intubated and sedated but expected to recover, his attorney says",
+     "url": "https://www.nbcnews.com/news/us-news/san-antonio-man-shot-ice-intubated-sedated-expected-recover-attorney-s-rcna612031",
      "source": "NBC News"
     },
     {
-     "title": "Trump officials invoke new permitting-reform law in effort to close golf course",
-     "url": "https://www.washingtonpost.com/sports/2026/12/07/trump-officials-invoke-new-permitting-reform-law-effort-close-golf-course/",
-     "source": "The Washington Post"
-    },
-    {
-     "title": "National Capital Planning Commission votes 8-4 to advance renovation plans for East Potomac Golf Links",
-     "url": "https://www.wusa9.com/article/sports/golf/national-capital-planning-commission-votes-8-4-to-advance-renovation-plans-east-potomac-golf-links/65-d9e208c8-b98e-44ec-84d6-24aafbb81c75",
-     "source": "WUSA9"
+     "title": "ICE Agent Shoots a Man in San Antonio, the Police Say",
+     "url": "https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html",
+     "source": "The New York Times"
     }
    ]
   },
   {
-   "term": "jim hiller on gavin mckenna",
+   "term": "grayson allen",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Jim Hiller | Practice | December 7, 2026",
-     "url": "https://www.nhl.com/mapleleafs/video/jim-hiller-practice-december-7-2026-6409394595112",
-     "source": "NHL.com"
+     "title": "Hornets Make Surprising Grayson Allen Decision That Could Pay Off for Sion James",
+     "url": "https://www.si.com/nba/hornets/onsi/hornets-make-surprising-grayson-allen-decision-that-could-pay-off-for-sion-james",
+     "source": "Sports Illustrated"
     },
     {
-     "title": "Jim Hiller on whether McKenna feels pressure to prove he can take a hit: \"The great thing about Gavin: I don’t think he feels like he has to prove anything\"",
-     "url": "https://mapleleafshotstove.com/2026/12/07/jim-hiller-on-whether-gavin-mckenna-feels-pressure-to-prove-he-can-take-a-hit/",
-     "source": "Maple Leaf Hot Stove"
+     "title": "Hornets' Charles Lee explains changes to Charlotte's starting unit",
+     "url": "https://sports.yahoo.com/nba/articles/hornets-charles-lee-explains-changes-224522108.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "Leafs’ Jim Hiller expands on how to create offence, Auston Matthews’ production, Gavin McKenna and more",
-     "url": "https://theleafsnation.com/news/toronto-maple-leafs-jim-hiller-expands-how-to-create-offence-auston-matthews-production-gavin-mckenna-more",
-     "source": "The Leafs Nation"
-    }
-   ]
-  },
-  {
-   "term": "vancouver sun",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Amber Sarah O'Connor",
-     "url": "https://vancouversunandprovince.remembering.ca/obituary/amber-o-connor-1094247997",
-     "source": "Obituaries | Vancouver Sun and Province"
-    },
-    {
-     "title": "Wendy Lorin Cutler",
-     "url": "https://vancouversunandprovince.remembering.ca/obituary/wendy-cutler-1094250599",
-     "source": "Obituaries | Vancouver Sun and Province"
-    },
-    {
-     "title": "Dr. David Joseph Fairholm",
-     "url": "https://vancouversunandprovince.remembering.ca/obituary/david-fairholm-1094238477",
-     "source": "Obituaries | Vancouver Sun and Province"
-    }
-   ]
-  },
-  {
-   "term": "mini-série",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Mini-série La bonne régie S2#3 : leboncoin célèbre ses 20 ans !",
-     "url": "https://jai-un-pote-dans-la.com/mini-serie-la-bonne-regie-s23-leboncoin-celebre-ses-20-ans/",
-     "source": "J'ai un pote dans la com"
-    },
-    {
-     "title": "Sur Netflix : une mini-série à suspense en 6 épisodes, idéale pour un marathon de visionnage le week-end",
-     "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000235835.html",
-     "source": "AlloCiné"
-    },
-    {
-     "title": "Netflix : vous l'avez vu dans la série de monstres marins de Josh Hartnett, cet acteur brille aussi dans The Body",
-     "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000234459.html",
-     "source": "AlloCiné"
+     "title": "Hornets Start Grayson Allen Ahead of Sion James",
+     "url": "https://cwibc.co.id/en/hornets-grayson-allen-starting-lineup",
+     "source": "cwibc.co.id"
     }
    ]
   }
