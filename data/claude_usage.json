@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-22",
-   "time": "2026-11-22T09:43:29+00:00",
-   "batch": "2026-11-22 20:00",
-   "celebrity": "Russell Brand",
-   "article": "2026-11-22-20-00-russell-brand.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4354,
-   "cache_read_tokens": 136622,
-   "cache_write_tokens": 35935,
-   "turns": 7,
-   "seconds": 30,
-   "cost_usd": 0.2011
-  },
-  {
-   "date": "2026-11-22",
    "time": "2026-11-22T09:45:45+00:00",
    "batch": "2026-11-22 20:00",
    "celebrity": "Scarlett Johansson",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 28,
    "cost_usd": 0.1596
+  },
+  {
+   "date": "2026-12-08",
+   "time": "2026-12-08T22:17:34+00:00",
+   "batch": "2026-12-08 20:00",
+   "celebrity": "Heath Ledger",
+   "article": "2026-12-08-20-00-heath-ledger.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3592,
+   "cache_read_tokens": 49490,
+   "cache_write_tokens": 25633,
+   "turns": 2,
+   "seconds": 24,
+   "cost_usd": 0.1452
   }
  ]
 }
