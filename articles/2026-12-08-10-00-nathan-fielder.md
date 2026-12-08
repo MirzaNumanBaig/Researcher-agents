@@ -16,8 +16,9 @@ sources:
   - "https://time.com/article/2026/12/07/entertainer-of-the-year-2026-nathan-fielder/"
   - "https://sg.news.yahoo.com/nathan-fielder-time-entertainer-184946082.html"
   - "https://digg.com/entertainment/tlqmsy7h"
+  - "https://www.rova.nz/articles/nathan-fielder-named-times-2026-entertainer-of-the-year"
   - "https://en.wikipedia.org/wiki/You_Can_See_Everything"
-outlets_n: 4
+outlets_n: 6
 image: "images/2026-12-08-10-00-nathan-fielder.webp"
 image_alt: "Nathan Fielder: Nathan Fielder at a Summit Ice pop-up store in Vancouver, British Columbia on March 26, 2017"
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Northwest</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
@@ -26,8 +27,10 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-08-10-00-na
 wp_id: 5077
 wp_link: "https://moduscarry.com/nathan-fielder-time-cover/"
 wp_synced: publish
-seo_synced: 1
 embed_checked: 1
+update_pending: 1
+updates: 1
+updated_at: 2026-12-08T10:15:28Z
 ---
 
 **Quick summary**
@@ -35,7 +38,10 @@ embed_checked: 1
 - Time named Nathan Fielder its 2026 Entertainer of the Year on Monday 7 December (US time), with a cover profile.
 - The honour follows the hit film You Can See Everything, co-directed with Lance Oppenheim.
 - Time reports the film grossed US$100 million worldwide within six weeks of its mid-October release.
+- The film is nominated for a Golden Globe in the Cinematic and Box Office Achievement category, with the ceremony on 10 January.
 - Some documentarians question whether it is a documentary, and Fielder has defended including the filmmaking problems on screen.
+
+*Updated 8 December 2026: added Fielder's reaction to the honour, the film's Golden Globe nomination and its ranking among documentaries.*
 
 The Nathan Fielder Time cover is out: the magazine has named the Canadian comedian its 2026 Entertainer of the Year, according to [Time](https://time.com/article/2026/12/07/entertainer-of-the-year-2026-nathan-fielder/). The profile, published on 7 December, credits [Nathan Fielder](https://en.wikipedia.org/wiki/Nathan_Fielder) and his film You Can See Everything, a near three-hour portrait of [Elizabeth Holmes](https://en.wikipedia.org/wiki/Elizabeth_Holmes_(writer)) that few people knew existed until September.
 
@@ -47,7 +53,7 @@ Time calls it this year's most surprising hit film. Filming began in 2023, but v
 
 After a surprise premiere at the Telluride Film Festival, the film reached US$100 million globally within six weeks of its mid-October release. Time adds that a high share of that money came from viewers under 35.
 
-Figures compiled on [Wikipedia](https://en.wikipedia.org/wiki/You_Can_See_Everything) put the budget at about US$7 million and the total gross at US$105 million, roughly 15 times the cost. That tally also lists a 97% Rotten Tomatoes score. We covered the milestone in [You Can See Everything tops US$105M](https://moduscarry.com/nathan-fielder-you-can-see-everything-3/).
+[Rova](https://www.rova.nz/articles/nathan-fielder-named-times-2026-entertainer-of-the-year) reports a total of US$105 million against a US$7 million production budget, which it says makes this the ninth-highest-grossing documentary of all time. Wikipedia's figures match, and also list a 97% Rotten Tomatoes score. We covered the milestone in [You Can See Everything tops US$105M](https://moduscarry.com/nathan-fielder-you-can-see-everything-3/).
 
 Time's own explanation for the hit is stranger than the numbers.
 
@@ -71,11 +77,17 @@ In a statement to Time, Fielder said: "With You Can See Everything, we ultimatel
 
 Time's profile also quotes him on his wider approach: "What I feel like I'm always just looking for is what's going to emerge that feels different." Editor at Large Belinda Luscombe writes that his work "has restored a sense of wonder at how people can be so very strange."
 
+## How Fielder is taking the attention
+
+Rova quotes Fielder, 43, on the honour: "I think the concept of me being famous is absurd. Like, look at me." He said he has spent a lifetime with people not responding to him fully as a person, so liking the work is welcome but "a hard thing to come around to".
+
+He also said he is amazed by the awards buzz. Of earlier projects such as the TV series The Rehearsal, he said he often thought they were relatable, only for many people to find them weird.
+
 Awards recognition has followed the box office, including a [New York Film Critics Circle win](https://moduscarry.com/nathan-fielder-you-can-see-everything-nyfcc/). More of our coverage sits on the [Nathan Fielder tag page](https://moduscarry.com/tag/nathan-fielder/).
 
 ## What happens next
 
-The Entertainer of the Year issue is on sale now, according to Time, and the profile is online. The sources do not give an Australian release or streaming date for the film, so check local listings. Awards season is under way, and Fielder's film is being discussed as a contender. See more in our [Movies](https://moduscarry.com/category/movies/) section.
+The Golden Globes are the next date to watch. Rova says You Can See Everything is nominated in the Cinematic and Box Office Achievement category, and the 2027 ceremony is in Los Angeles on 10 January. The Entertainer of the Year issue is on sale, according to Time. The sources do not give an Australian release or streaming date for the film, so check local listings. See more in our [Movies](https://moduscarry.com/category/movies/) section.
 
 ## Frequently asked questions
 
@@ -89,11 +101,12 @@ It is a near three-hour film by Fielder and Lance Oppenheim, set at Elizabeth Ho
 
 ### How much has You Can See Everything made?
 
-Time reports US$100 million worldwide within six weeks of release. Wikipedia lists a total of US$105 million against a US$7 million budget.
+Time reports US$100 million worldwide within six weeks of release. Rova lists US$105 million against a US$7 million budget.
 
 ## Sources
 
 - [Time: Nathan Fielder, Entertainer of the Year 2026](https://time.com/article/2026/12/07/entertainer-of-the-year-2026-nathan-fielder/)
 - [Yahoo News Singapore](https://sg.news.yahoo.com/nathan-fielder-time-entertainer-184946082.html)
 - [Digg](https://digg.com/entertainment/tlqmsy7h)
+- [Rova](https://www.rova.nz/articles/nathan-fielder-named-times-2026-entertainer-of-the-year)
 - [Wikipedia: You Can See Everything](https://en.wikipedia.org/wiki/You_Can_See_Everything)
