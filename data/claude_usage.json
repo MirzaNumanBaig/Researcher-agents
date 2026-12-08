@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-22",
-   "time": "2026-11-22T01:56:55+00:00",
-   "batch": "2026-11-22 12:00",
-   "celebrity": "Amanda Seyfried",
-   "article": "2026-11-22-12-00-amanda-seyfried.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 16,
-   "output_tokens": 4283,
-   "cache_read_tokens": 233394,
-   "cache_write_tokens": 29147,
-   "turns": 12,
-   "seconds": 46,
-   "cost_usd": 0.2023
-  },
-  {
-   "date": "2026-11-22",
    "time": "2026-11-22T01:57:37+00:00",
    "batch": "2026-11-22 12:00",
    "celebrity": "Callina Liang",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 26,
    "cost_usd": 0.1666
+  },
+  {
+   "date": "2026-12-08",
+   "time": "2026-12-08T00:00:23+00:00",
+   "batch": "2026-12-08 10:00",
+   "celebrity": "Nathan Fielder",
+   "article": "2026-12-08-10-00-nathan-fielder.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3922,
+   "cache_read_tokens": 51629,
+   "cache_write_tokens": 28004,
+   "turns": 2,
+   "seconds": 27,
+   "cost_usd": 0.1584
   }
  ]
 }
