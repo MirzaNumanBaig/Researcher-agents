@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette Golden Globe Nomination for Obsession"
 seo_description: "Inde Navarrette Golden Globe nomination: the Obsession star earns her first nod and reveals she played GTA 6 to calm down. Read the full story."
 focus_keyword: "Inde Navarrette Golden Globe"
 permalink: "inde-navarrette-golden-globe"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-08 10:00"
 celebrity: "Inde Navarrette"
@@ -18,6 +18,15 @@ sources:
   - "https://www.ign.com/articles/obsession-star-inde-navarrette-reveals-she-played-gta-6-to-calm-down-before-golden-globes-nomination"
   - "https://deadline.com/2026/12/inde-navarrette-obsession-x-men-golden-globe-nomination-1237242794/"
 outlets_n: 16
+image: "images/2026-12-08-10-00-inde-navarrette.webp"
+image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_02.jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_02.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5068
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-08-10-00-inde-navarrette-768x432.webp"
+wp_id: 5069
+wp_link: "https://moduscarry.com/inde-navarrette-golden-globe/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

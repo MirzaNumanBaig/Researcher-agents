@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Dune Part Three: Mud, Rain and Chani"
 seo_description: "Denis Villeneuve Dune Part Three: the director explains the mud-soaked opening battle and how Zendaya reshaped Chani before the 18 December release."
 focus_keyword: "Denis Villeneuve Dune Part Three"
 permalink: "denis-villeneuve-dune-part-three"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-08 10:00"
 celebrity: "Denis Villeneuve"
@@ -20,6 +20,15 @@ sources:
   - "https://ca.style.yahoo.com/zendaya-prompted-change-dune-script-170000749.html"
   - "https://thedirect.com/article/robert-pattinson-dune-3-character-denis-villeneuve-james-bond-movie"
 outlets_n: 11
+image: "images/2026-12-08-10-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5064
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-08-10-00-denis-villeneuve-768x432.webp"
+wp_id: 5065
+wp_link: "https://moduscarry.com/denis-villeneuve-dune-part-three-5/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

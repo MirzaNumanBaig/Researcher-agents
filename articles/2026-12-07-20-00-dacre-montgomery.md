@@ -27,9 +27,10 @@ wp_id: 5040
 wp_link: "https://moduscarry.com/dacre-montgomery-john-wick-caine/"
 wp_synced: publish
 embed_checked: 1
-update_pending: 1
+update_pending: 0
 updates: 1
 updated_at: 2026-12-08T00:16:24Z
+seo_synced: 1
 ---
 
 **Quick summary**

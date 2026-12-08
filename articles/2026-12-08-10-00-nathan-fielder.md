@@ -5,7 +5,7 @@ seo_title: "Nathan Fielder Time Cover: Entertainer of the Year 2026"
 seo_description: "The Nathan Fielder Time cover names him Entertainer of the Year 2026 after You Can See Everything passed US$100 million. Read what the profile says."
 focus_keyword: "Nathan Fielder Time cover"
 permalink: "nathan-fielder-time-cover"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-08 10:00"
 celebrity: "Nathan Fielder"
@@ -18,6 +18,15 @@ sources:
   - "https://digg.com/entertainment/tlqmsy7h"
   - "https://en.wikipedia.org/wiki/You_Can_See_Everything"
 outlets_n: 4
+image: "images/2026-12-08-10-00-nathan-fielder.webp"
+image_alt: "Nathan Fielder: Nathan Fielder at a Summit Ice pop-up store in Vancouver, British Columbia on March 26, 2017"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Northwest</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5076
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-08-10-00-nathan-fielder-768x432.webp"
+wp_id: 5077
+wp_link: "https://moduscarry.com/nathan-fielder-time-cover/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

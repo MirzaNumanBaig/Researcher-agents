@@ -5,7 +5,7 @@ seo_title: "Martin McDonagh Golden Globes Nods for Wild Horse Nine"
 seo_description: "Martin McDonagh Golden Globes nominations: Wild Horse Nine scored five, including Best Director and Screenplay. See the rivals and the key dates."
 focus_keyword: "Martin McDonagh Golden Globes"
 permalink: "martin-mcdonagh-golden-globes"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-08 10:00"
 celebrity: "Martin McDonagh"
@@ -17,6 +17,15 @@ sources:
   - "https://www.hotpress.com/film-tv/andrew-scott-colin-farrell-and-martin-mcdonagh-among-nominees-for-golden-globes-23172273"
   - "https://se7en.ws/martin-mcdonaghs-wild-horse-gets-a-digital-release-date/?lang=en"
 outlets_n: 7
+image: "images/2026-12-08-10-00-martin-mcdonagh.webp"
+image_alt: "Martin McDonagh: Martin McDonagh, director, at 82nd Venice International Film Festival in Venice, Italy for the film Wild Horse Nine."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7_(cropped).jpg\" rel=\"noopener\">LucaFazPhoto</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5074
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-08-10-00-martin-mcdonagh-768x432.webp"
+wp_id: 5075
+wp_link: "https://moduscarry.com/martin-mcdonagh-golden-globes/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

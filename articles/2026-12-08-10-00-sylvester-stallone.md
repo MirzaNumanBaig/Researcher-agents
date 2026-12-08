@@ -5,7 +5,7 @@ seo_title: "I Play Rocky: Stallone and Ippolito Golden Globes News"
 seo_description: "I Play Rocky earns two Golden Globe nominations, and Sylvester Stallone, 80, reacts to watching his life story. Here is what he and Anthony Ippolito said."
 focus_keyword: "I Play Rocky"
 permalink: "i-play-rocky-stallone-golden-globes"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-08 10:00"
 celebrity: "Sylvester Stallone"
@@ -19,6 +19,15 @@ sources:
   - "https://www.huffpost.com/entry/sylvester-stallone-golden-globes-lifetime-achievement-award_n_6b16d6cae4b0c02cc4ebb7b9"
   - "https://www.yahoo.com/entertainment/celebrity/interviews/articles/sylvester-stallone-jokes-jealousy-watching-134316351.html"
 outlets_n: 8
+image: "images/2026-12-08-10-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/7588423560\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/7588423560\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5084
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-08-10-00-sylvester-stallone-768x432.webp"
+wp_id: 5085
+wp_link: "https://moduscarry.com/i-play-rocky-stallone-golden-globes/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

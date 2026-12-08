@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried Golden Globe: Why She Wasn't Nominated"
 seo_description: "Amanda Seyfried Golden Globe snub explained: her You Can See Everything role was never eligible, but a Critics Choice nomination and Oscar hopes remain."
 focus_keyword: "Amanda Seyfried Golden Globe"
 permalink: "amanda-seyfried-golden-globe"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-08 10:00"
 celebrity: "Amanda Seyfried"
@@ -16,6 +16,15 @@ sources:
   - "https://people.com/why-amanda-seyfried-wasn-t-nominated-for-a-golden-globe-for-you-can-see-everything-12351750"
   - "https://www.vulture.com/article/amanda-seyfried-pitches-mamma-mia-3-in-snl-monologue.html"
 outlets_n: 2
+image: "images/2026-12-08-10-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried , 83rd Venice International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried-6.jpg\" rel=\"noopener\">CaseyJNewell</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried-6.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5058
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-08-10-00-amanda-seyfried-768x432.webp"
+wp_id: 5059
+wp_link: "https://moduscarry.com/amanda-seyfried-golden-globe/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

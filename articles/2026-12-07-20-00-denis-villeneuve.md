@@ -5,7 +5,7 @@ seo_title: "Florence Pugh Bond: Villeneuve Says He's 'Meditating' on It"
 seo_description: "Florence Pugh Bond update: Denis Villeneuve responds to her on-camera plea for a role in Bond 26, saying he's 'meditating on it' and 'we'll see'."
 focus_keyword: "Florence Pugh Bond"
 permalink: "florence-pugh-bond-role"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-07 20:00"
 celebrity: "Denis Villeneuve"
@@ -15,6 +15,15 @@ image_prompt: "A dimly lit private cinema with empty red seats and a film projec
 sources:
   - "https://www.vulture.com/article/denis-villeneuve-florence-pugh-bond-villain-response.html"
 outlets_n: 3
+image: "images/2026-12-07-20-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5055
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-07-20-00-denis-villeneuve-768x432.webp"
+wp_id: 5056
+wp_link: "https://moduscarry.com/florence-pugh-bond-role/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
