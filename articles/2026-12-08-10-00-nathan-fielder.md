@@ -28,9 +28,10 @@ wp_id: 5077
 wp_link: "https://moduscarry.com/nathan-fielder-time-cover/"
 wp_synced: publish
 embed_checked: 1
-update_pending: 1
+update_pending: 0
 updates: 1
 updated_at: 2026-12-08T10:15:28Z
+seo_synced: 1
 ---
 
 **Quick summary**

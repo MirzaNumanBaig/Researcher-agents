@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Box Office: Third Week at No. 1"
 seo_description: "Sunrise on the Reaping box office holds firm as the Hunger Games prequel tops the UK and Ireland chart for a third weekend. See the figures."
 focus_keyword: "Sunrise on the Reaping box office"
 permalink: "sunrise-on-the-reaping-box-office"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-08 20:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"
@@ -17,6 +17,15 @@ sources:
   - "https://shiftermagazine.com/film-and-tv/the-hunger-games-sunrise-on-the-reaping-opening"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games%3A_Sunrise_on_the_Reaping"
 outlets_n: 3
+image: "images/2026-12-08-20-00-the-hunger-games-sunrise-on-the-reaping.webp"
+image_alt: "The Hunger Games: Sunrise on the Reaping: Sunrise on the Reaping tops UK and Ireland charts a third week"
+image_credit: "Image: <a href=\"https://shiftermagazine.com/film-and-tv/the-hunger-games-sunrise-on-the-reaping-opening\" rel=\"nofollow noopener\">SHIFTER Magazine</a> (cropped)"
+wp_media_id: 5101
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-08-20-00-the-hunger-games-sunrise-on-the-reaping-768x432.webp"
+wp_id: 5102
+wp_link: "https://moduscarry.com/sunrise-on-the-reaping-box-office-5/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

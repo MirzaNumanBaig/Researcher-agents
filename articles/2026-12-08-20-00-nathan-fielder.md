@@ -5,7 +5,7 @@ seo_title: "Nathan Fielder Time Entertainer of the Year: What Won It"
 seo_description: "Nathan Fielder Time Entertainer of the Year honour announced Monday, after You Can See Everything topped US$100 million. Read what Time wrote."
 focus_keyword: "Nathan Fielder Time Entertainer"
 permalink: "nathan-fielder-time-entertainer"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-08 20:00"
 celebrity: "Nathan Fielder"
@@ -16,6 +16,15 @@ sources:
   - "https://www.hollywoodreporter.com/news/general-news/nathan-fielder-named-time-entertainer-of-the-year-1236771557/"
   - "https://en.wikipedia.org/wiki/You_Can_See_Everything"
 outlets_n: 2
+image: "images/2026-12-08-20-00-nathan-fielder.webp"
+image_alt: "Nathan Fielder: Nathan Fielder at a Summit Ice pop-up store in Vancouver, British Columbia on March 26, 2017"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Northwest</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5097
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-08-20-00-nathan-fielder-768x432.webp"
+wp_id: 5098
+wp_link: "https://moduscarry.com/nathan-fielder-time-entertainer/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

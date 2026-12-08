@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Avengers Doomsday speech written day before"
 seo_description: "Chris Hemsworth Avengers Doomsday: Thor's pivotal speech was written the day before it was filmed, he told Entertainment Weekly. Read the details."
 focus_keyword: "Chris Hemsworth Avengers Doomsday"
 permalink: "chris-hemsworth-avengers-doomsday"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-08 20:00"
 celebrity: "Chris Hemsworth"
@@ -18,6 +18,15 @@ sources:
   - "https://www.nine.com.au/entertainment/front-row-chris-hemsworth-avengers-bombshell-aussie-nepo-baby-spotted-20261208-p61kp5.html"
   - "https://www.hottomato.com.au/galey-emily-jade/liz-cantor-explains-the-terrifying-moment-with-chris-hemsworth/"
 outlets_n: 7
+image: "images/2026-12-08-20-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/7400860530\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/7400860530\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5091
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-08-20-00-chris-hemsworth-768x432.webp"
+wp_id: 5092
+wp_link: "https://moduscarry.com/chris-hemsworth-avengers-doomsday-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Johnson Wen: Court Date After Gold Coast Rush"
 seo_description: "Chris Hemsworth Johnson Wen: the man who rushed the actor on the Gold Coast was charged with public nuisance and faces court on 4 January 2027."
 focus_keyword: "Chris Hemsworth Johnson Wen"
 permalink: "chris-hemsworth-johnson-wen"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-08 10:00"
 celebrity: "Chris Hemsworth"
@@ -16,6 +16,15 @@ sources:
   - "https://www.river949.com.au/trending/entertainment/chris-hemsworths-security-scare-had-everyone-talking-this-is-the-man-behind-it/"
   - "https://www.hottomato.com.au/entertainment/chris-hemsworths-security-scare-had-everyone-talking-this-is-the-man-behind-it/"
 outlets_n: 3
+image: "images/2026-12-08-10-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth at a Q&A for Crime 101 in Los Angeles, California"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Kevin Paul</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5086
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-08-10-00-chris-hemsworth-768x432.webp"
+wp_id: 5087
+wp_link: "https://moduscarry.com/chris-hemsworth-johnson-wen/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
