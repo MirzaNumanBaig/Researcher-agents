@@ -26,6 +26,7 @@ wp_id: 5075
 wp_link: "https://moduscarry.com/martin-mcdonagh-golden-globes/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

@@ -27,6 +27,7 @@ wp_id: 5069
 wp_link: "https://moduscarry.com/inde-navarrette-golden-globe/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

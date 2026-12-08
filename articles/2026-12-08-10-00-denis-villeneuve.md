@@ -29,6 +29,7 @@ wp_id: 5065
 wp_link: "https://moduscarry.com/denis-villeneuve-dune-part-three-5/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

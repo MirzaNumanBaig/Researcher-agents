@@ -24,6 +24,7 @@ wp_id: 5056
 wp_link: "https://moduscarry.com/florence-pugh-bond-role/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
