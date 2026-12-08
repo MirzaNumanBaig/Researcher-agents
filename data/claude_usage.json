@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-22",
-   "time": "2026-11-22T02:14:12+00:00",
-   "batch": "2026-11-22 12:00",
-   "celebrity": "Nicole Kidman",
-   "article": "2026-11-22-12-00-nicole-kidman.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3712,
-   "cache_read_tokens": 118977,
-   "cache_write_tokens": 25757,
-   "turns": 7,
-   "seconds": 28,
-   "cost_usd": 0.1522
-  },
-  {
-   "date": "2026-11-22",
    "time": "2026-11-22T02:17:02+00:00",
    "batch": "2026-11-22 12:00",
    "celebrity": "Pamela Anderson",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 33,
    "cost_usd": 0.1822
+  },
+  {
+   "date": "2026-12-08",
+   "time": "2026-12-08T09:51:09+00:00",
+   "batch": "2026-12-08 20:00",
+   "celebrity": "Hugh Jackman",
+   "article": "2026-12-08-20-00-hugh-jackman.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3831,
+   "cache_read_tokens": 51028,
+   "cache_write_tokens": 27314,
+   "turns": 2,
+   "seconds": 31,
+   "cost_usd": 0.1546
   }
  ]
 }
