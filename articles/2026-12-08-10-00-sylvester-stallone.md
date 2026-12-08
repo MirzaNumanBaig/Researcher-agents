@@ -28,6 +28,7 @@ wp_id: 5085
 wp_link: "https://moduscarry.com/i-play-rocky-stallone-golden-globes/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

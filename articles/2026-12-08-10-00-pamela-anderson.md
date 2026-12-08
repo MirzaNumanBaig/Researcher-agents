@@ -28,6 +28,7 @@ wp_id: 5079
 wp_link: "https://moduscarry.com/pamela-anderson-liam-neeson-update/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
