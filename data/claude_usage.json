@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-22",
-   "time": "2026-11-22T02:25:19+00:00",
-   "batch": "2026-11-22 12:00",
-   "celebrity": "Sam Rockwell",
-   "article": "2026-11-22-12-00-sam-rockwell.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 14,
-   "output_tokens": 1347,
-   "cache_read_tokens": 183422,
-   "cache_write_tokens": 20839,
-   "turns": 9,
-   "seconds": 19,
-   "cost_usd": 0.1212
-  },
-  {
-   "date": "2026-11-22",
    "time": "2026-11-22T02:27:55+00:00",
    "batch": "2026-11-22 12:00",
    "celebrity": "Scarlett Johansson",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 34,
    "cost_usd": 0.1627
+  },
+  {
+   "date": "2026-12-08",
+   "time": "2026-12-08T10:03:00+00:00",
+   "batch": "2026-12-08 20:00",
+   "celebrity": "Tommy Wirkola",
+   "article": "2026-12-08-20-00-tommy-wirkola.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4292,
+   "cache_read_tokens": 47925,
+   "cache_write_tokens": 24620,
+   "turns": 2,
+   "seconds": 33,
+   "cost_usd": 0.1479
   }
  ]
 }
