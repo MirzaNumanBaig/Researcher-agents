@@ -26,6 +26,7 @@ wp_id: 5102
 wp_link: "https://moduscarry.com/sunrise-on-the-reaping-box-office-5/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
