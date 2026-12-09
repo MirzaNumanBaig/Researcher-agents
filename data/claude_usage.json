@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-22",
-   "time": "2026-11-22T18:14:01+00:00",
-   "batch": "2026-11-23 04:00",
-   "celebrity": "Ryan Gosling",
-   "article": "2026-11-23-04-00-ryan-gosling.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 879,
-   "cache_read_tokens": 79163,
-   "cache_write_tokens": 20372,
-   "turns": 6,
-   "seconds": 7,
-   "cost_usd": 0.0984
-  },
-  {
-   "date": "2026-11-22",
    "time": "2026-11-22T18:15:59+00:00",
    "batch": "2026-11-23 04:00",
    "celebrity": "Ryan Reynolds",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 26,
    "cost_usd": 0.1534
+  },
+  {
+   "date": "2026-12-09",
+   "time": "2026-12-09T22:26:17+00:00",
+   "batch": "2026-12-10 02:00",
+   "celebrity": "Delta Goodrem",
+   "article": "2026-12-10-02-00-delta-goodrem.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3965,
+   "cache_read_tokens": 55026,
+   "cache_write_tokens": 31453,
+   "turns": 2,
+   "seconds": 26,
+   "cost_usd": 0.1733
   }
  ]
 }
