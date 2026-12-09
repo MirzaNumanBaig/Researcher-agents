@@ -5,7 +5,7 @@ seo_title: "Keira Knightley Green Dress: Atonement Gown at Christie's"
 seo_description: "The Keira Knightley green dress from Atonement goes under the hammer at Christie's London today, estimated at £100,000 to £120,000. See the details."
 focus_keyword: "Keira Knightley green dress"
 permalink: "keira-knightley-green-dress"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-09 17:00"
 celebrity: "Keira Knightley"
@@ -17,6 +17,15 @@ sources:
   - "https://www.comingsoon.net/tv/news/2241005-netflix-keira-knightley-movie-remake-surges-past-the-hunting-wives"
   - "https://www.aol.co.uk/articles/netflix-keira-knightley-movie-remake-222448000.html"
 outlets_n: 4
+image: "images/2026-12-09-17-00-keira-knightley.webp"
+image_alt: "Keira Knightley: Keira Knightley smoking 3"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/9355127@N07/35392595510\" rel=\"noopener\">Nicholas R. Andrew</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" rel=\"noopener\">Public domain</a>, via <a href=\"https://www.flickr.com/photos/9355127@N07/35392595510\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5152
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-09-17-00-keira-knightley-768x432.webp"
+wp_id: 5153
+wp_link: "https://moduscarry.com/keira-knightley-green-dress/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

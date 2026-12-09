@@ -5,7 +5,7 @@ seo_title: "Ksenia Kharlamova Nominated by Hudson Williams for Toronto List"
 seo_description: "Hudson Williams nominated Heated Rivalry co-star Ksenia Kharlamova for Toronto's Women of the Year 2026, praising her taste, humour and ambition."
 focus_keyword: "Ksenia Kharlamova"
 permalink: "ksenia-kharlamova-hudson-williams-toronto"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-09 17:00"
 celebrity: "Hudson Williams"
@@ -16,6 +16,15 @@ sources:
   - "https://www.newsbreak.com/just-jared-291401107/5057229818810-hudson-williams-gushes-over-heated-rivalry-co-star-ksenia-daniela-kharlamova-for-toronto-s-women-of-the-year-2026"
   - "https://www.imdb.com/news/ni66146776/?ref_=nmnw_art_perm"
 outlets_n: 2
+image: "images/2026-12-09-17-00-hudson-williams.webp"
+image_alt: "Hudson Williams: Hudson Williams during Making Waves at TIFF2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(19).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(19).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5146
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-09-17-00-hudson-williams-768x432.webp"
+wp_id: 5147
+wp_link: "https://moduscarry.com/ksenia-kharlamova-hudson-williams-toronto/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

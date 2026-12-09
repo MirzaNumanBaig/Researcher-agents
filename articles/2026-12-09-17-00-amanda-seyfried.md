@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried Elizabeth Holmes Doc: Loved Ones Doubted"
 seo_description: "Amanda Seyfried Elizabeth Holmes doc: she told The New York Times many people in her life weren't supportive of You Can See Everything."
 focus_keyword: "Amanda Seyfried Elizabeth Holmes"
 permalink: "amanda-seyfried-elizabeth-holmes-doc"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-09 17:00"
 celebrity: "Amanda Seyfried"
@@ -15,6 +15,15 @@ image_prompt: "An empty small cinema with a single spotlight on the screen, rows
 sources:
   - "https://people.com/amanda-seyfried-says-a-lot-of-people-in-her-life-were-not-super-supportive-of-her-participating-in-elizabeth-holmes-doc-12357894"
 outlets_n: 1
+image: "images/2026-12-09-17-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried , 83rd Venice International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried-2.jpg\" rel=\"noopener\">CaseyJNewell</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried-2.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5144
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-09-17-00-amanda-seyfried-768x432.webp"
+wp_id: 5145
+wp_link: "https://moduscarry.com/amanda-seyfried-elizabeth-holmes-doc/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

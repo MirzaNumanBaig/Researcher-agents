@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette Golden Globe Nomination: Overjoyed Reaction"
 seo_description: "Inde Navarrette Golden Globe nomination: the Obsession star is 'overjoyed', jokes about a disguise for Christmas and eyes the 10 January ceremony."
 focus_keyword: "Inde Navarrette Golden Globe"
 permalink: "inde-navarrette-golden-globe-disguise"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-09 17:00"
 celebrity: "Inde Navarrette"
@@ -16,6 +16,15 @@ sources:
   - "https://mezha.net/eng/news/mezha-671a28dbc9da3eabf6a7b913_inde_navarrette_says/"
   - "https://www.independent.co.uk/bulletin/culture/inde-navarrette-obsession-christmas-disguise-b3097904.html"
 outlets_n: 3
+image: "images/2026-12-09-17-00-inde-navarrette.webp"
+image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_01.jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_01.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5150
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-09-17-00-inde-navarrette-768x432.webp"
+wp_id: 5151
+wp_link: "https://moduscarry.com/inde-navarrette-golden-globe-disguise/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
