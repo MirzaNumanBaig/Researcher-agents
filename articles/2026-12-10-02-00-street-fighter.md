@@ -5,7 +5,7 @@ seo_title: "Street Fighter Box Office: Final Total Falls Short"
 seo_description: "The Street Fighter box office run is over at US$102.6 million worldwide. See how it compares with its US$82 million budget and what it means for a sequel."
 focus_keyword: "Street Fighter box office"
 permalink: "street-fighter-box-office"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-10 02:00"
 celebrity: "Street Fighter"
@@ -17,6 +17,15 @@ sources:
   - "https://screenrant.com/street-fighter-2026-box-office-final-total/"
   - "https://en.wikipedia.org/wiki/Street_Fighter_(2026_film)"
 outlets_n: 3
+image: "images/2026-12-10-02-00-street-fighter.webp"
+image_alt: "Street Fighter: Street Fighter Ends Cinema Run at US$102.6m, Short of Break-Even"
+image_credit: "Image: <a href=\"https://screenrant.com/street-fighter-2026-box-office-final-total/\" rel=\"nofollow noopener\">ScreenRant</a> (cropped)"
+wp_media_id: 5172
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-10-02-00-street-fighter-768x432.webp"
+wp_id: 5173
+wp_link: "https://moduscarry.com/street-fighter-box-office/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

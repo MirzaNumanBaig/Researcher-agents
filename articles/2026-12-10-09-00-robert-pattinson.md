@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson James Bond: 'Beyond My Imagination'"
 seo_description: "Robert Pattinson James Bond reaction: he calls the role 'beyond my imagination' as Denis Villeneuve hints at the Dune moment that sold him on 007."
 focus_keyword: "Robert Pattinson James Bond"
 permalink: "robert-pattinson-james-bond-dune"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-10 09:00"
 celebrity: "Robert Pattinson"
@@ -19,6 +19,15 @@ sources:
   - "https://www.idsnews.com/article/2026/12/opinion-robert-pattinson-james-bond-jobs-iu-ids"
   - "https://en.wikipedia.org/wiki/Primetime_(film)"
 outlets_n: 6
+image: "images/2026-12-10-09-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson at Berlinale 2025"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_at_Berlinale_2025_(cropped).jpg\" rel=\"noopener\">Elena Ternovaja</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_at_Berlinale_2025_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5188
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-10-09-00-robert-pattinson-768x432.webp"
+wp_id: 5189
+wp_link: "https://moduscarry.com/robert-pattinson-james-bond-dune/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Keira Knightley Sundance 2027: Dark Comedy The Worst Lands"
 seo_description: "Keira Knightley Sundance 2027: she leads The Worst, a dark comedy with Alicia Vikander, in a 107-film lineup. See what else is premiering in Boulder."
 focus_keyword: "Keira Knightley Sundance 2027"
 permalink: "keira-knightley-sundance-2027"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-10 09:00"
 celebrity: "Keira Knightley"
@@ -15,6 +15,15 @@ image_prompt: "A snow-dusted mountain town cinema marquee glowing at dusk, with 
 sources:
   - "https://www.theguardian.com/film/2026/dec/09/sundance-2027-lineup"
 outlets_n: 4
+image: "images/2026-12-10-09-00-keira-knightley.webp"
+image_alt: "Keira Knightley: Keira Knightley"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/36966509@N05/6138909957\" rel=\"noopener\">Josh Jensen</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/36966509@N05/6138909957\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5184
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-10-09-00-keira-knightley-768x432.webp"
+wp_id: 5185
+wp_link: "https://moduscarry.com/keira-knightley-sundance-2027/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

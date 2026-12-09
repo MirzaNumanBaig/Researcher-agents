@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried Octet: Sundance 2027 Musical Revealed"
 seo_description: "Amanda Seyfried Octet is headed to Sundance 2027 in Boulder, directed by Lin-Manuel Miranda. See the cast and what else is in the lineup."
 focus_keyword: "Amanda Seyfried Octet"
 permalink: "amanda-seyfried-octet"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-10 09:00"
 celebrity: "Amanda Seyfried"
@@ -15,6 +15,15 @@ image_prompt: "A snow-dusted mountain town cinema at dusk with a glowing marquee
 sources:
   - "https://www.theguardian.com/film/2026/dec/09/sundance-2027-lineup"
 outlets_n: 4
+image: "images/2026-12-10-09-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried, actor, at the 2025 Toronto International Film Festival (TIFF) for the movie The Testament of Ann Lee ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._01.jpg\" rel=\"noopener\">Sara Komatsu</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._01.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5176
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-10-09-00-amanda-seyfried-768x432.webp"
+wp_id: 5177
+wp_link: "https://moduscarry.com/amanda-seyfried-octet/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
