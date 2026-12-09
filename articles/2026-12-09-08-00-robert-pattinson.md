@@ -27,6 +27,7 @@ wp_id: 5132
 wp_link: "https://moduscarry.com/robert-pattinson-instagram/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
