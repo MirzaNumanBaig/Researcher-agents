@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-22",
-   "time": "2026-11-22T18:02:12+00:00",
-   "batch": "2026-11-23 04:00",
-   "celebrity": "Liam Hemsworth",
-   "article": "2026-11-23-04-00-liam-hemsworth.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 1233,
-   "cache_read_tokens": 123635,
-   "cache_write_tokens": 25197,
-   "turns": 7,
-   "seconds": 11,
-   "cost_usd": 0.1256
-  },
-  {
-   "date": "2026-11-22",
    "time": "2026-11-22T18:03:16+00:00",
    "batch": "2026-11-23 04:00",
    "celebrity": "Martin McDonagh",
@@ -23999,6 +23983,22 @@
    "turns": 5,
    "seconds": 35,
    "cost_usd": 0.1806
+  },
+  {
+   "date": "2026-12-09",
+   "time": "2026-12-09T22:08:01+00:00",
+   "batch": "2026-12-10 09:00",
+   "celebrity": "Catherine O'Hara",
+   "article": "2026-12-10-09-00-catherine-o-hara.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 545,
+   "cache_read_tokens": 44475,
+   "cache_write_tokens": 17746,
+   "turns": 2,
+   "seconds": 5,
+   "cost_usd": 0.0823
   }
  ]
 }
