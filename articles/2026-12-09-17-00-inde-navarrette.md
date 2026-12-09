@@ -25,6 +25,7 @@ wp_id: 5151
 wp_link: "https://moduscarry.com/inde-navarrette-golden-globe-disguise/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

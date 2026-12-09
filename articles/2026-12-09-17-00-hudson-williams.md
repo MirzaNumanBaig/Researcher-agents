@@ -25,6 +25,7 @@ wp_id: 5147
 wp_link: "https://moduscarry.com/ksenia-kharlamova-hudson-williams-toronto/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
