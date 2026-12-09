@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-22",
-   "time": "2026-11-22T18:24:17+00:00",
-   "batch": "2026-11-23 04:00",
-   "celebrity": "The Take",
-   "article": "2026-11-23-04-00-the-take.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 1065,
-   "cache_read_tokens": 124991,
-   "cache_write_tokens": 25755,
-   "turns": 7,
-   "seconds": 10,
-   "cost_usd": 0.1263
-  },
-  {
-   "date": "2026-11-22",
    "time": "2026-11-22T18:26:50+00:00",
    "batch": "2026-11-23 04:00",
    "celebrity": "Tom Hardy",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 29,
    "cost_usd": 0.148
+  },
+  {
+   "date": "2026-12-09",
+   "time": "2026-12-09T22:41:43+00:00",
+   "batch": "2026-12-10 02:00",
+   "celebrity": "Ryan Reynolds",
+   "article": "2026-12-10-02-00-ryan-reynolds.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3750,
+   "cache_read_tokens": 49734,
+   "cache_write_tokens": 26023,
+   "turns": 2,
+   "seconds": 26,
+   "cost_usd": 0.1484
   }
  ]
 }
