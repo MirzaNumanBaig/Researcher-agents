@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-22",
-   "time": "2026-11-22T23:29:41+00:00",
-   "batch": "2026-11-23 10:00",
-   "celebrity": "Denis Villeneuve",
-   "article": "2026-11-23-10-00-denis-villeneuve.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 1192,
-   "cache_read_tokens": 147551,
-   "cache_write_tokens": 20077,
-   "turns": 8,
-   "seconds": 13,
-   "cost_usd": 0.1073
-  },
-  {
-   "date": "2026-11-22",
    "time": "2026-11-22T23:30:43+00:00",
    "batch": "2026-11-23 10:00",
    "celebrity": "Guy Pearce",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 26,
    "cost_usd": 0.1593
+  },
+  {
+   "date": "2026-12-10",
+   "time": "2026-12-10T10:47:07+00:00",
+   "batch": "2026-12-10 21:00",
+   "celebrity": "Robert Pattinson",
+   "article": "2026-12-10-21-00-robert-pattinson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4695,
+   "cache_read_tokens": 67190,
+   "cache_write_tokens": 44263,
+   "turns": 2,
+   "seconds": 31,
+   "cost_usd": 0.2343
   }
  ]
 }
