@@ -57,7 +57,7 @@ def main(argv=None):
     limit = int(argv[argv.index("--max") + 1]) if "--max" in argv else 10**6
     sheet = json.loads(PATH.read_text()) if PATH.exists() else {}
     done = 0
-    for name in dict.fromkeys(cfg["celebrities"] + article_people()):
+    for name in dict.fromkeys(article_people() + cfg["celebrities"]):  # guide people first: a guide is waiting on them
         if only and name != only:
             continue
         if not (due(sheet.get(name)) or "--refresh" in argv):
