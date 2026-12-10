@@ -5,7 +5,7 @@ seo_title: "Jack Black Cate Blanchett Mix-Up on This Morning Explained"
 seo_description: "Jack Black Cate Blanchett mix-up: he praised the wrong actress on This Morning while promoting Jumanji: Open World. Here is what he said."
 focus_keyword: "Jack Black Cate Blanchett"
 permalink: "jack-black-cate-blanchett"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-10 09:00"
 celebrity: "Cate Blanchett"
@@ -16,6 +16,15 @@ sources:
   - "https://www.yahoo.com/entertainment/celebrity/articles/jack-black-mixes-kate-winslet-233857976.html"
   - "https://karlobag.eu/en/entertainment/jack-black-confuses-kate-winslet-with-cate-blanchett-on-this-morning-and-swears-eslwa/"
 outlets_n: 3
+image: "images/2026-12-10-09-00-cate-blanchett.webp"
+image_alt: "Cate Blanchett: Cate Blanchett"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/14602415448\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/14602415448\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5192
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-10-09-00-cate-blanchett-768x432.webp"
+wp_id: 5193
+wp_link: "https://moduscarry.com/jack-black-cate-blanchett/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

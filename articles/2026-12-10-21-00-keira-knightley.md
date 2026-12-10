@@ -5,7 +5,7 @@ seo_title: "Black Doves Season 3 Is Official: Keira Knightley Returns"
 seo_description: "Black Doves season 3 is confirmed. Netflix renewed the spy thriller after 580 million viewing minutes. See who returns and what we still don't know."
 focus_keyword: "Black Doves season 3"
 permalink: "black-doves-season-3"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-10 21:00"
 celebrity: "Keira Knightley"
@@ -18,6 +18,15 @@ sources:
   - "https://screenrant.com/keira-knightley-the-worst-movie-pirates-of-the-caribbean-union-image/"
   - "https://digg.com/entertainment/hq9h08a1"
 outlets_n: 5
+image: "images/2026-12-10-21-00-keira-knightley.webp"
+image_alt: "Keira Knightley: Keira Knightley pastel"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/89587384@N00/22933591432\" rel=\"noopener\">David in Lisburn</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://www.flickr.com/photos/89587384@N00/22933591432\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5216
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-10-21-00-keira-knightley-768x432.webp"
+wp_id: 5217
+wp_link: "https://moduscarry.com/black-doves-season-3-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

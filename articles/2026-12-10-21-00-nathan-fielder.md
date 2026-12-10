@@ -5,7 +5,7 @@ seo_title: "Nathan Fielder Jennifer Lawrence: Onstage Time Gala Chat"
 seo_description: "Nathan Fielder Jennifer Lawrence swapped questions at Time's gala, from living with Elizabeth Holmes to whether an authentic self exists. Read the highlights."
 focus_keyword: "Nathan Fielder Jennifer Lawrence"
 permalink: "nathan-fielder-jennifer-lawrence"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-10 21:00"
 celebrity: "Nathan Fielder"
@@ -16,6 +16,15 @@ sources:
   - "https://variety.com/2026/film/news/nathan-fielder-jennifer-lawrence-wild-conversation-elizabeth-holmes-jesus-christ-1236970988/"
   - "https://time.com/article/2026/12/10/nathan-fielder-a-year-in-time/"
 outlets_n: 5
+image: "images/2026-12-10-21-00-nathan-fielder.webp"
+image_alt: "Nathan Fielder: Nathan Fielder at a Summit Ice pop-up store in Vancouver, British Columbia on March 26, 2017"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Northwest</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5218
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-10-21-00-nathan-fielder-768x432.webp"
+wp_id: 5219
+wp_link: "https://moduscarry.com/nathan-fielder-jennifer-lawrence/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

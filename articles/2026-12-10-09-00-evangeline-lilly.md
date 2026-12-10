@@ -5,7 +5,7 @@ seo_title: "Evangeline Lilly Real Steel Is Back on Netflix's Top 10"
 seo_description: "Evangeline Lilly Real Steel is back in Netflix's top 10 with 3.7 million views, 15 years on. Here's what the chart, box office and cast tell us."
 focus_keyword: "Evangeline Lilly Real Steel"
 permalink: "evangeline-lilly-real-steel"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-10 09:00"
 celebrity: "Evangeline Lilly"
@@ -15,6 +15,15 @@ image_prompt: "A dim boxing ring lit by a single overhead lamp, with a glowing t
 sources:
   - "https://www.aol.com/articles/hugh-jackmans-real-steel-one-040000000.html"
 outlets_n: 2
+image: "images/2026-12-10-09-00-evangeline-lilly.webp"
+image_alt: "Evangeline Lilly: Evangeline Lilly"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/14796757204\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/14796757204\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5196
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-10-09-00-evangeline-lilly-768x432.webp"
+wp_id: 5197
+wp_link: "https://moduscarry.com/evangeline-lilly-real-steel/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

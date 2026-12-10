@@ -5,7 +5,7 @@ seo_title: "Connor Storrie Turpentine Gets Sundance 2027 Premiere"
 seo_description: "Connor Storrie Turpentine will world premiere at Sundance 2027 with Melissa McCarthy. See the cast, the dates and what festival chiefs say about it."
 focus_keyword: "Connor Storrie Turpentine"
 permalink: "connor-storrie-turpentine-sundance"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-10 21:00"
 celebrity: "Connor Storrie"
@@ -19,6 +19,15 @@ sources:
   - "https://digg.com/entertainment/gvp7obr5"
   - "https://www.attitude.co.uk/culture/madonna-downloadable-zine-surprises-connor-storrie-image-541637/"
 outlets_n: 14
+image: "images/2026-12-10-21-00-connor-storrie.webp"
+image_alt: "Connor Storrie: Connor Storrie at the Toronto premier of Heated Rivalry on November 24, 2025. Photo by Tara_taralynn"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn_(cropped).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5210
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-10-21-00-connor-storrie-768x432.webp"
+wp_id: 5211
+wp_link: "https://moduscarry.com/connor-storrie-turpentine-sundance/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

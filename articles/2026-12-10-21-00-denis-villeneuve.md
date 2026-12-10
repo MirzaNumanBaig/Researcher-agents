@@ -5,7 +5,7 @@ seo_title: "Dune Part Three reviews: Villeneuve's lowest scores yet"
 seo_description: "Dune Part Three reviews are in: 77% on Rotten Tomatoes and 65 on Metacritic. See what critics said and what Robert Pattinson said about Bond."
 focus_keyword: "Dune Part Three reviews"
 permalink: "dune-part-three-reviews"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-10 21:00"
 celebrity: "Denis Villeneuve"
@@ -19,6 +19,15 @@ sources:
   - "https://www.hellomagazine.com/us/940009/robert-pattinson-makes-surprising-confession-about-james-bond-role-i-dont-quite-understand-whats-happening/"
   - "https://www.nerdalert.world/post/dune-part-three-review"
 outlets_n: 18
+image: "images/2026-12-10-21-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: _MG_6742.jpg"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Tabercil from Canadian</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5212
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-10-21-00-denis-villeneuve-768x432.webp"
+wp_id: 5213
+wp_link: "https://moduscarry.com/dune-part-three-reviews/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

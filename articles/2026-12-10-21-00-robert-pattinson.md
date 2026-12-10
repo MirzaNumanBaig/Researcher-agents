@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson James Bond: 'Say No?' He Laughs Off Memes"
 seo_description: "Robert Pattinson James Bond reaction: at the Dune: Part Three premiere he joked about the job-stealing memes. Here's what he said."
 focus_keyword: "Robert Pattinson James Bond"
 permalink: "robert-pattinson-james-bond-jobs-memes"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-10 21:00"
 celebrity: "Robert Pattinson"
@@ -19,6 +19,15 @@ sources:
   - "https://www.missmalini.com/2026/12/10/i-didnt-even-take-that-many-jobs-robert-pattinson-reacts-to-memes-about-his-hollywood-takeover/amp"
   - "https://digg.com/entertainment/djnow99b"
 outlets_n: 21
+image: "images/2026-12-10-21-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Actor Robert Pattinson at the 75th Berlin International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65806.jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65806.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5220
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-10-21-00-robert-pattinson-768x432.webp"
+wp_id: 5221
+wp_link: "https://moduscarry.com/robert-pattinson-james-bond-jobs-memes/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Dune Part Three review: critics split on Villeneuve's finale"
 seo_description: "The first Dune Part Three review round is in. Deadline, Variety and THR praise Denis Villeneuve's visuals but question the story. See where they split."
 focus_keyword: "Dune Part Three review"
 permalink: "dune-part-three-review"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-10 09:00"
 celebrity: "Denis Villeneuve"
@@ -17,6 +17,15 @@ sources:
   - "https://variety.com/2026/film/reviews/dune-part-three-review-1236969859/"
   - "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/"
 outlets_n: 5
+image: "images/2026-12-10-09-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5194
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-10-09-00-denis-villeneuve-768x432.webp"
+wp_id: 5195
+wp_link: "https://moduscarry.com/dune-part-three-review/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
