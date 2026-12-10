@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-22",
-   "time": "2026-11-22T23:22:35+00:00",
-   "batch": "2026-11-23 10:00",
-   "celebrity": "Brigitte Nielsen",
-   "article": "2026-11-23-10-00-brigitte-nielsen.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 1046,
-   "cache_read_tokens": 118185,
-   "cache_write_tokens": 22372,
-   "turns": 7,
-   "seconds": 10,
-   "cost_usd": 0.1119
-  },
-  {
-   "date": "2026-11-22",
    "time": "2026-11-22T23:24:25+00:00",
    "batch": "2026-11-23 10:00",
    "celebrity": "Callum Turner",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 29,
    "cost_usd": 0.2122
+  },
+  {
+   "date": "2026-12-10",
+   "time": "2026-12-10T10:32:06+00:00",
+   "batch": "2026-12-10 21:00",
+   "celebrity": "Denis Villeneuve",
+   "article": "2026-12-10-21-00-denis-villeneuve.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4286,
+   "cache_read_tokens": 67496,
+   "cache_write_tokens": 44301,
+   "turns": 2,
+   "seconds": 28,
+   "cost_usd": 0.2304
   }
  ]
 }
