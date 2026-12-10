@@ -28,6 +28,7 @@ wp_id: 5189
 wp_link: "https://moduscarry.com/robert-pattinson-james-bond-dune/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
