@@ -5,7 +5,7 @@ seo_title: "Highest Paid Actors in America 2026: Pay, Deals, Projects"
 seo_description: "The highest paid actors in America for 2026: Adam Sandler leads Forbes, Chris Pratt tops TV at US$2m an episode. Full rankings, deals and 2027 slate."
 focus_keyword: "highest paid actors in america"
 permalink: "highest-paid-actors-in-america"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-10 22:30"
 celebrity: "Adam Sandler"
@@ -82,6 +82,15 @@ sources:
   - "https://deadline.com/2026/07/apples-the-morning-show-ending-season-5-1237000891/"
   - "https://fandomwire.com/denzel-washingtons-next-two-movies-will-earn-him-a-jaw-dropping-70-million/"
   - "https://www.cbr.com/highest-2-lowest-crime-remake-apple-tv-success-february-2026/"
+image: "images/2026-12-10-22-30-kw-us-america-actors.webp"
+image_alt: "Adam Sandler: Highest Paid Actors in America 2026: Who Earns the Most and How"
+image_credit: "Image: <a href=\"https://www.aol.com/articles/adam-sandler-highest-paid-actor-010816598.html\" rel=\"nofollow noopener\">aol.com</a> (cropped)"
+wp_media_id: 5225
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-10-22-30-kw-us-america-actors-768x432.webp"
+wp_id: 5226
+wp_link: "https://moduscarry.com/highest-paid-actors-in-america/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
@@ -195,6 +204,7 @@ sources:
 ### Scarlett Johansson
 
 <!-- photo: Scarlett Johansson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg/1920px-Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Scarlett Johansson" loading="lazy" style="max-width:100%;max-height:520px;height:auto;border-radius:6px"><figcaption style="font-size:12px;color:#666">Scarlett Johansson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Berlination" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 4th, US$43m net, US$50m gross (the top-earning actress)</li><li>Born in Manhattan, New York, in 1984</li><li>Main money source: franchise films, producing (These Pictures) and her skincare brand The Outset</li></ul>
 
