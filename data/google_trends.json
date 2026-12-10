@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-10T09:48:18+00:00",
+ "updated": "2026-12-10T10:19:54+00:00",
  "terms": [
+  {
+   "term": "australia national cricket team vs new zealand national cricket team",
+   "countries": [
+    "Australia",
+    "UK"
+   ],
+   "traffic": 20000,
+   "news": [
+    {
+     "title": "LIVE BLOG: Kiwi dig in after Rocchiccioli denied first wicket",
+     "url": "https://www.cricket.com.au/news/4620455/live-blog-scores-highlights-wicket-replays-updates-latest-news-australia-new-zealand-first-test-xi-perth-stadium-baggy-green-cap-presentations-jack-clayton-pat-cummins-tom-latham",
+     "source": "cricket.com.au"
+    },
+    {
+     "title": "'Classy' Cummins makes haters look silly... but issue lingers; 'Root-like' Aussie exposes team chasm",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-2026-australia-vs-new-zealand-first-test-day-2-talking-points-pat-cummins-standing-ovation-jack-clayton-hundred-on-debut/k74nkaztwa3k11k0n4zobfo8j",
+     "source": "Fox Sports"
+    },
+    {
+     "title": "Australia vs NZ LIVE: Debutant strikes late after DRS controversy, New Zealand frustrate Australia in Perth",
+     "url": "https://www.brisbanetimes.com.au/sport/cricket/australia-vs-nz-live-jack-clayton-bats-on-after-century-as-black-caps-chase-wickets-on-day-two-20261210-p61l9w.html?post=p5blb5",
+     "source": "Brisbane Times"
+    }
+   ]
+  },
   {
    "term": "denza",
    "countries": [
@@ -43,9 +68,9 @@
      "source": "DMI"
     },
     {
-     "title": "Sne nok til kælken? Her kan du måske lege i sneen mandag",
-     "url": "https://www.dr.dk/nyheder/vejret/sne-nok-til-kaelken-her-kan-du-maaske-lege-i-sneen-mandag",
-     "source": "dr.dk"
+     "title": "DMI: Store mængder sne på vej – landet bliver delt i to | Vejret | Nyheder",
+     "url": "https://www.bt.dk/vejret/dmi-store-maengder-sne-paa-vej--landet-bliver-delt-i-to?gaa_at=eafs&gaa_n=AWgc1ePcq3Mzl298GPLN6erJU6lkwjLeqETgwnWimCVwJI9PHQFYVMahbZ2S&gaa_ts=6b1a804d&gaa_sig=Pg3BP0QccXLaeoOuvMwsngAaEYroCxYi6p7qK2T1Ez0-ZMMilW_7673WUrj9UJqmNdDLD4ZPnobjXJbeiginqg%3D%3D",
+     "source": "B.T."
     }
    ]
   },
@@ -58,7 +83,7 @@
    "news": [
     {
      "title": "Politi advarer: Har 'særligt fokus' | Krimi | Nyheder",
-     "url": "https://www.bt.dk/krimi/politi-advarer-har-saerligt-fokus?gaa_at=eafs&gaa_n=AWgc1eNPEMw68GsynDKfaAt64JvQYjf0Wwl7qnLE8bEnHip2s5r8MzPra_JE&gaa_ts=6b1a78e5&gaa_sig=UzLefa6cPHUFHmM_BZK-ld35Wq4ZUOSGAMIqVOONx9FQTyV-tv-1mPJiiyLSsswE2fB9zmAWbE1jplTDf9QxKQ%3D%3D",
+     "url": "https://www.bt.dk/krimi/politi-advarer-har-saerligt-fokus?gaa_at=eafs&gaa_n=AWgc1eM1vXzofF_YeT_K2jvXGkXd4B8DEjA1ZfYrO67X-ERLG6nK__EMBiiQ&gaa_ts=6b1a804d&gaa_sig=vYKYMRbyhWf3Yn4SnwizJSIVSuze0vd5EKkR1h-M1wm8ZkZ5RCrsANRJ4zZ57tYKi_sqoso3bfY3Zj8o9ptrFg%3D%3D",
      "source": "B.T."
     },
     {
@@ -98,159 +123,15 @@
    ]
   },
   {
-   "term": "university of strathclyde",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "University buildings evacuated over potentially hazardous material",
-     "url": "https://www.bbc.co.uk/news/articles/cwzr5x3xv2lmo",
-     "source": "BBC"
-    },
-    {
-     "title": "University evacuated and roads closed over potential lab ‘hazard’",
-     "url": "https://www.independent.co.uk/news/uk/home-news/strathclyde-university-fire-evacuation-glasgow-b3100152.html",
-     "source": "The Independent"
-    },
-    {
-     "title": "Strathclyde University 'evacuated' as police and fire engines lock down Glasgow city centre",
-     "url": "https://www.dailystar.co.uk/news/latest-news/strathclyde-university-evacuation-incident-emergency-37962161",
-     "source": "Daily Star"
-    }
-   ]
-  },
-  {
-   "term": "euroinvestor",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Millionærklubben: Friske regnskaber og rente-nyt sætter dagsorden",
-     "url": "https://www.euroinvestor.dk/millionaerklubben/millionaerklubbenfriske-regnskaber-og-rente-nyt-saetter-dagsorden?gaa_at=eafs&gaa_n=AWgc1ePBLiFdjz47-O0GSLX0KnWmQ9NwxXqgnmUvJ04sEElcn-iYmSTnIV8F&gaa_ts=6b1a7683&gaa_sig=szDFdUDAMDbK9PKqim8aF3GBVYyC7T5Fu4LeTPVWUAPkpZqFixFiH4plUAnmPTP79lPsJbyHt_oZYa-xhEpxUw%3D%3D",
-     "source": "Euroinvestor"
-    },
-    {
-     "title": "USA's centralbank hæver renten igen",
-     "url": "https://www.dr.dk/nyheder/udland/usa-s-centralbank-haever-renten-igen",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Seneste nyt om USA og amerikansk politik – følg med her | Internationalt | Samfund",
-     "url": "https://www.berlingske.dk/internationalt/seneste-nyt-om-usa-og-amerikansk-politik--foelg-med-her-29?gaa_at=eafs&gaa_n=AWgc1eMJYNhOPRk7UG0E8x5usy5rxqkBj9koGUlr9QPZuOcBEvYpnanqTUfk&gaa_ts=6b1a7683&gaa_sig=nKSBT2SoHUOTe94j6lmkp-fhUGHqnf-IClvY6qD5dWTLoAI-1oJ1WBsYkZpToSrd4vwXwrNkxFpat6V_rcpzzw%3D%3D",
-     "source": "Berlingske"
-    }
-   ]
-  },
-  {
-   "term": "kotor remake",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "The Rebooted Star Wars: Knights Of The Old Republic Remake Trailer Just Leaked And It Looks Fantastic",
-     "url": "https://press-start.com.au/news/playstation/2026/12/10/the-rebooted-star-wars-knights-of-the-old-republic-remake-trailer-just-leaked-and-it-looks-fantastic/",
-     "source": "Press Start Australia"
-    },
-    {
-     "title": "Star Wars: KOTOR Remake Gets Re-Revealed, And It's Coming To Xbox Game Pass",
-     "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-gets-re-revealed-and-its-coming-to-xbox-game-pass",
-     "source": "Pure Xbox"
-    },
-    {
-     "title": "Multiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026",
-     "url": "https://www.gematsu.com/2026/12/multiple-disney-owned-ip-game-trailers-registered-in-eidr-ahead-of-the-game-awards-2026",
-     "source": "Gematsu"
-    }
-   ]
-  },
-  {
-   "term": "jonbenet ramsey",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Wild new theories emerge in JonBenét drama",
-     "url": "https://www.news.com.au/entertainment/tv/wild-new-theories-emerge-in-jonbent-ramsey-true-crime-drama/news-story/274ffd6d2905db0243c40b03eda77634",
-     "source": "News.com.au"
-    },
-    {
-     "title": "All the evidence in the JonBenét Ramsey case — and what it reveals — as Netflix revisits her story",
-     "url": "https://www.yahoo.com/news/us/article/all-the-evidence-in-the-jonbenet-ramsey-case--and-what-it-reveals--as-netflix-revisits-her-story-002947787.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Where Is Burke Ramsey Now? JonBenét Ramsey’s Brother Speaks Out Ahead of a New Netflix Series",
-     "url": "https://www.biography.com/crime/a74651322/burke-ramsey-jonbenet-brother",
-     "source": "Biography: Historical and Celebrity Profiles"
-    }
-   ]
-  },
-  {
-   "term": "australia national cricket team vs new zealand national cricket team",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Australia vs New Zealand LIVE: First Test, day two, Perth - cricket score & radio commentary",
-     "url": "https://www.bbc.co.uk/sport/cricket/live/cklye2nyxnl7t",
-     "source": "BBC"
-    },
-    {
-     "title": "Clayton's century on debut from the Hussey playbook",
-     "url": "https://www.cricinfo.com/story/jack-clayton-tons-up-on-test-debut-the-michael-hussey-way-1566250",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "Unlikely hero keeps Black Caps in the hunt on day one of first test against Australia after Matt Henry injury blow",
-     "url": "https://www.stuff.co.nz/sport/361064947/unlikely-hero-keeps-black-caps-hunt-first-test-against-australia-after-injury-blow",
-     "source": "Stuff"
-    }
-   ]
-  },
-  {
-   "term": "kjell inge røkke",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Aker faller etter stans i Nscale-prosjekt",
-     "url": "https://e24.no/boers-og-finans/i/9BO7bq/oslo-boers-aapner-ned",
-     "source": "E24"
-    },
-    {
-     "title": "Nscale pauser utbygging av datasenter i USA",
-     "url": "https://www.dn.no/nscale-pauser-utbygging-av-gigantdatasenter-i-usa/2-1-2086849",
-     "source": "Dagens Næringsliv"
-    },
-    {
-     "title": "Elon Musk etter Nscale-stansen: – Lite håp",
-     "url": "https://www.finansavisen.no/teknologi/2026/12/10/8402342/elon-musk-etter-nscale-stansen-lite-hap",
-     "source": "Finansavisen"
-    }
-   ]
-  },
-  {
    "term": "nora mørk",
    "countries": [
     "Denmark"
    ],
-   "traffic": 500,
+   "traffic": 1000,
    "news": [
     {
      "title": "Kæmpe vægt-drama: 'Ubehageligt - hører ingen steder hjemme' | Håndbold | Sport",
-     "url": "https://www.bt.dk/haandbold/kaempe-vaegt-drama-ubehageligt-hoerer-ingen-steder-hjemme?gaa_at=eafs&gaa_n=AWgc1ePSJk1yq8M4FZXudeDFrEkEdajGUKWfwOae7FvDsUsJ_driwJcbpxYs&gaa_ts=6b1a77f3&gaa_sig=wvzCU_C9onN17SeZECucHADq754uovGpWbQ-eTtaPQd4fCq9VtoqixFB_W6fgKVTpwnue3n4w_pq7lS9eLhRSQ%3D%3D",
+     "url": "https://www.bt.dk/haandbold/kaempe-vaegt-drama-ubehageligt-hoerer-ingen-steder-hjemme?gaa_at=eafs&gaa_n=AWgc1eOH4IOWioYOsZzsAm6XTd4SjQVFjMI2cISCYKOFXcoHN4OfWcV1cSwn&gaa_ts=6b1a7f1b&gaa_sig=ijahF9Tl8gOg2vXudFjz6QExA8YdIX4mws8SCTD55s0DAN6jCi3OlfWR9AOS1ZJsE_9bK0NQdOkfJyrgh_mLZg%3D%3D",
      "source": "B.T."
     },
     {
@@ -266,26 +147,26 @@
    ]
   },
   {
-   "term": "holger rune",
+   "term": "euroinvestor",
    "countries": [
     "Denmark"
    ],
-   "traffic": 500,
+   "traffic": 1000,
    "news": [
     {
-     "title": "Holger Rune med nyt tiltag: Lejligheden stank af fisk",
-     "url": "https://ekstrabladet.dk/sport/anden_sport/tennis/holger-rune-med-nyt-tiltag-lejligheden-stank-af-fisk/11380031",
-     "source": "Ekstra Bladet"
+     "title": "USA's centralbank hæver renten igen",
+     "url": "https://www.dr.dk/nyheder/udland/usa-s-centralbank-haever-renten-igen",
+     "source": "dr.dk"
     },
     {
-     "title": "Voldsom stank i lejligheden: 'Jeg skulle lige sluge den' | Tennis | Sport",
-     "url": "https://www.bt.dk/tennis/voldsom-stank-i-lejligheden-jeg-skulle-lige-sluge-den?gaa_at=eafs&gaa_n=AWgc1eP-Q7vGk3QEYabsjfYUp35uMlIYgpYBelmxnB2Ta42LZHEUPmIqQqk2&gaa_ts=6b1a7830&gaa_sig=TSEi1KyN41ALafEHOX3pd1O4eYjtVP8p9UvgkAe3av2MPS2ZrhX9zdHW3MGVkjn024LoolBogwzS7rPd_u1_dw%3D%3D",
-     "source": "B.T."
+     "title": "Trumps assistent sender usædvanlig mail til Fed-medlemmer",
+     "url": "https://www.euroinvestor.dk/nyheder/trumps-assistent-sender-usaedvanlig-mail-til-fed-medlemmer?gaa_at=eafs&gaa_n=AWgc1ePryikruTKVKkiEguN4QYQhMQYW60TLLbOUL8-fCXrgS6mg8hMKa73y&gaa_ts=6b1a7f1b&gaa_sig=0gFtMxXNj-RDnHddApTutfU52hyXEKZ991TeUJZpcmmOsBZInaFux-grkzNp6a2_Vjd4ByfvtwtKH4MlCG62Bg%3D%3D",
+     "source": "Euroinvestor"
     },
     {
-     "title": "Rune reveals chat with Beckham after Achilles injury",
-     "url": "https://www.tntsports.co.uk/tennis/holger-rune-david-beckham-achilles-advice-recovery_sto23363153/story.shtml",
-     "source": "TNT Sports"
+     "title": "Trods massivt pres fra Trump: USA sætter renten op | Økonomi | Business",
+     "url": "https://www.berlingske.dk/oekonomi/trods-massivt-pres-fra-trump-usa-saetter-renten-op?gaa_at=eafs&gaa_n=AWgc1eOGZooFD6XsimqFm5ibp2T1xquAAn-L19i4DixPqg1olptIzRw4hc9A&gaa_ts=6b1a7f1b&gaa_sig=6Ods-tYXIEqqMS5dmrS9W01zjYqXmSoRWbP3eEALeBsf7jxnpCQsSSoRa-LY71XLI2kDsljm8oechSb7JE2N-Q%3D%3D",
+     "source": "Berlingske"
     }
    ]
   },
@@ -295,7 +176,7 @@
     "Australia",
     "Canada"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
      "title": "‘Frasier’ star says cast staged ‘heartbreaking’ intervention for Kelsey Grammer at height of sitcom fame",
@@ -315,26 +196,189 @@
    ]
   },
   {
-   "term": "yoshua bengio",
+   "term": "chatgpt down",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "OpenAI investigates ChatGPT and Codex Web errors",
+     "url": "https://breakingthenews.net/Article/OpenAI-investigates-ChatGPT-and-Codex-Web-errors/67741164",
+     "source": "Breakingthenews.net"
+    },
+    {
+     "title": "It's not just you, ChatGPT is down",
+     "url": "https://www.androidpolice.com/its-not-just-you-chatgpt-is-down/",
+     "source": "Android Police"
+    },
+    {
+     "title": "Is OpenAI Down? Users Report Problems, According to Downdetector",
+     "url": "https://news.jkn.co.kr/editions/english/post/1156660",
+     "source": "재경일보"
+    }
+   ]
+  },
+  {
+   "term": "holger rune",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Clara Tauson reagerer på chok-interview: - Meget grænseoverskridende",
+     "url": "https://ekstrabladet.dk/sport/anden_sport/tennis/clara-tauson-reagerer-paa-chok-interview-meget-graenseoverskridende/11379116",
+     "source": "Ekstra Bladet"
+    },
+    {
+     "title": "Rune reagerer på chok-interview: Skrev med det samme",
+     "url": "https://ekstrabladet.dk/sport/anden_sport/tennis/chok-interview-gaar-verden-rundt-rune-skrev-til-monfils-med-det-samme/11379037",
+     "source": "Ekstra Bladet"
+    },
+    {
+     "title": "Åbner op om skilsmisse: - Han vil have mig tilbage",
+     "url": "https://ekstrabladet.dk/sport/anden_sport/tennis/aabner-op-om-skilsmisse-han-vil-have-mig-tilbage/11373904",
+     "source": "Ekstra Bladet"
+    }
+   ]
+  },
+  {
+   "term": "casa sky high helicopters grounded",
    "countries": [
     "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "'Godfather' of AI issues stark warning after swathe of cyber attacks",
-     "url": "https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322",
+     "title": "Helicopter company appeals permanent grounding decision by CASA",
+     "url": "https://www.abc.net.au/news/2026-12-10/helicopter-company-allegedly-flew-while-suspended/107483858",
      "source": "ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
-     "title": "Australia can’t regulate AI alone. It has to put pressure on Trump",
-     "url": "https://www.crikey.com.au/2026/12/10/cyberattacks-artificial-intelligence-ai-regulation-trump-vatican/",
-     "source": "Crikey"
+     "title": "‘Serious and imminent risk’: CASA bans helicopter firm serving Rio Tinto, Glencore",
+     "url": "https://www.theaustralian.com.au/business/aviation/fortescue-helicopters-stripped-of-commercial-licence-for-alleged-safety-breaches/news-story/d6e78b16bc1dc779230fdd65b86c8dc5",
+     "source": "The Australian"
     },
     {
-     "title": "Don’t let AI checkout our data",
-     "url": "https://www.smh.com.au/national/nsw/don-t-let-ai-checkout-our-data-20261209-p61ky7.html",
+     "title": "CASA cancels Sky High Helicopters certificates after alleged flights during suspension",
+     "url": "https://tradersunion.com/news/regulators/show/4643121-casa-cancels-sky-high-helicopters-certificates/",
+     "source": "Traders Union"
+    }
+   ]
+  },
+  {
+   "term": "ricky ponting",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "'Glad he told his story': Cummins open to Bancroft Test comeback",
+     "url": "https://www.cricket.com.au/news/4620481/pat-cummins-cameron-bancroft-test-comeback-australia-new-zealand-perth-press-conference-sandpapergate",
+     "source": "cricket.com.au"
+    },
+    {
+     "title": "‘Really disappointing’: Cummins booed by fans as CA to consider Sandpaper ban apologies",
+     "url": "https://www.smh.com.au/sport/cricket/enormous-price-greenberg-says-ca-would-consider-apology-compo-for-sandpapergate-bans-20261209-p61l6i.html",
      "source": "SMH.com.au"
+    },
+    {
+     "title": "Lehmann calls for fans to back Aussie Test team after Cummins booed in Perth",
+     "url": "https://www.abc.net.au/news/2026-12-10/pat-cummins-booed-perth-stadium-new-zealand-test/107481698",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    }
+   ]
+  },
+  {
+   "term": "carrie bickmore",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "‘Shafted’: Radio duo’s teary final show",
+     "url": "https://www.news.com.au/entertainment/tv/radio/carrie-bickmore-and-tommy-little-break-down-on-air-during-final-radio-show/news-story/928f95a8f53b95ce9845dd24ad9cd420",
+     "source": "News.com.au"
+    },
+    {
+     "title": "Carrie, Tommy seen fighting in street",
+     "url": "https://www.thechronicle.com.au/entertainment/television/carrie-bickmore-and-tommy-little-clash-on-final-road-tour-after-secret-radio-defection/news-story/947b16551475a1457c7292dc7a891362",
+     "source": "Toowoomba Chronicle"
+    }
+   ]
+  },
+  {
+   "term": "playstation wrapped",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more",
+     "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+     "source": "PlayStation.Blog"
+    },
+    {
+     "title": "Astro Bot Is Coming To PlayStation Plus Extra/Deluxe",
+     "url": "https://press-start.com.au/news/playstation/2026/12/10/astro-bot-is-coming-to-playstation-plus-extra-deluxe/",
+     "source": "Press Start Australia"
+    },
+    {
+     "title": "PS Plus getting one of the greatest games of the PS5 era for free – and that's only one of nine top-notch PlayStation 5, PS5 Pro and PS4 games to expect",
+     "url": "https://www.t3.com/tech/gaming/ps-plus-getting-one-of-the-greatest-games-of-the-ps5-era-for-free",
+     "source": "T3"
+    }
+   ]
+  },
+  {
+   "term": "court",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Meta loses fight in EU data dispute, court confirms EU regulatory power",
+     "url": "https://www.reuters.com/world/meta-loses-court-fight-data-spat-with-eu-antitrust-regulators-2026-12-10/",
+     "source": "Reuters"
+    },
+    {
+     "title": "Meta loses appeal against EU's ban on targeted advertising",
+     "url": "https://www.dw.com/en/meta-loses-appeal-against-eus-ban-on-targeted-advertising/a-80179087",
+     "source": "DW.com"
+    },
+    {
+     "title": "Meta Loses Top Court Spat Over EU’s Antitrust Document Demands",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/meta-loses-top-court-spat-over-eu-s-antitrust-document-demands",
+     "source": "Bloomberg.com"
+    }
+   ]
+  },
+  {
+   "term": "neil jones",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Strictly veteran announces decision to quit show after 11 years",
+     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/neil-jones-leaves-strictly-b3100175.html",
+     "source": "The Independent"
+    },
+    {
+     "title": "Strictly's Neil Jones quits show after 11 years as fans fume 'he deserved better'",
+     "url": "https://www.walesonline.co.uk/lifestyle/tv/strictlys-neil-jones-quits-show-35035380",
+     "source": "Wales Online"
+    },
+    {
+     "title": "Strictly Come Dancing star quits BBC show: 'It's time to hang up my dancing shoes'",
+     "url": "https://uk.news.yahoo.com/strictly-come-dancing-star-quits-091800709.html",
+     "source": "Yahoo News UK"
     }
    ]
   },
@@ -346,38 +390,38 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Inside Sally Lindsay's romance with 'sexy' famous partner who she works with",
-     "url": "https://www.dailystar.co.uk/showbiz/inside-sally-lindsays-romance-sexy-37959533",
-     "source": "Daily Star"
+     "title": "Sally Lindsay Explains Her Marriage to Steve White",
+     "url": "https://demokratis.co.id/en/sally-lindsay-steve-white-marriage",
+     "source": "Demokratis.co.id"
     },
     {
      "title": "Madame Blanc star Sally Lindsay reveals frank reason for marrying famous husband",
      "url": "https://www.mirror.co.uk/3am/celebrity-news/madame-blanc-star-sally-lindsay-37958493",
      "source": "The Mirror"
+    },
+    {
+     "title": "Inside Sally Lindsay's romance with 'sexy' famous partner who she works with",
+     "url": "https://www.dailystar.co.uk/showbiz/inside-sally-lindsays-romance-sexy-37959533",
+     "source": "Daily Star"
     }
    ]
   },
   {
-   "term": "navi pillay",
+   "term": "camilla herrem",
    "countries": [
-    "UK"
+    "Norway"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Former ICC judge Navi Pillay to collect Nobel Peace Prize in Oslo",
-     "url": "https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204",
-     "source": "DW.com"
+     "title": "Camilla Herrem fortel om tukling med ballen før kamp i handball",
+     "url": "https://www.nrk.no/sport/camilla-herrem-fortel-om-tukling-med-ballen-for-kamp-i-handball-1.18093107",
+     "source": "NRK"
     },
     {
-     "title": "South Africans see Nobel Peace Prize as 'a win over Trump', laureate Pillay says",
-     "url": "https://www.reuters.com/world/europe/south-africans-see-nobel-peace-prize-a-win-over-trump-laureate-pillay-says-2026-12-09/",
-     "source": "Reuters"
-    },
-    {
-     "title": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
-     "url": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza",
-     "source": "Al Jazeera"
+     "title": "– Kanskje verdens beste i en alder av 40",
+     "url": "https://www.tv2.no/sport/ekspertene-splittes-kanskje-verdens-beste/19471701/",
+     "source": "TV 2"
     }
    ]
   },
@@ -437,19 +481,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "CNA Explains: BTS resale tickets voided – is scalping legal and what can affected buyers do?",
-     "url": "https://www.channelnewsasia.com/singapore/cna-explains-bts-resale-tickets-voided-scalping-legal-buyers-6666791",
-     "source": "CNA"
+     "title": "What's on sale on Ticketmaster today? Bruno Mars, Backstreet Boys and Ella Langley sale times",
+     "url": "https://www.nacionale.com/en/articles/ticketmaster-uk-what-tickets-go-on-sale-today-bruno-mars-backstreet-boys-ella-langley",
+     "source": "Nacionale"
     },
     {
-     "title": "From former K-pop ‘hater’ to last-minute VIP ticket holder for Arirang concert",
-     "url": "https://www.straitstimes.com/life/entertainment/from-former-k-pop-hater-to-last-minute-vip-ticket-holder-for-arirang-concert",
-     "source": "The Straits Times"
+     "title": "Ella Langley Extends The Dandelion Tour With New 2027 Shows",
+     "url": "https://www.billboard.com/music/country/ella-langley-extends-dandelion-tour-new-shows-2027-dates-1236393844/",
+     "source": "Billboard"
     },
     {
-     "title": "Live Nation Cancels BTS Tickets in Singapore Over Scalping",
-     "url": "https://demokratis.co.id/en/livenation-cancels-bts-tickets-singapore",
-     "source": "Demokratis.co.id"
+     "title": "Grammy-nominated hitmaker Ella Langley of ‘Choosin’ Texas’ fame to make Sacramento stop",
+     "url": "https://www.sacbee.com/entertainment/article318385226.html",
+     "source": "Sacramento Bee"
     }
    ]
   },
@@ -461,14 +505,14 @@
    "traffic": 200,
    "news": [
     {
-     "title": "(+) Kritisk til Optimera-oppkjøp: – Ikke bra",
-     "url": "https://www.bygg.no/byggevare-byggevarer-mestergruppen/kritisk-til-optimera-oppkjop-ikke-bra/2981406",
-     "source": "Bygg.no"
-    },
-    {
      "title": "Mestergruppen inngår avtale om å kjøpe Optimera fra Saint-Gobain",
      "url": "https://kommunikasjon.ntb.no/pressemelding/19171812/mestergruppen-inngar-avtale-om-a-kjope-optimera-fra-saint-gobain?publisherId=17847948&lang=no",
      "source": "NTB Kommunikasjon"
+    },
+    {
+     "title": "(+) Kritisk til Optimera-oppkjøp: – Ikke bra",
+     "url": "https://www.bygg.no/byggevare-byggevarer-mestergruppen/kritisk-til-optimera-oppkjop-ikke-bra/2981406",
+     "source": "Bygg.no"
     },
     {
      "title": "Ferd tar en stor jafs i byggevaremarkedet",
@@ -485,19 +529,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Slik fikk de budsjettet i havn: Kostet 18 milliarder kroner",
-     "url": "https://www.nrk.no/artikkel/slik-fikk-de-budsjettet-i-havn-kostet-18-milliarder-kroner-1535422",
+     "title": "Tonje Brenna har tidligere støttet MDGs iskantgrense",
+     "url": "https://e24.no/naeringsliv/i/wdejOo/tonje-brenna-har-tidligere-stoettet-mdgs-iskantgrense",
+     "source": "E24"
+    },
+    {
+     "title": "Støre i oljestrid: –⁠ Fullstendig feil",
+     "url": "https://www.vg.no/nyheter/i/Qrm4Bx/stoere-slaar-tilbake-i-oljestrid-fullstendig-feil",
+     "source": "VG"
+    },
+    {
+     "title": "Enighet om statsbudsjettet for 2027: MDGs flytting av iskantsonen hindrer ikke oljeaktivitet",
+     "url": "https://www.nrk.no/artikkel/mdgs-flytting-av-iskantsonen-hindrer-ikke-oljeaktivitet-1535172",
      "source": "NRK"
-    },
-    {
-     "title": "Harald Magnus Andreassen: – Nesten alt i avtalen er feil",
-     "url": "https://www.finansavisen.no/makro/2026/12/09/8402056/harald-magnus-andreassen-nesten-alt-i-avtalen-er-feil",
-     "source": "Finansavisen"
-    },
-    {
-     "title": "Offentlige Overføringer Og Subsidier Har økt Markant",
-     "url": "https://dinbedrift.no/offentlige-overforinger-og-subsidier-har-okt-markant/",
-     "source": "Dinbedrift.no"
     }
    ]
   },
@@ -509,19 +553,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Nicky Hilton’s Lobster Salad Controversy Explained",
-     "url": "https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Hotel heiress Nicky Hilton Rothschild has given us the world’s least relatable controversy",
-     "url": "https://www.businessinsider.com/nicky-hilton-nanny-lobster-salad-backlash-drama-2026-12",
-     "source": "Business Insider"
+     "title": "Even the Ivy is joining in on the Nicky Hilton-lobster salad discourse",
+     "url": "https://www.latimes.com/entertainment-arts/story/2026-12-09/nicky-hilton-lobster-salad-drama-the-ivy-reacts",
+     "source": "Los Angeles Times"
     },
     {
      "title": "Nicky Hilton’s lobster salad drama started with a conversation about manners. We asked etiquette experts to weigh in.",
      "url": "https://www.yahoo.com/entertainment/celebrity/article/nicky-hiltons-lobster-salad-drama-started-with-a-conversation-about-manners-we-asked-etiquette-experts-to-weigh-in-224439533.html",
      "source": "Yahoo"
+    },
+    {
+     "title": "Bethenny Frankel, Who Used to Be Nicky Hilton’s Nanny, Gives Her Take on the Lobster Salad Discourse",
+     "url": "https://people.com/bethenny-frankel-joins-nicky-hilton-lobster-salad-debate-with-video-12362163",
+     "source": "People.com"
     }
    ]
   },
@@ -569,26 +613,26 @@
    ]
   },
   {
-   "term": "in",
+   "term": "instagram",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-     "url": "https://www.bbc.com/news/articles/cw62pd2vdv0go",
-     "source": "BBC"
+     "title": "What users should know about Meta’s new ‘parent alerts’",
+     "url": "https://www.ctvnews.ca/sci-tech/article/what-users-should-know-about-metas-new-parent-alerts/",
+     "source": "CTV News"
     },
     {
-     "title": "Watch Nvidia Warns of 'Material' Fines, Cuts Jensen Huang’s Salary to $1",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-10/daybreak-europe-12-10-2026-video",
-     "source": "Bloomberg.com"
+     "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
+     "url": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/",
+     "source": "Facebook"
     },
     {
-     "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-     "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-     "source": "CNBC"
+     "title": "Ciara and Russell Wilson Warn Teens About Online Extortion, Urging Them To Tell a Trusted Adult and Seek Help Rather Than Face Blackmail Alone",
+     "url": "https://www.yahoo.com/news/us/articles/ciara-russell-wilson-warn-teens-214600673.html",
+     "source": "Yahoo"
     }
    ]
   },
@@ -617,50 +661,26 @@
    ]
   },
   {
-   "term": "내일 날씨",
+   "term": "china",
    "countries": [
-    "Canada"
+    "Australia"
    ],
-   "traffic": 200,
+   "traffic": 100,
    "news": [
     {
-     "title": "‘겨울왕국’ 진부령·한계령…강원 산지 눈폭탄(영상)",
-     "url": "https://www.newsis.com/view/NISX20261210_0003904361",
-     "source": "뉴시스"
+     "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+     "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+     "source": "The Guardian"
     },
     {
-     "title": "양양군, 대설 비상 1단계 가동 … 산간마을 선제 제설 돌입",
-     "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124109",
-     "source": "news.bbsi.co.kr"
+     "title": "China shows off latest robots, jets and drones at expo",
+     "url": "https://www.abc.net.au/news/2026-12-08/airshow-china-humanoid-robot-soldier-jets-drones/107473338",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
-     "title": "[내일날씨]불금 약속에 우산 챙겨야 할까?…비는 대부분 아침까지",
-     "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=518873",
-     "source": "뉴스워커"
-    }
-   ]
-  },
-  {
-   "term": "stock",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Options traders see historic earnings move for this Nvidia-linked giant",
-     "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
-     "source": "CNBC"
-    },
-    {
-     "title": "Oracle Stock Has Lost About Half Its Value in 2026. History Says What It Usually Does After Its December Earnings Report.",
-     "url": "https://www.theglobeandmail.com/investing/markets/markets-news/motley/9220099/oracle-stock-has-lost-about-half-its-value-in-2026-history-says-what-it-usually-does-after-its-december-earnings-report/",
-     "source": "The Globe and Mail"
-    },
-    {
-     "title": "Oracle’s $664 Billion Backlog Isn’t IOUs—$75 Billion Is Already Prepaid or Customer-Supplied",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-664-billion-backlog-isn-174548033.html",
-     "source": "Yahoo Finance"
+     "title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
+     "url": "https://www.reuters.com/world/china/china-unveils-new-submarine-hunting-capabilities-it-seeks-protect-aircraft-2026-12-08/",
+     "source": "Reuters"
     }
    ]
   },
@@ -696,86 +716,67 @@
    "traffic": 100,
    "news": [
     {
-     "title": "DOJ warns public schools could lose federal funding for hiding student gender transitions from parents",
-     "url": "https://www.foxnews.com/politics/doj-warns-public-schools-could-lose-federal-funding-hiding-student-gender-transitions-parents",
-     "source": "Fox News"
+     "title": "Qld government rocked by malicious cyber attack",
+     "url": "https://www.couriermail.com.au/news/queensland/qld-politics/queensland-justice-department-hit-by-malicious-cyber-attack-sparking-urgent-data-investigation/news-story/cad7dc8ed5ee9c9e40440961bed1da73",
+     "source": "The Courier Mail"
     },
     {
-     "title": "OLC Opinion Reinforces Parental Rights Under FERPA and PPRA: What K-12 Schools Need to Know",
-     "url": "https://www.mcguirewoods.com/client-resources/alerts/2026/12/olc-opinion-reinforces-parental-rights-under-ferpa-and-ppra-what-k-12-schools-need-to-know/",
-     "source": "McGuireWoods"
+     "title": "Queensland government investigates cyberattack",
+     "url": "https://www.smh.com.au/national/queensland-government-investigates-cyberattack-20261210-p61ljg.html",
+     "source": "SMH.com.au"
     },
     {
-     "title": "ASD hit with federal complaint about secretly gender-transitioning students",
-     "url": "https://alaskawatchman.com/2026/12/09/asd-faces-legal-action-for-gender-transitioning-students-without-telling-parents/",
-     "source": "Alaska Watchman"
+     "title": "Queensland justice department latest hit in latest cyberattack",
+     "url": "https://www.brisbanetimes.com.au/national/queensland/queensland-justice-department-latest-hit-in-latest-cyberattack-20261210-p61lj6.html",
+     "source": "Brisbane Times"
     }
    ]
   },
   {
-   "term": "carrie bickmore",
+   "term": "marco penge",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "‘Shafted’: Radio duo’s teary final show",
-     "url": "https://www.news.com.au/entertainment/tv/radio/carrie-bickmore-and-tommy-little-break-down-on-air-during-final-radio-show/news-story/928f95a8f53b95ce9845dd24ad9cd420",
-     "source": "News.com.au"
+     "title": "Ryder Cup hopeful Marco Penge announces another break from golf: \"I'm absolutely gutted\"",
+     "url": "https://www.golfmagic.com/tour/pga-tour/ryder-cup-hopeful-marco-penge-announces-another-break-golf-im-absolutely-gutted",
+     "source": "Golfmagic"
     },
     {
-     "title": "Carrie, Tommy seen fighting in street",
-     "url": "https://www.thechronicle.com.au/entertainment/television/carrie-bickmore-and-tommy-little-clash-on-final-road-tour-after-secret-radio-defection/news-story/947b16551475a1457c7292dc7a891362",
-     "source": "Toowoomba Chronicle"
+     "title": "PGA Tour star explains surprise omission from Ryder Cup warm-event",
+     "url": "https://www.todays-golfer.com/news-and-events/tour-news/marco-penge-team-cup-omission/",
+     "source": "Today's Golfer"
+    },
+    {
+     "title": "Marco Penge confirms why he’ll miss the start of the 2027 season, ‘I’m absolutely gutted’",
+     "url": "https://uk.sports.yahoo.com/news/marco-penge-confirms-why-ll-163000035.html",
+     "source": "Yahoo"
     }
    ]
   },
   {
-   "term": "playstation wrapped",
+   "term": "tyreek hill",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more",
-     "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
-     "source": "PlayStation.Blog"
+     "title": "Tyreek Hill suspended by NFL for rest of 2026 season for violating league's personal conduct policy",
+     "url": "https://www.bbc.co.uk/sport/american-football/articles/c9rkgpk1ky15o",
+     "source": "BBC"
     },
     {
-     "title": "Astro Bot Is Coming To PlayStation Plus Extra/Deluxe",
-     "url": "https://press-start.com.au/news/playstation/2026/12/10/astro-bot-is-coming-to-playstation-plus-extra-deluxe/",
-     "source": "Press Start Australia"
+     "title": "Free agent WR Tyreek Hill suspended for rest of 2026 season for violating personal conduct policy",
+     "url": "https://www.nfl.com/news/free-agent-wr-tyreek-hill-suspended-for-rest-of-2026-season-for-violating-personal-conduct-policy",
+     "source": "NFL.com"
     },
     {
-     "title": "The Mass Effect games are more accessible than ever as Sony adds the RPG trilogy to PlayStation Plus after EA's BioWare shutdown",
-     "url": "https://www.gamesradar.com/games/mass-effect/the-mass-effect-games-are-more-accessible-than-ever-as-sony-adds-the-rpg-trilogy-to-playstation-plus-after-eas-bioware-shutdown/",
-     "source": "GamesRadar+"
-    }
-   ]
-  },
-  {
-   "term": "mick gatto",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "‘Uncle Mick Gatto told me to give you a call’: Getting a Big Build job",
-     "url": "https://www.afr.com/work-and-careers/workplace/former-cfmeu-official-wiped-phone-as-police-raided-home-20261210-p61lb8",
-     "source": "AFR"
-    },
-    {
-     "title": "VIDEO: Mick Gatto's surprise appearance at the Big Build royal commission",
-     "url": "https://www.abc.net.au/news/2026-12-10/mick-gatto-surprise-appearance-big-build-royal-commission/107486522",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-    },
-    {
-     "title": "Underworld figure’s T-shirt says it all",
-     "url": "https://www.theaustralian.com.au/breaking-news/mick-gatto-pops-up-at-royal-commission-saying-dont-let-the-truth-get-in-the-way-of-a-good-story/news-story/fd79e110412f7f983c42b053ad9450f3",
-     "source": "The Australian"
+     "title": "NFL suspends WR Tyreek Hill for rest of season for violating personal conduct policy - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7091758/2026/12/09/tyreek-hill-suspended-2026-season/",
+     "source": "The New York Times"
     }
    ]
   },
@@ -792,14 +793,14 @@
      "source": "Entertainment Focus"
     },
     {
-     "title": "Emmerdale announces special 'seven sins' week for 2027",
-     "url": "https://www.digitalspy.com/soaps/emmerdale/a74623561/emmerdale-announces-special-seven-sins-week-2027/",
-     "source": "Digital Spy"
+     "title": "Emmerdale reveals trailer for \"life-altering\" Seven Deadly Sins week to air in 2027",
+     "url": "https://www.radiotimes.com/tv/soaps/emmerdale/emmerdale-trailer-life-altering-seven-deadly-sins-week-newsupdate/",
+     "source": "Radio Times"
     },
     {
-     "title": "Huge Emmerdale names face death in horror week ahead that changes everything",
-     "url": "https://metro.co.uk/2026/12/10/huge-emmerdale-names-face-death-horror-week-ahead-changes-everything-29843794/",
-     "source": "Metro.co.uk"
+     "title": "Emmerdale reveals jaw-dropping 2027 twist as 'lives shattered' and death teased",
+     "url": "https://www.aol.co.uk/articles/emmerdale-reveals-jaw-dropping-2027-002420000.html",
+     "source": "AOL.co.uk"
     }
    ]
   },
@@ -828,98 +829,50 @@
    ]
   },
   {
-   "term": "bruno mars presale",
+   "term": "muhammad rizwan",
    "countries": [
     "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Bruno Mars announces 2027 UK and European 'The Romantic Tour' with Anderson .Paak and Janelle Monáe",
-     "url": "https://www.nme.com/news/music/bruno-mars-announces-2027-uk-european-romantic-tour-with-anderson-paak-janelle-monae-buy-tickets-3977602",
-     "source": "NME"
-    },
-    {
-     "title": "Bruno Mars completes Etihad's biggest ever concert season",
-     "url": "https://www.mancity.com/news/club/bruno-mars-etihad-concert-dates-63931881",
-     "source": "Manchester City FC"
-    },
-    {
-     "title": "Bruno Mars Adds 2027 Stadium Shows in Dublin, Edinburgh and Manchester",
-     "url": "https://ftnnews.com/travel-news/mice/bruno-mars-adds-2027-stadium-shows-in-dublin-edinburgh-and-manchester/",
-     "source": "FTN news"
-    }
-   ]
-  },
-  {
-   "term": "katie taylor",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Stars congratulate Katie Taylor on Lifetime Achievement Award",
-     "url": "https://www.bbc.co.uk/sport/boxing/videos/cmkg50ng9rwyo",
+     "title": "Rizwan claims Pakistan police seized his phone in London",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/cm8e01j70jw3o",
      "source": "BBC"
     },
     {
-     "title": "Thursday's Sports Update",
-     "url": "https://www.kfmradio.com/news/sports/thursdays-sports-update11/",
-     "source": "Kfm Radio"
+     "title": "‘He is still unaware why he is being summoned, phone remains in custody,’ claims Mohammad Rizwan’s lawyer",
+     "url": "https://thecurrent.pk/he-is-still-unaware-why-he-is-being-summoned-phone-remains-in-custody-claims-mohammad-rizwans-lawyer/",
+     "source": "The Current"
     },
     {
-     "title": "Katie Taylor to receive Lifetime Achievement award at BBC Sports Personality of the Year",
-     "url": "https://www.the42.ie/katie-taylor-bbc-7253982-Dec2026/",
-     "source": "The 42"
+     "title": "Rizwan alleges police official seized his phone at London hotel after Lord’s Test",
+     "url": "https://www.dawn.com/news/2050315/rizwan-alleges-police-official-seized-his-phone-at-london-hotel-after-lords-test",
+     "source": "Dawn"
     }
    ]
   },
   {
-   "term": "peter mcdougall",
+   "term": "rasmus wallbridge",
    "countries": [
-    "UK"
+    "Norway"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Peter McDougall obituary: Screenwriter who chronicled Scotland's hard men",
-     "url": "https://www.bbc.com/news/articles/cvgm3qvgl8eo",
-     "source": "BBC"
+     "title": "Ble lurt av bestevennen: –⁠ Jeg flyktet derfra",
+     "url": "https://www.vg.no/rampelys/i/KLy5l5/rasmus-wallbridge-forteller-om-tv-skandalen-jeg-var-helt-ferdig",
+     "source": "VG"
     },
     {
-     "title": "Scottish acting stars unite to bring Peter McDougall’s lost pirate screenplay to life",
-     "url": "https://www.scottishnews.com/articles/scottish-acting-stars-unite-to-bring-peter-mcdougalls-lost-pirate-screenplay-to-life",
-     "source": "ScottishNews.com"
+     "title": "Han ble rundlurt i en reality-serie. Nå gir han sin versjon.",
+     "url": "https://www.aftenposten.no/verden/i/ezKQmg/rasmus-wallbridge-i-alle-elsker-rasmus-sier-han-foelte-skam-over-aa-bli-lurt",
+     "source": "Aftenposten"
     },
     {
-     "title": "Fearless Scottish TV writer whose early work was banned by BBC dies",
-     "url": "https://www.greenocktelegraph.co.uk/news/26804783.peter-mcdougall-fearless-scottish-tv-writer-dies-aged-79/",
-     "source": "Greenock Telegraph"
-    }
-   ]
-  },
-  {
-   "term": "capital radio",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Maceo Parker: 7 Essential Songs and Where to Stream Them",
-     "url": "https://www.nytimes.com/2026/12/02/arts/music/maceo-parker-songs-stream.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Funeral plans announced for saxophonist Maceo Parker",
-     "url": "https://wcti12.com/news/local/funeral-plans-announced-for-saxophonist-maceo-parker",
-     "source": "WCTI"
-    },
-    {
-     "title": "James Brown, Prince and the joy of Groove Is in the Heart: 10 tracks that made Maceo Parker a titan of funk",
-     "url": "https://www.theguardian.com/music/2026/dec/03/maceo-parker-james-brown-prince-groove-is-in-the-heart-funk",
-     "source": "The Guardian"
+     "title": "Toppsjef går av etter TV-skandale",
+     "url": "https://www.kampanje.com/medier/dansk-tv-2-sjef-gar-av-etter-tv-skandale/1047818",
+     "source": "Kampanje"
     }
    ]
   },
@@ -941,9 +894,9 @@
      "source": "l-a.no"
     },
     {
-     "title": "Blir kalt «Drammens Bonnie Blue». Nå skal hun være med på Paradise Hotel",
-     "url": "https://www.dt.no/blir-kalt-drammens-bonnie-blue-na-skal-hun-vare-med-pa-paradise-hotel/s/80-57-79707",
-     "source": "Drammens Tidende"
+     "title": "– Jeg er forberedt på at det blir delte meninger om meg",
+     "url": "https://www.varden.no/kultur/n/ARlaX3/amanda-23-fra-skien-paa-paradise-folk-vil-nok-ha-ulike-meninger-om-meg",
+     "source": "varden.no"
     }
    ]
   },
@@ -972,30 +925,6 @@
    ]
   },
   {
-   "term": "iran",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Live - Trump hints at strike on Iran’s Pickaxe Mountain, Netanyahu calls for regime change",
-     "url": "https://www.iranintl.com/en/liveblog/202612052272",
-     "source": "Iran International"
-    },
-    {
-     "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
-     "url": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
-     "source": "CNBC"
-    }
-   ]
-  },
-  {
    "term": "epx",
    "countries": [
     "Denmark"
@@ -1013,8 +942,8 @@
      "source": "tv2.dk"
     },
     {
-     "title": "Ny epx-aftale tegner et billede af en stærk, praksisnær uddannelse",
-     "url": "https://via.ritzau.dk/pressemeddelelse/15341189/ny-epx-aftale-tegner-et-billede-af-en-staerk-praksisnaer-uddannelse?publisherId=90398&lang=da",
+     "title": "Danske Rederier: Kæmpe potentiale i ny ungdomsuddannelse",
+     "url": "https://via.ritzau.dk/pressemeddelelse/15341517/danske-rederier-kaempe-potentiale-i-ny-ungdomsuddannelse?publisherId=13559417&lang=da",
      "source": "Via Ritzau"
     }
    ]
@@ -1033,12 +962,12 @@
     },
     {
      "title": "Fru general­­sekretær | Udland | Samfund",
-     "url": "https://www.weekendavisen.dk/udland/fru-generalsekretaer?gaa_at=eafs&gaa_n=AWgc1ePoLKPIU841FKwGSqRkYKckkZJbbMWCIbi0mEKJP4FEfA7-ZueUGP5a&gaa_ts=6b1a78e6&gaa_sig=bM95gg8C_N46grjsKz23_j9Ajn2vCS9sKBbu7w8jgBMbVeOXd0Ik4JW-quSE1YzmiHaAMgN-ZfYmSSP_VmOkng%3D%3D",
+     "url": "https://www.weekendavisen.dk/udland/fru-generalsekretaer?gaa_at=eafs&gaa_n=AWgc1eM9VvxYd-h1Gk-x8jvB25A-sj7OameVVEHzVx9dTxTw9F0i4A3O0UwX&gaa_ts=6b1a7f1b&gaa_sig=A3e6uQew355DcEVeNgTC2GjabWtRws7lR-nFZrk8J2dqB7T09HlrBrWohl02H5kagloUEXimrojZrDIVmcLZEg%3D%3D",
      "source": "Weekendavisen"
     },
     {
      "title": "Hun nægter folkemord. Både Trump og Putin vil gøre hende til chef i FN | Internationalt | Samfund",
-     "url": "https://www.berlingske.dk/internationalt/hun-naegter-folkemord-baade-trump-og-putin-vil-goere-hende-til-chef-i-fn?gaa_at=eafs&gaa_n=AWgc1eN9-ioh8rs_d61B19gFT8beM9dywZd9fUKDufOhYrvluNKPzBMgYgBd&gaa_ts=6b1a78e6&gaa_sig=azv496QBeOM2jfKvl4ywIPAo2avGEzpSl4U-UIZNOjsDfGtF1zlMzaP3Nf7KTZaZwCDe26-4wizttdEOQuXunQ%3D%3D",
+     "url": "https://www.berlingske.dk/internationalt/hun-naegter-folkemord-baade-trump-og-putin-vil-goere-hende-til-chef-i-fn?gaa_at=eafs&gaa_n=AWgc1eOpnxXfimX5kNH3AkFEKRG93mZs7ZsPG7eG7uEXlCbwL_IseCgo0Egu&gaa_ts=6b1a7f1b&gaa_sig=au3RHu019IKsvflhNuStUcRDE2dBJT7uzB6ZLUT1j3tfmBzWLYxSjE7L5ZNWyIJig5cOjv_X8WffZK4eoQa6hQ%3D%3D",
      "source": "Berlingske"
     }
    ]
@@ -1064,6 +993,30 @@
      "title": "– Så er FCK på rampen til katastrofe",
      "url": "https://www.tipsbladet.dk/nyhed/superliga/saa-er-fck-paa-rampen-til-katastrofe",
      "source": "Tipsbladet.dk"
+    }
+   ]
+  },
+  {
+   "term": "environment canada",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Environment Canada forecasts a warmer-than-average winter across the country",
+     "url": "https://www.cbc.ca/news/climate/eccc-2026-winter-forecast-9.7452878",
+     "source": "CBC"
+    },
+    {
+     "title": "Environment and Climate Change Canada forecasts milder winter due to El Niño",
+     "url": "https://montreal.citynews.ca/2026/12/08/environment-and-climate-change-canada-forecasts-milder-winter-due-to-el-nino/",
+     "source": "CityNews Montreal"
+    },
+    {
+     "title": "If Montreal sees snow this holiday season, don't expect it to stick around for long: Environment Canada",
+     "url": "https://montrealgazette.com/news/super-el-nino-bringing-a-mild-wet-winter-to-southern-quebec/",
+     "source": "Montreal Gazette"
     }
    ]
   },
@@ -1099,14 +1052,14 @@
    "traffic": 100,
    "news": [
     {
-     "title": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
-     "url": "https://www.nbcnews.com/news/us-news/cousin-chinese-chef-killed-new-york-says-family-struggling-rcna613850",
-     "source": "NBC News"
-    },
-    {
      "title": "Why two teens charged with murder in NY subway beating may face very different fates",
      "url": "https://www.bbc.com/news/articles/ck1l02m5m7gyo",
      "source": "BBC"
+    },
+    {
+     "title": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
+     "url": "https://www.nbcnews.com/news/us-news/cousin-chinese-chef-killed-new-york-says-family-struggling-rcna613850",
+     "source": "NBC News"
     },
     {
      "title": "Opinion | Jacky Liang’s killing has revived my worst Covid-era fears",
@@ -1128,14 +1081,14 @@
      "source": "Google Cloud"
     },
     {
-     "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
-     "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
-     "source": "CNBC"
-    },
-    {
      "title": "Bringing the Gemini agent to businesses everywhere",
      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
      "source": "blog.google"
+    },
+    {
+     "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+     "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+     "source": "CNBC"
     }
    ]
   },
@@ -1147,19 +1100,43 @@
    "traffic": 100,
    "news": [
     {
-     "title": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
-     "source": "Bloomberg.com"
-    },
-    {
-     "title": "The price of gold today, Dec. 9, 2026 — and the best places to buy",
-     "url": "https://www.cnbc.com/select/the-price-of-gold-today-dec-9-2026/",
+     "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+     "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
      "source": "CNBC"
     },
     {
-     "title": "Gold and silver can ‘rally quite quickly’ once the Fed turns, says BNP Paribas Fortis' Gijsels",
-     "url": "https://www.kitco.com/news/article/2026-12-09/gold-and-silver-can-rally-quite-quickly-once-fed-turns-says-bnp-paribas",
+     "title": "A money-supply model says gold and silver still trade below fair value",
+     "url": "https://www.kitco.com/opinion/2026-12-08/money-supply-model-says-gold-and-silver-still-trade-below-fair-value",
      "source": "Kitco"
+    },
+    {
+     "title": "Gold Outlook 2026: Key Factors Shaping Gold Prices",
+     "url": "https://www.icicidirect.com/research/equity/finace/gold-outlook-2026",
+     "source": "ICICI Direct"
+    }
+   ]
+  },
+  {
+   "term": "in",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Convicted Idaho killer Bryan Kohberger to appear in court seeking judge’s removal as he tries to withdraw guilty plea",
+     "url": "https://www.cnn.com/2026/12/10/us/bryan-kohberger-idaho-murders-court",
+     "source": "CNN"
+    },
+    {
+     "title": "Man convicted of killing Idaho students want judge disqualified in his attempt to withdraw plea",
+     "url": "https://www.kxly.com/news/man-convicted-of-killing-idaho-students-want-judge-disqualified-in-his-attempt-to-withdraw-plea/article_3f0d4361-ef05-42f8-9f54-f3184a8f347e.html",
+     "source": "KXLY.com"
+    },
+    {
+     "title": "Kohberger post-conviction relief hearing Thursday",
+     "url": "https://idahonews.com/news/local/kohberger-post-conviction-relief-hearing-thursday",
+     "source": "KBOI"
     }
    ]
   }
