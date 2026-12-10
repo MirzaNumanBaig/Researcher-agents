@@ -91,8 +91,8 @@ wp_id: 5226
 wp_link: "https://moduscarry.com/highest-paid-actors-in-america/"
 wp_synced: publish
 seo_synced: 1
-update_pending: 0
 embed_checked: 1
+update_pending: "1"
 ---
 
 **Quick summary**
@@ -168,7 +168,7 @@ embed_checked: 1
 ### Adam Sandler
 
 <!-- photo: Adam Sandler -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Adam_Sandler_Jay_Kelly-33_%28cropped%29.jpg/1920px-Adam_Sandler_Jay_Kelly-33_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Adam Sandler" loading="lazy" style="max-width:100%;max-height:520px;height:auto;border-radius:6px"><figcaption style="font-size:12px;color:#666">Adam Sandler. Photo: <a href="https://commons.wikimedia.org/wiki/User:Berlination" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Adam_Sandler_Jay_Kelly-33_(cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Adam_Sandler_Jay_Kelly-33_%28cropped%29.jpg/1920px-Adam_Sandler_Jay_Kelly-33_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Adam Sandler" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Adam Sandler. Photo: <a href="https://commons.wikimedia.org/wiki/User:Berlination" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Adam_Sandler_Jay_Kelly-33_(cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 1st, US$48m net, US$60m gross</li><li>Born in Brooklyn, New York, in 1966; raised in Manchester, New Hampshire</li><li>Main money source: his Netflix film deals and his company Happy Madison Productions</li></ul>
 
@@ -183,7 +183,7 @@ embed_checked: 1
 ### Tom Cruise
 
 <!-- photo: Tom Cruise -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tom_Cruise_during_the_2025_Cannes_Film_Festival_03.jpg/1920px-Tom_Cruise_during_the_2025_Cannes_Film_Festival_03.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Tom Cruise" loading="lazy" style="max-width:100%;max-height:520px;height:auto;border-radius:6px"><figcaption style="font-size:12px;color:#666">Tom Cruise. Photo: <a href="https://commons.wikimedia.org/wiki/User:Gabriel_Hutchinson" rel="noopener">Gabriel Hutchinson</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Tom_Cruise_during_the_2025_Cannes_Film_Festival_03.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tom_Cruise_during_the_2025_Cannes_Film_Festival_03.jpg/1920px-Tom_Cruise_during_the_2025_Cannes_Film_Festival_03.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Tom Cruise" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Tom Cruise. Photo: <a href="https://commons.wikimedia.org/wiki/User:Gabriel_Hutchinson" rel="noopener">Gabriel Hutchinson</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Tom_Cruise_during_the_2025_Cannes_Film_Festival_03.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 2nd, US$46m net, US$54m gross</li><li>Born in Syracuse, New York, in 1962</li><li>Main money source: upfront fees plus a share of box office and home-entertainment revenue</li></ul>
 
@@ -196,7 +196,7 @@ embed_checked: 1
 ### Mark Wahlberg
 
 <!-- photo: Mark Wahlberg -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/7209/6908664193_bf8714f8bf_b.jpg" alt="Mark Wahlberg" loading="lazy" style="max-width:100%;max-height:520px;height:auto;border-radius:6px"><figcaption style="font-size:12px;color:#666">Mark Wahlberg. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/6908664193" rel="noopener">Openverse</a></figcaption></figure>
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/7209/6908664193_bf8714f8bf_b.jpg" alt="Mark Wahlberg" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Mark Wahlberg. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/6908664193" rel="noopener">Openverse</a></figcaption></figure>
 
 <ul><li>Forbes rank: 3rd, US$44m net, US$58m gross</li><li>Born in Dorchester, Boston, in 1971</li><li>Main money source: films, TV producing and a long list of businesses</li></ul>
 
@@ -209,7 +209,7 @@ embed_checked: 1
 ### Scarlett Johansson
 
 <!-- photo: Scarlett Johansson -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg/1920px-Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Scarlett Johansson" loading="lazy" style="max-width:100%;max-height:520px;height:auto;border-radius:6px"><figcaption style="font-size:12px;color:#666">Scarlett Johansson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Berlination" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg/1920px-Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Scarlett Johansson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Scarlett Johansson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Berlination" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 4th, US$43m net, US$50m gross (the top-earning actress)</li><li>Born in Manhattan, New York, in 1984</li><li>Main money source: franchise films, producing (These Pictures) and her skincare brand The Outset</li></ul>
 
@@ -222,7 +222,7 @@ embed_checked: 1
 ### Brad Pitt
 
 <!-- photo: Brad Pitt -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/7333/8993541857_441ee7c62e_b.jpg" alt="Brad Pitt" loading="lazy" style="max-width:100%;max-height:520px;height:auto;border-radius:6px"><figcaption style="font-size:12px;color:#666">Brad Pitt. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/8993541857" rel="noopener">Openverse</a></figcaption></figure>
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/7333/8993541857_441ee7c62e_b.jpg" alt="Brad Pitt" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Brad Pitt. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/8993541857" rel="noopener">Openverse</a></figcaption></figure>
 
 <ul><li>Forbes rank: 5th, US$41m net, US$54m gross</li><li>Born in Shawnee, Oklahoma, in 1963</li><li>Main money source: star-and-producer deals through Plan B Entertainment</li></ul>
 
@@ -235,7 +235,7 @@ embed_checked: 1
 ### Denzel Washington
 
 <!-- photo: Denzel Washington -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/DenzelWashington-byPhilipRomano3.jpg/1920px-DenzelWashington-byPhilipRomano3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Denzel Washington" loading="lazy" style="max-width:100%;max-height:520px;height:auto;border-radius:6px"><figcaption style="font-size:12px;color:#666">Denzel Washington. Photo: <a href="https://commons.wikimedia.org/wiki/User:PhilipRomanoPhoto" rel="noopener">PhilipRomanoPhoto</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:DenzelWashington-byPhilipRomano3.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/DenzelWashington-byPhilipRomano3.jpg/1920px-DenzelWashington-byPhilipRomano3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Denzel Washington" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Denzel Washington. Photo: <a href="https://commons.wikimedia.org/wiki/User:PhilipRomanoPhoto" rel="noopener">PhilipRomanoPhoto</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:DenzelWashington-byPhilipRomano3.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 6th, US$38m net, US$42m gross</li><li>Main money source: high upfront fees for star-led thrillers, now mostly for streamers</li></ul>
 
@@ -248,7 +248,7 @@ embed_checked: 1
 ### Jack Black
 
 <!-- photo: Jack Black -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/2275/5828447192_d54746ab07_b.jpg" alt="Jack Black" loading="lazy" style="max-width:100%;max-height:520px;height:auto;border-radius:6px"><figcaption style="font-size:12px;color:#666">Jack Black. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/5828447192" rel="noopener">Openverse</a></figcaption></figure>
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/2275/5828447192_d54746ab07_b.jpg" alt="Jack Black" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Jack Black. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/5828447192" rel="noopener">Openverse</a></figcaption></figure>
 
 <ul><li>Forbes rank: 7th, US$28m net, US$33m gross</li><li>Born in Santa Monica, California, in 1969</li><li>Main money source: family blockbusters and voice roles</li></ul>
 
@@ -261,7 +261,7 @@ embed_checked: 1
 ### Jason Momoa
 
 <!-- photo: Jason Momoa -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Jason_Momoa_at_the_Dune_Part_Three_fan_event%2C_Paris_03.jpg/1920px-Jason_Momoa_at_the_Dune_Part_Three_fan_event%2C_Paris_03.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Jason Momoa" loading="lazy" style="max-width:100%;max-height:520px;height:auto;border-radius:6px"><figcaption style="font-size:12px;color:#666">Jason Momoa. Photo: <a href="https://commons.wikimedia.org/wiki/User:Elyot_boudart" rel="noopener">Elyot Boudart</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Jason_Momoa_at_the_Dune_Part_Three_fan_event,_Paris_03.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Jason_Momoa_at_the_Dune_Part_Three_fan_event%2C_Paris_03.jpg/1920px-Jason_Momoa_at_the_Dune_Part_Three_fan_event%2C_Paris_03.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Jason Momoa" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Jason Momoa. Photo: <a href="https://commons.wikimedia.org/wiki/User:Elyot_boudart" rel="noopener">Elyot Boudart</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Jason_Momoa_at_the_Dune_Part_Three_fan_event,_Paris_03.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 8th, US$28m net, US$33m gross</li><li>Born in Honolulu, Hawaii, in 1979</li><li>Main money source: franchise roles, often with a producer credit</li></ul>
 
@@ -274,7 +274,7 @@ embed_checked: 1
 ### Chris Pratt
 
 <!-- photo: Chris Pratt -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Chris_Pratt_smiles_at_the_Mercy%27s_premire_in_Mexico_City.jpg/1920px-Chris_Pratt_smiles_at_the_Mercy%27s_premire_in_Mexico_City.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Chris Pratt" loading="lazy" style="max-width:100%;max-height:520px;height:auto;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Pratt. Photo: <a href="https://commons.wikimedia.org/wiki/User:Ivan_Joatzay" rel="noopener">Ivan Joatzay</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Chris_Pratt_smiles_at_the_Mercy%27s_premire_in_Mexico_City.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Chris_Pratt_smiles_at_the_Mercy%27s_premire_in_Mexico_City.jpg/1920px-Chris_Pratt_smiles_at_the_Mercy%27s_premire_in_Mexico_City.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Chris Pratt" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Pratt. Photo: <a href="https://commons.wikimedia.org/wiki/User:Ivan_Joatzay" rel="noopener">Ivan Joatzay</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Chris_Pratt_smiles_at_the_Mercy%27s_premire_in_Mexico_City.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 16th, US$22m net, US$29m gross; joint top of TV pay at US$2m an episode</li><li>Main money source: TV star-and-producer deals plus franchise voice work</li></ul>
 
@@ -285,7 +285,7 @@ embed_checked: 1
 ### Reese Witherspoon
 
 <!-- photo: Reese Witherspoon -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Reese_Witherspoon_at_Nashville_Film_Festival_2026.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Reese Witherspoon" loading="lazy" style="max-width:100%;max-height:520px;height:auto;border-radius:6px"><figcaption style="font-size:12px;color:#666">Reese Witherspoon. Photo: <a href="https://commons.wikimedia.org/wiki/User:CaseyJNewell" rel="noopener">CaseyJNewell</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Reese_Witherspoon_at_Nashville_Film_Festival_2026.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Reese_Witherspoon_at_Nashville_Film_Festival_2026.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Reese Witherspoon" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Reese Witherspoon. Photo: <a href="https://commons.wikimedia.org/wiki/User:CaseyJNewell" rel="noopener">CaseyJNewell</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Reese_Witherspoon_at_Nashville_Film_Festival_2026.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 12th, US$26m net, US$34m gross; about US$2m an episode on TV</li><li>Main money source: The Morning Show and her production company</li></ul>
 
@@ -296,7 +296,6 @@ embed_checked: 1
 ### Jennifer Aniston
 
 <!-- photo: Jennifer Aniston -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/5104/5563574510_ea9215a62e_b.jpg" alt="Jennifer Aniston" loading="lazy" style="max-width:100%;max-height:520px;height:auto;border-radius:6px"><figcaption style="font-size:12px;color:#666">Jennifer Aniston. Photo: <a href="https://www.flickr.com/photos/56619626@N05" rel="noopener">InSapphoWeTrust</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/56619626@N05/5563574510" rel="noopener">Openverse</a></figcaption></figure>
 
 <ul><li>Forbes rank: 18th, US$20m net, US$26m gross; about US$2m an episode on TV</li><li>Main money source: The Morning Show, where she is also an executive producer</li></ul>
 
@@ -307,7 +306,7 @@ embed_checked: 1
 ### Leonardo DiCaprio
 
 <!-- photo: Leonardo DiCaprio -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Leonardo_DiCaprio_at_the_One_Battle_After_Another%27s_premiere_in_Mexico_City.jpg/1920px-Leonardo_DiCaprio_at_the_One_Battle_After_Another%27s_premiere_in_Mexico_City.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Leonardo DiCaprio" loading="lazy" style="max-width:100%;max-height:520px;height:auto;border-radius:6px"><figcaption style="font-size:12px;color:#666">Leonardo DiCaprio. Photo: <a href="https://commons.wikimedia.org/wiki/User:Ivan_Joatzay" rel="noopener">Ivan Joatzay</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Leonardo_DiCaprio_at_the_One_Battle_After_Another%27s_premiere_in_Mexico_City.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Leonardo_DiCaprio_at_the_One_Battle_After_Another%27s_premiere_in_Mexico_City.jpg/1920px-Leonardo_DiCaprio_at_the_One_Battle_After_Another%27s_premiere_in_Mexico_City.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Leonardo DiCaprio" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Leonardo DiCaprio. Photo: <a href="https://commons.wikimedia.org/wiki/User:Ivan_Joatzay" rel="noopener">Ivan Joatzay</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Leonardo_DiCaprio_at_the_One_Battle_After_Another%27s_premiere_in_Mexico_City.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 14th, US$25m net, US$29m gross</li><li>Born in Los Angeles in 1974</li><li>Main money source: one large fee per film, plus producing through Appian Way</li></ul>
 
@@ -320,7 +319,7 @@ embed_checked: 1
 ### George Clooney
 
 <!-- photo: George Clooney -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/3429/3913149205_13574d43d3_b.jpg" alt="George Clooney" loading="lazy" style="max-width:100%;max-height:520px;height:auto;border-radius:6px"><figcaption style="font-size:12px;color:#666">George Clooney. Photo: <a href="https://www.flickr.com/photos/26230969@N08" rel="noopener">csztova</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener">CC BY 2.0</a>, via <a href="https://www.flickr.com/photos/26230969@N08/3913149205" rel="noopener">Openverse</a></figcaption></figure>
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/3429/3913149205_13574d43d3_b.jpg" alt="George Clooney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">George Clooney. Photo: <a href="https://www.flickr.com/photos/26230969@N08" rel="noopener">csztova</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener">CC BY 2.0</a>, via <a href="https://www.flickr.com/photos/26230969@N08/3913149205" rel="noopener">Openverse</a></figcaption></figure>
 
 <ul><li>Forbes rank: 13th, US$25m net, US$30m gross</li><li>Main money source: films and the 2017 sale of his tequila brand</li></ul>
 

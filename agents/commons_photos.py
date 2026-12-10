@@ -31,7 +31,7 @@ KEEP, MIN_WIDTH, MIN_HEIGHT, THUMB_WIDTH = 20, 1200, 700, 1920
 FACE_MIN, FACE_SECOND, CHECK, CHECK_WIDTH = 0.12, 0.45, 24, 500  # 500 is one of Wikimedia's fixed thumbnail sizes (other widths return HTTP 400)  # face >= 12% of width; 2nd face < 45% of the biggest's area; how many candidates to look at
 _sleep = time.sleep  # replaced in tests
 
-BAD_WORDS = re.compile(r"\b(poster|cover|screenshot|signature|autograph|wax|statue|mural|cartoon|caricature|stamp|logo|fan art|film still|still from|trailer|album|dvd|figurine|lookalike|impersonat\w+|cosplay|walk of fame|memorial|plaque|grave|tomb|sculpture|bust of)\b", re.I)
+BAD_WORDS = re.compile(r"\b(poster|cover|screenshot|signature|autograph|wax|madametussauds|tussaud\w*|statue|mural|cartoon|caricature|stamp|logo|fan art|film still|still from|trailer|album|dvd|figurine|lookalike|impersonat\w+|cosplay|walk of fame|memorial|plaque|grave|tomb|sculpture|bust of)\b", re.I)
 MOOD = {"featured pictures": 2.0, "quality images": 1.5, "valued images": 1.0}
 META_FIELDS = "LicenseShortName|LicenseUrl|Artist|Credit|ImageDescription|DateTimeOriginal|DateTime|Categories|NonFree"
 

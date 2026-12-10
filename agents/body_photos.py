@@ -22,7 +22,7 @@ def figure(name, p):
     who = f'<a href="{e(p["author_url"])}" rel="noopener">{e(p.get("author") or "Wikimedia Commons contributor")}</a>' if p.get("author_url") else e(p.get("author") or "Wikimedia Commons contributor")
     via = "Openverse" if p.get("source") == "openverse" else "Wikimedia Commons"
     credit = f'Photo: {who}, <a href="{e(p.get("license_url") or p["page"])}" rel="noopener">{e(p["license"])}</a>, via <a href="{e(p["page"])}" rel="noopener">{via}</a>'
-    return (f'<figure class="mc-person" style="margin:1em 0"><img src="{e(src)}" alt="{e(name)}" loading="lazy" style="max-width:100%;max-height:520px;height:auto;border-radius:6px">'
+    return (f'<figure class="mc-person" style="margin:1em 0"><img src="{e(src)}" alt="{e(name)}" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px">'
             f'<figcaption style="font-size:12px;color:#666">{e(name)}. {credit}</figcaption></figure>\n')
 
 
