@@ -25,6 +25,7 @@ wp_id: 5193
 wp_link: "https://moduscarry.com/jack-black-cate-blanchett/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
