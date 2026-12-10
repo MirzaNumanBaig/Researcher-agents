@@ -13,6 +13,34 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def front_list(front, key):
+    """The '  - item' lines under `key:` in the front matter."""
+    m = re.search(rf"^{key}:\s*\n((?:\s+- .*\n?)+)", front, re.M)
+    return [re.sub(r'^\s+- "?|"?\s*$', "", line) for line in m.group(1).splitlines()] if m else []
+
+
+def plain(text):
+    """Lower-case readable text: no tags, no link URLs, hyphens as spaces (so "highest-paid" matches "highest paid")."""
+    text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", re.sub(r"<[^>]+>", " ", text))
+    return re.sub(r"\s+", " ", text.replace("&#39;", "'").replace("’", "'").replace("-", " ").lower())
+
+
+def keyword_problems(front, main):
+    """Every keyword of the group must be in the outline (front matter `outline`) and in the body text."""
+    keywords, outline = front_list(front, "keywords"), plain(" | ".join(front_list(front, "outline")))
+    body = plain(main)
+    out = []
+    if not outline:
+        out.append("no outline in the front matter")
+    for k in keywords:
+        k2 = plain(k).strip()
+        if k2 not in body:
+            out.append(f"keyword missing from the body: {k}")
+        if outline and k2 not in outline:
+            out.append(f"keyword missing from the outline: {k}")
+    return out
+
+
 def check(path):
     text = Path(path).read_text()
     if not text.startswith("---"):
@@ -25,8 +53,13 @@ def check(path):
     celeb = (re.search(r'^celebrity: ?"?(.*?)"?\s*$', front, re.M) or [None, ""])[1]
     problems = []
     main = body.split("## Sources")[0]
-    words = len(re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", main).split())
-    if words < 450:
+    words = len(re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", re.sub(r"<[^>]+>", " ", main)).split())
+    keyword_guide = bool(re.search(r"^keywords:", front, re.M))
+    if keyword_guide:  # long-form keyword guide (prompts/keyword_article.md): every keyword in the outline and the body, no word cap
+        problems += keyword_problems(front, main)
+        if words < 1500:
+            problems.append(f"only {words} words (a keyword guide should be 1500+)")
+    elif words < 450:
         problems.append(f"only {words} words (target 600-800, never under 450)")
     elif words < 600 or words > 800:
         problems.append(f"{words} words (target 600-800)")
@@ -36,7 +69,7 @@ def check(path):
         problems.append("no FAQ section")
     if "## Sources" not in body:
         problems.append("no Sources section")
-    links = re.findall(r"\[[^\]]+\]\((https?://[^)\s]+)\)", main)
+    links = re.findall(r"\[[^\]]+\]\((https?://[^)\s]+)\)", main) + re.findall(r'href="(https?://[^"]+)"', main)
     internal = [u for u in links if site_host and urlparse(u).netloc == site_host]
     external = [u for u in links if u not in internal]
     own_site = urlparse(((cfg.get("profiles") or {}).get(celeb) or {}).get("website", "")).netloc
@@ -46,7 +79,7 @@ def check(path):
         problems.append(f"no external link to {celeb} (Wikipedia, official site or similar)")
     if len(internal) < 1:
         problems.append("no internal links to the site")
-    elif len(internal) > 5:
+    elif len(internal) > 5 and not keyword_guide:
         problems.append(f"{len(internal)} internal links (use 2 to 4)")
     seo = {k: (re.search(rf'^{k}: ?"?(.*?)"?\s*$', front, re.M) or [None, ""])[1].strip() for k in ("seo_title", "seo_description", "focus_keyword", "permalink")}
     kw = seo["focus_keyword"].lower()

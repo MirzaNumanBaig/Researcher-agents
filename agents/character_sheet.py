@@ -36,6 +36,15 @@ def due(entry):
         return True
 
 
+def article_people():
+    """People named in keyword guides (front matter `people:` list) also need photos, for their in-article pictures."""
+    from check_article import front_list
+    names = []
+    for f in sorted((ROOT / "articles").glob("*-kw-*.md")):
+        names += front_list(f.read_text().split("\n---", 1)[0], "people")
+    return names
+
+
 def save(sheet):
     PATH.parent.mkdir(exist_ok=True)
     PATH.write_text(json.dumps(sheet, indent=1, ensure_ascii=False) + "\n")
@@ -48,7 +57,7 @@ def main(argv=None):
     limit = int(argv[argv.index("--max") + 1]) if "--max" in argv else 10**6
     sheet = json.loads(PATH.read_text()) if PATH.exists() else {}
     done = 0
-    for name in cfg["celebrities"]:
+    for name in dict.fromkeys(cfg["celebrities"] + article_people()):
         if only and name != only:
             continue
         if not (due(sheet.get(name)) or "--refresh" in argv):

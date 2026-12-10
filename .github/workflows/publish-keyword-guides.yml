@@ -1,0 +1,58 @@
+name: Publish keyword guides
+# Keyword guides are written in a chat with Claude (prompts/keyword_article.md) and pushed to main only when the owner says "make it live".
+# This then finds credited open-licence photos for every person in the guide (character_sheet.py + body_photos.py; this server can reach
+# Wikimedia, the chat sandbox often cannot), sets the featured image and sends it to WordPress like any other article.
+on:
+  push:
+    branches: [main]
+    paths: ["articles/*-kw-*.md"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: repo-writes, cancel-in-progress: false}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    concurrency: {group: wordpress, cancel-in-progress: false}  # shared with the other senders: no duplicate posts
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pillow "opencv-python-headless==4.10.0.84" "numpy<2.3"
+      - name: Find open-licence photos for the people in the guides (resumable; Wikimedia throttles, the next run continues)
+        continue-on-error: true
+        run: python agents/character_sheet.py --max 20
+      - name: Put the photos into the guides
+        run: python agents/body_photos.py
+      - name: Featured images
+        continue-on-error: true
+        run: |
+          if [ "$(python -c "import json;print(json.load(open('config.json')).get('auto_send',False))")" = "True" ]; then
+            python agents/generate_images.py --max 25 --include-pending
+          else
+            python agents/generate_images.py --max 25
+          fi
+      - name: Send to WordPress
+        run: |
+          if [ "$(python -c "import json;print(json.load(open('config.json')).get('auto_send',False))")" = "True" ]; then
+            python agents/publish_wordpress.py --auto-approve
+          else
+            python agents/publish_wordpress.py
+          fi
+        env:
+          WP_URL: ${{ secrets.WP_URL }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+      - name: Save photos and WordPress ids
+        if: always()
+        run: |
+          git config user.name "researcher-bot"
+          git config user.email "researcher-bot@users.noreply.github.com"
+          git add articles data/character-sheet.json
+          [ -f data/wp_sync.json ] && git add data/wp_sync.json || true
+          git diff --cached --quiet || { git commit -m "Keyword guides: photos and WordPress status" && bash scripts/push_retry.sh; }
+      - name: Refresh the dashboard
+        if: always()
+        run: bash scripts/push_dashboard.sh

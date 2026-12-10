@@ -19,6 +19,7 @@ Structured memory index. Each entry points to a memory file with full context.
 
 - [project-state-2026-11-29.md](project-state-2026-11-29.md) — 2026-11-29: audience countries, Zernio social sharing (Pinterest + Threads), Live posts tab, dashboard speed, footer; open items
 - [project-writer-token-cut.md](project-writer-token-cut.md) — 2026-12-06: writer cost cut LIVE on main (one-message prompt, Sonnet, thin-story web search, 2-outlet gate + allow list, live-post updates); numbers, how to switch off
+- [project-keyword-guides.md](project-keyword-guides.md) — 2026-12-10: hand-made keyword guides (chat, live on owner's word) and his rules for them
 - [project-hot-people-movies.md](project-hot-people-movies.md) — 2026-11-11: Openverse + credited news photos, hot people list, movies/box office/critics tabs
 
 ## Reference

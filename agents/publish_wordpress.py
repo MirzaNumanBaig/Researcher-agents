@@ -117,7 +117,17 @@ def to_html(md):
             out.append("<ul>" + "".join(f"<li>{inline(i)}</li>" for i in items) + "</ul>")
         para, items = [], []
 
+    raw = False  # inside an HTML block (tables, charts, photo figures in keyword guides): passed through untouched until a blank line
     for line in md.splitlines():
+        if raw or (line.startswith("<") and not para):
+            if not line.strip():
+                raw = False
+                continue
+            if not raw:
+                flush()
+                raw = True
+            out.append(line)
+            continue
         h = re.match(r"(#{1,4})\s+(.*)", line)
         if h:
             flush()
