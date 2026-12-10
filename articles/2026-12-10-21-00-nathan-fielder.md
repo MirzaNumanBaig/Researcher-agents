@@ -25,6 +25,7 @@ wp_id: 5219
 wp_link: "https://moduscarry.com/nathan-fielder-jennifer-lawrence/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

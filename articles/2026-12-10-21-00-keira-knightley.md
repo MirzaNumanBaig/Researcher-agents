@@ -27,6 +27,7 @@ wp_id: 5217
 wp_link: "https://moduscarry.com/black-doves-season-3-2/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
