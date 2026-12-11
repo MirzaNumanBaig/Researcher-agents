@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-23",
-   "time": "2026-11-23T05:57:42+00:00",
-   "batch": "2026-11-23 16:00",
-   "celebrity": "Keanu Reeves",
-   "article": "2026-11-23-16-00-keanu-reeves.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3590,
-   "cache_read_tokens": 122075,
-   "cache_write_tokens": 27175,
-   "turns": 7,
-   "seconds": 31,
-   "cost_usd": 0.157
-  },
-  {
-   "date": "2026-11-23",
    "time": "2026-11-23T05:59:42+00:00",
    "batch": "2026-11-23 16:00",
    "celebrity": "Kylie Minogue",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 27,
    "cost_usd": 0.1647
+  },
+  {
+   "date": "2026-12-11",
+   "time": "2026-12-11T04:59:23+00:00",
+   "batch": "2026-12-11 15:00",
+   "celebrity": "Ryan Reynolds",
+   "article": "2026-12-11-15-00-ryan-reynolds.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4440,
+   "cache_read_tokens": 52050,
+   "cache_write_tokens": 28741,
+   "turns": 2,
+   "seconds": 31,
+   "cost_usd": 0.1666
   }
  ]
 }
