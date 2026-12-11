@@ -100,7 +100,8 @@
     "Dan Houser",
     "Ann Hjort",
     "Warren Buffett",
-    "Lacey Turner"
+    "Lacey Turner",
+    "Ron Howard"
   ],
   "general_feeds": [
     "https://www.theguardian.com/au/culture/rss",
@@ -392,8 +393,39 @@
   "wp_default_status": "publish",
   "article_batches_back": 2,
   "min_outlets": 2,
-  "single_source_ok": ["Variety", "Deadline", "The Hollywood Reporter", "BBC", "The Guardian", "The Independent", "People.com", "Page Six", "USA Today", "Forbes", "Entertainment Weekly", "Nine.com.au", "The Daily Telegraph", "Rolling Stone", "Vulture", "The New York Times", "TheWrap", "Billboard", "E! News", "Us Weekly", "Herald Sun", "The Age", "7NEWS", "Vanity Fair"],
-  "updates": {"enabled": true, "max_age_hours": 24, "min_new_outlets": 2, "max_per_run": 3, "max_per_article": 1},
+  "single_source_ok": [
+    "Variety",
+    "Deadline",
+    "The Hollywood Reporter",
+    "BBC",
+    "The Guardian",
+    "The Independent",
+    "People.com",
+    "Page Six",
+    "USA Today",
+    "Forbes",
+    "Entertainment Weekly",
+    "Nine.com.au",
+    "The Daily Telegraph",
+    "Rolling Stone",
+    "Vulture",
+    "The New York Times",
+    "TheWrap",
+    "Billboard",
+    "E! News",
+    "Us Weekly",
+    "Herald Sun",
+    "The Age",
+    "7NEWS",
+    "Vanity Fair"
+  ],
+  "updates": {
+    "enabled": true,
+    "max_age_hours": 24,
+    "min_new_outlets": 2,
+    "max_per_run": 3,
+    "max_per_article": 1
+  },
   "max_articles_per_run": 50,
   "site": {
     "name": "Modus Carry",
@@ -471,7 +503,8 @@
     "Dan Houser": "2026-12-02",
     "Ann Hjort": "2026-12-04",
     "Warren Buffett": "2026-12-04",
-    "Lacey Turner": "2026-12-05"
+    "Lacey Turner": "2026-12-05",
+    "Ron Howard": "2026-12-11"
   },
   "movies": [
     "The Take",
@@ -581,7 +614,8 @@
     "Dan Houser": "UK",
     "Ann Hjort": "Denmark",
     "Warren Buffett": "USA",
-    "Lacey Turner": "UK"
+    "Lacey Turner": "UK",
+    "Ron Howard": "USA"
   },
   "social": {
     "enabled": true,
