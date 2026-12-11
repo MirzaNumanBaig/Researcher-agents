@@ -1,0 +1,30 @@
+name: Manual photos
+# One-off helper: a looser Commons search for people the strict photo pool found nothing for, then refreshes the keyword guides.
+on:
+  workflow_dispatch:
+    inputs:
+      names: {description: "People, separated by |", required: true}
+permissions:
+  contents: write
+concurrency: {group: repo-writes, cancel-in-progress: false}
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pillow "opencv-python-headless==4.10.0.84" "numpy<2.3"
+      - name: Search
+        env: {NAMES: "${{ inputs.names }}"}
+        run: |
+          IFS='|' read -ra N <<< "$NAMES"
+          python agents/manual_photos.py "${N[@]}"
+      - name: Commit the pool
+        run: |
+          git config user.name "researcher-bot"
+          git config user.email "researcher-bot@users.noreply.github.com"
+          git add data/character-sheet.json
+          git diff --cached --quiet || { git commit -m "Manual photo search" && bash scripts/push_retry.sh; }
