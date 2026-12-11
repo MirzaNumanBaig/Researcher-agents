@@ -5,7 +5,7 @@ seo_title: "Paul McCartney Wings Reissues Land 29 January 2027"
 seo_description: "Paul McCartney Wings reissues are set for 29 January 2027: half-speed vinyl of At the Speed of Sound and Wings Over America. Here's what to know."
 focus_keyword: "Paul McCartney Wings reissues"
 permalink: "paul-mccartney-wings-reissues"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-12 02:00"
 celebrity: "Paul McCartney"
@@ -19,6 +19,15 @@ sources:
   - "https://www.hollywoodreporter.com/music/film-tv-music-news/morgan-neville-man-on-the-run-paul-mccartney-interview-1236772250/"
   - "https://www.billboard.com/music/rock/man-on-the-run-director-morgan-neville-paul-mccartney-2-1236399602/"
 outlets_n: 15
+image: "images/2026-12-12-02-00-paul-mccartney.webp"
+image_alt: "Paul McCartney: Paul McCartney confirms Wings half-speed vinyl for 29 January"
+image_credit: "Image: <a href=\"https://superdeluxeedition.com/news/paul-mccartney-announces-wings-half-speed-vinyl-reissues/\" rel=\"nofollow noopener\">superdeluxeedition.com</a> (cropped)"
+wp_media_id: 5358
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-02-00-paul-mccartney-768x432.webp"
+wp_id: 5359
+wp_link: "https://moduscarry.com/paul-mccartney-wings-reissues/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

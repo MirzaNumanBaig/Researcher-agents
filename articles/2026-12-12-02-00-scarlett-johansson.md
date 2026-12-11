@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Monopoly Go: Her Reunion With Chris Evans"
 seo_description: "Scarlett Johansson Monopoly Go ads reunite her with Chris Evans after 20 years of friendship. Hear the Tetris rivalry and the dream project they want next."
 focus_keyword: "Scarlett Johansson Monopoly Go"
 permalink: "scarlett-johansson-monopoly-go"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-12 02:00"
 celebrity: "Scarlett Johansson"
@@ -17,6 +17,15 @@ sources:
   - "https://gamesbeat.com/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-friendship-pays-campaign/"
   - "https://www.scopely.com/en/news/the-making-of-monopoly-gos-friendship-pays-campaign"
 outlets_n: 1
+image: "images/2026-12-12-02-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/53821021@N04/13411718123\" rel=\"noopener\">Greg &#x27;Papa&#x27; Razzi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/53821021@N04/13411718123\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5362
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-02-00-scarlett-johansson-768x432.webp"
+wp_id: 5363
+wp_link: "https://moduscarry.com/scarlett-johansson-monopoly-go-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

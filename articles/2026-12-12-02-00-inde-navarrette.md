@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette Obsession: Sombr's Big Tribute at EW"
 seo_description: "Inde Navarrette Obsession success earns tributes from Sombr at EW and a Variety breakout list spot. See the $500 million year and what comes next."
 focus_keyword: "Inde Navarrette Obsession"
 permalink: "inde-navarrette-obsession-sombr"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-12 02:00"
 celebrity: "Inde Navarrette"
@@ -17,6 +17,15 @@ sources:
   - "https://uk.news.yahoo.com/sombr-honors-obsession-star-inde-150000345.html"
   - "https://variety.com/lists/breakout-stars-2026-inde-navarrette-adela-druski-jalen-brunson/"
 outlets_n: 4
+image: "images/2026-12-12-02-00-inde-navarrette.webp"
+image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_02_(cropped).jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_02_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5352
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-02-00-inde-navarrette-768x432.webp"
+wp_id: 5353
+wp_link: "https://moduscarry.com/inde-navarrette-obsession-sombr/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

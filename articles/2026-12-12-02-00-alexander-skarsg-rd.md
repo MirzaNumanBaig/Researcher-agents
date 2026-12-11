@@ -5,7 +5,7 @@ seo_title: "Alexander Skarsgård Wicker Makeup: The 90-Minute Build"
 seo_description: "Alexander Skarsgård Wicker makeup took 18 months of R&D with Wētā Workshop and a 90-minute daily application. See how the basket hottie was made."
 focus_keyword: "Alexander Skarsgård Wicker makeup"
 permalink: "alexander-skarsgard-wicker-makeup"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-12 02:00"
 celebrity: "Alexander Skarsgård"
@@ -15,6 +15,15 @@ image_prompt: "A dimly lit makeup workshop with woven wicker prosthetic pieces, 
 sources:
   - "https://www.thewrap.com/industry-news/awards/wicker-makeup-team-new-tech-alexander-skarsgard-interview/"
 outlets_n: 2
+image: "images/2026-12-12-02-00-alexander-skarsg-rd.webp"
+image_alt: "Alexander Skarsg\u00e5rd: Alexander Skarsg\u00e5rd at the 63rd New York Film Festival in New York City for the film Pillion"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Alexander_Skarsg%C3%A5rd_at_NYFF_2025_01.jpg\" rel=\"noopener\">Veggiegalaxy</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Alexander_Skarsg%C3%A5rd_at_NYFF_2025_01.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5350
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-02-00-alexander-skarsg-rd-768x432.webp"
+wp_id: 5351
+wp_link: "https://moduscarry.com/alexander-skarsgard-wicker-makeup-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
