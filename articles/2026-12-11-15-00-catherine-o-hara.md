@@ -5,7 +5,7 @@ seo_title: "Seth Rogen The Studio: Season 2 Without O'Hara"
 seo_description: "Seth Rogen The Studio interview: the star on comedy being harder than drama, The Invite's ending and filming season two without Catherine O'Hara."
 focus_keyword: "Seth Rogen The Studio"
 permalink: "seth-rogen-the-studio-season-two"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-11 15:00"
 celebrity: "Catherine O'Hara"
@@ -16,6 +16,15 @@ sources:
   - "https://www.vanityfair.com/story/seth-rogen-the-invite-little-gold-men"
   - "https://www.hollywoodreporter.com/tv/tv-news/seth-rogen-evan-goldberg-catherine-ohara-the-studio-season-2-1236556025/"
 outlets_n: 1
+image: "images/2026-12-11-15-00-catherine-o-hara.webp"
+image_alt: "Catherine O'Hara: Catherine O'Hara, actor in 'The Wild Robot', at the 2024 Toronto International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg\" rel=\"noopener\">John Sears</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5299
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-11-15-00-catherine-o-hara-768x432.webp"
+wp_id: 5300
+wp_link: "https://moduscarry.com/seth-rogen-the-studio-season-two/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

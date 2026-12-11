@@ -5,7 +5,7 @@ seo_title: "Nathan Fielder Jennifer Lawrence Time Chat Goes Off Script"
 seo_description: "Nathan Fielder Jennifer Lawrence Time panel: a question about acting turned into a story about the Devil. See what was said and what's next."
 focus_keyword: "Nathan Fielder Jennifer Lawrence Time"
 permalink: "nathan-fielder-jennifer-lawrence-time"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-11 15:00"
 celebrity: "Nathan Fielder"
@@ -17,6 +17,15 @@ sources:
   - "https://www.thewrap.com/culture-lifestyle/culture/jennifer-lawrence-nathan-fielder-interview-video/"
   - "https://en.wikipedia.org/wiki/You_Can_See_Everything"
 outlets_n: 11
+image: "images/2026-12-11-15-00-nathan-fielder.webp"
+image_alt: "Nathan Fielder: Nathan Fielder at a Summit Ice pop-up store in Vancouver, British Columbia on March 26, 2017"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Northwest</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5321
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-11-15-00-nathan-fielder-768x432.webp"
+wp_id: 5322
+wp_link: "https://moduscarry.com/nathan-fielder-jennifer-lawrence-time/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Dune Part Three Oscars: Zendaya Backs Villeneuve's Chani"
 seo_description: "Zendaya thanks Denis Villeneuve for changing Chani, but mixed reviews dent the Dune Part Three Oscars outlook. See where the film stands before 18 December."
 focus_keyword: "Dune Part Three Oscars"
 permalink: "dune-part-three-oscars"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-11 15:00"
 celebrity: "Denis Villeneuve"
@@ -17,6 +17,15 @@ sources:
   - "https://www.indiewire.com/awards/consider-this/dune-part-three-oscar-predictions-denis-villeneuve-zendaya-1235235556/"
   - "https://www.slantmagazine.com/film/dune-part-three-review-denis-villeneuve/"
 outlets_n: 5
+image: "images/2026-12-11-15-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5303
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-11-15-00-denis-villeneuve-768x432.webp"
+wp_id: 5304
+wp_link: "https://moduscarry.com/dune-part-three-oscars/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette IMDb Crown: How Obsession Beat Holland"
 seo_description: "The Inde Navarrette IMDb result is in: the Obsession star is 2026's most popular star, ahead of Christopher Nolan and Tom Holland. See the full top 10."
 focus_keyword: "Inde Navarrette IMDb"
 permalink: "inde-navarrette-imdb-most-popular-star"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-10 21:00"
 celebrity: "Inde Navarrette"
@@ -18,6 +18,10 @@ sources:
   - "https://www.indulgexpress.com/entertainment/celebs/2026/Dec/10/inde-navarrette-beats-tom-holland-and-sydney-sweeney-to-top-imdbs-most-popular-stars-list"
   - "https://www.hindustantimes.com/entertainment/hollywood/obsession-inde-navarrette-beats-tom-holland-sydney-sweeney-to-be-crowned-imdb-most-popular-star-of-2026-top-10-robert-pattinson-christopher-nolan-101796806609621.html"
 outlets_n: 5
+wp_id: 5283
+wp_link: "https://moduscarry.com/?p=5283"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**

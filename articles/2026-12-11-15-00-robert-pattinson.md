@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Bond Secret: Just 20 Minutes, He Says"
 seo_description: "Robert Pattinson Bond news: he only had to keep the casting secret for 20 minutes before spotting it on a Piccadilly Circus billboard. Read more."
 focus_keyword: "Robert Pattinson Bond"
 permalink: "robert-pattinson-bond-secret"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-11 15:00"
 celebrity: "Robert Pattinson"
@@ -17,6 +17,15 @@ sources:
   - "https://deadline.com/2026/12/robert-pattinson-james-bond-casting-20-minutes-before-announced-1237247389/"
   - "https://www.realitytea.com/2026/12/10/robert-pattinson-job-stealing-memes-james-bond-casting-reaction/?amp"
 outlets_n: 17
+image: "images/2026-12-11-15-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/7585907946\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/7585907946\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5323
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-11-15-00-robert-pattinson-768x432.webp"
+wp_id: 5324
+wp_link: "https://moduscarry.com/robert-pattinson-bond-secret/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

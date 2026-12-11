@@ -5,7 +5,7 @@ seo_title: "Cate Blanchett Valka: First Dragon 2 Trailer Is Here"
 seo_description: "Cate Blanchett Valka debuts in the first How to Train Your Dragon 2 trailer. See who joins the cast and when the sequel opens in Australia."
 focus_keyword: "Cate Blanchett Valka"
 permalink: "cate-blanchett-valka"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-11 15:00"
 celebrity: "Cate Blanchett"
@@ -18,6 +18,15 @@ sources:
   - "https://www.theaureview.com/watch/interview-dean-deblois-httyd2/"
   - "https://theplaylist.net/berlin-film-festival-2027-first-lineup-alpha-gang-the-housekeeper-20261210/"
 outlets_n: 23
+image: "images/2026-12-11-15-00-cate-blanchett.webp"
+image_alt: "Cate Blanchett: Cate Blanchett"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/6902358209\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/6902358209\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5297
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-11-15-00-cate-blanchett-768x432.webp"
+wp_id: 5298
+wp_link: "https://moduscarry.com/cate-blanchett-valka/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

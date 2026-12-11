@@ -5,7 +5,7 @@ seo_title: "David Walliams Lucy Beaumont: The 'Red Flag' Claim on BGT"
 seo_description: "David Walliams Lucy Beaumont claims BGT missed a 'red flag' over his Instagram follows. Walliams denies wrongdoing. Here's what was said and what's next."
 focus_keyword: "David Walliams Lucy Beaumont"
 permalink: "david-walliams-lucy-beaumont"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-11 15:00"
 celebrity: "David Walliams"
@@ -16,6 +16,15 @@ sources:
   - "https://www.mirror.co.uk/tv/tv-news/david-walliams-whistleblower-lucy-beaumont-37964691"
   - "https://www.echo-news.co.uk/news/26801258.ai-generated-russell-brand-bbc-protest-song-tops-uk-itunes/"
 outlets_n: 3
+image: "images/2026-12-11-15-00-david-walliams.webp"
+image_alt: "David Walliams: David Walliams"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/74741590@N04/6745348487\" rel=\"noopener\">Little Miss Iz</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://www.flickr.com/photos/74741590@N04/6745348487\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5301
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-11-15-00-david-walliams-768x432.webp"
+wp_id: 5302
+wp_link: "https://moduscarry.com/david-walliams-lucy-beaumont/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
