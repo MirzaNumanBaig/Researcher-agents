@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-23",
-   "time": "2026-11-23T17:48:12+00:00",
-   "batch": "2026-11-24 04:00",
-   "celebrity": "Druski",
-   "article": "2026-11-24-04-00-druski.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 16,
-   "output_tokens": 4676,
-   "cache_read_tokens": 278729,
-   "cache_write_tokens": 27504,
-   "turns": 11,
-   "seconds": 38,
-   "cost_usd": 0.1848
-  },
-  {
-   "date": "2026-11-23",
    "time": "2026-11-23T17:49:52+00:00",
    "batch": "2026-11-24 04:00",
    "celebrity": "Guy Pearce",
@@ -23999,6 +23983,22 @@
    "turns": 3,
    "seconds": 8,
    "cost_usd": 0.2027
+  },
+  {
+   "date": "2026-12-11",
+   "time": "2026-12-11T22:12:10+00:00",
+   "batch": "2026-12-11 15:00",
+   "celebrity": "Margot Robbie",
+   "article": "2026-12-11-15-00-margot-robbie.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 4920,
+   "cache_read_tokens": 190252,
+   "cache_write_tokens": 80544,
+   "turns": 3,
+   "seconds": 28,
+   "cost_usd": 0.3971
   }
  ]
 }
