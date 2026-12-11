@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-23",
-   "time": "2026-11-23T05:43:12+00:00",
-   "batch": "2026-11-23 16:00",
-   "celebrity": "Bob Dylan",
-   "article": "2026-11-23-16-00-bob-dylan.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 4678,
-   "cache_read_tokens": 209445,
-   "cache_write_tokens": 31186,
-   "turns": 9,
-   "seconds": 34,
-   "cost_usd": 0.1926
-  },
-  {
-   "date": "2026-11-23",
    "time": "2026-11-23T05:44:35+00:00",
    "batch": "2026-11-23 16:00",
    "celebrity": "Callina Liang",
@@ -23999,6 +23983,22 @@
    "turns": 4,
    "seconds": 31,
    "cost_usd": 0.1654
+  },
+  {
+   "date": "2026-12-11",
+   "time": "2026-12-11T04:35:40+00:00",
+   "batch": "2026-12-11 15:00",
+   "celebrity": "Inde Navarrette",
+   "article": "2026-12-11-15-00-inde-navarrette.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4151,
+   "cache_read_tokens": 51781,
+   "cache_write_tokens": 28307,
+   "turns": 2,
+   "seconds": 29,
+   "cost_usd": 0.162
   }
  ]
 }
