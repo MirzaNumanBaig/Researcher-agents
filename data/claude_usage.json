@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-23",
-   "time": "2026-11-23T05:59:42+00:00",
-   "batch": "2026-11-23 16:00",
-   "celebrity": "Kylie Minogue",
-   "article": "2026-11-23-16-00-kylie-minogue.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3148,
-   "cache_read_tokens": 119764,
-   "cache_write_tokens": 25855,
-   "turns": 7,
-   "seconds": 23,
-   "cost_usd": 0.147
-  },
-  {
-   "date": "2026-11-23",
    "time": "2026-11-23T06:01:51+00:00",
    "batch": "2026-11-23 16:00",
    "celebrity": "Michael J. Fox",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 31,
    "cost_usd": 0.1666
+  },
+  {
+   "date": "2026-12-11",
+   "time": "2026-12-11T05:01:12+00:00",
+   "batch": "2026-12-11 15:00",
+   "celebrity": "Seth Rogen",
+   "article": "2026-12-11-15-00-seth-rogen.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3733,
+   "cache_read_tokens": 48756,
+   "cache_write_tokens": 25025,
+   "turns": 2,
+   "seconds": 26,
+   "cost_usd": 0.144
   }
  ]
 }
