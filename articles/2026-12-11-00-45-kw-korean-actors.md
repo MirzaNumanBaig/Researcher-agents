@@ -5,7 +5,7 @@ seo_title: "Highest Paid Korean Actors 2026: Who Gets $1M an Episode?"
 seo_description: "Highest paid Korean actors in 2026: one star reportedly earns up to US$1 million an episode. See all 12, their fees by year, projects and sources."
 focus_keyword: "highest paid korean actors"
 permalink: "highest-paid-korean-actors"
-status: approved
+status: sent
 wp_status: draft
 batch: "2026-12-11 00:45"
 celebrity: "Lee Jung-jae"
@@ -93,6 +93,15 @@ sources:
   - "https://gulfnews.com/entertainment/did-iu-really-earn-dh127-million-per-episode-of-when-life-gives-you-tangerines-heres-the-truth-1.500064503"
   - "https://sports.khan.co.kr/en/article/202607211032007"
   - "https://sports.khan.co.kr/en/article/202609171355007"
+image: "images/2026-12-11-00-45-kw-korean-actors.webp"
+image_alt: "Lee Jung-jae: 12 Highest Paid Korean Actors in 2026 and the One Whose Fee for a Single Episode Will Shock You"
+image_credit: "Image: <a href=\"https://www.tatlerasia.com/lifestyle/entertainment/highest-paid-k-drama-stars\" rel=\"nofollow noopener\">tatlerasia.com</a> (cropped)"
+wp_media_id: 5243
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-11-00-45-kw-korean-actors-768x432.webp"
+wp_id: 5244
+wp_link: "https://moduscarry.com/?p=5244"
+wp_synced: draft
+seo_synced: 1
 ---
 
 **Quick summary**
