@@ -95,12 +95,12 @@ wp_link: "https://moduscarry.com/?p=5344"
 wp_synced: draft
 seo_synced: 1
 embed_checked: 1
-update_pending: 0
+update_pending: 1
 ---
 
 **Quick summary**
 
-- The highest paid voice actors in the public record are people who have voiced the same characters for decades, and to the creators who own the show.
+- The highest paid voice actors in the public record are people who have voiced the same characters for decades, and the creators who own the show.
 - [South Park](https://www.forbes.com/sites/mattcraig/2025/07/25/south-parks-creators-are-now-billionaires/) creators Trey Parker and Matt Stone voice its main boys and sit at the top. Forbes reported in July 2025 that their production deal pays at least US$250 million a year.
 - The Simpsons cast is the clearest per-episode case. The six main voices went from US$30,000 an episode before 1998 to US$400,000 from 2008, then to just over US$300,000 after a 2011 cut.
 - Family Guy's four main voice actors besides creator Seth MacFarlane were reported at US$175,000 to US$225,000 an episode in about 2013.
