@@ -95,6 +95,7 @@ wp_link: "https://moduscarry.com/?p=5344"
 wp_synced: draft
 seo_synced: 1
 embed_checked: 1
+update_pending: 0
 ---
 
 **Quick summary**
@@ -185,6 +186,7 @@ Family Guy remains on Fox. In April 2025 the network renewed it for seasons 24 t
 ## 4. Dan Castellaneta
 
 <!-- photo: Dan Castellaneta -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Dan_Castellaneta_1988_Press_Photo.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Dan Castellaneta" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Dan Castellaneta. Photo: Fox Broadcasting Company, <a href="https://commons.wikimedia.org/wiki/File:Dan_Castellaneta_1988_Press_Photo.jpg" rel="noopener">Public domain</a>, via <a href="https://commons.wikimedia.org/wiki/File:Dan_Castellaneta_1988_Press_Photo.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Reported: US$400,000 an episode from 2008, just over US$300,000 after 2011
 - Voices Homer Simpson, Krusty the Clown, Grampa Simpson, Groundskeeper Willie and Principal Skinner
@@ -234,6 +236,7 @@ She has also appeared in films such as the animated We're Back! A Dinosaur's Sto
 ## 7. Nancy Cartwright
 
 <!-- photo: Nancy Cartwright -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Nancy_Cartwright_%286334930537%29.jpg/1920px-Nancy_Cartwright_%286334930537%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Nancy Cartwright" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Nancy Cartwright. Photo: <a href="https://www.flickr.com/people/22007612@N05" rel="noopener">Gage Skidmore from Peoria, AZ, United States of America</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Nancy_Cartwright_(6334930537).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Reported: the shared Simpsons rate, US$400,000 an episode from 2008, just over US$300,000 after 2011
 - Voices Bart Simpson, Nelson Muntz, Ralph Wiggum and Todd Flanders
@@ -250,6 +253,7 @@ The pay figure for the whole cast has fallen once, in 2011, and has not been rep
 ## 8. Harry Shearer
 
 <!-- photo: Harry Shearer -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Harry_Shearer_%2833906701158%29.jpg/1920px-Harry_Shearer_%2833906701158%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Harry Shearer" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Harry Shearer. Photo: <a href="https://www.flickr.com/people/46117775@N04" rel="noopener">Greg2600</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Harry_Shearer_(33906701158).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Reported: the shared Simpsons rate, US$400,000 an episode from 2008, just over US$300,000 after 2011
 - Voices Mr. Burns, Waylon Smithers, Ned Flanders, Dr. Hibbert and Kent Brockman
