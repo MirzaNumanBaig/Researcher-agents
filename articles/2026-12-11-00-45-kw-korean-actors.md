@@ -101,7 +101,7 @@ wp_id: 5244
 wp_link: "https://moduscarry.com/?p=5244"
 wp_synced: draft
 seo_synced: 1
-update_pending: 1
+update_pending: 0
 embed_checked: 1
 ---
 
