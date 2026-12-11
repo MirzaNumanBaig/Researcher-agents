@@ -86,12 +86,12 @@ sources:
   - "https://en.wikipedia.org/wiki/Mila_Kunis"
   - "https://en.wikipedia.org/wiki/Mike_Henry"
 image: "images/2026-12-11-02-00-kw-voice-actors.webp"
-image_alt: "Seth MacFarlane: Seth MacFarlane at the Newport Beach TV Fest 2026"
-image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Seth_MacFarlane_-_NBTVF_2026-2.jpg\" rel=\"noopener\">Kevin Paul</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Seth_MacFarlane_-_NBTVF_2026-2.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
-wp_media_id: 5341
-wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-11-02-00-kw-voice-actors-768x432.webp"
-wp_id: 5342
-wp_link: "https://moduscarry.com/?p=5342"
+image_alt: "Seth MacFarlane: 13 Highest Paid Voice Actors in 2026 and the Cartoon Cast Whose Pay Per Episode Will Shock You"
+image_credit: "Image: <a href=\"https://www.thewrap.com/south-park-creators-strike-1-5-billion-global-streaming-deal-with-paramount/\" rel=\"nofollow noopener\">thewrap.com</a> (cropped)"
+wp_media_id: 5343
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-11-02-00-kw-voice-actors-1-768x432.webp"
+wp_id: 5344
+wp_link: "https://moduscarry.com/?p=5344"
 wp_synced: draft
 seo_synced: 1
 ---
