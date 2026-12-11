@@ -102,6 +102,8 @@ wp_id: 5244
 wp_link: "https://moduscarry.com/?p=5244"
 wp_synced: draft
 seo_synced: 1
+update_pending: 0
+embed_checked: 1
 ---
 
 **Quick summary**
@@ -239,6 +241,7 @@ What he earns now: his *Show Business* fee has not been reported. On Tatler Asia
 ### Lee Byung-hun
 
 <!-- photo: Lee Byung-hun -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Lee_Byung-hun_at_the_2025_Toronto_International_Film_Festival.jpg/1920px-Lee_Byung-hun_at_the_2025_Toronto_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Lee Byung-hun" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Lee Byung-hun. Photo: <a href="https://commons.wikimedia.org/wiki/User:Desmond_Herzfelder" rel="noopener">Desmond Herzfelder</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Lee_Byung-hun_at_the_2025_Toronto_International_Film_Festival.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Rank: 5
 - Reported fee: 150 million won an episode for *Mr. Sunshine* (2018); US$150,000 to US$200,000 an episode (Tatler Asia, 2026)
@@ -275,6 +278,7 @@ What he earns now: no 2026 fee has been reported.
 ### Hyun Bin
 
 <!-- photo: Hyun Bin -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Hyun_Bin_at_the_2024_Toronto_International_Film_Festival_2_%28cropped%29.jpg/1920px-Hyun_Bin_at_the_2024_Toronto_International_Film_Festival_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Hyun Bin" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Hyun Bin. Photo: <a href="https://commons.wikimedia.org/wiki/User:Johnsearsmedia" rel="noopener">John Sears</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Hyun_Bin_at_the_2024_Toronto_International_Film_Festival_2_(cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Rank: 7
 - Reported fee: about US$160,000 to US$167,000 an episode (Tatler Asia, 2026; HanCinema, 2025); more than US$113,000 for *Crash Landing on You* (IBTimes, 2023)
@@ -295,6 +299,7 @@ What he earns now: his *Made in Korea* fee has not been reported. Season two has
 ### Ji Chang-wook
 
 <!-- photo: Ji Chang-wook -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ji_Chang-wook.jpg/1920px-Ji_Chang-wook.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Ji Chang-wook" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Ji Chang-wook. Photo: Republic of Korea, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ji_Chang-wook.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Rank: 8
 - Reported fee: US$180,000 to US$200,000 an episode (Tatler Asia, 2026); US$50,000 (IBTimes, 2023)
@@ -347,6 +352,7 @@ What he earns now: not confirmed. The only figures in print have been denied by 
 ### Park Bo-gum
 
 <!-- photo: Park Bo-gum -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Park_Bo-gum_%EB%B0%95%EB%B3%B4%EA%B2%80_%E6%9C%B4%E5%AF%B6%E5%8A%8D_at_his_appointment_ceremony_as_honorary_ambassador_of_2025_Korea_Tourism_3.jpg/1920px-Park_Bo-gum_%EB%B0%95%EB%B3%B4%EA%B2%80_%E6%9C%B4%E5%AF%B6%E5%8A%8D_at_his_appointment_ceremony_as_honorary_ambassador_of_2025_Korea_Tourism_3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Park Bo-gum" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Park Bo-gum. Photo: Republic of Korea, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Park_Bo-gum_%EB%B0%95%EB%B3%B4%EA%B2%80_%E6%9C%B4%E5%AF%B6%E5%8A%8D_at_his_appointment_ceremony_as_honorary_ambassador_of_2025_Korea_Tourism_3.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Rank: 11
 - Reported fee: more than 100 million won an episode, rumoured for *Encounter* (2018); 500 million won for *When Life Gives You Tangerines* (2025), from an anonymous post, unconfirmed
