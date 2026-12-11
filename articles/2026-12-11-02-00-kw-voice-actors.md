@@ -95,7 +95,7 @@ wp_link: "https://moduscarry.com/?p=5344"
 wp_synced: draft
 seo_synced: 1
 embed_checked: 1
-update_pending: 0
+update_pending: 1
 ---
 
 **Quick summary**
@@ -270,6 +270,7 @@ For readers tracking whether voice pay keeps pace with inflation, the 2011 cut t
 ## 9. Hank Azaria
 
 <!-- photo: Hank Azaria -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Hank_Azaria_at_the_2026_New_York_Film_Festival-083_%28cropped%29.jpg/1920px-Hank_Azaria_at_the_2026_New_York_Film_Festival-083_%28cropped%29.jpg" alt="Hank Azaria" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Hank Azaria. Photo: Wikimedia Commons contributor, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Hank_Azaria_at_the_2026_New_York_Film_Festival-083_(cropped).jpg" rel="noopener">Wikimedia Commons</a> (cropped)</figcaption></figure>
 
 - Reported: the shared Simpsons rate, US$400,000 an episode from 2008, just over US$300,000 after 2011
 - Voices Moe Szyslak, Chief Wiggum, Comic Book Guy, Professor Frink and Carl
