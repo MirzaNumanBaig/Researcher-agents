@@ -25,6 +25,7 @@ wp_id: 5300
 wp_link: "https://moduscarry.com/seth-rogen-the-studio-season-two/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

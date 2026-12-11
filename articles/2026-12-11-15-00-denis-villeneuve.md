@@ -26,6 +26,7 @@ wp_id: 5304
 wp_link: "https://moduscarry.com/dune-part-three-oscars/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Highest Paid Voice Actors 2026: Who Earns Most Per Episode"
 seo_description: "Highest paid voice actors in 2026: South Park's US$250m a year, The Simpsons' US$400,000 an episode, Family Guy and what each cast member is paid."
 focus_keyword: "highest paid voice actors"
 permalink: "highest-paid-voice-actors"
-status: approved
+status: sent
 wp_status: draft
 batch: "2026-12-11 02:00"
 celebrity: "Seth MacFarlane"
@@ -85,6 +85,15 @@ sources:
   - "https://en.wikipedia.org/wiki/Seth_Green"
   - "https://en.wikipedia.org/wiki/Mila_Kunis"
   - "https://en.wikipedia.org/wiki/Mike_Henry"
+image: "images/2026-12-11-02-00-kw-voice-actors.webp"
+image_alt: "Seth MacFarlane: Seth MacFarlane at the Newport Beach TV Fest 2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Seth_MacFarlane_-_NBTVF_2026-2.jpg\" rel=\"noopener\">Kevin Paul</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Seth_MacFarlane_-_NBTVF_2026-2.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5341
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-11-02-00-kw-voice-actors-768x432.webp"
+wp_id: 5342
+wp_link: "https://moduscarry.com/?p=5342"
+wp_synced: draft
+seo_synced: 1
 ---
 
 **Quick summary**
@@ -122,6 +131,7 @@ Each profile gives the voices, the reported money, how it changed by year and wh
 ## 1. Trey Parker
 
 <!-- photo: Trey Parker -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Trey_Parker_by_Gage_Skidmore_3.jpg/1920px-Trey_Parker_by_Gage_Skidmore_3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Trey Parker" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Trey Parker. Photo: <a href="https://flickr.com/gageskidmore" rel="noopener">Gage Skidmore</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Trey_Parker_by_Gage_Skidmore_3.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Reported: at least US$250m a year from South Park production (shared with Stone), Forbes 2025
 - Voices Stan Marsh, Eric Cartman, Randy Marsh and Mr. Garrison
@@ -140,6 +150,7 @@ Parker also co-wrote the stage musical The Book of Mormon with Stone and Robert 
 ## 2. Matt Stone
 
 <!-- photo: Matt Stone -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Matt_Stone_by_Gage_Skidmore_3.jpg/1920px-Matt_Stone_by_Gage_Skidmore_3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Matt Stone" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Matt Stone. Photo: <a href="https://flickr.com/gageskidmore" rel="noopener">Gage Skidmore</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Matt_Stone_by_Gage_Skidmore_3.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Reported: the same at least US$250m a year production deal as Parker, Forbes 2025
 - Voices Kyle Broflovski, Kenny McCormick and Butters Stotch
@@ -156,6 +167,7 @@ Outside South Park, Stone is a co-creator of The Book of Mormon and Team America
 ## 3. Seth MacFarlane
 
 <!-- photo: Seth MacFarlane -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Seth_MacFarlane_-_NBTVF_2026-3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Seth MacFarlane" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Seth MacFarlane. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Seth_MacFarlane_-_NBTVF_2026-3.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Reported: US$200m overall deal with NBCUniversal in 2020; US$100m Fox deal in 2008
 - Voices Peter Griffin, Stewie Griffin, Brian Griffin and Glenn Quagmire on Family Guy, Stan Smith and Roger on American Dad!, and Ted
@@ -204,6 +216,7 @@ Each time the cast negotiated, the reported rate went up for everyone at once, w
 ## 6. Yeardley Smith
 
 <!-- photo: Yeardley Smith -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/7138/7601374530_10d612d036_b.jpg" alt="Yeardley Smith" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Yeardley Smith. Photo: <a href="https://www.flickr.com/photos/22007612@N05" rel="noopener">Gage Skidmore</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/22007612@N05/7601374530" rel="noopener">Openverse</a></figcaption></figure>
 
 - Reported: the shared Simpsons rate, US$400,000 an episode from 2008, just over US$300,000 after 2011
 - Voices Lisa Simpson
@@ -268,6 +281,7 @@ Backstage reported that all six main voices, Azaria included, received US$400,00
 ## 10. Alex Borstein
 
 <!-- photo: Alex Borstein -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/8142/7601670792_ed06c45bed_b.jpg" alt="Alex Borstein" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Alex Borstein. Photo: <a href="https://www.flickr.com/photos/22007612@N05" rel="noopener">Gage Skidmore</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/22007612@N05/7601670792" rel="noopener">Openverse</a></figcaption></figure>
 
 - Reported: US$175,000 to US$225,000 an episode, about 2013 (shared range)
 - Voices Lois Griffin, Barbara Pewterschmidt and Tricia Takanawa
@@ -284,6 +298,7 @@ Because HuffPost gave one range for the group, the table below uses that range a
 ## 11. Seth Green
 
 <!-- photo: Seth Green -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Seth_Green_at_San_Diego_Comic_Con_2026-2.jpg/1920px-Seth_Green_at_San_Diego_Comic_Con_2026-2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Seth Green" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Seth Green. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Seth_Green_at_San_Diego_Comic_Con_2026-2.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Reported: US$175,000 to US$225,000 an episode, about 2013 (shared range)
 - Voices Chris Griffin
@@ -300,6 +315,7 @@ The range was set for season 12, and nothing newer has been published. That gap 
 ## 12. Mila Kunis
 
 <!-- photo: Mila Kunis -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mila_Kunis_Toronto_International_Film_Festival_2025_3.jpg/1920px-Mila_Kunis_Toronto_International_Film_Festival_2025_3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Mila Kunis" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Mila Kunis. Photo: <a href="https://commons.wikimedia.org/wiki/User:Maxsupy" rel="noopener">Max Surprenant</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Mila_Kunis_Toronto_International_Film_Festival_2025_3.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Reported: US$175,000 to US$225,000 an episode, about 2013 (shared range)
 - Voices Meg Griffin
@@ -316,6 +332,7 @@ The takeaway is simple: each Family Guy cast member on this list was reported at
 ## 13. Mike Henry
 
 <!-- photo: Mike Henry -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Mike_Henry_official_portrait%2C_2026.jpg/1920px-Mike_Henry_official_portrait%2C_2026.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Mike Henry" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Mike Henry. Photo: Brian Doherty, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Mike_Henry_official_portrait,_2026.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Reported: US$175,000 to US$225,000 an episode, about 2013 (shared range)
 - Voices Cleveland Brown, Herbert and Rupert
