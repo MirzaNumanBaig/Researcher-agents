@@ -18,7 +18,6 @@ outline:
   - "The 12 highest paid Korean actors: the ranking"
   - "Highest-paid Korean actors: how the money actually works"
   - "Why every list of highest paid Korean actors disagrees"
-  - "The 12, one by one"
   - "Lee Jung-jae"
   - "Kim Soo-hyun"
   - "Song Joong-ki"
@@ -102,7 +101,7 @@ wp_id: 5244
 wp_link: "https://moduscarry.com/?p=5244"
 wp_synced: draft
 seo_synced: 1
-update_pending: 0
+update_pending: 1
 embed_checked: 1
 ---
 
@@ -154,11 +153,12 @@ Search for highest paid Korean actors and you will find a dozen lists with a doz
 
 So the ranking in this guide is a ranking of reported fees, with the source next to every one.
 
-## The 12, one by one
+The 12 profiles below follow the ranking, with each actor's projects, reported pay by year and what they earn now.
 
-### Lee Jung-jae
+## Lee Jung-jae
 
 <!-- photo: Lee Jung-jae -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://moduscarry.com/wp-content/uploads/2026/12/Lee-Jung-jae.jpg" alt="Lee Jung-jae" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Lee Jung-jae. Image: <a href="https://www.koreatimes.co.kr/amp/entertainment/shows-dramas/20251110/will-nice-to-not-meet-you-break-jinx-of-celebrity-themed-dramas" rel="nofollow noopener">The Korea Times</a></figcaption></figure>
 
 - Rank: 1
 - Reported fee: about 300 million won (US$253,600) an episode for *Squid Game* season one; about 1 billion won (about US$700,000) for season two, per October 2022 reports; "up to US$1 million" per Tatler Asia (2026)
@@ -180,9 +180,10 @@ His business income grew in 2026. On 1 September 2026, his agency Artist Company
 
 What he earns now: no 2026 fee has been reported. His last reported episode fee, about 1 billion won, is still the highest on record for a Korean actor. In 2026 he has also earned about 5.5 billion won from selling his shares.
 
-### Kim Soo-hyun
+## Kim Soo-hyun
 
 <!-- photo: Kim Soo-hyun -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://moduscarry.com/wp-content/uploads/2026/12/Kim-Soo-hyun.png" alt="Kim Soo-hyun" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:60% 30%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Kim Soo-hyun. Image: <a href="https://sports.khan.co.kr/en/article/202607141139007" rel="nofollow noopener">Sports Kyunghyang</a></figcaption></figure>
 
 - Rank: 2
 - Reported fee: about 300 million won an episode for *Queen of Tears* (2024), with 5 billion won in total; under 500 million won an episode for *One Ordinary Day* (2021)
@@ -202,9 +203,10 @@ Then he took less. For *Queen of Tears* (tvN and Netflix, 2024), The Korea Times
 
 What he earns now: no new drama fee has been reported since 2024. His income in 2025 and 2026 has been shaped by lost and disputed advertising contracts. One more ruling, on a 2.8 billion won claim from a cosmetics brand, is due on 22 January 2027.
 
-### Song Joong-ki
+## Song Joong-ki
 
 <!-- photo: Song Joong-ki -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://moduscarry.com/wp-content/uploads/2026/12/Song-Joong-ki.jpg" alt="Song Joong-ki" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:80% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Song Joong-ki. Image: <a href="https://www.koreatimes.co.kr/entertainment/shows-dramas/20250905/song-joong-ki-chun-woo-hee-pair-up-with-strong-chemistry-in-my-youth" rel="nofollow noopener">The Korea Times</a></figcaption></figure>
 
 - Rank: 3
 - Reported fee: about 300 million won an episode, "plus alpha", for *Reborn Rich* (2022); about 200 million won for *Vincenzo* (2021)
@@ -222,9 +224,10 @@ After *Reborn Rich*, a JTBC hit, he turned to films: the Netflix film *My Name I
 
 What he earns now: no 2026 fee has been reported. The last reported figure is about 300 million won an episode or more, for *Reborn Rich*.
 
-### Gong Yoo
+## Gong Yoo
 
 <!-- photo: Gong Yoo -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://moduscarry.com/wp-content/uploads/2026/12/Gong-Yoo.jpg" alt="Gong Yoo" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 30%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Gong Yoo. Image: <a href="https://sports.khan.co.kr/en/article/202612031246007" rel="nofollow noopener">Sports Kyunghyang</a></figcaption></figure>
 
 - Rank: 4
 - Reported fee: US$200,000 to US$250,000 an episode (Tatler Asia, 2026); US$170,000 (HanCinema, 2025)
@@ -238,7 +241,7 @@ On Netflix he led *The Silent Sea* (2021) and the romance *The Trunk* (2024) wit
 
 What he earns now: his *Show Business* fee has not been reported. On Tatler Asia's estimate, a top Netflix lead in 2026 is paid US$200,000 to US$250,000 an episode.
 
-### Lee Byung-hun
+## Lee Byung-hun
 
 <!-- photo: Lee Byung-hun -->
 <figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Lee_Byung-hun_at_the_2025_Toronto_International_Film_Festival.jpg/1920px-Lee_Byung-hun_at_the_2025_Toronto_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Lee Byung-hun" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Lee Byung-hun. Photo: <a href="https://commons.wikimedia.org/wiki/User:Desmond_Herzfelder" rel="noopener">Desmond Herzfelder</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Lee_Byung-hun_at_the_2025_Toronto_International_Film_Festival.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
@@ -257,9 +260,10 @@ His last confirmed drama fee is from *Mr. Sunshine*, the 2018 tvN and Netflix se
 
 What he earns now: his fees for *No Other Choice* and *KPop Demon Hunters* have not been reported.
 
-### Lee Min-ho
+## Lee Min-ho
 
 <!-- photo: Lee Min-ho -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://moduscarry.com/wp-content/uploads/2026/12/Lee-Min-ho.jpg" alt="Lee Min-ho" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Lee Min-ho. Image: <a href="https://philstar.com/entertainment/2023/10/16/2303969/lee-min-ho-i-will-always-try-show-my-true-self" rel="nofollow noopener">Philstar</a></figcaption></figure>
 
 - Rank: 6
 - Reported fee: up to US$200,000 an episode, estimated for *Pachinko* (Tatler Asia, 2026); US$62,000 (South China Morning Post list, 2020)
@@ -275,7 +279,7 @@ He returned to Korean TV in *When the Stars Gossip* (tvN, 2025), set on a space 
 
 What he earns now: no 2026 fee has been reported.
 
-### Hyun Bin
+## Hyun Bin
 
 <!-- photo: Hyun Bin -->
 <figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Hyun_Bin_at_the_2024_Toronto_International_Film_Festival_2_%28cropped%29.jpg/1920px-Hyun_Bin_at_the_2024_Toronto_International_Film_Festival_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Hyun Bin" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Hyun Bin. Photo: <a href="https://commons.wikimedia.org/wiki/User:Johnsearsmedia" rel="noopener">John Sears</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Hyun_Bin_at_the_2024_Toronto_International_Film_Festival_2_(cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
@@ -296,7 +300,7 @@ His newest project is the Disney+ crime series *Made in Korea*, which premiered 
 
 What he earns now: his *Made in Korea* fee has not been reported. Season two has finished filming, and Disney+ hasn't announced a release date.
 
-### Ji Chang-wook
+## Ji Chang-wook
 
 <!-- photo: Ji Chang-wook -->
 <figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ji_Chang-wook.jpg/1920px-Ji_Chang-wook.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Ji Chang-wook" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Ji Chang-wook. Photo: Republic of Korea, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ji_Chang-wook.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
@@ -315,9 +319,10 @@ He has a full slate. It includes a JTBC fantasy romance, *Human x Gumiho*, with 
 
 What he earns now: not reported for the new projects. The latest estimate is Tatler Asia's US$180,000 to US$200,000 an episode.
 
-### Park Seo-joon
+## Park Seo-joon
 
 <!-- photo: Park Seo-joon -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://moduscarry.com/wp-content/uploads/2026/12/Park-Seo-joon.jpg" alt="Park Seo-joon" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Park Seo-joon. Image: <a href="https://www.soompi.com/article/1800778wpp/park-seo-joon-talks-about-his-upcoming-drama-surely-tomorrow" rel="nofollow noopener">Soompi</a></figcaption></figure>
 
 - Rank: 9
 - Reported fee: about US$147,000 an episode (Tatler Asia, 2026); US$170,000 (HanCinema, 2025)
@@ -331,9 +336,10 @@ His 2025-26 drama, JTBC's *Surely Tomorrow* with Won Ji-an, was a slow starter. 
 
 What he earns now: no 2026 fee has been reported.
 
-### Park Hyung-sik
+## Park Hyung-sik
 
 <!-- photo: Park Hyung-sik -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://moduscarry.com/wp-content/uploads/2026/12/Park-Hyung-sik.jpg" alt="Park Hyung-sik" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Park Hyung-sik. Image: <a href="https://sbsstar.net/article/N1008260330/park-hyungsik-denies-400-million-wonperepisode-pay-rumor-its-not-accurate" rel="nofollow noopener">SBS Star</a></figcaption></figure>
 
 - Rank: 10 (reported at 400 to 500 million won an episode, but his agency says this is "not true")
 - Reported fee: 500 million won an episode for *Doctor Slump* (anonymous claim, 2025); 400 million won for *Twelve* (Dispatch, September 2025); both denied
@@ -349,7 +355,7 @@ So his place in this ranking is uncertain. The figures may be high, and the agen
 
 What he earns now: not confirmed. The only figures in print have been denied by his agency.
 
-### Park Bo-gum
+## Park Bo-gum
 
 <!-- photo: Park Bo-gum -->
 <figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Park_Bo-gum_%EB%B0%95%EB%B3%B4%EA%B2%80_%E6%9C%B4%E5%AF%B6%E5%8A%8D_at_his_appointment_ceremony_as_honorary_ambassador_of_2025_Korea_Tourism_3.jpg/1920px-Park_Bo-gum_%EB%B0%95%EB%B3%B4%EA%B2%80_%E6%9C%B4%E5%AF%B6%E5%8A%8D_at_his_appointment_ceremony_as_honorary_ambassador_of_2025_Korea_Tourism_3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Park Bo-gum" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Park Bo-gum. Photo: Republic of Korea, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Park_Bo-gum_%EB%B0%95%EB%B3%B4%EA%B2%80_%E6%9C%B4%E5%AF%B6%E5%8A%8D_at_his_appointment_ceremony_as_honorary_ambassador_of_2025_Korea_Tourism_3.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
@@ -366,9 +372,10 @@ His biggest show is Netflix's *When Life Gives You Tangerines* (2025), with IU, 
 
 What he earns now: not reported. Treat the 500 million won figure as a rumour.
 
-### Jo In-sung
+## Jo In-sung
 
 <!-- photo: Jo In-sung -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://moduscarry.com/wp-content/uploads/2026/12/Jo-In-sung.jpg" alt="Jo In-sung" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 20%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Jo In-sung. Image: <a href="https://sports.khan.co.kr/en/article/202607091543007" rel="nofollow noopener">Sports Kyunghyang</a></figcaption></figure>
 
 - Rank: 12
 - Reported fee: about US$67,000 to US$90,000 an episode, plus a share of profits (Tatler Asia, 2026)
