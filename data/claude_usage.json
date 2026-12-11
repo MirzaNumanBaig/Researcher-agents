@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-23",
-   "time": "2026-11-23T05:48:55+00:00",
-   "batch": "2026-11-23 16:00",
-   "celebrity": "Delta Goodrem",
-   "article": "2026-11-23-16-00-delta-goodrem.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 10,
-   "output_tokens": 4227,
-   "cache_read_tokens": 177217,
-   "cache_write_tokens": 31939,
-   "turns": 8,
-   "seconds": 29,
-   "cost_usd": 0.1879
-  },
-  {
-   "date": "2026-11-23",
    "time": "2026-11-23T05:51:07+00:00",
    "batch": "2026-11-23 16:00",
    "celebrity": "Hugh Jackman",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 24,
    "cost_usd": 0.1934
+  },
+  {
+   "date": "2026-12-11",
+   "time": "2026-12-11T04:46:20+00:00",
+   "batch": "2026-12-11 15:00",
+   "celebrity": "Mckenna Grace",
+   "article": "2026-12-11-15-00-mckenna-grace.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4432,
+   "cache_read_tokens": 57924,
+   "cache_write_tokens": 34831,
+   "turns": 2,
+   "seconds": 29,
+   "cost_usd": 0.1921
   }
  ]
 }
