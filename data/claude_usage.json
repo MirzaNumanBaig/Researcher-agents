@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-23",
-   "time": "2026-11-23T17:34:25+00:00",
-   "batch": "2026-11-24 04:00",
-   "celebrity": "Cate Blanchett",
-   "article": "2026-11-24-04-00-cate-blanchett.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3691,
-   "cache_read_tokens": 122226,
-   "cache_write_tokens": 27961,
-   "turns": 7,
-   "seconds": 25,
-   "cost_usd": 0.1611
-  },
-  {
-   "date": "2026-11-23",
    "time": "2026-11-23T17:35:16+00:00",
    "batch": "2026-11-24 04:00",
    "celebrity": "Catherine O'Hara",
@@ -23999,6 +23983,22 @@
    "turns": 4,
    "seconds": 30,
    "cost_usd": 0.1605
+  },
+  {
+   "date": "2026-12-11",
+   "time": "2026-12-11T21:56:49+00:00",
+   "batch": "2026-12-12 02:00",
+   "celebrity": "Nathan Fielder",
+   "article": "2026-12-12-02-00-nathan-fielder.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 458,
+   "cache_read_tokens": 45161,
+   "cache_write_tokens": 18260,
+   "turns": 2,
+   "seconds": 5,
+   "cost_usd": 0.0835
   }
  ]
 }
