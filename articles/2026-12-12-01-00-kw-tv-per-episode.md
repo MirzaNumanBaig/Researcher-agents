@@ -131,14 +131,14 @@ sources:
 image: "images/2026-12-12-01-00-kw-tv-per-episode.webp"
 image_alt: "Sylvester Stallone at a Comic-Con panel"
 image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/4840620570\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/4840620570\" rel=\"noopener\">Flickr</a>"
-wp_media_id: 5378
-wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-01-00-kw-tv-per-episode-768x432.webp"
+wp_media_id: 5399
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/Sylvester-Stallone-at-a-Comic-Con-panel-Gage-Skidmore-CC-BY-SA-2.0-768x512.jpg"
 wp_id: 5379
 wp_link: "https://moduscarry.com/?p=5379"
 wp_synced: draft
 seo_synced: 1
 embed_checked: 1
-update_pending: "1"
+update_pending: 0
 ---
 
 **Quick summary**
