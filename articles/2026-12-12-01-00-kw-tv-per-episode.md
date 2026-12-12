@@ -138,6 +138,7 @@ wp_link: "https://moduscarry.com/?p=5379"
 wp_synced: draft
 seo_synced: 1
 embed_checked: 1
+update_pending: 0
 ---
 
 **Quick summary**
@@ -181,6 +182,7 @@ Whichever way you spell it, highest-paid TV actors per episode or highest paid p
 ### 1. Jennifer Aniston
 
 <!-- photo: Jennifer Aniston -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Jennifer_Aniston_Autographs_the_Red_Carpet_for_Premiere_of_Management.jpg/1920px-Jennifer_Aniston_Autographs_the_Red_Carpet_for_Premiere_of_Management.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Jennifer Aniston" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Jennifer Aniston. Photo: <a href="https://www.flickr.com/people/30245869@N07" rel="noopener">christopherharte This site also listed by request</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Jennifer_Aniston_Autographs_the_Red_Carpet_for_Premiere_of_Management.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Variety 2026: around US$2m an episode, tied first
 - Show: The Morning Show (Apple TV)

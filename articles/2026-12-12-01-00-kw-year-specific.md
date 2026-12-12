@@ -145,9 +145,9 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-01-00-kw
 wp_id: 5381
 wp_link: "https://moduscarry.com/?p=5381"
 wp_synced: draft
-update_pending: 0
 seo_synced: 1
 embed_checked: 1
+update_pending: 0
 ---
 
 **Quick summary**
@@ -347,6 +347,7 @@ That film is listed on his Wikipedia biography as Narnia: The Magician's Nephew,
 ## 10. Millie Bobby Brown
 
 <!-- photo: Millie Bobby Brown -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Millie_Bobby_Brown_-_MBB_-_2_-_SFM5_-_July_10%2C_2022_at_Stranger_Fan_Meet_5_People_Convention.jpg/1920px-Millie_Bobby_Brown_-_MBB_-_2_-_SFM5_-_July_10%2C_2022_at_Stranger_Fan_Meet_5_People_Convention.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Millie Bobby Brown" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Millie Bobby Brown. Photo: <a href="https://commons.wikimedia.org/wiki/User:Laviru_Koruwakankanamge" rel="noopener">Laviru Koruwakankanamge</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_-_MBB_-_2_-_SFM5_-_July_10,_2022_at_Stranger_Fan_Meet_5_People_Convention.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 10, US$26m after fees, US$35m gross</li><li>Youngest actor ever on the list, at 22</li><li>Main money source: Stranger Things, plus a side deal for The Electric State</li></ul>
 
@@ -468,6 +469,7 @@ His Venom run ended in 2024. See more in our [Tom Hardy coverage](https://modusc
 ## 18. Jennifer Aniston
 
 <!-- photo: Jennifer Aniston -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Jennifer_Aniston_Autographs_the_Red_Carpet_for_Premiere_of_Management.jpg/1920px-Jennifer_Aniston_Autographs_the_Red_Carpet_for_Premiere_of_Management.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Jennifer Aniston" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Jennifer Aniston. Photo: <a href="https://www.flickr.com/people/30245869@N07" rel="noopener">christopherharte This site also listed by request</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Jennifer_Aniston_Autographs_the_Red_Carpet_for_Premiere_of_Management.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 18, US$20m after fees, US$26m gross</li><li>About US$5m a year in Friends residuals (Forbes)</li><li>About US$2m per Morning Show episode</li></ul>
 
