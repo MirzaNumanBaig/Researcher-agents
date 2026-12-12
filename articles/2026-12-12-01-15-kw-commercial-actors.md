@@ -92,6 +92,8 @@ wp_id: 5372
 wp_link: "https://moduscarry.com/?p=5372"
 wp_synced: draft
 seo_synced: 1
+update_pending: 0
+embed_checked: 1
 ---
 
 **Quick summary**
@@ -144,6 +146,7 @@ Each profile of the highest paid commercial actors follows their campaigns by ye
 ### 1. Julia Roberts
 
 <!-- photo: Julia Roberts -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Julia_Roberts_After_The_Hunt-27.jpg/1920px-Julia_Roberts_After_The_Hunt-27.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Julia Roberts" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Julia Roberts. Photo: <a href="https://commons.wikimedia.org/wiki/User:Berlination" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Julia_Roberts_After_The_Hunt-27.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 [Julia Roberts](https://en.wikipedia.org/wiki/Julia_Roberts) is first on a number that was never confirmed, and that is why her entry is the most interesting. On 20 September 2010, <a href="https://www.gearlive.com/fashion/article/q309-julia-roberts-to-sign-50-million-lancome-deal" rel="noopener" target="_blank">Gear Live reported</a>, citing an unnamed source, that she was "on the verge" of a five-year Lancôme deal worth US$50 million. Lancôme's president spoke warmly about her joining, but no figure came from the company.
 
@@ -159,6 +162,7 @@ Before Lancôme, <a href="https://www.cbsnews.com/pictures/commercial-success" r
 ### 2. George Clooney
 
 <!-- photo: George Clooney -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/3429/3913149205_13574d43d3_b.jpg" alt="George Clooney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">George Clooney. Photo: <a href="https://www.flickr.com/photos/26230969@N08" rel="noopener">csztova</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener">CC BY 2.0</a>, via <a href="https://www.flickr.com/photos/26230969@N08/3913149205" rel="noopener">Openverse</a></figcaption></figure>
 
 [George Clooney](https://en.wikipedia.org/wiki/George_Clooney) is the only actor on the list who has talked about the money himself. In an interview with The Guardian in December 2021, <a href="https://www.thewrap.com/george-clooney-turned-down-35-million-for-one-days-work-reason-why" rel="noopener" target="_blank">reported by TheWrap</a>, he said he was once offered US$35 million for one day of work on an airline commercial and refused. He and his wife, Amal Clooney, felt the airline was tied to a country that was "questionable at times". "If it takes a minute's sleep away from me, it's not worth it," he said. He did not name the airline or the country.
 
@@ -174,6 +178,7 @@ The US$40 million covers many campaigns over almost two decades, so it cannot be
 ### 3. Johnny Depp
 
 <!-- photo: Johnny Depp -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Johnny_Depp_as_Ebenezer_Scrooge_at_San_Diego_Comic_Con_2026-3_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Johnny Depp" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Johnny Depp. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Johnny_Depp_as_Ebenezer_Scrooge_at_San_Diego_Comic_Con_2026-3_(3x4_cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 [Johnny Depp](https://en.wikipedia.org/wiki/Johnny_Depp)'s story is told above, so here are the numbers. Variety's US$20 million-plus is a total for three years. It follows a deal that began when Sauvage launched in 2015, for which no figure has been reported. The 2023 renewal is the only Dior fee in this guide reported by a trade outlet with a named reporter.
 
@@ -187,6 +192,7 @@ It also appears in Variety's comparison table of the biggest fragrance deals: Pi
 ### 4. Angelina Jolie
 
 <!-- photo: Angelina Jolie -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Angelina_Jolie_at_the_2025_Toronto_International_Film_Festival._01.jpg/1920px-Angelina_Jolie_at_the_2025_Toronto_International_Film_Festival._01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Angelina Jolie" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Angelina Jolie. Photo: <a href="https://commons.wikimedia.org/wiki/User:Saraa.kom" rel="noopener">Sara Komatsu</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Angelina_Jolie_at_the_2025_Toronto_International_Film_Festival._01.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 [Angelina Jolie](https://en.wikipedia.org/wiki/Angelina_Jolie) appears in the 2006 Adweek survey with a fashion contract, not a perfume one. <a href="https://www.cbsnews.com/pictures/commercial-success" rel="noopener" target="_blank">CBS News quoted Adweek</a> in April 2006: at least US$12 million over three years from the label St. John. The <a href="https://ca.finance.yahoo.com/news/celebrity-endorsement-deals-insane-payouts-090030383.html" rel="noopener" target="_blank">Yahoo Finance list</a> also gives US$12 million for 2006. That works out to about US$4 million a year, level with Kidman at Chanel in the same survey.
 
@@ -200,6 +206,7 @@ No newer commercial deal has been reported for her in the sources we checked. Th
 ### 5. Robert Pattinson
 
 <!-- photo: Robert Pattinson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Robert_Pattinson_Venice_Film_Festival.jpg/1920px-Robert_Pattinson_Venice_Film_Festival.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Robert Pattinson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Robert Pattinson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Colleen_Sturtevant" rel="noopener">Colleen Sturtevant</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 [Robert Pattinson](https://en.wikipedia.org/wiki/Robert_Pattinson) was the Twilight star Dior wanted when the saga was ending. On 31 October 2012, with Breaking Dawn Part 2 about to open, <a href="https://www.ibtimes.co.uk/robert-pattinson-deal-dior-men-fragrance-twilight-399927" rel="noopener" target="_blank">IBTimes UK reported</a>, citing E! Online, that he had signed to front Dior's men's fragrances for about £7.4 million, or US$12 million, over three years. Dior did not confirm it. The <a href="https://ibtimes.com/robert-pattinson-new-face-dior-after-reportedly-signing-12-million-contract-1305051" rel="noopener" target="_blank">New York Daily News repeated</a> the US$12 million in June 2013 when he was named the new face of Dior Homme.
 
@@ -215,6 +222,7 @@ The figure has had a long life. In 2023 Variety used it as one of the benchmarks
 ### 6. Nicole Kidman
 
 <!-- photo: Nicole Kidman -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/7194/6902629609_be7c15e136_b.jpg" alt="Nicole Kidman" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Nicole Kidman. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/6902629609" rel="noopener">Openverse</a></figcaption></figure>
 
 [Nicole Kidman](https://en.wikipedia.org/wiki/Nicole_Kidman) is the clearest case of a number that grew in the retelling. In November 2004 Chanel released "No. 5 the Film", a three-minute mini-movie directed by Baz Luhrmann. <a href="https://www.campaignasia.com/article/chanel-sets-us35m-record-with-kidman-for-mini-film/196072" rel="noopener" target="_blank">Campaign Asia called it</a> a US$35 million record. The Telegraph, via <a href="https://gulfnews.com/general/the-most-expensive-advert-in-the-world-1.339616" rel="noopener" target="_blank">Gulf News</a>, put the cost at £18 million and Kidman's fee at £2 million. The Indian trade site agencyfaqs! said €3 million for a five-day shoot.
 
@@ -228,6 +236,7 @@ Those figures are roughly US$3 million to US$4 million, which fits <a href="http
 ### 7. Catherine Zeta-Jones
 
 <!-- photo: Catherine Zeta-Jones -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Jenna_Ortega_and_Catherine_Zeta-Jones_2025_promoting_Wednesday.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Catherine Zeta-Jones" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Catherine Zeta-Jones. Photo: <a href="https://www.youtube.com/@MargaretGardinerUniverse" rel="noopener">Margaret Gardiner</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="noopener">CC BY 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Jenna_Ortega_and_Catherine_Zeta-Jones_2025_promoting_Wednesday.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 [Catherine Zeta-Jones](https://en.wikipedia.org/wiki/Catherine_Zeta-Jones) fronted a long-running T-Mobile campaign from 2002. <a href="https://www.cbsnews.com/pictures/commercial-success" rel="noopener" target="_blank">Adweek, quoted by CBS News in 2006</a>, reported a US$10 million two-year contract. The <a href="https://ca.finance.yahoo.com/news/celebrity-endorsement-deals-insane-payouts-090030383.html" rel="noopener" target="_blank">Yahoo Finance list</a> dates a figure of US$10 million a year to 2002. The two disagree, so we use the lower, better-dated one.
 
@@ -243,6 +252,7 @@ US$10 million over two years is about US$5 million a year, the same annual rate 
 ### 8. Brad Pitt
 
 <!-- photo: Brad Pitt -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/7333/8993541857_441ee7c62e_b.jpg" alt="Brad Pitt" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Brad Pitt. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/8993541857" rel="noopener">Openverse</a></figcaption></figure>
 
 [Brad Pitt](https://en.wikipedia.org/wiki/Brad_Pitt) became the first male face of Chanel No. 5 when the campaign launched on 15 October 2012. <a href="https://www.salon.com/2012/10/05/brad_pitts_in_a_7_million_perfume_ad" rel="noopener" target="_blank">Salon reported</a>, crediting WWD, that he would receive about US$7 million, including a print ad. <a href="https://www.guinnessworldrecords.com/world-records/107290-highest-fee-paid-to-an-actor-for-an-advertising-campaign" rel="noopener" target="_blank">Guinness World Records lists</a> it as the highest fee paid to an actor for an advertising campaign, within a campaign expected to cost about US$10 million. Joe Wright directed the film.
 
@@ -269,6 +279,7 @@ It is a useful example of how these stories work. The airline confirmed the star
 ### 10. Charlize Theron
 
 <!-- photo: Charlize Theron -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/CharlizeTheron-byPhilipRomano3.jpg/1920px-CharlizeTheron-byPhilipRomano3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Charlize Theron" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Charlize Theron. Photo: <a href="https://commons.wikimedia.org/wiki/User:PhilipRomano" rel="noopener">PhilipRomano</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:CharlizeTheron-byPhilipRomano3.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 [Charlize Theron](https://en.wikipedia.org/wiki/Charlize_Theron) has the most disputed number on the list. In August 2004, <a href="https://money.cnn.com/2004/08/13/news/newsmakers/charlize_dior/" rel="noopener" target="_blank">Reuters reported, citing Women's Wear Daily</a>, that she signed a three-year Dior J'adore deal worth US$3 million to US$5 million. A Dior spokeswoman confirmed the signing but not the money.
 
@@ -284,6 +295,7 @@ If the US$55 million were proven she would rank first. We keep her tenth on what
 ### 11. Gwyneth Paltrow
 
 <!-- photo: Gwyneth Paltrow -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Gwyneth_Paltrow_-_Marty_Supreme.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Gwyneth Paltrow" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Gwyneth Paltrow. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Gwyneth_Paltrow_-_Marty_Supreme.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 [Gwyneth Paltrow](https://en.wikipedia.org/wiki/Gwyneth_Paltrow) was reported by <a href="https://www.cbsnews.com/pictures/commercial-success" rel="noopener" target="_blank">Adweek via CBS News</a> to earn more than US$3 million a year from Estée Lauder. The <a href="https://ca.finance.yahoo.com/news/celebrity-endorsement-deals-insane-payouts-090030383.html" rel="noopener" target="_blank">Yahoo Finance list</a> repeats US$3 million a year by 2011, so the rate appears to have held for at least five years. Neither source gives a contract length.
 
@@ -295,6 +307,7 @@ If the US$55 million were proven she would rank first. We keep her tenth on what
 ### 12. Scarlett Johansson
 
 <!-- photo: Scarlett Johansson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg/1920px-Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Scarlett Johansson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Scarlett Johansson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Berlination" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 [Scarlett Johansson](https://en.wikipedia.org/wiki/Scarlett_Johansson) was reported at about US$2 million a year for L'Oréal, for the HIP and Sublime Bronze lines, according to <a href="https://www.cbsnews.com/pictures/commercial-success" rel="noopener" target="_blank">Adweek and an AP report quoted by CBS News in 2006</a>. That was the entry rate for a global beauty contract in the survey. Her film pay is far larger: see [our highest paid actors in America guide](https://moduscarry.com/highest-paid-actors-in-america/). More: [our Scarlett Johansson coverage](https://moduscarry.com/tag/scarlett-johansson/).
 
@@ -306,6 +319,7 @@ If the US$55 million were proven she would rank first. We keep her tenth on what
 ### 13. Penélope Cruz
 
 <!-- photo: Penélope Cruz -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Penelope_Cruz_and_Javier_Bardem_Venice_Film_Festival.jpg/1920px-Penelope_Cruz_and_Javier_Bardem_Venice_Film_Festival.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Penélope Cruz" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Penélope Cruz. Photo: <a href="https://commons.wikimedia.org/wiki/User:Colleen_Sturtevant" rel="noopener">Colleen Sturtevant</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Penelope_Cruz_and_Javier_Bardem_Venice_Film_Festival.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 [Penélope Cruz](https://en.wikipedia.org/wiki/Penélope_Cruz) was reported at about US$2 million a year for L'Oréal's Natural Match line, in the same <a href="https://www.cbsnews.com/pictures/commercial-success" rel="noopener" target="_blank">Adweek and AP round-up</a>. A <a href="https://ca.finance.yahoo.com/news/celebrity-endorsement-deals-insane-payouts-090030383.html" rel="noopener" target="_blank">Yahoo Finance list</a> also gives US$2 million a year with no date. No newer fee has been published.
 

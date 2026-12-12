@@ -5,7 +5,7 @@ seo_title: "Highest Paid Actors 2025: Only 1 Cracked US$48 Million"
 seo_description: "The highest paid actors 2025, ranked: only Adam Sandler cracked US$48 million after fees, with Tom Cruise just behind. Deals, charts and 2026 outlook."
 focus_keyword: "highest paid actors 2025"
 permalink: "highest-paid-actors-2025"
-status: approved
+status: sent
 wp_status: draft
 batch: "2026-12-12 01:00"
 celebrity: "Adam Sandler"
@@ -137,6 +137,15 @@ sources:
   - "https://www.cbr.com/jason-momoa-a-minecraft-movie-fantasy-netflix-success-september-2026/"
   - "https://www.forbes.com.au/news/lifestyle/how-mark-wahlberg-became-the-king-of-streaming/"
   - "https://www.forbes.com.au/news/lifestyle/the-highest-paid-actors-of-2025/"
+image: "images/2026-12-12-01-00-kw-year-specific.webp"
+image_alt: "Adam Sandler: Adam Sandler, actor, at the 63rd annual New York Film Festival at Lincoln Center in 2025 for the film Jay Kelly"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Adam_Sandler_Jay_Kelly-33.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Adam_Sandler_Jay_Kelly-33.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5373
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-01-00-kw-year-specific-768x432.webp"
+wp_id: 5374
+wp_link: "https://moduscarry.com/?p=5374"
+wp_synced: draft
+seo_synced: 1
 ---
 
 **Quick summary**
@@ -191,6 +200,7 @@ The sections below take the 20 in order. Each shows what drove the number, what 
 ## 1. Adam Sandler
 
 <!-- photo: Adam Sandler -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Adam_Sandler_Jay_Kelly-33_%28cropped%29.jpg/1920px-Adam_Sandler_Jay_Kelly-33_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Adam Sandler" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Adam Sandler. Photo: <a href="https://commons.wikimedia.org/wiki/User:Berlination" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Adam_Sandler_Jay_Kelly-33_(cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 1, US$48m after fees, US$60m gross</li><li>Main money source: his Netflix film deal and his company Happy Madison</li><li>Forbes also ranked him first for 2023 (US$97m gross) and 2002 (US$47m gross)</li></ul>
 
@@ -207,6 +217,7 @@ In 2026 he worked mostly as a producer. His company Happy Madison made the Netfl
 ## 2. Tom Cruise
 
 <!-- photo: Tom Cruise -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tom_Cruise_during_the_2025_Cannes_Film_Festival_03.jpg/1920px-Tom_Cruise_during_the_2025_Cannes_Film_Festival_03.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Tom Cruise" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Tom Cruise. Photo: <a href="https://commons.wikimedia.org/wiki/User:Gabriel_Hutchinson" rel="noopener">Gabriel Hutchinson</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Tom_Cruise_during_the_2025_Cannes_Film_Festival_03.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 2, US$46m after fees, US$54m gross</li><li>Main money source: a fee plus a share of the gross on each film</li><li>Behind Sandler by US$2m after fees and US$6m gross</li></ul>
 
@@ -223,6 +234,7 @@ He has done it before. [Variety](https://variety.com/2021/film/news/biggest-movi
 ## 3. Mark Wahlberg
 
 <!-- photo: Mark Wahlberg -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/7209/6908664193_bf8714f8bf_b.jpg" alt="Mark Wahlberg" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Mark Wahlberg. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/6908664193" rel="noopener">Openverse</a></figcaption></figure>
 
 <ul><li>Forbes rank: 3, US$44m after fees, US$58m gross</li><li>Main money source: streaming-first films at US$20m to US$25m each</li><li>Forbes' own 2025 estimate before fees and tax: about US$60m, including TV producing and residuals</li></ul>
 
@@ -239,6 +251,7 @@ The theatrical side is thinner. His 2026 crime thriller By Any Means took US$17 
 ## 4. Scarlett Johansson
 
 <!-- photo: Scarlett Johansson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg/1920px-Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Scarlett Johansson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Scarlett Johansson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Berlination" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-064.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 4, US$43m after fees, US$50m gross</li><li>Forbes calls her the top-paid actress on the list</li><li>Main money source: franchise fees plus a share of profit</li></ul>
 
@@ -255,6 +268,7 @@ In 2026 she moved to smaller and stranger projects. James Gray's Paper Tiger, ma
 ## 5. Brad Pitt
 
 <!-- photo: Brad Pitt -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/7333/8993541857_441ee7c62e_b.jpg" alt="Brad Pitt" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Brad Pitt. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/8993541857" rel="noopener">Openverse</a></figcaption></figure>
 
 <ul><li>Forbes rank: 5, US$41m after fees, US$54m gross</li><li>Main money source: star-and-producer deals with a gross share</li><li>F1 paid him a reported US$30m</li></ul>
 
@@ -269,6 +283,7 @@ Fees took a big bite. Forbes shows US$13 million of his US$54 million gross goin
 ## 6. Denzel Washington
 
 <!-- photo: Denzel Washington -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/DenzelWashington-byPhilipRomano3.jpg/1920px-DenzelWashington-byPhilipRomano3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Denzel Washington" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Denzel Washington. Photo: <a href="https://commons.wikimedia.org/wiki/User:PhilipRomanoPhoto" rel="noopener">PhilipRomanoPhoto</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:DenzelWashington-byPhilipRomano3.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 6, US$38m after fees, US$42m gross</li><li>Smallest share lost to fees: US$4m of US$42m gross</li><li>Main money source: big upfront fees for star-led thrillers, and a back catalogue</li></ul>
 
@@ -285,6 +300,7 @@ Next up is Netflix's heist thriller The Take, opposite Robert Pattinson, out on 
 ## 7. Jack Black
 
 <!-- photo: Jack Black -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/2275/5828447192_d54746ab07_b.jpg" alt="Jack Black" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Jack Black. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/5828447192" rel="noopener">Openverse</a></figcaption></figure>
 
 <ul><li>Forbes rank: 7, US$28m after fees, US$33m gross</li><li>Main money source: family franchises and voice work</li><li>Tied with Jason Momoa on US$28m after fees</li></ul>
 
@@ -299,6 +315,7 @@ He ends 2026 with Jumanji: Open World, in US cinemas on 25 December, per the [Ju
 ## 8. Jason Momoa
 
 <!-- photo: Jason Momoa -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Jason_Momoa_at_the_Dune_Part_Three_fan_event%2C_Paris_03.jpg/1920px-Jason_Momoa_at_the_Dune_Part_Three_fan_event%2C_Paris_03.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Jason Momoa" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Jason Momoa. Photo: <a href="https://commons.wikimedia.org/wiki/User:Elyot_boudart" rel="noopener">Elyot Boudart</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Jason_Momoa_at_the_Dune_Part_Three_fan_event,_Paris_03.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 8, US$28m after fees, US$33m gross</li><li>Main money source: franchise roles, often with a producer credit</li><li>Moving from Aquaman to Lobo in the new DC universe</li></ul>
 
@@ -313,6 +330,7 @@ Forbes describes [Jason Momoa](https://en.wikipedia.org/wiki/Jason_Momoa) as shi
 ## 9. Daniel Craig
 
 <!-- photo: Daniel Craig -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Daniel_Craig_TIFF_2025_Red_Carpet.jpg/1920px-Daniel_Craig_TIFF_2025_Red_Carpet.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Daniel Craig" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Daniel Craig. Photo: <a href="https://commons.wikimedia.org/wiki/User:Maxsupy" rel="noopener">Max Surprenant</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Daniel_Craig_TIFF_2025_Red_Carpet.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 9, US$27m after fees, US$32m gross</li><li>British, one of three non-Americans on the list</li><li>Main money source: Netflix's Knives Out films</li></ul>
 
@@ -327,6 +345,7 @@ That film is listed on his Wikipedia biography as Narnia: The Magician's Nephew,
 ## 10. Millie Bobby Brown
 
 <!-- photo: Millie Bobby Brown -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/8568/29895699983_457cfa3b6d_b.jpg" alt="Millie Bobby Brown" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Millie Bobby Brown. Photo: <a href="https://www.flickr.com/photos/22007612@N05" rel="noopener">Gage Skidmore</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/22007612@N05/29895699983" rel="noopener">Openverse</a></figcaption></figure>
 
 <ul><li>Forbes rank: 10, US$26m after fees, US$35m gross</li><li>Youngest actor ever on the list, at 22</li><li>Main money source: Stranger Things, plus a side deal for The Electric State</li></ul>
 
@@ -343,6 +362,7 @@ She sits tied with John Cena and Reese Witherspoon on US$26 million. Only US$9 m
 ## 11. John Cena
 
 <!-- photo: John Cena -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/John_Cena_01.jpg/1920px-John_Cena_01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="John Cena" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">John Cena. Photo: Gage Skidmore, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:John_Cena_01.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 11, US$26m after fees, US$35m gross</li><li>Retired from the WWE ring on 13 December 2025</li><li>Forbes does not count his commercials</li></ul>
 
@@ -357,6 +377,7 @@ Forbes gives no figure for his individual film or TV fees, and I found no reliab
 ## 12. Reese Witherspoon
 
 <!-- photo: Reese Witherspoon -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Reese_Witherspoon_at_Nashville_Film_Festival_2026.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Reese Witherspoon" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Reese Witherspoon. Photo: <a href="https://commons.wikimedia.org/wiki/User:CaseyJNewell" rel="noopener">CaseyJNewell</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Reese_Witherspoon_at_Nashville_Film_Festival_2026.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 12, US$26m after fees, US$34m gross</li><li>About US$2m an episode on TV (Variety report)</li><li>Main money source: The Morning Show and her production company</li></ul>
 
@@ -371,6 +392,7 @@ On TV, [ScreenRant](https://screenrant.com/chris-pratt-sylvester-stallone-2026-t
 ## 13. George Clooney
 
 <!-- photo: George Clooney -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/3429/3913149205_13574d43d3_b.jpg" alt="George Clooney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">George Clooney. Photo: <a href="https://www.flickr.com/photos/26230969@N08" rel="noopener">csztova</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener">CC BY 2.0</a>, via <a href="https://www.flickr.com/photos/26230969@N08/3913149205" rel="noopener">Openverse</a></figcaption></figure>
 
 <ul><li>Forbes rank: 13, US$25m after fees, US$30m gross</li><li>Stage work paid far less than screen work, per Forbes</li><li>Holds the record for one Forbes year: US$239m gross in 2018</li></ul>
 
@@ -385,6 +407,7 @@ That sale is why the record exists, and it is why the 2025 list is a different k
 ## 14. Leonardo DiCaprio
 
 <!-- photo: Leonardo DiCaprio -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Leonardo_DiCaprio_at_the_One_Battle_After_Another%27s_premiere_in_Mexico_City.jpg/1920px-Leonardo_DiCaprio_at_the_One_Battle_After_Another%27s_premiere_in_Mexico_City.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Leonardo DiCaprio" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Leonardo DiCaprio. Photo: <a href="https://commons.wikimedia.org/wiki/User:Ivan_Joatzay" rel="noopener">Ivan Joatzay</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Leonardo_DiCaprio_at_the_One_Battle_After_Another%27s_premiere_in_Mexico_City.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 14, US$25m after fees, US$29m gross</li><li>Main money source: one big fee per film</li><li>Forbes: the film made about US$210m globally</li></ul>
 
@@ -401,6 +424,7 @@ Next, his Wikipedia biography lists Martin Scorsese's What Happens at Night, whi
 ## 15. Rob McElhenney
 
 <!-- photo: Rob McElhenney -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Rob_McElhenney_%2827963896773%29.jpg/1920px-Rob_McElhenney_%2827963896773%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Rob McElhenney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Rob McElhenney. Photo: <a href="https://www.flickr.com/people/22007612@N05" rel="noopener">Gage Skidmore from Peoria, AZ, United States of America</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Rob_McElhenney_(27963896773).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 15, US$23m after fees, US$30m gross</li><li>Forbes lists him as Rob Mac</li><li>Main money source: It's Always Sunny and Mythic Quest</li></ul>
 
@@ -413,6 +437,7 @@ It is the least glamorous route to the list, and perhaps the most durable. Long-
 ## 16. Chris Pratt
 
 <!-- photo: Chris Pratt -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Chris_Pratt_smiles_at_the_Mercy%27s_premire_in_Mexico_City.jpg/1920px-Chris_Pratt_smiles_at_the_Mercy%27s_premire_in_Mexico_City.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Chris Pratt" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Pratt. Photo: <a href="https://commons.wikimedia.org/wiki/User:Ivan_Joatzay" rel="noopener">Ivan Joatzay</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Chris_Pratt_smiles_at_the_Mercy%27s_premire_in_Mexico_City.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 16, US$22m after fees, US$29m gross</li><li>Joint top of TV pay at about US$2m an episode</li><li>Main money source: Prime Video star-and-producer deal plus voice work</li></ul>
 
@@ -427,6 +452,7 @@ Forbes says he is producing and starring in Way of the Warrior Kid in 2026. The 
 ## 17. Tom Hardy
 
 <!-- photo: Tom Hardy -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Tom_Hardy_%2842774738485%29.jpg/1920px-Tom_Hardy_%2842774738485%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Tom Hardy" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Tom Hardy. Photo: <a href="https://www.flickr.com/people/22007612@N05" rel="noopener">Gage Skidmore from Peoria, AZ, United States of America</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Tom_Hardy_(42774738485).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 17, US$21m after fees, US$28m gross</li><li>British, one of three non-Americans on the list</li><li>Main money source: Paramount+ drama MobLand</li></ul>
 
@@ -455,6 +481,7 @@ Her US$6 million gap between gross and net is 23%. Forbes lists her 18th, so she
 ## 19. Cameron Diaz
 
 <!-- photo: Cameron Diaz -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Cameron Diaz" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Cameron Diaz. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 19, US$20m after fees, US$23m gross</li><li>Her first film in over a decade</li><li>Forbes: US$20m after fees, from a reported two-picture Netflix deal</li></ul>
 
@@ -469,6 +496,7 @@ She voices Princess Fiona again in Shrek 5, which Variety reported in August 202
 ## 20. Jason Bateman
 
 <!-- photo: Jason Bateman -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Jason_Bateman.jpg/1920px-Jason_Bateman.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Jason Bateman" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Jason Bateman. Photo: <a href="https://commons.wikimedia.org/wiki/User:Colleen_Sturtevant" rel="noopener">Colleen Sturtevant</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Jason_Bateman.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 <ul><li>Forbes rank: 20, US$19m after fees, US$25m gross</li><li>Credited for Zootopia 2, the second-biggest grosser of the year (Forbes)</li><li>His Smartless podcast is excluded</li></ul>
 
