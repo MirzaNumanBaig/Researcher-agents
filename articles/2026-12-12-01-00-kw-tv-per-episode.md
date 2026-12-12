@@ -5,7 +5,7 @@ seo_title: "Highest Paid TV Actors Per Episode 2026: 4 Tie at US$2M"
 seo_description: "Highest paid TV actors per episode in 2026: four stars tie at US$2 million, per Variety. See all 15 profiles, the pay history and who is next."
 focus_keyword: "highest paid tv actors per episode"
 permalink: "highest-paid-tv-actors-per-episode"
-status: approved
+status: sent
 wp_status: draft
 batch: "2026-12-12 01:00"
 celebrity: "Sylvester Stallone"
@@ -128,6 +128,15 @@ sources:
   - "https://en.wikipedia.org/wiki/Sylvester_Stallone"
   - "https://en.wikipedia.org/wiki/Taylor_Sheridan"
   - "https://en.wikipedia.org/wiki/Zendaya"
+image: "images/2026-12-12-01-00-kw-tv-per-episode.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone inside?"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/75062596@N00/462568919\" rel=\"noopener\">Lars Plougmann</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/75062596@N00/462568919\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5378
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-01-00-kw-tv-per-episode-768x432.webp"
+wp_id: 5379
+wp_link: "https://moduscarry.com/?p=5379"
+wp_synced: draft
+seo_synced: 1
 ---
 
 **Quick summary**

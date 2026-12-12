@@ -140,10 +140,10 @@ sources:
 image: "images/2026-12-12-01-00-kw-year-specific.webp"
 image_alt: "Adam Sandler: Adam Sandler, actor, at the 63rd annual New York Film Festival at Lincoln Center in 2025 for the film Jay Kelly"
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Adam_Sandler_Jay_Kelly-33.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Adam_Sandler_Jay_Kelly-33.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
-wp_media_id: 5373
-wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-01-00-kw-year-specific-768x432.webp"
-wp_id: 5374
-wp_link: "https://moduscarry.com/?p=5374"
+wp_media_id: 5380
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-01-00-kw-year-specific-1-768x432.webp"
+wp_id: 5381
+wp_link: "https://moduscarry.com/?p=5381"
 wp_synced: draft
 seo_synced: 1
 ---
