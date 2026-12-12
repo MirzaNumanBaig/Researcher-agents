@@ -95,7 +95,7 @@ wp_link: "https://moduscarry.com/?p=5344"
 wp_synced: draft
 seo_synced: 1
 embed_checked: 1
-update_pending: 0
+update_pending: 1
 ---
 
 **Quick summary**
@@ -203,6 +203,7 @@ Away from Homer, Castellaneta played the title role of Drake Mallard in Darkwing
 ## 5. Julie Kavner
 
 <!-- photo: Julie Kavner -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Julie_Kavner_1974.JPG" alt="Julie Kavner" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Julie Kavner in 1974. Photo: public domain, via <a href="https://commons.wikimedia.org/wiki/File:Julie_Kavner_1974.JPG" rel="noopener">Wikimedia Commons</a> (cropped)</figcaption></figure>
 
 - Reported: the shared Simpsons rate, US$400,000 an episode from 2008, just over US$300,000 after 2011
 - Voices Marge Simpson, Patty Bouvier and Selma Bouvier
