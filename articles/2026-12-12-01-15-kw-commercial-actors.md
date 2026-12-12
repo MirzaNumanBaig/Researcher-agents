@@ -5,7 +5,7 @@ seo_title: "Highest Paid Actors in Commercials 2026: 13 Ranked Deals"
 seo_description: "The highest paid actors in commercials, ranked. Johnny Depp's Dior deal broke a record. See 13 deals, who reported each and what they earn now."
 focus_keyword: "highest paid actors in commercials"
 permalink: "highest-paid-actors-in-commercials"
-status: approved
+status: sent
 wp_status: draft
 batch: "2026-12-12 01:15"
 celebrity: "Johnny Depp"
@@ -83,6 +83,15 @@ sources:
   - "https://www.thewrap.com/george-clooney-turned-down-35-million-for-one-days-work-reason-why"
   - "https://gulfnews.com/general/the-most-expensive-advert-in-the-world-1.339616"
   - "https://www.tatlerasia.com/style/beauty/johnny-depp-sauvage-dior"
+image: "images/2026-12-12-01-15-kw-commercial-actors.webp"
+image_alt: "Johnny Depp: Johnny Depp"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/151401612@N04/34742786530\" rel=\"noopener\">fmoviesst</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" rel=\"noopener\">Public domain</a>, via <a href=\"https://www.flickr.com/photos/151401612@N04/34742786530\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5371
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-01-15-kw-commercial-actors-768x432.webp"
+wp_id: 5372
+wp_link: "https://moduscarry.com/?p=5372"
+wp_synced: draft
+seo_synced: 1
 ---
 
 **Quick summary**
