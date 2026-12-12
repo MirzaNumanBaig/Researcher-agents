@@ -5,7 +5,7 @@ seo_title: "Martin McDonagh Phoebe Waller-Bridge: How They Share Work"
 seo_description: "Martin McDonagh Phoebe Waller-Bridge rarely discuss their relationship, but he's now explained when and why they swap feedback on their work."
 focus_keyword: "Martin McDonagh Phoebe Waller-Bridge"
 permalink: "martin-mcdonagh-phoebe-waller-bridge"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-12 22:00"
 celebrity: "Martin McDonagh"
@@ -15,6 +15,15 @@ image_prompt: "Two empty director's chairs beside a quiet editing suite desk, wa
 sources:
   - "https://www.independent.co.uk/arts-entertainment/films/news/martin-mcdonagh-phoebe-waller-bridge-relationship-writing-b3101573.html"
 outlets_n: 1
+image: "images/2026-12-12-22-00-martin-mcdonagh.webp"
+image_alt: "Martin McDonagh: Martin McDonagh, director, at 82nd Venice International Film Festival in Venice, Italy for the film Wild Horse Nine."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7.jpg\" rel=\"noopener\">LucaFazPhoto</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Martin_McDonagh_at_83rd_Venice_International_Film_Festival-7.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5409
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-22-00-martin-mcdonagh-768x432.webp"
+wp_id: 5410
+wp_link: "https://moduscarry.com/martin-mcdonagh-phoebe-waller-bridge/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

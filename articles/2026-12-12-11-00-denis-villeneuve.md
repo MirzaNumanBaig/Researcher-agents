@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Dune 3: Why Paul Is 'Broken' and Chani Turns"
 seo_description: "Denis Villeneuve Dune 3 interview: the director explains the time jump, Chani's changed arc and the Bond debate ahead of the 18 December release."
 focus_keyword: "Denis Villeneuve Dune 3"
 permalink: "denis-villeneuve-dune-3"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-12 11:00"
 celebrity: "Denis Villeneuve"
@@ -15,6 +15,15 @@ image_prompt: "A vast empty desert at dusk with towering dunes, a lone ornithopt
 sources:
   - "https://variety.com/2026/film/awards/denis-villeneuve-dune-3-robert-pattinson-james-bond-1236972528/"
 outlets_n: 2
+image: "images/2026-12-12-11-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5401
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-11-00-denis-villeneuve-768x432.webp"
+wp_id: 5402
+wp_link: "https://moduscarry.com/denis-villeneuve-dune-3/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
