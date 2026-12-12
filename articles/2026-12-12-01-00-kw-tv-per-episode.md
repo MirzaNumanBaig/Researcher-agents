@@ -129,8 +129,8 @@ sources:
   - "https://en.wikipedia.org/wiki/Taylor_Sheridan"
   - "https://en.wikipedia.org/wiki/Zendaya"
 image: "images/2026-12-12-01-00-kw-tv-per-episode.webp"
-image_alt: "Sylvester Stallone: Sylvester Stallone inside?"
-image_credit: "Photo: <a href=\"https://www.flickr.com/photos/75062596@N00/462568919\" rel=\"noopener\">Lars Plougmann</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/75062596@N00/462568919\" rel=\"noopener\">Flickr</a> (cropped)"
+image_alt: "Sylvester Stallone at a Comic-Con panel"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/4840620570\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/4840620570\" rel=\"noopener\">Flickr</a>"
 wp_media_id: 5378
 wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-01-00-kw-tv-per-episode-768x432.webp"
 wp_id: 5379
@@ -138,7 +138,7 @@ wp_link: "https://moduscarry.com/?p=5379"
 wp_synced: draft
 seo_synced: 1
 embed_checked: 1
-update_pending: 0
+update_pending: "1"
 ---
 
 **Quick summary**
@@ -171,9 +171,9 @@ The chart and table show the 15 we profile. Eleven stars share the US$1 million 
 
 The salary report was written by Michael Schneider with Joe Otterson. [Variety](https://au.variety.com/2026/tv/news/tv-biggest-salaries-zendaya-nicolas-cage-selena-gomez-more-42530/) says the list is "not a complete list", that the per-episode numbers are approximate and that some may include producing fees and bonuses. Most come from talent agents and insiders who are not named.
 
-Two details matter for the stars at the top. First, [Yahoo's summary](https://www.yahoo.com/entertainment/tv/articles/3-taylor-sheridan-stars-variety-121500592.html) notes that Variety does not say whether Stallone's US$2 million covers acting alone or acting plus executive producing. Second, the Morning Show pay goes back to a [2018 Hollywood Reporter report](https://www.hollywoodreporter.com/live-feed/how-hbos-big-little-lies-stars-leveraged-apple-big-paydays-1075169). Per [MacRumors](https://www.macrumors.com/2018/01/17/apple-reese-witherspoon-jennifer-aniston-salary/), the US$1.25 million then paid to Aniston and Witherspoon included executive producer fees and backend. So "per episode" can mean a salary, a package, or both.
+Two details affect the stars at the top. First, [Yahoo's summary](https://www.yahoo.com/entertainment/tv/articles/3-taylor-sheridan-stars-variety-121500592.html) notes that Variety does not say whether Stallone's US$2 million covers acting alone or acting plus executive producing. Second, the Morning Show pay goes back to a [2018 Hollywood Reporter report](https://www.hollywoodreporter.com/live-feed/how-hbos-big-little-lies-stars-leveraged-apple-big-paydays-1075169). Per [MacRumors](https://www.macrumors.com/2018/01/17/apple-reese-witherspoon-jennifer-aniston-salary/), the US$1.25 million then paid to Aniston and Witherspoon included executive producer fees and backend. So "per episode" can mean a salary, a package, or both.
 
-The list also leaves out broadcast TV. [TVLine](https://tvline.com/2315341/tv-top-salaries-highest-paid-actors-streaming-list) says it covers streaming shows, and Variety says network leads often start at US$250,000 to US$350,000 an episode, with more if the show succeeds. That gap is the first reason the highest paid actors on TV per episode are almost all on streaming services.
+The list also leaves out broadcast TV. [TVLine](https://tvline.com/2315341/tv-top-salaries-highest-paid-actors-streaming-list) says it covers streaming shows, and Variety says network leads often start at US$250,000 to US$350,000 an episode, with more if the show succeeds. That gap helps explain why the highest paid actors on TV per episode are almost all on streaming services.
 
 ## The highest paid TV actors per episode, one by one
 
@@ -182,7 +182,7 @@ Whichever way you spell it, highest-paid TV actors per episode or highest paid p
 ### 1. Jennifer Aniston
 
 <!-- photo: Jennifer Aniston -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Jennifer_Aniston_Autographs_the_Red_Carpet_for_Premiere_of_Management.jpg/1920px-Jennifer_Aniston_Autographs_the_Red_Carpet_for_Premiere_of_Management.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Jennifer Aniston" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Jennifer Aniston. Photo: <a href="https://www.flickr.com/people/30245869@N07" rel="noopener">christopherharte This site also listed by request</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Jennifer_Aniston_Autographs_the_Red_Carpet_for_Premiere_of_Management.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Jennifer_Aniston_2011_%28cropped%29.jpg" alt="Jennifer Aniston" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Jennifer Aniston. Photo: <a href="https://en.wikipedia.org/wiki/White_House" rel="noopener">Chuck Kennedy, official White House photo</a>, <a href="https://commons.wikimedia.org/wiki/File:Jennifer_Aniston_2011_(cropped).jpg" rel="noopener">Public domain</a>, via <a href="https://commons.wikimedia.org/wiki/File:Jennifer_Aniston_2011_(cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Variety 2026: around US$2m an episode, tied first
 - Show: The Morning Show (Apple TV)
@@ -209,7 +209,7 @@ The next date is fixed. Apple's fifth and final season starts on 31 March 2027 w
 
 Reese Witherspoon's pay jumped twice in three years, and both jumps came from leverage. In 2017 she and Nicole Kidman reportedly earned US$250,000 to US$350,000 an episode for the first season of Big Little Lies, according to the [Hollywood Reporter](https://www.hollywoodreporter.com/live-feed/how-hbos-big-little-lies-stars-leveraged-apple-big-paydays-1075169). HBO had planned it as a limited series, so it had no option on a second season.
 
-Then the show won an Emmy and a Golden Globe, and the HBO deals had to be reopened. The same report put the second-season pay in the "US$1 million-an-episode ballpark". The Apple deal, reported in January 2018 at upward of US$1.25 million, set a new price for the stars of that era.
+Then the show won an Emmy and a Golden Globe, and the HBO deals had to be reopened. The same report put the second-season pay in the "US$1 million-an-episode ballpark". The Apple deal, reported in January 2018 at upward of US$1.25 million, was a new high for a streaming drama.
 
 Variety's 2026 report lists her with Aniston at about US$2 million for The Morning Show. [Entertainment Now](https://entertainmentnow.com/celebrity/televisions-biggest-star-salaries-2026-revealed/) adds that the final season has recently been filmed. The ABC News report confirms the end: season five is the last, as above.
 
@@ -220,7 +220,7 @@ For the wider US picture, including film, see our guide to the [highest paid act
 ### 3. Sylvester Stallone
 
 <!-- photo: Sylvester Stallone -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/254/462568919_c6033127c4_b.jpg" alt="Sylvester Stallone" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Sylvester Stallone. Photo: <a href="https://www.flickr.com/photos/75062596@N00" rel="noopener">Lars Plougmann</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/75062596@N00/462568919" rel="noopener">Openverse</a></figcaption></figure>
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/4105/4840620570_6e35cc69a0_b.jpg" alt="Sylvester Stallone" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Sylvester Stallone. Photo: <a href="https://www.flickr.com/photos/22007612@N05" rel="noopener">Gage Skidmore</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/22007612@N05/4840620570" rel="noopener">Openverse</a></figcaption></figure>
 
 - Variety 2026: believed to be about US$2m an episode, tied first
 - Show: Tulsa King (Paramount+)
@@ -243,7 +243,7 @@ We reported the same figure when Variety's list came out: see our story [Sylvest
 - Show: The Terminal List (Prime Video)
 - Main money source: acting and producing on a Prime Video franchise
 
-Chris Pratt is the cleanest example in the list of a raise you can trace. Before the show premiered, Variety reported US$1.4 million an episode, according to [ScreenRant](https://screenrant.com/chris-pratt-terminal-list-series-salary/) in August 2021. That article also notes he is a producer on the series, with Antoine Fuqua directing.
+Chris Pratt's is the one raise on this list you can trace to dated reports. Before the show premiered, Variety reported US$1.4 million an episode, according to [ScreenRant](https://screenrant.com/chris-pratt-terminal-list-series-salary/) in August 2021. That article also notes he is a producer on the series, with Antoine Fuqua directing.
 
 Variety's 2026 report now lists him at around US$2 million, roughly 43 per cent more than the 2021 figure, by our division. The reports do not say whether the rise came in one step or over several seasons, and they do not split salary from producing fees.
 
@@ -254,17 +254,11 @@ The show premiered in 2022. Season two began streaming on Prime Video on 21 Octo
 ### 5. Kenneth Branagh
 
 <!-- photo: Kenneth Branagh -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/4139/4853066155_c054067fd8_b.jpg" alt="Kenneth Branagh" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Kenneth Branagh. Photo: <a href="https://www.flickr.com/photos/96098974@N00" rel="noopener">Romain Brami</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/96098974@N00/4853066155" rel="noopener">Openverse</a></figcaption></figure>
-
-- TVLine 2026: US$1.4m an episode, reported not confirmed
-- Show: Laird (Paramount+, not yet released)
-- Main money source: starring and executive producing
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kenneth_Branagh_at_the_Roma_Fiction_Fest_2009_by_Giorgia_Meschini.jpg/1920px-Kenneth_Branagh_at_the_Roma_Fiction_Fest_2009_by_Giorgia_Meschini.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Kenneth Branagh" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Kenneth Branagh. Photo: Giorgia Meschini, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Kenneth_Branagh_at_the_Roma_Fiction_Fest_2009_by_Giorgia_Meschini.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 [Kenneth Branagh](https://en.wikipedia.org/wiki/Kenneth_Branagh) is the only name in the top five whose show you cannot watch yet. [Paramount](https://www.paramountpressexpress.com/paramount-plus/shows/laird/about/) announced on 22 July 2026 that Laird is greenlit, with Branagh starring as the head of a Scottish Highland estate and executive producing. The story follows him as he defends his family lands from an American billionaire buying up the glens.
 
 The series is created by Jez Butterworth, John-Henry Butterworth and Georgia Lee, with Joe Wright attached to direct the pilot. No premiere date has been given. [TVLine](https://tvline.com/2315341/tv-top-salaries-highest-paid-actors-streaming-list) lists his fee at US$1.4 million and says it is reported, not confirmed. That would be the highest on the list outside the US$2 million four. Our own [Kenneth Branagh coverage](https://moduscarry.com/tag/kenneth-branagh/) will follow the release.
-
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:15px"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Year</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Project</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Where the money comes from</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Reported figure</th></tr></thead><tbody><tr><td style="padding:8px;border-bottom:1px solid #e5e5e5">2026</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">Laird (Paramount+)</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">Starring and executive producing</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">US$1.4m (reported, TVLine)</td></tr></tbody></table></div>
 
 ### 6. Harrison Ford
 
@@ -288,42 +282,27 @@ Filming on season three has wrapped, per [AOL](https://www.aol.com/harrison-ford
 <!-- photo: Jason Segel -->
 <figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Jason_Segel_at_Televerse_2025.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Jason Segel" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Jason Segel. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Jason_Segel_at_Televerse_2025.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
-- Variety 2026: US$1.3m an episode
-- Show: Shrinking (Apple TV)
-- Main money source: acting in and co-creating a streaming comedy
-
 [Jason Segel](https://en.wikipedia.org/wiki/Jason_Segel) earns exactly what his co-star Harrison Ford does. Variety lists both at US$1.3 million for [Shrinking](https://en.wikipedia.org/wiki/Shrinking_(TV_series)), the comedy Segel co-created with Bill Lawrence and Brett Goldstein.
 
 Because he is a co-creator as well as a lead, his figure may include more than acting fees, though the reports do not say so. Variety does not break it down, and nobody reliable has published his earlier salary for the show. We leave it at the listed number.
 
 The next step is season three, which has already finished filming. Two stars on US$1.3 million each means the pair alone cost US$2.6 million an episode, by our addition.
 
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:15px"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Year</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Project</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Where the money comes from</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Reported figure</th></tr></thead><tbody><tr><td style="padding:8px;border-bottom:1px solid #e5e5e5">2026</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">Shrinking</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">Variety salary report</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">US$1.3m an episode</td></tr></tbody></table></div>
-
 ### 8. Kelly Reilly
 
 <!-- photo: Kelly Reilly -->
-
-- Variety 2026: US$1.2m an episode
-- Show: Dutton Ranch (Paramount+ and Paramount Network)
-- Main money source: a Yellowstone spinoff
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Kelly_Reilly_2013.jpg" alt="Kelly Reilly" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Kelly Reilly. Photo: <a href="https://commons.wikimedia.org/wiki/User:Georges_Biard" rel="noopener">Georges Biard</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Kelly_Reilly_2013.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 [Kelly Reilly](https://en.wikipedia.org/wiki/Kelly_Reilly) plays Beth in [Dutton Ranch](https://au.variety.com/2026/tv/news/dutton-ranch-yellowstone-spinoff-release-date-teaser-34534/), the Yellowstone spinoff that premiered on 15 May 2026. [Variety](https://au.variety.com/2026/tv/news/dutton-ranch-yellowstone-spinoff-release-date-teaser-34534/) says the first season has nine episodes and the first two aired on Paramount+ and on Paramount Network at the same time.
 
 At US$1.2 million an episode, nine episodes would come to US$10.8 million, by our multiplication. That is a total of the listed fee, not a reported earning, and it ignores any producing fees. The cast around her includes Finn Little, Jai Courtney, Ed Harris and Annette Bening, per Variety.
-
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:15px"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Year</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Project</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Where the money comes from</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Reported figure</th></tr></thead><tbody><tr><td style="padding:8px;border-bottom:1px solid #e5e5e5">2026</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">Dutton Ranch, season 1 (nine episodes)</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">Spinoff series deal</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">US$1.2m an episode (Variety); US$10.8m if all nine at that rate (our maths)</td></tr></tbody></table></div>
 
 ### 9. Cole Hauser
 
 <!-- photo: Cole Hauser -->
 <figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Cole_Hauser.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Cole Hauser" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Cole Hauser. Photo: <a href="https://www.flickr.com/photos/35735432@N07" rel="noopener">Greg Hernandez</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Cole_Hauser.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
-- Variety 2026: US$1.2m an episode
-- Show: Dutton Ranch (Paramount+)
-- Main money source: a Yellowstone spinoff
-
-[Cole Hauser](https://en.wikipedia.org/wiki/Cole_Hauser) plays Rip, and his deal matches Reilly's, which says something about how Paramount sees the pair. The franchise's older pay history belongs to the man who led Yellowstone. [Kevin Costner](https://en.wikipedia.org/wiki/Kevin_Costner) was reported at US$500,000 an episode in his first Yellowstone deal and US$1.2 million for season four, according to [ScreenRant](https://screenrant.com/yellowstone-show-kevin-costner-salary-episode-millions-details/) citing Puck in January 2022. [Celebrity Net Worth](https://www.celebritynetworth.com/articles/entertainment-articles/which-tv-actors-have-earned-1-million-per-episode/) puts season five at US$1.3 million.
+[Cole Hauser](https://en.wikipedia.org/wiki/Cole_Hauser) plays Rip, and his deal matches Reilly's. The franchise's older pay history belongs to the man who led Yellowstone. [Kevin Costner](https://en.wikipedia.org/wiki/Kevin_Costner) was reported at US$500,000 an episode in his first Yellowstone deal and US$1.2 million for season four, according to [ScreenRant](https://screenrant.com/yellowstone-show-kevin-costner-salary-episode-millions-details/) citing Puck in January 2022. [Celebrity Net Worth](https://www.celebritynetworth.com/articles/entertainment-articles/which-tv-actors-have-earned-1-million-per-episode/) puts season five at US$1.3 million.
 
 Costner has since left the show, and [SheKnows](https://soaps.sheknows.com/soaps/news/676753/kevin-costner-yellowstone-drama/) reported he was "no longer under contract". So the Dutton Ranch pay for Hauser and Reilly sits just under Costner's reported peak.
 
@@ -332,10 +311,7 @@ Costner has since left the show, and [SheKnows](https://soaps.sheknows.com/soaps
 ### 10. Elisabeth Moss
 
 <!-- photo: Elisabeth Moss -->
-
-- TVLine and Entertainment Now: US$1.1m an episode
-- Show: Shining Girls (Apple TV)
-- Main money source: a streaming drama deal
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Elisabeth_Moss_-_PaleyFest_-_March_26%2C_2025.png/960px-Elisabeth_Moss_-_PaleyFest_-_March_26%2C_2025.png" alt="Elisabeth Moss" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Elisabeth Moss. Photo: <a href="https://commons.wikimedia.org/wiki/User:ReelGoodPictures" rel="noopener">ReelGoodPictures</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Elisabeth_Moss_-_PaleyFest_-_March_26,_2025.png" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 Elisabeth Moss is the name that depends on which outlet you read. [TVLine](https://tvline.com/2315341/tv-top-salaries-highest-paid-actors-streaming-list) and [Entertainment Now](https://entertainmentnow.com/celebrity/televisions-biggest-star-salaries-2026-revealed/) list her at US$1.1 million for Shining Girls, while [ScreenRant](https://screenrant.com/chris-pratt-sylvester-stallone-2026-tv-actors-highest-paid-salary-report/) leaves her out of its 20-name table. We include her, with the caveat that it is one of the least visible entries.
 
@@ -365,60 +341,36 @@ You can follow her film work in our [Zendaya coverage](https://moduscarry.com/ta
 <!-- photo: Selena Gomez -->
 <figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Selena_Gomez_UNICEF_3%2C_2012.jpg/1920px-Selena_Gomez_UNICEF_3%2C_2012.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Selena Gomez" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Selena Gomez. Photo: <a href="https://www.flickr.com/people/ellasportfolio/" rel="noopener">Joella Marano from Manhattan, NYC</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Selena_Gomez_UNICEF_3,_2012.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
-- Variety 2026: "easily" more than US$1m an episode
-- Show: Only Murders in the Building (Hulu)
-- Main money source: a trio deal on a streaming hit
-
-Selena Gomez, [Steve Martin](https://en.wikipedia.org/wiki/Steve_Martin) and [Martin Short](https://en.wikipedia.org/wiki/Martin_Short) are the only trio on the list paid the same. [Variety](https://au.variety.com/2026/tv/news/tv-biggest-salaries-zendaya-nicolas-cage-selena-gomez-more-42530/) says all three earn "easily" more than US$1 million an episode as the series enters its sixth season. Most outlets round that to exactly US$1 million.
+Selena Gomez, [Steve Martin](https://en.wikipedia.org/wiki/Steve_Martin) and [Martin Short](https://en.wikipedia.org/wiki/Martin_Short) are the only trio on the list paid the same. [Variety](https://au.variety.com/2026/tv/news/tv-biggest-salaries-zendaya-nicolas-cage-selena-gomez-more-42530/) says all three earn "easily" more than US$1 million an episode as the series enters its sixth season. TVLine and ScreenRant list the figure as US$1 million.
 
 Season six premiered on 8 December 2026, with the trio leaving New York for London to investigate the death of Cinda Canning, per [Disney](https://press.disney.co.uk/news/emmy-award-winning-comedy-series-only-murders-in-the-building-returns-for-season-six-on-december-8th-on-disneyplus-). Guests include Tina Fey, Olivia Colman, Meryl Streep and David Tennant. Disney's UK release lists it on Disney+, and Variety counts it as a Hulu series. Read our [Selena Gomez coverage](https://moduscarry.com/tag/selena-gomez/) for more.
-
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:15px"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Year</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Project</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Where the money comes from</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Reported figure</th></tr></thead><tbody><tr><td style="padding:8px;border-bottom:1px solid #e5e5e5">2026</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">Only Murders in the Building, season 6</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">Trio series deal</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">"Easily" more than US$1m an episode (Variety)</td></tr></tbody></table></div>
 
 ### 13. Steve Martin
 
 <!-- photo: Steve Martin -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/5018/5532006073_2df916ddda_b.jpg" alt="Steve Martin" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Steve Martin. Photo: <a href="https://www.flickr.com/photos/58571789@N00" rel="noopener">pamhule</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener">CC BY 2.0</a>, via <a href="https://www.flickr.com/photos/58571789@N00/5532006073" rel="noopener">Openverse</a></figcaption></figure>
-
-- Variety 2026: "easily" more than US$1m an episode
-- Show: Only Murders in the Building
-- Main money source: the trio deal
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Steve_Martin_by_David_Shankbone.jpg/1920px-Steve_Martin_by_David_Shankbone.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Steve Martin" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Steve Martin. Photo: <a href="https://en.wikipedia.org/wiki/en:David_Shankbone" rel="noopener">David Shankbone</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Steve_Martin_by_David_Shankbone.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 Steve Martin is the oldest of the three. He fits a point Variety's Michael Schneider makes, as quoted by [Yahoo](https://www.yahoo.com/entertainment/tv/articles/jennifer-aniston-reese-witherspoon-among-202557073.html): stars who have perhaps aged out of marquee film roles have particularly benefited from the new marketplace.
 
 Our own coverage includes [Martin Short and Steve Martin naming Selena Gomez as their alibi](https://moduscarry.com/martin-short-only-murders-in-london-2/) and the [Steve Martin tag page](https://moduscarry.com/tag/steve-martin/).
 
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:15px"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Year</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Project</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Where the money comes from</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Reported figure</th></tr></thead><tbody><tr><td style="padding:8px;border-bottom:1px solid #e5e5e5">2026</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">Only Murders in the Building, season 6</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">Trio series deal</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">"Easily" more than US$1m an episode (Variety)</td></tr></tbody></table></div>
-
 ### 14. Martin Short
 
 <!-- photo: Martin Short -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/3885/15310136382_0f87cf759f_b.jpg" alt="Martin Short" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Martin Short. Photo: <a href="https://www.flickr.com/photos/82924988@N05" rel="noopener">iDominick</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/82924988@N05/15310136382" rel="noopener">Openverse</a></figcaption></figure>
-
-- Variety 2026: "easily" more than US$1m an episode
-- Show: Only Murders in the Building
-- Main money source: the trio deal
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/6/61/Martin_Short_-_September_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Martin Short" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Martin Short. Photo: <a href="https://www.flickr.com/photos/minglemediatv/" rel="noopener">Mingle Media TV</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Martin_Short_-_September_2014_(cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 Martin Short shares the figure with his two co-stars, and the show has a long list of guests, per [Disney](https://press.disney.co.uk/news/emmy-award-winning-comedy-series-only-murders-in-the-building-returns-for-season-six-on-december-8th-on-disneyplus-). We have covered him often, including [Martin Short on Meryl Streep](https://moduscarry.com/martin-short-meryl-streep/), [Martin Short and Geri Horner](https://moduscarry.com/martin-short-geri-horner/) and an [interview about loss and comedy](https://moduscarry.com/martin-short-interview-loss-comedy/).
 
 The question the pay raises is how long a three-hander can stay this expensive. Variety does not say whether the deal changes after season six, and neither do we. Follow the [Martin Short tag page](https://moduscarry.com/tag/martin-short/).
-
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:15px"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Year</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Project</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Where the money comes from</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Reported figure</th></tr></thead><tbody><tr><td style="padding:8px;border-bottom:1px solid #e5e5e5">2026</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">Only Murders in the Building, season 6</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">Trio series deal</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">"Easily" more than US$1m an episode (Variety)</td></tr></tbody></table></div>
 
 ### 15. Nicolas Cage
 
 <!-- photo: Nicolas Cage -->
 <figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-4.jpg/1920px-Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-4.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Nicolas Cage" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Nicolas Cage. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-4.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
-- Variety 2026: US$1m an episode
-- Show: Spider-Noir (Prime Video), cancelled
-- Main money source: a streaming series deal
-
-Nicolas Cage is the cautionary entry. [Variety](https://au.variety.com/2026/tv/news/spider-noir-canceled-amazon-prime-video-39996/) reported on 4 September 2026 that Prime Video cancelled Spider-Noir after eight episodes, with no second season. The article gave no reason and did not mention his pay. The series still earned 11 Emmy nominations, the most of any Prime Video programme that year.
+Nicolas Cage is the star whose show ended first. [Variety](https://au.variety.com/2026/tv/news/spider-noir-canceled-amazon-prime-video-39996/) reported on 4 September 2026 that Prime Video cancelled Spider-Noir after eight episodes, with no second season. The article gave no reason and did not mention his pay. The series still earned 11 Emmy nominations, the most of any Prime Video programme that year.
 
 Eight episodes at US$1 million would be US$8 million, by our multiplication, if every episode paid that rate. A US$1 million fee did not protect the show. Robert De Niro's Zero Day has not been renewed either, per [TVLine](https://tvline.com/2315341/tv-top-salaries-highest-paid-actors-streaming-list). Read more in our [Nicolas Cage coverage](https://moduscarry.com/tag/nicolas-cage/).
-
-<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:15px"><thead><tr><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Year</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Project</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Where the money comes from</th><th style="text-align:left;padding:8px;border-bottom:2px solid #222">Reported figure</th></tr></thead><tbody><tr><td style="padding:8px;border-bottom:1px solid #e5e5e5">2026</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">Spider-Noir (eight episodes)</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">Series deal</td><td style="padding:8px;border-bottom:1px solid #e5e5e5">US$1m an episode (Variety); US$8m if all eight at that rate (our maths)</td></tr></tbody></table></div>
 
 ## The other six in the US$1 million club
 
@@ -430,11 +382,11 @@ Our own tag pages cover three of them: [Alan Ritchson](https://moduscarry.com/ta
 
 ## Highest paid actors on TV per episode, then and now
 
-You may think a US$2 million episode is unprecedented. It is the highest figure on Variety's list, but it is not the first record. The older figures below come mostly from [Celebrity Net Worth](https://www.celebritynetworth.com/articles/entertainment-articles/which-tv-actors-have-earned-1-million-per-episode/) and trade reports, so treat them as reported rather than audited, and they are not adjusted for inflation.
+US$2 million is the highest figure on Variety's list, but pay at this scale is not new. The older figures below come mostly from [Celebrity Net Worth](https://www.celebritynetworth.com/articles/entertainment-articles/which-tv-actors-have-earned-1-million-per-episode/) and trade reports, so treat them as reported rather than audited, and they are not adjusted for inflation.
 
 <figure class="mc-chart" style="margin:1.5em 0;padding:16px;border:1px solid #e5e5e5;border-radius:8px;background:#fafafa"><figcaption style="font-weight:700;margin-bottom:10px">Reported per-episode peaks, then and now (US$ millions)</figcaption><div style="display:flex;align-items:center;gap:8px;margin:6px 0;font-size:14px"><div style="flex:0 0 150px;text-align:right">Seinfeld 1997</div><div style="flex:1;height:18px;background:#eee;border-radius:3px"><div style="height:100%;width:31%;background:#1d4e89;border-radius:3px"></div></div><div style="flex:0 0 170px">US$1m</div></div><div style="display:flex;align-items:center;gap:8px;margin:6px 0;font-size:14px"><div style="flex:0 0 150px;text-align:right">Friends 2002-04</div><div style="flex:1;height:18px;background:#eee;border-radius:3px"><div style="height:100%;width:31%;background:#1d4e89;border-radius:3px"></div></div><div style="flex:0 0 170px">US$1m</div></div><div style="display:flex;align-items:center;gap:8px;margin:6px 0;font-size:14px"><div style="flex:0 0 150px;text-align:right">Frasier</div><div style="flex:1;height:18px;background:#eee;border-radius:3px"><div style="height:100%;width:50%;background:#1d4e89;border-radius:3px"></div></div><div style="flex:0 0 170px">US$1.6m</div></div><div style="display:flex;align-items:center;gap:8px;margin:6px 0;font-size:14px"><div style="flex:0 0 150px;text-align:right">Everybody Loves Raymond</div><div style="flex:1;height:18px;background:#eee;border-radius:3px"><div style="height:100%;width:56%;background:#1d4e89;border-radius:3px"></div></div><div style="flex:0 0 170px">US$1.8m or more</div></div><div style="display:flex;align-items:center;gap:8px;margin:6px 0;font-size:14px"><div style="flex:0 0 150px;text-align:right">Two and a Half Men</div><div style="flex:1;height:18px;background:#eee;border-radius:3px"><div style="height:100%;width:39%;background:#1d4e89;border-radius:3px"></div></div><div style="flex:0 0 170px">US$1.25m base</div></div><div style="display:flex;align-items:center;gap:8px;margin:6px 0;font-size:14px"><div style="flex:0 0 150px;text-align:right">Big Bang Theory 2014</div><div style="flex:1;height:18px;background:#eee;border-radius:3px"><div style="height:100%;width:31%;background:#1d4e89;border-radius:3px"></div></div><div style="flex:0 0 170px">US$1m</div></div><div style="display:flex;align-items:center;gap:8px;margin:6px 0;font-size:14px"><div style="flex:0 0 150px;text-align:right">Yellowstone S5</div><div style="flex:1;height:18px;background:#eee;border-radius:3px"><div style="height:100%;width:41%;background:#1d4e89;border-radius:3px"></div></div><div style="flex:0 0 170px">US$1.3m</div></div><div style="display:flex;align-items:center;gap:8px;margin:6px 0;font-size:14px"><div style="flex:0 0 150px;text-align:right">Morning Show 2018</div><div style="flex:1;height:18px;background:#eee;border-radius:3px"><div style="height:100%;width:39%;background:#1d4e89;border-radius:3px"></div></div><div style="flex:0 0 170px">US$1.25m+</div></div><div style="display:flex;align-items:center;gap:8px;margin:6px 0;font-size:14px"><div style="flex:0 0 150px;text-align:right">Morning Show 2026</div><div style="flex:1;height:18px;background:#eee;border-radius:3px"><div style="height:100%;width:62%;background:#1d4e89;border-radius:3px"></div></div><div style="flex:0 0 170px">US$2m</div></div><div style="display:flex;align-items:center;gap:8px;margin:6px 0;font-size:14px"><div style="flex:0 0 150px;text-align:right">Sex and the City (final)</div><div style="flex:1;height:18px;background:#eee;border-radius:3px"><div style="height:100%;width:100%;background:#1d4e89;border-radius:3px"></div></div><div style="flex:0 0 170px">US$3.2m (unverified)</div></div><p style="font-size:12px;color:#666;margin:8px 0 0">Sources: <a href="https://www.celebritynetworth.com/articles/entertainment-articles/which-tv-actors-have-earned-1-million-per-episode/" rel="noopener" target="_blank">Celebrity Net Worth</a>, <a href="https://www.cbsnews.com/news/the-big-bang-theory-cast-sign-new-deals-production-to-resume/" rel="noopener" target="_blank">CBS News</a> on The Big Bang Theory, <a href="https://www.hollywoodreporter.com/live-feed/how-hbos-big-little-lies-stars-leveraged-apple-big-paydays-1075169" rel="noopener" target="_blank">Hollywood Reporter</a>, <a href="https://au.variety.com/2026/tv/news/tv-biggest-salaries-zendaya-nicolas-cage-selena-gomez-more-42530/" rel="noopener" target="_blank">Variety</a>. Not inflation-adjusted. The Sex and the City figure is Celebrity Net Worth's and we could not trace it.</p></figure>
 
-The top older figures are striking. [Jerry Seinfeld](https://en.wikipedia.org/wiki/Jerry_Seinfeld) reached US$1 million for the ninth and final season in 1997. [Kelsey Grammer](https://en.wikipedia.org/wiki/Kelsey_Grammer) earned US$1.6 million on Frasier and [Ray Romano](https://en.wikipedia.org/wiki/Ray_Romano) at least US$1.8 million on Everybody Loves Raymond, per Celebrity Net Worth. The same page says [Charlie Sheen](https://en.wikipedia.org/wiki/Charlie_Sheen) got US$1.25 million base on Two and a Half Men, about US$1.8 million with expected rerun backend.
+The older figures are large too. [Jerry Seinfeld](https://en.wikipedia.org/wiki/Jerry_Seinfeld) reached US$1 million for the ninth and final season in 1997. [Kelsey Grammer](https://en.wikipedia.org/wiki/Kelsey_Grammer) earned US$1.6 million on Frasier and [Ray Romano](https://en.wikipedia.org/wiki/Ray_Romano) at least US$1.8 million on Everybody Loves Raymond, per Celebrity Net Worth. The same page says [Charlie Sheen](https://en.wikipedia.org/wiki/Charlie_Sheen) got US$1.25 million base on Two and a Half Men, about US$1.8 million with expected rerun backend.
 
 Celebrity Net Worth also says [Sarah Jessica Parker](https://en.wikipedia.org/wiki/Sarah_Jessica_Parker) earned US$3.2 million an episode for the last three Sex and the City seasons after she became a producer. If true, that is higher than any figure in Variety's 2026 list. We could not trace it to a first source, so we show it with a warning. See our [Sarah Jessica Parker coverage](https://moduscarry.com/tag/sarah-jessica-parker/).
 
@@ -452,17 +404,13 @@ Producing credits change the picture. Aniston and Witherspoon are executive prod
 
 ## What happens next for the highest paid TV actors per episode
 
-The calendar is the most useful way to read this list, because several of these deals are ending.
+Several of these deals are ending, so dates matter more than usual.
 
-- **31 March 2027:** The Morning Show returns for its final season, with the finale on 26 May 2027 ([ABC News](https://abcnews.com/culture/story/morning-show-gets-release-date-5th-final-season/?id=138640415)).
-- **Tulsa King:** renewed for season five, per [TVLine](https://tvline.com/2315341/tv-top-salaries-highest-paid-actors-streaming-list).
-- **Dutton Ranch:** its first season aired from 15 May 2026 ([Variety](https://au.variety.com/2026/tv/news/dutton-ranch-yellowstone-spinoff-release-date-teaser-34534/)); no renewal is stated in the sources we could read.
-- **Laird:** greenlit on 22 July 2026 with no premiere date ([Paramount](https://www.paramountpressexpress.com/paramount-plus/shows/laird/about/)).
-- **Only Murders in the Building:** season six premiered on 8 December 2026 ([Disney](https://press.disney.co.uk/news/emmy-award-winning-comedy-series-only-murders-in-the-building-returns-for-season-six-on-december-8th-on-disneyplus-)).
-- **Already out:** The Terminal List season two began streaming on 21 October 2026 ([Collider](https://collider.com/chris-pratt-the-terminal-list-season-2-release-date-prime-video-october-2026/)).
-- **Over:** Euphoria ended with season three, and Spider-Noir was cancelled after one season.
+The Morning Show returns for its final season on 31 March 2027, with the finale on 26 May 2027 ([ABC News](https://abcnews.com/culture/story/morning-show-gets-release-date-5th-final-season/?id=138640415)). Tulsa King has been renewed for season five, per [TVLine](https://tvline.com/2315341/tv-top-salaries-highest-paid-actors-streaming-list). The Terminal List season two began streaming on 21 October 2026 ([Collider](https://collider.com/chris-pratt-the-terminal-list-season-2-release-date-prime-video-october-2026/)).
 
-One thing to watch: when The Morning Show ends, two of the four stars at the top of this list will have no series at that rate. Their next deals will tell us whether US$2 million is a ceiling or a floor.
+Dutton Ranch aired its first season from 15 May 2026 ([Variety](https://au.variety.com/2026/tv/news/dutton-ranch-yellowstone-spinoff-release-date-teaser-34534/)). The sources we could read state no renewal. Laird was greenlit on 22 July 2026 with no premiere date ([Paramount](https://www.paramountpressexpress.com/paramount-plus/shows/laird/about/)). Only Murders in the Building premiered season six on 8 December 2026 ([Disney](https://press.disney.co.uk/news/emmy-award-winning-comedy-series-only-murders-in-the-building-returns-for-season-six-on-december-8th-on-disneyplus-)). Euphoria ended with season three, and Spider-Noir was cancelled after one season.
+
+When The Morning Show ends, two of the four stars at the top of this list will have no series at that rate. Their next deals will tell us whether US$2 million is a ceiling or a floor.
 
 ## Frequently asked questions
 
