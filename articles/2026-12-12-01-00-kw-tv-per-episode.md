@@ -137,6 +137,8 @@ wp_id: 5379
 wp_link: "https://moduscarry.com/?p=5379"
 wp_synced: draft
 seo_synced: 1
+update_pending: "1"
+embed_checked: 1
 ---
 
 **Quick summary**
@@ -198,6 +200,7 @@ The next date is fixed. Apple's fifth and final season starts on 31 March 2027 w
 ### 2. Reese Witherspoon
 
 <!-- photo: Reese Witherspoon -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/3846/15196490801_9743c7a1a8_b.jpg" alt="Reese Witherspoon" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Reese Witherspoon. Photo: <a href="https://www.flickr.com/photos/22598859@N03" rel="noopener">dtstuff9</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/22598859@N03/15196490801" rel="noopener">Openverse</a></figcaption></figure>
 
 - Variety 2026: around US$2m an episode, tied first
 - Show: The Morning Show (Apple TV)
@@ -216,6 +219,7 @@ For the wider US picture, including film, see our guide to the [highest paid act
 ### 3. Sylvester Stallone
 
 <!-- photo: Sylvester Stallone -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/254/462568919_c6033127c4_b.jpg" alt="Sylvester Stallone" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Sylvester Stallone. Photo: <a href="https://www.flickr.com/photos/75062596@N00" rel="noopener">Lars Plougmann</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/75062596@N00/462568919" rel="noopener">Openverse</a></figcaption></figure>
 
 - Variety 2026: believed to be about US$2m an episode, tied first
 - Show: Tulsa King (Paramount+)
@@ -232,6 +236,7 @@ We reported the same figure when Variety's list came out: see our story [Sylvest
 ### 4. Chris Pratt
 
 <!-- photo: Chris Pratt -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Chris_Pratt_%26_Zoe_Saldana_%2828584558521%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Chris Pratt" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Pratt. Photo: <a href="https://www.flickr.com/people/22007612@N05" rel="noopener">Gage Skidmore from Peoria, AZ, United States of America</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Chris_Pratt_%26_Zoe_Saldana_(28584558521)_(cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Variety 2026: about US$2m an episode, tied first
 - Show: The Terminal List (Prime Video)
@@ -248,6 +253,7 @@ The show premiered in 2022. Season two began streaming on Prime Video on 21 Octo
 ### 5. Kenneth Branagh
 
 <!-- photo: Kenneth Branagh -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/4139/4853066155_c054067fd8_b.jpg" alt="Kenneth Branagh" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Kenneth Branagh. Photo: <a href="https://www.flickr.com/photos/96098974@N00" rel="noopener">Romain Brami</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/96098974@N00/4853066155" rel="noopener">Openverse</a></figcaption></figure>
 
 - TVLine 2026: US$1.4m an episode, reported not confirmed
 - Show: Laird (Paramount+, not yet released)
@@ -262,6 +268,7 @@ The series is created by Jez Butterworth, John-Henry Butterworth and Georgia Lee
 ### 6. Harrison Ford
 
 <!-- photo: Harrison Ford -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/8/81/Harrison_Ford_-_Televerse_2025-03.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Harrison Ford" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Harrison Ford. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Harrison_Ford_-_Televerse_2025-03.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Variety 2026: US$1.3m an episode
 - Show: Shrinking (Apple TV)
@@ -278,6 +285,7 @@ Filming on season three has wrapped, per [AOL](https://www.aol.com/harrison-ford
 ### 7. Jason Segel
 
 <!-- photo: Jason Segel -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Jason_Segel_at_Televerse_2025.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Jason Segel" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Jason Segel. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Jason_Segel_at_Televerse_2025.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Variety 2026: US$1.3m an episode
 - Show: Shrinking (Apple TV)
@@ -308,6 +316,7 @@ At US$1.2 million an episode, nine episodes would come to US$10.8 million, by ou
 ### 9. Cole Hauser
 
 <!-- photo: Cole Hauser -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Cole_Hauser.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Cole Hauser" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Cole Hauser. Photo: <a href="https://www.flickr.com/photos/35735432@N07" rel="noopener">Greg Hernandez</a>, <a href="https://creativecommons.org/licenses/by/2.0" rel="noopener">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Cole_Hauser.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Variety 2026: US$1.2m an episode
 - Show: Dutton Ranch (Paramount+)
@@ -336,6 +345,7 @@ Puck's newsletter had already reported that she earned a seven-figure fee per ep
 ### 11. Zendaya
 
 <!-- photo: Zendaya -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Zendaya_at_the_Dune_Part_Three_fan_event_in_Paris-05.jpg/1920px-Zendaya_at_the_Dune_Part_Three_fan_event_in_Paris-05.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Zendaya" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Zendaya. Photo: <a href="https://commons.wikimedia.org/wiki/User:Elyot_boudart" rel="noopener">Elyot Boudart</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Zendaya_at_the_Dune_Part_Three_fan_event_in_Paris-05.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Variety 2026: about US$1m an episode
 - Show: Euphoria (HBO)
@@ -352,6 +362,7 @@ You can follow her film work in our [Zendaya coverage](https://moduscarry.com/ta
 ### 12. Selena Gomez
 
 <!-- photo: Selena Gomez -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Selena_Gomez_UNICEF_3%2C_2012.jpg/1920px-Selena_Gomez_UNICEF_3%2C_2012.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Selena Gomez" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Selena Gomez. Photo: <a href="https://www.flickr.com/people/ellasportfolio/" rel="noopener">Joella Marano from Manhattan, NYC</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Selena_Gomez_UNICEF_3,_2012.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Variety 2026: "easily" more than US$1m an episode
 - Show: Only Murders in the Building (Hulu)
@@ -366,6 +377,7 @@ Season six premiered on 8 December 2026, with the trio leaving New York for Lond
 ### 13. Steve Martin
 
 <!-- photo: Steve Martin -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/5018/5532006073_2df916ddda_b.jpg" alt="Steve Martin" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Steve Martin. Photo: <a href="https://www.flickr.com/photos/58571789@N00" rel="noopener">pamhule</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener">CC BY 2.0</a>, via <a href="https://www.flickr.com/photos/58571789@N00/5532006073" rel="noopener">Openverse</a></figcaption></figure>
 
 - Variety 2026: "easily" more than US$1m an episode
 - Show: Only Murders in the Building
@@ -380,6 +392,7 @@ Our own coverage includes [Martin Short and Steve Martin naming Selena Gomez as 
 ### 14. Martin Short
 
 <!-- photo: Martin Short -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/3885/15310136382_0f87cf759f_b.jpg" alt="Martin Short" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Martin Short. Photo: <a href="https://www.flickr.com/photos/82924988@N05" rel="noopener">iDominick</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/82924988@N05/15310136382" rel="noopener">Openverse</a></figcaption></figure>
 
 - Variety 2026: "easily" more than US$1m an episode
 - Show: Only Murders in the Building
@@ -394,6 +407,7 @@ The question the pay raises is how long a three-hander can stay this expensive. 
 ### 15. Nicolas Cage
 
 <!-- photo: Nicolas Cage -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-4.jpg/1920px-Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-4.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Nicolas Cage" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Nicolas Cage. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-4.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Variety 2026: US$1m an episode
 - Show: Spider-Noir (Prime Video), cancelled
