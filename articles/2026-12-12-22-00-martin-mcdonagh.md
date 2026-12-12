@@ -24,6 +24,7 @@ wp_id: 5410
 wp_link: "https://moduscarry.com/martin-mcdonagh-phoebe-waller-bridge/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
