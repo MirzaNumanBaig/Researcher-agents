@@ -26,6 +26,7 @@ wp_id: 5363
 wp_link: "https://moduscarry.com/scarlett-johansson-monopoly-go-2/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
