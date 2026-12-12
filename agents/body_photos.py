@@ -16,13 +16,25 @@ ROOT = Path(__file__).resolve().parent.parent
 MARK = re.compile(r"^<!-- photo: (.+?) -->\n(?!<figure)", re.M)
 
 
+def fits(p):
+    """Does the whole head fit a 3:2 crop? Needs the detected face width; photos without face data fit only when landscape."""
+    w, h, f = p.get("width") or 0, p.get("height") or 0, p.get("face")
+    if not (w and h):
+        return True
+    if not f:
+        return w >= h
+    return min(h, w / 1.5) >= 1.8 * f * w
+
+
 def figure(name, p):
     src = p.get("thumb") or p["url"]
+    fit = "cover" if fits(p) else "contain;background:#111"  # a tight portrait is shown whole, with side bars, never cut through the face
+    pos = "50% 10%" if (p.get("height") or 0) > 1.1 * (p.get("width") or 1) else "50% 25%"  # in a tall photo the face is in the upper part
     e = html.escape
     who = f'<a href="{e(p["author_url"])}" rel="noopener">{e(p.get("author") or "Wikimedia Commons contributor")}</a>' if p.get("author_url") else e(p.get("author") or "Wikimedia Commons contributor")
     via = "Openverse" if p.get("source") == "openverse" else "Wikimedia Commons"
     credit = f'Photo: {who}, <a href="{e(p.get("license_url") or p["page"])}" rel="noopener">{e(p["license"])}</a>, via <a href="{e(p["page"])}" rel="noopener">{via}</a>'
-    return (f'<figure class="mc-person" style="margin:1em 0"><img src="{e(src)}" alt="{e(name)}" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px">'
+    return (f'<figure class="mc-person" style="margin:1em 0"><img src="{e(src)}" alt="{e(name)}" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:{fit};object-position:{pos};border-radius:6px">'
             f'<figcaption style="font-size:12px;color:#666">{e(name)}. {credit}</figcaption></figure>\n')
 
 
@@ -30,6 +42,7 @@ def pick(name, sheet, ban, featured_name):
     photos = [p for p in (sheet.get(name) or {}).get("photos") or [] if p.get("file") not in ban]
     if name == featured_name and len(photos) > 1:
         photos = photos[1:]  # the best one is usually the featured image: show a different picture in the body
+    photos.sort(key=lambda p: not fits(p))  # a photo whose face fits the 3:2 frame comes first (stable: pool order otherwise)
     return photos[0] if photos else None
 
 
