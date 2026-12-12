@@ -145,7 +145,7 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-01-00-kw
 wp_id: 5381
 wp_link: "https://moduscarry.com/?p=5381"
 wp_synced: draft
-update_pending: 0
+update_pending: 1
 seo_synced: 1
 embed_checked: 1
 ---
