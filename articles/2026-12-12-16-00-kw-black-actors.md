@@ -5,7 +5,7 @@ seo_title: "Highest Paid Black Actors 2026: Top 10 and Their Pay"
 seo_description: "The highest paid Black actors in 2026: Johnson US$88m, Hart US$81m, Washington US$38m. Fees, deals and the Red One US$50m."
 focus_keyword: "highest paid black actors"
 permalink: "highest-paid-black-actors"
-status: approved
+status: sent
 wp_status: draft
 batch: "2026-12-12 16:00"
 celebrity: "Dwayne Johnson"
@@ -85,6 +85,15 @@ sources:
   - "https://en.wikipedia.org/wiki/Samuel_L._Jackson"
   - "https://en.wikipedia.org/wiki/Idris_Elba"
   - "https://en.wikipedia.org/wiki/Anthony_Mackie"
+image: "images/2026-12-12-16-00-kw-black-actors.webp"
+image_alt: "Dwayne Johnson: Actor Dwayne Johnson at the 2025 Venice Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Dwayne_Johnson-1764.jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Dwayne_Johnson-1764.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5416
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-16-00-kw-black-actors-768x432.webp"
+wp_id: 5417
+wp_link: "https://moduscarry.com/?p=5417"
+wp_synced: draft
+seo_synced: 1
 ---
 
 **Quick summary**
@@ -132,6 +141,7 @@ A fee is not a year's pay. Hart is the best example: he earns from films, TV, st
 ### 1. Dwayne Johnson
 
 <!-- photo: Dwayne Johnson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Dwayne_Johnson-1809.jpg/1920px-Dwayne_Johnson-1809.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Dwayne Johnson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Dwayne Johnson. Photo: <a href="https://www.wikidata.org/wiki/Q640" rel="noopener">Harald Krichel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Dwayne_Johnson-1809.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Forbes: first on the 2024 list, US$88m after fees, US$103m gross
 - Born in Hayward, California, in 1972; his father is Black Nova Scotian and his mother is Samoan
@@ -168,6 +178,7 @@ Hart does not appear on the Forbes 2025 list. In 2026 he is listed in post-produ
 ### 3. Denzel Washington
 
 <!-- photo: Denzel Washington -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/DenzelWashington-byPhilipRomano3.jpg/1920px-DenzelWashington-byPhilipRomano3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Denzel Washington" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Denzel Washington. Photo: <a href="https://commons.wikimedia.org/wiki/User:PhilipRomanoPhoto" rel="noopener">PhilipRomanoPhoto</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:DenzelWashington-byPhilipRomano3.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Forbes: sixth overall for 2025, US$38m after fees, US$42m gross
 - Only Black actor on Forbes' newest top 20
@@ -188,6 +199,7 @@ His next release is Netflix's The Take with Robert Pattinson on 15 January 2027.
 ### 4. Will Smith
 
 <!-- photo: Will Smith -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Will_Smith_02_%28body_crop%29.jpg/1920px-Will_Smith_02_%28body_crop%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Will Smith" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Will Smith. Photo: Raph_PH, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Will_Smith_02_(body_crop).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Forbes: tenth overall on the 2024 list, US$26m after fees, US$30m gross
 - Main money source: Bad Boys: Ride or Die
@@ -203,6 +215,7 @@ Smith is not on the Forbes 2025 list.
 ### 5. Michael B. Jordan
 
 <!-- photo: Michael B. Jordan -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Michael_B_Jordan_-_Sinners.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Michael B. Jordan" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Michael B. Jordan. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Michael_B_Jordan_-_Sinners.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Not on a Forbes top 20; Best Actor winner at the 2026 Oscars for Sinners
 - Born in Santa Ana, California, and raised in Newark, New Jersey
@@ -221,6 +234,7 @@ No outlet has published his Sinners fee or any profit share, so we do not guess 
 ### 6. Eddie Murphy
 
 <!-- photo: Eddie Murphy -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/65535/50033131291_7fb49c91e7_b.jpg" alt="Eddie Murphy" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Eddie Murphy. Photo: <a href="https://www.flickr.com/photos/62276480@N06" rel="noopener">Stephen Alan Luff</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener">CC BY 2.0</a>, via <a href="https://www.flickr.com/photos/62276480@N06/50033131291" rel="noopener">Openverse</a></figcaption></figure>
 
 - Reported fee: US$15m to US$20m for Beverly Hills Cop: Axel F
 - Main money source: Netflix and franchise sequels
@@ -234,6 +248,7 @@ He is not on the Forbes 2024 or 2025 lists. See [our Eddie Murphy coverage](http
 ### 7. Chris Tucker
 
 <!-- photo: Chris Tucker -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Chris_Tucker_%2832512496397%29.jpg/1920px-Chris_Tucker_%2832512496397%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Chris Tucker" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Tucker. Photo: <a href="https://www.flickr.com/people/22007612@N05" rel="noopener">Gage Skidmore from Peoria, AZ, United States of America</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Chris_Tucker_(32512496397).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - Reported fee: US$25m for Rush Hour 3 (2007)
 - Born in Atlanta, Georgia, in 1971
@@ -247,6 +262,7 @@ A fourth Rush Hour film began production in November 2025, and Tucker is expecte
 ### 8. Samuel L. Jackson
 
 <!-- photo: Samuel L. Jackson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/1287/4678785158_453c33902d_b.jpg" alt="Samuel L. Jackson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Samuel L. Jackson. Photo: <a href="https://www.flickr.com/photos/34128007@N04" rel="noopener">Prayitno / Thank you for (12 millions +) view</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener">CC BY 2.0</a>, via <a href="https://www.flickr.com/photos/34128007@N04/4678785158" rel="noopener">Openverse</a></figcaption></figure>
 
 - Holds the Guinness World Record for highest-grossing leading-role actor
 - Reported fee: US$4m to US$6m per Marvel film
@@ -260,6 +276,7 @@ Screen Rant reported he earns at least US$4 million to US$6 million per Nick Fur
 ### 9. Idris Elba
 
 <!-- photo: Idris Elba -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Idris_Elba_A_House_of_Dynamite-24.jpg/1920px-Idris_Elba_A_House_of_Dynamite-24.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Idris Elba" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Idris Elba. Photo: <a href="https://commons.wikimedia.org/wiki/User:Berlination" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Idris_Elba_A_House_of_Dynamite-24.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 - No published fee; not on a Forbes list
 - Born in Hackney, London, in 1972
@@ -269,6 +286,7 @@ Screen Rant reported he earns at least US$4 million to US$6 million per Nick Fur
 ### 10. Anthony Mackie
 
 <!-- photo: Anthony Mackie -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/7350/9361346469_73665492f8_b.jpg" alt="Anthony Mackie" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Anthony Mackie. Photo: <a href="https://www.flickr.com/photos/22007612@N05" rel="noopener">Gage Skidmore</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/22007612@N05/9361346469" rel="noopener">Openverse</a></figcaption></figure>
 
 - No published fee; not on a Forbes list
 - Born in New Orleans, Louisiana
