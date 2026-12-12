@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-23",
-   "time": "2026-11-23T17:56:54+00:00",
-   "batch": "2026-11-24 04:00",
-   "celebrity": "Inde Navarrette",
-   "article": "2026-11-24-04-00-inde-navarrette.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3215,
-   "cache_read_tokens": 118647,
-   "cache_write_tokens": 25003,
-   "turns": 7,
-   "seconds": 23,
-   "cost_usd": 0.1442
-  },
-  {
-   "date": "2026-11-23",
    "time": "2026-11-23T17:57:35+00:00",
    "batch": "2026-11-24 04:00",
    "celebrity": "Isla Fisher",
@@ -23999,6 +23983,22 @@
    "turns": 3,
    "seconds": 8,
    "cost_usd": 0.3442
+  },
+  {
+   "date": "2026-12-12",
+   "time": "2026-12-12T11:44:33+00:00",
+   "batch": "2026-12-12 22:00",
+   "celebrity": "Alexander Skarsg\u00e5rd",
+   "article": "2026-12-12-22-00-alexander-skarsg-rd.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 456,
+   "cache_read_tokens": 42758,
+   "cache_write_tokens": 19654,
+   "turns": 2,
+   "seconds": 4,
+   "cost_usd": 0.0887
   }
  ]
 }
