@@ -173,6 +173,8 @@ jobs:
           git diff --cached --quiet || { git commit -m "Draft: ${{ matrix.item.celebrity }} (${{ matrix.item.batch }})" && bash scripts/push_retry.sh; }
       - name: Fail if no writer produced the article
         run: |
+          # An update the writer skipped (nothing new) leaves the live article as it was: that is a normal outcome, not a failure.
+          if [ "${{ matrix.item.update }}" = "1" ] && [ -s "$ARTICLE" ] && grep -q '^status: *sent' "$ARTICLE"; then echo "No new facts for this update; the live article is unchanged."; exit 0; fi
           if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE" && { [ "${{ matrix.item.update }}" != "1" ] || ! grep -q '^status: *sent' "$ARTICLE"; }; then exit 0; fi
           if [ "$HAS_CLAUDE1$HAS_CLAUDE2$HAS_CLAUDE3$HAS_CODEX" = "falsefalsefalsefalse" ]; then
             echo "::error::No article written: no writer secret is set. Add CLAUDE_CODE_OAUTH_TOKEN (see the dashboard Setup, tab 2)."

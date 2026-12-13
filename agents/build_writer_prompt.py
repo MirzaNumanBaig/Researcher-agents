@@ -54,10 +54,10 @@ WEB = ("The downloaded sources for this story are thin (only one readable page).
        "to find and read one or two more reputable outlets on the SAME news (broadcaster, trade press, the studio's or brand's own release). "
        "Only facts you actually read may go in; add those pages to `sources`. If the first search finds nothing useful, stop searching and write from what you have.")
 UPDATE = ("This is an UPDATE of an article that is ALREADY LIVE (its current text is at the end of the sources below). Since it was published, more outlets covered the same news. "
-          "Read that file first (a file must be read before it can be overwritten), then Write the improved full article to the same path in the usual format with `status: pending`. "
+          "Do not read other files; if you need to overwrite the file, Read that one path first (a file must be read before it can be overwritten), then Write the improved full article to the same path in the usual format with `status: pending`. "
           "Keep the headline's meaning, the `focus_keyword` and the `permalink`; keep every fact that is still right; add only NEW verified facts from the sources and attribute them. "
           "Directly under the Quick summary add one short italic line: *Updated {today}: <what is new>.* Keep the length rules (600-800 words). "
-          "If the sources contain nothing new and worth adding, write the file with `status: skipped` and a one-line `skip_reason:` instead, and the live version stays as it is.")
+          "If the sources contain nothing new and worth adding, write the file with `status: skipped` and a one-line `skip_reason:` instead (or simply stop without writing); the live version stays as it is.")
 CHECKLIST = """# FINAL CHECKLIST (check before you save; each item failed in recent articles)
 1. `focus_keyword` (2-4 words) appears word for word in: `seo_title`, `seo_description`, the FIRST paragraph of the body (the lead right after the Quick summary), one `##` heading and `permalink`.
 2. Body is 600-800 words (never above 850).

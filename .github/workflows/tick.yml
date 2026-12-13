@@ -19,7 +19,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Start what is due
         run: |
-          python3 - >> "$GITHUB_ENV" <<'PY'
+          # COLLECT/WAIT are plain shell variables here. They used to be written to $GITHUB_ENV, which only reaches LATER steps,
+          # so [ "$COLLECT" = yes ] was always false and this chain never started a collection.
+          eval "$(python3 - <<'PY'
           import json
           from datetime import datetime, timezone
           cfg = json.load(open("config.json"))
@@ -32,9 +34,12 @@ jobs:
           print(f"COLLECT={'yes' if due and not cfg.get('paused') else 'no'}")
           print(f"WAIT={int(hrs * 3600)}")
           PY
+          )"
+          echo "collect=$COLLECT wait=$WAIT"
+          echo "WAIT=$WAIT" >> "$GITHUB_ENV"
           gh workflow run google-trends.yml --ref main || true
           gh workflow run publish-wordpress.yml --ref main || true
-          [ "$COLLECT" = yes ] && gh workflow run collect.yml --ref main || echo "collection not due or paused"
+          if [ "$COLLECT" = yes ]; then gh workflow run collect.yml --ref main; else echo "collection not due or paused"; fi
       - name: Wait one interval
         run: sleep "$WAIT"
       - name: Start the next copy
