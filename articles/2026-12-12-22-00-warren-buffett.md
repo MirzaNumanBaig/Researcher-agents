@@ -5,7 +5,7 @@ seo_title: "Warren Buffett Greg Abel Portfolio: 5 Stocks, 61%"
 seo_description: "Warren Buffett's successor Greg Abel has 61% of Berkshire's $355 billion portfolio in five stocks. See which ones stayed, which shrank and why."
 focus_keyword: "Warren Buffett Greg Abel portfolio"
 permalink: "warren-buffett-greg-abel-portfolio"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-12 22:00"
 celebrity: "Warren Buffett"
@@ -18,6 +18,15 @@ sources:
   - "https://www.tradingview.com/news/zacks:e63480e91094b:0-warren-buffett-s-greatest-lessons-weren-t-about-money/"
   - "https://community.thriveglobal.com/warren-buffett-and-the-kindness-that-compounds/"
 outlets_n: 6
+image: "images/2026-12-12-22-00-warren-buffett.webp"
+image_alt: "Warren Buffett: Tilman Versch with a Warren Buffett book"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Tilman-versch-buffett-book.jpg\" rel=\"noopener\">Good-investing</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Tilman-versch-buffett-book.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5428
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-22-00-warren-buffett-768x432.webp"
+wp_id: 5429
+wp_link: "https://moduscarry.com/warren-buffett-greg-abel-portfolio/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

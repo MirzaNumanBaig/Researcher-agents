@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Avengers Doomsday: Korea Clip Goes Viral"
 seo_description: "Chris Hemsworth Avengers Doomsday press tour: a viral South Korea clip has fans talking, plus what Thor's actor says about his big scene. Read more."
 focus_keyword: "Chris Hemsworth Avengers Doomsday"
 permalink: "chris-hemsworth-avengers-doomsday-korea"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-13 14:00"
 celebrity: "Chris Hemsworth"
@@ -16,6 +16,15 @@ sources:
   - "https://instinctmagazine.com/chris-hemsworth-doomsday/"
   - "https://www.mundodeportivo.com/en/20261212/1004262111/alarm-bells-ring-for-chris-hemsworth-and-elsa-pataky-as-breakup-rumors-intensify.html"
 outlets_n: 5
+image: "images/2026-12-13-14-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/14616166817\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/14616166817\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5430
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-13-14-00-chris-hemsworth-768x432.webp"
+wp_id: 5431
+wp_link: "https://moduscarry.com/chris-hemsworth-avengers-doomsday-korea/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
