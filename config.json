@@ -443,7 +443,24 @@
   "max_age_hours": 48,
   "headline_must_name": true,
   "ai_images": false,
-  "embed_accounts": ["netflix", "netflixfilm", "marvel", "marvelstudios", "a24", "hbo", "max", "disney", "disneystudios", "universalpictures", "warnerbros", "sonypictures", "paramountpics", "primevideo", "applestudios", "neonrated"],
+  "embed_accounts": [
+    "netflix",
+    "netflixfilm",
+    "marvel",
+    "marvelstudios",
+    "a24",
+    "hbo",
+    "max",
+    "disney",
+    "disneystudios",
+    "universalpictures",
+    "warnerbros",
+    "sonypictures",
+    "paramountpics",
+    "primevideo",
+    "applestudios",
+    "neonrated"
+  ],
   "image_pipeline": {
     "enabled": true,
     "real_photos": true,
@@ -630,14 +647,14 @@
     "Jason Statham": "UK"
   },
   "social": {
-    "enabled": true,
     "platforms": [
       "pinterest",
       "threads"
     ],
+    "per_run": 5,
+    "enabled": true,
     "daily_cap": 30,
     "min_gap_minutes": 12,
-    "per_run": 5,
     "since": "2026-11-28",
     "pinterest_board": ""
   }
