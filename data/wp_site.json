@@ -9,7 +9,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1753,
+      "count": 1755,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -21,7 +21,7 @@
     {
       "id": 29,
       "name": "Movies",
-      "count": 1028,
+      "count": 1029,
       "link": "https://moduscarry.com/category/movies/"
     },
     {
@@ -39,7 +39,7 @@
     {
       "id": 28,
       "name": "TV & Dramas",
-      "count": 328,
+      "count": 329,
       "link": "https://moduscarry.com/category/tv-dramas/"
     },
     {
@@ -573,6 +573,12 @@
       "link": "https://moduscarry.com/tag/breaking/"
     },
     {
+      "id": 77,
+      "name": "Paramount+",
+      "count": 13,
+      "link": "https://moduscarry.com/tag/paramount/"
+    },
+    {
       "id": 167,
       "name": "Catherine O'Hara",
       "count": 13,
@@ -601,12 +607,6 @@
       "name": "Jason Sudeikis",
       "count": 13,
       "link": "https://moduscarry.com/tag/jason-sudeikis/"
-    },
-    {
-      "id": 77,
-      "name": "Paramount+",
-      "count": 12,
-      "link": "https://moduscarry.com/tag/paramount/"
     },
     {
       "id": 194,
@@ -658,6 +658,30 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "13 Highest Paid Voice Actors in 2026 and the Cartoon Cast Whose Pay Per Episode Will Shock You",
+      "link": "https://moduscarry.com/highest-paid-voice-actors-2/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        1059,
+        622,
+        621,
+        77,
+        1100
+      ]
+    },
+    {
+      "title": "12 Highest Paid Korean Actors in 2026 and the One Whose Fee for a Single Episode Will Shock You",
+      "link": "https://moduscarry.com/highest-paid-korean-actors/",
+      "categories": [
+        31,
+        28
+      ],
+      "tags": []
+    },
     {
       "title": "Nicole Kidman broke her ribs twice on Moulin Rouge!, Luhrmann says",
       "link": "https://moduscarry.com/nicole-kidman-moulin-rouge/",
@@ -1919,32 +1943,6 @@
       "tags": [
         1097,
         441
-      ]
-    },
-    {
-      "title": "Robert Pattinson’s secret Instagram is just for Christmas gifts",
-      "link": "https://moduscarry.com/robert-pattinson-instagram/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        111,
-        108,
-        383
-      ]
-    },
-    {
-      "title": "Rebel Wilson named as a speaker at SXSW 2027 in Austin",
-      "link": "https://moduscarry.com/rebel-wilson-sxsw-2027/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        331,
-        1096,
-        122
       ]
     }
   ]
