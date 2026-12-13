@@ -6,7 +6,7 @@ seo_description: "Highest paid Korean actors in 2026: one star reportedly earns 
 focus_keyword: "highest paid korean actors"
 permalink: "highest-paid-korean-actors"
 status: sent
-wp_status: draft
+wp_status: publish
 batch: "2026-12-11 00:45"
 celebrity: "Lee Jung-jae"
 keyword_group: "Korean actors"
@@ -98,8 +98,8 @@ image_credit: "Image: <a href=\"https://www.tatlerasia.com/lifestyle/entertainme
 wp_media_id: 5243
 wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-11-00-45-kw-korean-actors-768x432.webp"
 wp_id: 5244
-wp_link: "https://moduscarry.com/?p=5244"
-wp_synced: draft
+wp_link: "https://moduscarry.com/highest-paid-korean-actors/"
+wp_synced: publish
 seo_synced: 1
 update_pending: 0
 embed_checked: 1
