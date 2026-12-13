@@ -27,6 +27,7 @@ wp_id: 5429
 wp_link: "https://moduscarry.com/warren-buffett-greg-abel-portfolio/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
