@@ -6,7 +6,7 @@ seo_description: "Highest paid voice actors in 2026: South Park's US$250m a year
 focus_keyword: "highest paid voice actors"
 permalink: "highest-paid-voice-actors"
 status: sent
-wp_status: draft
+wp_status: publish
 batch: "2026-12-11 02:00"
 celebrity: "Seth MacFarlane"
 keyword_group: "Voice actors"
@@ -91,8 +91,8 @@ image_credit: "Image: <a href=\"https://www.thewrap.com/south-park-creators-stri
 wp_media_id: 5343
 wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-11-02-00-kw-voice-actors-1-768x432.webp"
 wp_id: 5344
-wp_link: "https://moduscarry.com/?p=5344"
-wp_synced: draft
+wp_link: "https://moduscarry.com/highest-paid-voice-actors-2/"
+wp_synced: publish
 seo_synced: 1
 embed_checked: 1
 update_pending: 0
