@@ -9,7 +9,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1755,
+      "count": 1758,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -39,7 +39,7 @@
     {
       "id": 28,
       "name": "TV & Dramas",
-      "count": 329,
+      "count": 332,
       "link": "https://moduscarry.com/category/tv-dramas/"
     },
     {
@@ -249,10 +249,22 @@
       "link": "https://moduscarry.com/tag/margot-robbie/"
     },
     {
+      "id": 105,
+      "name": "Strictly Come Dancing",
+      "count": 47,
+      "link": "https://moduscarry.com/tag/strictly-come-dancing/"
+    },
+    {
       "id": 505,
       "name": "Sylvester Stallone",
       "count": 47,
       "link": "https://moduscarry.com/tag/sylvester-stallone/"
+    },
+    {
+      "id": 104,
+      "name": "Delta Goodrem",
+      "count": 46,
+      "link": "https://moduscarry.com/tag/delta-goodrem/"
     },
     {
       "id": 478,
@@ -285,12 +297,6 @@
       "link": "https://moduscarry.com/tag/tom-hardy/"
     },
     {
-      "id": 105,
-      "name": "Strictly Come Dancing",
-      "count": 44,
-      "link": "https://moduscarry.com/tag/strictly-come-dancing/"
-    },
-    {
       "id": 126,
       "name": "Russell Crowe",
       "count": 44,
@@ -301,12 +307,6 @@
       "name": "Rocky",
       "count": 44,
       "link": "https://moduscarry.com/tag/rocky/"
-    },
-    {
-      "id": 104,
-      "name": "Delta Goodrem",
-      "count": 43,
-      "link": "https://moduscarry.com/tag/delta-goodrem/"
     },
     {
       "id": 191,
@@ -339,6 +339,12 @@
       "link": "https://moduscarry.com/tag/inde-navarrette/"
     },
     {
+      "id": 106,
+      "name": "Kai Widdrington",
+      "count": 38,
+      "link": "https://moduscarry.com/tag/kai-widdrington/"
+    },
+    {
       "id": 452,
       "name": "Keira Knightley",
       "count": 38,
@@ -361,12 +367,6 @@
       "name": "Project Hail Mary",
       "count": 36,
       "link": "https://moduscarry.com/tag/project-hail-mary/"
-    },
-    {
-      "id": 106,
-      "name": "Kai Widdrington",
-      "count": 35,
-      "link": "https://moduscarry.com/tag/kai-widdrington/"
     },
     {
       "id": 186,
@@ -658,6 +658,45 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Lacey Turner out of Strictly semi-final after injury on the day",
+      "link": "https://moduscarry.com/lacey-turner-strictly-injury-2/",
+      "categories": [
+        31,
+        28
+      ],
+      "tags": [
+        104,
+        106,
+        105
+      ]
+    },
+    {
+      "title": "Delta Goodrem scores Strictly’s first 40 in semi-final",
+      "link": "https://moduscarry.com/delta-goodrem-perfect-40/",
+      "categories": [
+        31,
+        28
+      ],
+      "tags": [
+        104,
+        106,
+        105
+      ]
+    },
+    {
+      "title": "Lacey Turner out of Strictly final after semi-final day injury",
+      "link": "https://moduscarry.com/lacey-turner-strictly-injury/",
+      "categories": [
+        31,
+        28
+      ],
+      "tags": [
+        104,
+        106,
+        105
+      ]
+    },
     {
       "title": "13 Highest Paid Voice Actors in 2026 and the Cartoon Cast Whose Pay Per Episode Will Shock You",
       "link": "https://moduscarry.com/highest-paid-voice-actors-2/",
@@ -1907,42 +1946,6 @@
         48,
         70,
         201
-      ]
-    },
-    {
-      "title": "T.D. Jakes Pushes Back as Druski’s Collect & Praise Tops Netflix",
-      "link": "https://moduscarry.com/druski-collect-praise-jakes/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        39,
-        466,
-        70
-      ]
-    },
-    {
-      "title": "Zara Larsson Has Started Writing Her Next Album and Has a Title",
-      "link": "https://moduscarry.com/zara-larsson-next-album/",
-      "categories": [
-        31,
-        30
-      ],
-      "tags": [
-        509
-      ]
-    },
-    {
-      "title": "Russell Brand NDAs: 32 reports in a week after conviction",
-      "link": "https://moduscarry.com/russell-brand-ndas/",
-      "categories": [
-        31,
-        27
-      ],
-      "tags": [
-        1097,
-        441
       ]
     }
   ]
