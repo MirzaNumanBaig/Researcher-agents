@@ -9,7 +9,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1741,
+      "count": 1747,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -21,7 +21,7 @@
     {
       "id": 29,
       "name": "Movies",
-      "count": 1019,
+      "count": 1024,
       "link": "https://moduscarry.com/category/movies/"
     },
     {
@@ -71,19 +71,19 @@
     {
       "id": 383,
       "name": "Robert Pattinson",
-      "count": 141,
+      "count": 142,
       "link": "https://moduscarry.com/tag/robert-pattinson/"
     },
     {
       "id": 108,
       "name": "James Bond",
-      "count": 138,
+      "count": 139,
       "link": "https://moduscarry.com/tag/james-bond/"
     },
     {
       "id": 111,
       "name": "Denis Villeneuve",
-      "count": 114,
+      "count": 115,
       "link": "https://moduscarry.com/tag/denis-villeneuve/"
     },
     {
@@ -95,7 +95,7 @@
     {
       "id": 441,
       "name": "Russell Brand",
-      "count": 105,
+      "count": 106,
       "link": "https://moduscarry.com/tag/russell-brand/"
     },
     {
@@ -141,6 +141,12 @@
       "link": "https://moduscarry.com/tag/ryan-gosling/"
     },
     {
+      "id": 331,
+      "name": "Box Office",
+      "count": 71,
+      "link": "https://moduscarry.com/tag/box-office/"
+    },
+    {
       "id": 446,
       "name": "Amanda Seyfried",
       "count": 70,
@@ -159,12 +165,6 @@
       "link": "https://moduscarry.com/tag/heated-rivalry/"
     },
     {
-      "id": 331,
-      "name": "Box Office",
-      "count": 69,
-      "link": "https://moduscarry.com/tag/box-office/"
-    },
-    {
       "id": 431,
       "name": "Sam Rockwell",
       "count": 67,
@@ -177,16 +177,16 @@
       "link": "https://moduscarry.com/tag/joseph-zada/"
     },
     {
+      "id": 179,
+      "name": "Keanu Reeves",
+      "count": 60,
+      "link": "https://moduscarry.com/tag/keanu-reeves/"
+    },
+    {
       "id": 490,
       "name": "Nathan Fielder",
       "count": 60,
       "link": "https://moduscarry.com/tag/nathan-fielder/"
-    },
-    {
-      "id": 179,
-      "name": "Keanu Reeves",
-      "count": 59,
-      "link": "https://moduscarry.com/tag/keanu-reeves/"
     },
     {
       "id": 172,
@@ -303,6 +303,12 @@
       "link": "https://moduscarry.com/tag/pamela-anderson/"
     },
     {
+      "id": 486,
+      "name": "Martin McDonagh",
+      "count": 43,
+      "link": "https://moduscarry.com/tag/martin-mcdonagh/"
+    },
+    {
       "id": 105,
       "name": "Strictly Come Dancing",
       "count": 42,
@@ -315,28 +321,22 @@
       "link": "https://moduscarry.com/tag/mobland/"
     },
     {
-      "id": 486,
-      "name": "Martin McDonagh",
-      "count": 42,
-      "link": "https://moduscarry.com/tag/martin-mcdonagh/"
-    },
-    {
       "id": 104,
       "name": "Delta Goodrem",
       "count": 41,
       "link": "https://moduscarry.com/tag/delta-goodrem/"
     },
     {
+      "id": 487,
+      "name": "Wild Horse Nine",
+      "count": 41,
+      "link": "https://moduscarry.com/tag/wild-horse-nine/"
+    },
+    {
       "id": 547,
       "name": "Inde Navarrette",
       "count": 41,
       "link": "https://moduscarry.com/tag/inde-navarrette/"
-    },
-    {
-      "id": 487,
-      "name": "Wild Horse Nine",
-      "count": 40,
-      "link": "https://moduscarry.com/tag/wild-horse-nine/"
     },
     {
       "id": 452,
@@ -561,6 +561,12 @@
       "link": "https://moduscarry.com/tag/troye-sivan/"
     },
     {
+      "id": 658,
+      "name": "Brad Pitt",
+      "count": 14,
+      "link": "https://moduscarry.com/tag/brad-pitt/"
+    },
+    {
       "id": 167,
       "name": "Catherine O'Hara",
       "count": 13,
@@ -591,16 +597,16 @@
       "link": "https://moduscarry.com/tag/jason-sudeikis/"
     },
     {
-      "id": 658,
-      "name": "Brad Pitt",
-      "count": 13,
-      "link": "https://moduscarry.com/tag/brad-pitt/"
-    },
-    {
       "id": 39,
       "name": "Breaking",
       "count": 12,
       "link": "https://moduscarry.com/tag/breaking/"
+    },
+    {
+      "id": 77,
+      "name": "Paramount+",
+      "count": 12,
+      "link": "https://moduscarry.com/tag/paramount/"
     },
     {
       "id": 194,
@@ -627,12 +633,6 @@
       "link": "https://moduscarry.com/tag/francis-lawrence/"
     },
     {
-      "id": 77,
-      "name": "Paramount+",
-      "count": 11,
-      "link": "https://moduscarry.com/tag/paramount/"
-    },
-    {
       "id": 213,
       "name": "Carrie-Anne Moss",
       "count": 11,
@@ -651,13 +651,87 @@
       "link": "https://moduscarry.com/tag/celebrity-traitors/"
     },
     {
-      "id": 316,
-      "name": "Martin Scorsese",
+      "id": 280,
+      "name": "Denzel Washington",
       "count": 9,
-      "link": "https://moduscarry.com/tag/martin-scorsese/"
+      "link": "https://moduscarry.com/tag/denzel-washington/"
     }
   ],
   "recent_posts": [
+    {
+      "title": "15 Highest Paid Male Actors in 2026 and the Deals That Made Them Millions, Plus the Star Whose Pay Nearly Doubled in a Year",
+      "link": "https://moduscarry.com/highest-paid-male-actors/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        658,
+        362,
+        280,
+        299,
+        810
+      ]
+    },
+    {
+      "title": "Martin McDonagh on sharing work with Phoebe Waller-Bridge",
+      "link": "https://moduscarry.com/martin-mcdonagh-phoebe-waller-bridge/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        486,
+        487
+      ]
+    },
+    {
+      "title": "Russell Brand gets prison laundry job at HMP Littlehey, says report",
+      "link": "https://moduscarry.com/russell-brand-prison-job-2/",
+      "categories": [
+        31
+      ],
+      "tags": [
+        441
+      ]
+    },
+    {
+      "title": "Ron Howard tells Congress Mayberry would be built in Canada today",
+      "link": "https://moduscarry.com/ron-howard-mayberry-canada/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        331,
+        77
+      ]
+    },
+    {
+      "title": "Patrick Wilson in Talks to Play Killer in Keanu Reeves Remake",
+      "link": "https://moduscarry.com/patrick-wilson-james-wan-remake/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        179
+      ]
+    },
+    {
+      "title": "Denis Villeneuve on Dune 3: Why Paul Is Now ‘Broken’",
+      "link": "https://moduscarry.com/denis-villeneuve-dune-3/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        331,
+        111,
+        108,
+        383
+      ]
+    },
     {
       "title": "15 Highest Paid Actors Per Movie in 2026 and the One Single Paycheck You Will Not Believe",
       "link": "https://moduscarry.com/highest-paid-actors-per-movie/",
@@ -1875,85 +1949,6 @@
         446,
         490,
         447
-      ]
-    },
-    {
-      "title": "Tom Hardy’s Animated Venom Film Will Aim at Everyone, Producer Says",
-      "link": "https://moduscarry.com/tom-hardy-venom-animated-movie/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        73,
-        482,
-        508,
-        507
-      ]
-    },
-    {
-      "title": "Joseph Zada on the physical toll of filming Hunger Games",
-      "link": "https://moduscarry.com/joseph-zada-hunger-games/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        331,
-        170,
-        591,
-        668,
-        603
-      ]
-    },
-    {
-      "title": "Andrew Keegan Bought Heath Ledger’s Patio Furniture, He Says",
-      "link": "https://moduscarry.com/heath-ledger-patio-furniture/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        238
-      ]
-    },
-    {
-      "title": "Tommy Wirkola: Dead Snow 3 Would Be ‘Very Weird’ Without Hoel",
-      "link": "https://moduscarry.com/dead-snow-3-tommy-wirkola/",
-      "categories": [
-        29
-      ],
-      "tags": [
-        603,
-        773
-      ]
-    },
-    {
-      "title": "Sunrise on the Reaping tops UK and Ireland charts a third week",
-      "link": "https://moduscarry.com/sunrise-on-the-reaping-box-office-5/",
-      "categories": [
-        29
-      ],
-      "tags": [
-        331,
-        591,
-        603,
-        268
-      ]
-    },
-    {
-      "title": "Ryan Reynolds Is in Sydney for Thursday’s Show With Hugh Jackman",
-      "link": "https://moduscarry.com/ryan-reynolds-sydney-show/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        48,
-        73,
-        1095,
-        201,
-        377
       ]
     }
   ]
