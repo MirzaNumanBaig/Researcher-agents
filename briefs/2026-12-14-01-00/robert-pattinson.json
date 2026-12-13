@@ -1,0 +1,77 @@
+{
+  "batch": "2026-12-14 01:00",
+  "celebrity": "Robert Pattinson",
+  "stories": [
+    {
+      "title": "Robert Pattinson laments the death of classic masculinity and 'virile heroism' in modern Hollywood",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY05tcUtxc0VxblNiNDFSRFZZMFQyMUtGbGN1NUpuN1U3cGZ2NGZMOEY4RnQzbEhWeTNISWNXZjV4ci1WXzdMNWdCcTVzWUN5cDRMZV94S2hFaGVwZng1SE81X0hsWFBFR3A5dEIxbXNYZ1VEMVhpcUo3SWFMUUpILVpsX193MGFyWU9WSHFQcC1saTB4SUI0OEFLS1pDOE5jUTdRQ1RmSlFmTFFmNkdQX3B3?oc=5",
+      "published": "2026-12-12T20:12:55+00:00",
+      "outlets": [
+        {
+          "source": "Fox News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY05tcUtxc0VxblNiNDFSRFZZMFQyMUtGbGN1NUpuN1U3cGZ2NGZMOEY4RnQzbEhWeTNISWNXZjV4ci1WXzdMNWdCcTVzWUN5cDRMZV94S2hFaGVwZng1SE81X0hsWFBFR3A5dEIxbXNYZ1VEMVhpcUo3SWFMUUpILVpsX193MGFyWU9WSHFQcC1saTB4SUI0OEFLS1pDOE5jUTdRQ1RmSlFmTFFmNkdQX3B3?oc=5",
+          "article_url": "https://www.foxnews.com/media/robert-pattinson-laments-death-classic-masculinity-virile-heroism-modern-hollywood",
+          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/robert-pattinson-dune-part-three-premiere.jpg"
+        }
+      ],
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/robert-pattinson-dune-part-three-premiere.jpg",
+      "image_source": "https://www.foxnews.com/media/robert-pattinson-laments-death-classic-masculinity-virile-heroism-modern-hollywood"
+    }
+  ],
+  "film_facts": [
+    {
+      "title": "The Take",
+      "release": "2027-01-15",
+      "director": [
+        "Fernando Meirelles"
+      ],
+      "cast": [
+        "Robert Pattinson",
+        "Daisy Edgar-Jones",
+        "Danai Gurira",
+        "Sean Harris",
+        "Moisés Arias"
+      ],
+      "budget_usd": null,
+      "box_office_usd": null,
+      "scope": "",
+      "verdict": "Upcoming",
+      "gross_vs_budget": null,
+      "rotten_tomatoes": null,
+      "metacritic": null,
+      "critics_consensus": null,
+      "critics_overview": null,
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q136231215",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Take_(2027_film)"
+      }
+    },
+    {
+      "title": "Primetime",
+      "release": "2026-09-05",
+      "director": [
+        "Lance Oppenheim"
+      ],
+      "cast": [
+        "Robert Pattinson",
+        "Phoebe Bridgers",
+        "Merritt Wever",
+        "Sean Bridgers",
+        "Skyler Gisondo"
+      ],
+      "budget_usd": 14500000,
+      "box_office_usd": 64200000,
+      "scope": "Indie / low budget",
+      "verdict": "Hit",
+      "gross_vs_budget": 4.43,
+      "rotten_tomatoes": "86%",
+      "metacritic": "68/100 from 54 critics",
+      "critics_consensus": "Turning the camera's scrutinizing eye back onto To Catch a Predator's journalistic legacy, Primetime interrogates the slippery boundary between justice and lurid spectacle with crackling style and an outstanding Robert Pattinson.",
+      "critics_overview": "Robert Pattinson received widespread acclaim from critics for his performance. Manohla Dargis for The New York Times praised Skyler Gisondo and Alex Winter, writing that they added \"emotion\" and \"push the movie into depths it doesn’t remain in\" but otherwise felt that Primetime \"looks good and moves well, and the dark, saturated colors and visual grittiness add some fine Expressionistic texture.",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q133273688",
+        "wikipedia": "https://en.wikipedia.org/wiki/Primetime_(film)"
+      }
+    }
+  ]
+}
