@@ -1,0 +1,183 @@
+{
+ "name": "Dichen Lachman",
+ "qid": "Q242204",
+ "description": "Australian actress",
+ "wikipedia_editions": 35,
+ "born": "1982-02-22",
+ "birthplace": "Kathmandu",
+ "occupations": [
+  "actor",
+  "film actor"
+ ],
+ "relationships": [
+  {
+   "name": "Maximilian Osinski",
+   "qid": "Q50932901",
+   "kind": "spouse",
+   "start": "",
+   "end": "",
+   "ended_by": "",
+   "fame": 9
+  }
+ ],
+ "family": {
+  "children_recorded": 0,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [
+  {
+   "title": "The Legend of Zelda",
+   "qid": "Q123367920",
+   "date": "2027-04-30",
+   "type": "film project",
+   "directors": [
+    "Wes Ball"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "title": "Other Mommy",
+   "qid": "Q134588273",
+   "date": "2026-10-29",
+   "type": "film",
+   "directors": [
+    "Rob Savage"
+   ]
+  },
+  {
+   "title": "Vampires of the Velvet Lounge",
+   "qid": "Q137766736",
+   "date": "2026-03-20",
+   "type": "film",
+   "directors": []
+  },
+  {
+   "title": "Aftermath",
+   "qid": "Q131920957",
+   "date": "2024-11-01",
+   "type": "film",
+   "directors": [
+    "Patrick Lussier"
+   ]
+  },
+  {
+   "title": "Kingdom of the Planet of the Apes",
+   "qid": "Q114314695",
+   "date": "2024-05-24",
+   "type": "film",
+   "directors": [
+    "Wes Ball"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Wes Ball",
+   "projects": 2
+  },
+  {
+   "name": "Rob Savage",
+   "projects": 1
+  },
+  {
+   "name": "Patrick Lussier",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Melissa Benoist",
+   "qid": "Q46677",
+   "projects": 2,
+   "fame": 50
+  },
+  {
+   "name": "Chyler Leigh",
+   "qid": "Q230765",
+   "projects": 2,
+   "fame": 47
+  },
+  {
+   "name": "Ian Gomez",
+   "qid": "Q575317",
+   "projects": 2,
+   "fame": 19
+  },
+  {
+   "name": "David Harewood",
+   "qid": "Q3018042",
+   "projects": 2,
+   "fame": 26
+  },
+  {
+   "name": "Floriana Lima",
+   "qid": "Q5461051",
+   "projects": 2,
+   "fame": 20
+  },
+  {
+   "name": "Jeremy Jordan",
+   "qid": "Q6181572",
+   "projects": 2,
+   "fame": 28
+  },
+  {
+   "name": "Chris Wood",
+   "qid": "Q16769069",
+   "projects": 2,
+   "fame": 28
+  },
+  {
+   "name": "Lochlyn Munro",
+   "qid": "Q73930",
+   "projects": 1,
+   "fame": 25
+  },
+  {
+   "name": "Mena Suvari",
+   "qid": "Q223303",
+   "projects": 1,
+   "fame": 58
+  },
+  {
+   "name": "William H. Macy",
+   "qid": "Q224159",
+   "projects": 1,
+   "fame": 62
+  },
+  {
+   "name": "Karen Allen",
+   "qid": "Q229137",
+   "projects": 1,
+   "fame": 46
+  },
+  {
+   "name": "Jessica Chastain",
+   "qid": "Q229313",
+   "projects": 1,
+   "fame": 81
+  },
+  {
+   "name": "Tom Berenger",
+   "qid": "Q299317",
+   "projects": 1,
+   "fame": 50
+  },
+  {
+   "name": "Tyrese Gibson",
+   "qid": "Q311232",
+   "projects": 1,
+   "fame": 53
+  },
+  {
+   "name": "Kevin Durand",
+   "qid": "Q320084",
+   "projects": 1,
+   "fame": 34
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-14"
+}

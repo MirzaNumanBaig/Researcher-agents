@@ -1,0 +1,181 @@
+{
+ "name": "Connie Nielsen",
+ "qid": "Q231951",
+ "description": "Danish actress (born 1965)",
+ "wikipedia_editions": 46,
+ "born": "1965-07-03",
+ "birthplace": "Frederikshavn",
+ "occupations": [
+  "television actor",
+  "actor",
+  "model",
+  "film actor"
+ ],
+ "relationships": [
+  {
+   "name": "Lars Ulrich",
+   "qid": "Q106193",
+   "kind": "partner",
+   "start": "2004-01-01",
+   "end": "2012-01-01",
+   "ended_by": "",
+   "fame": 73
+  }
+ ],
+ "family": {
+  "children_recorded": 0,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [
+  {
+   "title": "Nobody 2",
+   "qid": "Q126682448",
+   "date": "2025-08-21",
+   "type": "film",
+   "directors": [
+    "Timo Tjahjanto"
+   ]
+  },
+  {
+   "title": "Gladiator II",
+   "qid": "Q115789958",
+   "date": "2024-11-22",
+   "type": "film",
+   "directors": [
+    "Ridley Scott"
+   ]
+  },
+  {
+   "title": "Origin",
+   "qid": "Q116745152",
+   "date": "2024-04-18",
+   "type": "film",
+   "directors": [
+    "Ava DuVernay"
+   ]
+  },
+  {
+   "title": "Role Play",
+   "qid": "Q113212962",
+   "date": "2024-01-12",
+   "type": "film",
+   "directors": [
+    "Thomas Vincent"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Timo Tjahjanto",
+   "projects": 1
+  },
+  {
+   "name": "Ridley Scott",
+   "projects": 1
+  },
+  {
+   "name": "Ava DuVernay",
+   "projects": 1
+  },
+  {
+   "name": "Thomas Vincent",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Stellan Skarsgård",
+   "qid": "Q208667",
+   "projects": 5,
+   "fame": 65
+  },
+  {
+   "name": "Gal Gadot",
+   "qid": "Q185654",
+   "projects": 4,
+   "fame": 95
+  },
+  {
+   "name": "Robin Wright",
+   "qid": "Q272972",
+   "projects": 4,
+   "fame": 69
+  },
+  {
+   "name": "Lisa Loven Kongsli",
+   "qid": "Q17100163",
+   "projects": 4,
+   "fame": 19
+  },
+  {
+   "name": "Udo Kier",
+   "qid": "Q77035",
+   "projects": 4,
+   "fame": 49
+  },
+  {
+   "name": "Uma Thurman",
+   "qid": "Q125017",
+   "projects": 4,
+   "fame": 103
+  },
+  {
+   "name": "Shia LaBeouf",
+   "qid": "Q180942",
+   "projects": 4,
+   "fame": 91
+  },
+  {
+   "name": "Caroline Goodall",
+   "qid": "Q201976",
+   "projects": 4,
+   "fame": 28
+  },
+  {
+   "name": "Christian Slater",
+   "qid": "Q204590",
+   "projects": 4,
+   "fame": 56
+  },
+  {
+   "name": "Saskia Reeves",
+   "qid": "Q273366",
+   "projects": 4,
+   "fame": 17
+  },
+  {
+   "name": "Charlotte Gainsbourg",
+   "qid": "Q276005",
+   "projects": 4,
+   "fame": 64
+  },
+  {
+   "name": "Jamie Bell",
+   "qid": "Q297071",
+   "projects": 4,
+   "fame": 46
+  },
+  {
+   "name": "Jesper Christensen",
+   "qid": "Q530997",
+   "projects": 4,
+   "fame": 25
+  },
+  {
+   "name": "Jean-Marc Barr",
+   "qid": "Q551683",
+   "projects": 4,
+   "fame": 25
+  },
+  {
+   "name": "Jens Albinus",
+   "qid": "Q1341671",
+   "projects": 4,
+   "fame": 21
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-14"
+}

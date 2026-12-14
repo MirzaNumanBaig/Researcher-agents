@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07",
+ "built": "2026-12-14",
  "celebrities": [
   {
    "name": "Margot Robbie",
@@ -576,23 +576,135 @@
    "relationships": 0,
    "children_recorded": 0,
    "wikipedia_editions": 7
+  },
+  {
+   "name": "Guy Pearce",
+   "qid": "Q223745",
+   "upcoming": 1,
+   "relationships": 1,
+   "children_recorded": 0,
+   "wikipedia_editions": 61
+  },
+  {
+   "name": "Dichen Lachman",
+   "qid": "Q242204",
+   "upcoming": 1,
+   "relationships": 1,
+   "children_recorded": 0,
+   "wikipedia_editions": 35
+  },
+  {
+   "name": "Kristine Froseth",
+   "qid": "Q38238309",
+   "upcoming": 0,
+   "relationships": 0,
+   "children_recorded": 0,
+   "wikipedia_editions": 39
+  },
+  {
+   "name": "André Øvredal",
+   "qid": "Q2848912",
+   "upcoming": 0,
+   "relationships": 0,
+   "children_recorded": 0,
+   "wikipedia_editions": 19
+  },
+  {
+   "name": "Tommy Wirkola",
+   "qid": "Q2669356",
+   "upcoming": 0,
+   "relationships": 0,
+   "children_recorded": 0,
+   "wikipedia_editions": 22
+  },
+  {
+   "name": "Lisa Loven Kongsli",
+   "qid": "Q17100163",
+   "upcoming": 1,
+   "relationships": 0,
+   "children_recorded": 0,
+   "wikipedia_editions": 19
+  },
+  {
+   "name": "Brigitte Nielsen",
+   "qid": "Q154519",
+   "upcoming": 0,
+   "relationships": 7,
+   "children_recorded": 0,
+   "wikipedia_editions": 47
+  },
+  {
+   "name": "Connie Nielsen",
+   "qid": "Q231951",
+   "upcoming": 0,
+   "relationships": 1,
+   "children_recorded": 0,
+   "wikipedia_editions": 46
+  },
+  {
+   "name": "Dar Salim",
+   "qid": "Q3896343",
+   "upcoming": 0,
+   "relationships": 0,
+   "children_recorded": 0,
+   "wikipedia_editions": 21
+  },
+  {
+   "name": "Emilie Ullerup",
+   "qid": "Q840617",
+   "upcoming": 0,
+   "relationships": 1,
+   "children_recorded": 0,
+   "wikipedia_editions": 14
+  },
+  {
+   "name": "Nicolas Winding Refn",
+   "qid": "Q359397",
+   "upcoming": 0,
+   "relationships": 1,
+   "children_recorded": 1,
+   "wikipedia_editions": 38
+  },
+  {
+   "name": "Claes Bang",
+   "qid": "Q5565254",
+   "upcoming": 1,
+   "relationships": 0,
+   "children_recorded": 0,
+   "wikipedia_editions": 25
   }
  ],
  "expansion_candidates": [
   {
    "name": "Dave Bautista",
    "connected_to": [
+    "Claes Bang",
     "Elizabeth Debicki",
     "Inde Navarrette",
     "Pamela Anderson",
     "Russell Crowe",
     "Sylvester Stallone"
    ],
-   "links": 5,
+   "links": 6,
    "roles": [
     "co-star"
    ],
    "wikipedia_editions": 68
+  },
+  {
+   "name": "Stellan Skarsgård",
+   "connected_to": [
+    "Anders Danielsen Lie",
+    "Chris Hemsworth",
+    "Connie Nielsen",
+    "Renate Reinsve",
+    "Tobias Santelmann"
+   ],
+   "links": 5,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 65
   },
   {
    "name": "Q147077",
@@ -650,6 +762,20 @@
     "co-star"
    ],
    "wikipedia_editions": 89
+  },
+  {
+   "name": "Idris Elba",
+   "connected_to": [
+    "Chris Hemsworth",
+    "Guy Pearce",
+    "Jim Carrey",
+    "Keanu Reeves"
+   ],
+   "links": 4,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 86
   },
   {
    "name": "Olivia Wilde",
@@ -712,18 +838,18 @@
    "wikipedia_editions": 68
   },
   {
-   "name": "Stellan Skarsgård",
+   "name": "Stephen Merchant",
    "connected_to": [
-    "Anders Danielsen Lie",
-    "Chris Hemsworth",
-    "Renate Reinsve",
-    "Tobias Santelmann"
+    "Claes Bang",
+    "Hugh Jackman",
+    "Isla Fisher",
+    "Jason Sudeikis"
    ],
    "links": 4,
    "roles": [
     "co-star"
    ],
-   "wikipedia_editions": 65
+   "wikipedia_editions": 28
   },
   {
    "name": "Pål Sverre Hagen",
@@ -805,6 +931,19 @@
     "co-star"
    ],
    "wikipedia_editions": 126
+  },
+  {
+   "name": "Chris Pine",
+   "connected_to": [
+    "Druski",
+    "Emilie Ullerup",
+    "Sandra Oh"
+   ],
+   "links": 3,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 118
   },
   {
    "name": "Robert Downey Jr.",
@@ -964,17 +1103,31 @@
    "wikipedia_editions": 88
   },
   {
-   "name": "Idris Elba",
+   "name": "Colin Firth",
    "connected_to": [
-    "Chris Hemsworth",
-    "Jim Carrey",
-    "Keanu Reeves"
+    "Guy Pearce",
+    "Keira Knightley",
+    "Nicole Kidman"
    ],
    "links": 3,
    "roles": [
     "co-star"
    ],
-   "wikipedia_editions": 86
+   "wikipedia_editions": 85
+  },
+  {
+   "name": "Amber Heard",
+   "connected_to": [
+    "Johnny Depp",
+    "Lisa Loven Kongsli",
+    "Nicole Kidman"
+   ],
+   "links": 3,
+   "roles": [
+    "co-star",
+    "partner/spouse"
+   ],
+   "wikipedia_editions": 85
   },
   {
    "name": "James Franco",
@@ -1016,6 +1169,58 @@
    "wikipedia_editions": 79
   },
   {
+   "name": "Jason Momoa",
+   "connected_to": [
+    "Lisa Loven Kongsli",
+    "Mel Jarnson",
+    "Nicole Kidman"
+   ],
+   "links": 3,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 77
+  },
+  {
+   "name": "Michael Fassbender",
+   "connected_to": [
+    "Bob Dylan",
+    "Guy Pearce",
+    "Hugh Jackman"
+   ],
+   "links": 3,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 74
+  },
+  {
+   "name": "Sophie Turner",
+   "connected_to": [
+    "Alisha Boe",
+    "Dar Salim",
+    "Kristofer Hivju"
+   ],
+   "links": 3,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 74
+  },
+  {
+   "name": "Dolph Lundgren",
+   "connected_to": [
+    "Brigitte Nielsen",
+    "Nicole Kidman",
+    "Sylvester Stallone"
+   ],
+   "links": 3,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 71
+  },
+  {
    "name": "Joseph Gordon-Levitt",
    "connected_to": [
     "Nathan Fielder",
@@ -1027,6 +1232,20 @@
     "co-star"
    ],
    "wikipedia_editions": 70
+  },
+  {
+   "name": "Jesse Eisenberg",
+   "connected_to": [
+    "Alisha Boe",
+    "Isla Fisher",
+    "Lisa Loven Kongsli"
+   ],
+   "links": 3,
+   "roles": [
+    "co-star",
+    "director"
+   ],
+   "wikipedia_editions": 69
   },
   {
    "name": "Channing Tatum",
@@ -1147,6 +1366,19 @@
    "wikipedia_editions": 36
   },
   {
+   "name": "Kevin Durand",
+   "connected_to": [
+    "Dichen Lachman",
+    "Pamela Anderson",
+    "Russell Crowe"
+   ],
+   "links": 3,
+   "roles": [
+    "co-star"
+   ],
+   "wikipedia_editions": 34
+  },
+  {
    "name": "Geraldine James",
    "connected_to": [
     "Johnny Depp",
@@ -1160,17 +1392,17 @@
    "wikipedia_editions": 32
   },
   {
-   "name": "Stephen Merchant",
+   "name": "Jesper Christensen",
    "connected_to": [
-    "Hugh Jackman",
-    "Isla Fisher",
-    "Jason Sudeikis"
+    "Anders Danielsen Lie",
+    "Connie Nielsen",
+    "Renate Reinsve"
    ],
    "links": 3,
    "roles": [
     "co-star"
    ],
-   "wikipedia_editions": 28
+   "wikipedia_editions": 25
   },
   {
    "name": "Rainer Bock",
@@ -1225,6 +1457,19 @@
    "wikipedia_editions": 0
   },
   {
+   "name": "Ridley Scott",
+   "connected_to": [
+    "Connie Nielsen",
+    "Guy Pearce",
+    "Jacob Elordi"
+   ],
+   "links": 3,
+   "roles": [
+    "director"
+   ],
+   "wikipedia_editions": 0
+  },
+  {
    "name": "Kristoffer Borgli",
    "connected_to": [
     "Anders Danielsen Lie",
@@ -1236,141 +1481,6 @@
     "director"
    ],
    "wikipedia_editions": 0
-  },
-  {
-   "name": "Aziz Ansari",
-   "connected_to": [
-    "Keanu Reeves",
-    "Sandra Oh",
-    "Seth Rogen"
-   ],
-   "links": 3,
-   "roles": [
-    "director"
-   ],
-   "wikipedia_editions": 0
-  },
-  {
-   "name": "Brad Pitt",
-   "connected_to": [
-    "Margot Robbie",
-    "Ryan Gosling"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 148
-  },
-  {
-   "name": "Robert De Niro",
-   "connected_to": [
-    "Martin Short",
-    "Sylvester Stallone"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 141
-  },
-  {
-   "name": "Kate Winslet",
-   "connected_to": [
-    "Bob Dylan",
-    "Johnny Flynn"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star",
-    "director"
-   ],
-   "wikipedia_editions": 134
-  },
-  {
-   "name": "Tom Cruise",
-   "connected_to": [
-    "Nicole Kidman",
-    "Russell Brand"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star",
-    "partner/spouse"
-   ],
-   "wikipedia_editions": 129
-  },
-  {
-   "name": "Morgan Freeman",
-   "connected_to": [
-    "Heath Ledger",
-    "Isla Fisher"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 129
-  },
-  {
-   "name": "Sigourney Weaver",
-   "connected_to": [
-    "Liv Ullmann",
-    "Sam Worthington"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 122
-  },
-  {
-   "name": "Jennifer Lawrence",
-   "connected_to": [
-    "Hugh Jackman",
-    "Liam Hemsworth"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 121
-  },
-  {
-   "name": "Chris Pine",
-   "connected_to": [
-    "Druski",
-    "Sandra Oh"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 117
-  },
-  {
-   "name": "Christopher Lee",
-   "connected_to": [
-    "Cate Blanchett",
-    "Johnny Depp"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 113
-  },
-  {
-   "name": "Julianne Moore",
-   "connected_to": [
-    "Alisha Boe",
-    "Thorbjørn Harr"
-   ],
-   "links": 2,
-   "roles": [
-    "co-star"
-   ],
-   "wikipedia_editions": 107
   }
  ]
 }

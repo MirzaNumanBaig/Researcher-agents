@@ -1,0 +1,196 @@
+{
+ "name": "Brigitte Nielsen",
+ "qid": "Q154519",
+ "description": "Danish actress, model and singer",
+ "wikipedia_editions": 47,
+ "born": "1963-07-15",
+ "birthplace": "Rødovre",
+ "occupations": [
+  "model",
+  "singer",
+  "film actor",
+  "fashion model"
+ ],
+ "relationships": [
+  {
+   "name": "Kasper Winding",
+   "qid": "Q6244039",
+   "kind": "spouse",
+   "start": "1983-04-19",
+   "end": "1984-10-00",
+   "ended_by": "Q93190",
+   "fame": 5
+  },
+  {
+   "name": "Sylvester Stallone",
+   "qid": "Q40026",
+   "kind": "spouse",
+   "start": "1985-12-15",
+   "end": "1987-07-13",
+   "ended_by": "Q93190",
+   "fame": 126
+  },
+  {
+   "name": "Mark Gastineau",
+   "qid": "Q548848",
+   "kind": "partner",
+   "start": "1988-00-00",
+   "end": "1990-00-00",
+   "ended_by": "",
+   "fame": 7
+  },
+  {
+   "name": "Sebastian Copeland",
+   "qid": "Q7442390",
+   "kind": "spouse",
+   "start": "1990-09-29",
+   "end": "1992-05-00",
+   "ended_by": "Q93190",
+   "fame": 1
+  },
+  {
+   "name": "Raoul Meyer",
+   "qid": "Q123916186",
+   "kind": "spouse",
+   "start": "1993-00-00",
+   "end": "2005-00-00",
+   "ended_by": "Q93190",
+   "fame": 0
+  },
+  {
+   "name": "",
+   "qid": "Q388785",
+   "kind": "partner",
+   "start": "2004-00-00",
+   "end": "2005-00-00",
+   "ended_by": "",
+   "fame": 37
+  },
+  {
+   "name": "Mattia Dessì",
+   "qid": "Q112960914",
+   "kind": "spouse",
+   "start": "2006-07-08",
+   "end": "",
+   "ended_by": "",
+   "fame": 0
+  }
+ ],
+ "family": {
+  "children_recorded": 0,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [
+  {
+   "title": "Cobra",
+   "qid": "Q637290",
+   "date": "2026-08-13",
+   "type": "film",
+   "directors": [
+    "George P. Cosmatos"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "George P. Cosmatos",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Sylvester Stallone",
+   "qid": "Q40026",
+   "projects": 2,
+   "fame": 126
+  },
+  {
+   "name": "Brian Thompson",
+   "qid": "Q82330",
+   "projects": 1,
+   "fame": 31
+  },
+  {
+   "name": "Mariska Hargitay",
+   "qid": "Q275964",
+   "projects": 1,
+   "fame": 52
+  },
+  {
+   "name": "Lee Garlington",
+   "qid": "Q453581",
+   "projects": 1,
+   "fame": 20
+  },
+  {
+   "name": "Val Avery",
+   "qid": "Q470062",
+   "projects": 1,
+   "fame": 20
+  },
+  {
+   "name": "Ron Jeremy",
+   "qid": "Q503013",
+   "projects": 1,
+   "fame": 51
+  },
+  {
+   "name": "Andrew Robinson",
+   "qid": "Q506958",
+   "projects": 1,
+   "fame": 32
+  },
+  {
+   "name": "Art LaFleur",
+   "qid": "Q547310",
+   "projects": 1,
+   "fame": 20
+  },
+  {
+   "name": "David Rasche",
+   "qid": "Q729572",
+   "projects": 1,
+   "fame": 26
+  },
+  {
+   "name": "Reni Santoni",
+   "qid": "Q891531",
+   "projects": 1,
+   "fame": 19
+  },
+  {
+   "name": "Peter O'Toole",
+   "qid": "Q103876",
+   "projects": 1,
+   "fame": 103
+  },
+  {
+   "name": "Michael Buffer",
+   "qid": "Q28783",
+   "projects": 1,
+   "fame": 25
+  },
+  {
+   "name": "Milo Ventimiglia",
+   "qid": "Q83733",
+   "projects": 1,
+   "fame": 53
+  },
+  {
+   "name": "Dolph Lundgren",
+   "qid": "Q181678",
+   "projects": 1,
+   "fame": 71
+  },
+  {
+   "name": "David Carradine",
+   "qid": "Q187038",
+   "projects": 1,
+   "fame": 58
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-14"
+}

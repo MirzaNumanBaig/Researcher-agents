@@ -1,0 +1,104 @@
+{
+ "name": "Nicolas Winding Refn",
+ "qid": "Q359397",
+ "description": "Danish film director, screenwriter, and producer (born 1970)",
+ "wikipedia_editions": 38,
+ "born": "1970-09-29",
+ "birthplace": "Copenhagen",
+ "occupations": [
+  "film director",
+  "screenwriter",
+  "film producer"
+ ],
+ "relationships": [
+  {
+   "name": "Liv Corfixen",
+   "qid": "Q12324715",
+   "kind": "spouse",
+   "start": "",
+   "end": "",
+   "ended_by": "",
+   "fame": 6
+  }
+ ],
+ "family": {
+  "children_recorded": 1,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [
+  {
+   "title": "The Origin of Ultraman",
+   "qid": "Q142125823",
+   "date": "2026-07-03",
+   "type": "documentary film",
+   "directors": []
+  }
+ ],
+ "directors": [],
+ "costars": [
+  {
+   "name": "Hideaki Anno",
+   "qid": "Q23261",
+   "projects": 1,
+   "fame": 39
+  },
+  {
+   "name": "Ryan Gosling",
+   "qid": "Q193815",
+   "projects": 1,
+   "fame": 91
+  },
+  {
+   "name": "Kristin Scott Thomas",
+   "qid": "Q208590",
+   "projects": 1,
+   "fame": 57
+  },
+  {
+   "name": "Guillermo del Toro",
+   "qid": "Q219124",
+   "projects": 1,
+   "fame": 76
+  },
+  {
+   "name": "Alejandro Jodorowsky",
+   "qid": "Q263730",
+   "projects": 1,
+   "fame": 59
+  },
+  {
+   "name": "Pat Cadigan",
+   "qid": "Q266947",
+   "projects": 1,
+   "fame": 23
+  },
+  {
+   "name": "Hideo Kojima",
+   "qid": "Q315577",
+   "projects": 1,
+   "fame": 51
+  },
+  {
+   "name": "Takashi Shimizu",
+   "qid": "Q463565",
+   "projects": 1,
+   "fame": 24
+  },
+  {
+   "name": "Hirokazu Kore-eda",
+   "qid": "Q740758",
+   "projects": 1,
+   "fame": 45
+  },
+  {
+   "name": "Shinji Higuchi",
+   "qid": "Q900501",
+   "projects": 1,
+   "fame": 15
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-14"
+}
