@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-23",
-   "time": "2026-11-23T18:38:32+00:00",
-   "batch": "2026-11-24 04:00",
-   "celebrity": "Street Fighter",
-   "article": "2026-11-24-04-00-street-fighter.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 1009,
-   "cache_read_tokens": 116720,
-   "cache_write_tokens": 21628,
-   "turns": 7,
-   "seconds": 11,
-   "cost_usd": 0.1084
-  },
-  {
-   "date": "2026-11-23",
    "time": "2026-11-23T18:39:27+00:00",
    "batch": "2026-11-24 04:00",
    "celebrity": "The Take",
@@ -23999,6 +23983,22 @@
    "turns": 4,
    "seconds": 30,
    "cost_usd": 0.1585
+  },
+  {
+   "date": "2026-12-14",
+   "time": "2026-12-14T08:38:17+00:00",
+   "batch": "2026-12-14 05:00",
+   "celebrity": "Lacey Turner",
+   "article": "2026-12-14-05-00-lacey-turner.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 4389,
+   "cache_read_tokens": 105790,
+   "cache_write_tokens": 36384,
+   "turns": 3,
+   "seconds": 23,
+   "cost_usd": 0.2027
   }
  ]
 }
