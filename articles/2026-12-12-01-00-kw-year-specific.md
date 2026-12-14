@@ -6,7 +6,7 @@ seo_description: "The highest paid actors 2025, ranked: only Adam Sandler cracke
 focus_keyword: "highest paid actors 2025"
 permalink: "highest-paid-actors-2025"
 status: sent
-wp_status: draft
+wp_status: publish
 batch: "2026-12-12 01:00"
 celebrity: "Adam Sandler"
 keyword_group: "Year-specific (2025 / 2026)"
@@ -143,8 +143,8 @@ image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Adam_San
 wp_media_id: 5380
 wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-01-00-kw-year-specific-1-768x432.webp"
 wp_id: 5381
-wp_link: "https://moduscarry.com/?p=5381"
-wp_synced: draft
+wp_link: "https://moduscarry.com/highest-paid-actors-2025/"
+wp_synced: publish
 seo_synced: 1
 embed_checked: 1
 update_pending: 0
