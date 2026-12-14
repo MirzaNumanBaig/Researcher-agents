@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Bond Movie: The Decision That Mattered Most"
 seo_description: "The Denis Villeneuve Bond movie hinged on one call. He explains why casting took up to a year and why he feels 'absolutely free' making Bond 26."
 focus_keyword: "Denis Villeneuve Bond movie"
 permalink: "denis-villeneuve-bond-movie"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-12-14 14:00"
 celebrity: "Denis Villeneuve"
@@ -15,6 +15,9 @@ image_prompt: "A dimly lit empty screening room with a single spotlight on a lea
 sources:
   - "https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288/"
 outlets_n: 2
+image: "images/2026-12-14-14-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: _MG_6742.jpg"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Tabercil from Canadian</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 ---
 
 **Quick summary**
