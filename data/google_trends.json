@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:25:43+00:00",
+ "updated": "2026-12-14T14:24:04+00:00",
  "terms": [
   {
    "term": "facebook instagram outage",
@@ -14,8 +14,8 @@
      "source": "ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
-     "title": "Meta resolving problems after Facebook, Instagram and WhatsApp outages reported – business live",
-     "url": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
+     "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+     "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
      "source": "The Guardian"
     },
     {
@@ -54,7 +54,7 @@
    "countries": [
     "UK"
    ],
-   "traffic": 2000,
+   "traffic": 5000,
    "news": [
     {
      "title": "Eamonn Holmes funeral taking place in Belfast",
@@ -62,9 +62,9 @@
      "source": "BBC"
     },
     {
-     "title": "How Eamonn Holmes was remembered at his funeral in Belfast",
-     "url": "https://www.independent.co.uk/bulletin/culture/eamon-holmes-funeral-service-belfast-b3102317.html",
-     "source": "The Independent"
+     "title": "Mourners at Eamonn Holmes' funeral gather to remember 'titan of broadcasting'",
+     "url": "https://news.sky.com/story/mourners-at-eamonn-holmes-funeral-gather-to-remember-titan-of-broadcasting-13623729",
+     "source": "Sky News"
     },
     {
      "title": "Funeral of 'gifted' broadcaster Eamonn Holmes has taken place in Belfast | UTV | ITV News",
@@ -74,178 +74,218 @@
    ]
   },
   {
-   "term": "jernfjelltunnelen",
+   "term": "fred vasseur",
    "countries": [
-    "Norway"
+    "Australia"
    ],
    "traffic": 2000,
    "news": [
     {
-     "title": "To personbiler frontkolliderte på E39 – en person døde",
-     "url": "https://www.nrk.no/artikkel/to-personbiler-frontkolliderte-pa-e39-en-person-dode-1535921",
-     "source": "NRK"
+     "title": "Ferrari announce shock resignation of Vasseur as team boss",
+     "url": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
+     "source": "Formula 1"
     },
     {
-     "title": "Person omkom i trafikkulykke på E39",
-     "url": "https://www.bt.no/trafikk/i/xJ4R9B/trafikkulykke-jernfjelltunnelen-stengt-i-gulen",
-     "source": "Bergens Tidende"
+     "title": "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal?",
+     "url": "https://au.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882753/",
+     "source": "Motorsport.com"
     },
     {
-     "title": "Front mot front-ulykke på E39",
-     "url": "https://www.strilen.no/nyheiter/n/lMz1QG/trafikkulykke-paa-e39",
-     "source": "strilen.no"
+     "title": "Ferrari team principal Fred Vasseur resigns after season of driver clashes",
+     "url": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+     "source": "The Guardian"
     }
    ]
   },
   {
-   "term": "m25",
+   "term": "danske spil",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Fynbo er blevet mangemillionær | TV 2 Fyn | Fynske nyheder - lokalt hver dag",
+     "url": "https://www.tv2fyn.dk/faaborg-midtfyn/fynbo-er-blevet-mangemillionaer-b05da",
+     "source": "TV 2 Fyn"
+    },
+    {
+     "title": "Katjing: Helsingør-borger vinder kæmpe beløb",
+     "url": "https://helsingordagblad.dk/helsingoer/katjing-helsingoer-borger-vinder-kaempe-beloeb",
+     "source": "Helsingør Dagblad"
+    },
+    {
+     "title": "Heldig fynbo blev mangemillionær i weekenden: Spillede på mobilen",
+     "url": "https://fyens.dk/faaborg-midtfyn/heldig-fynbo-blev-mangemillionaer-i-weekenden-spillede-paa-mobilen",
+     "source": "Fyens.dk"
+    }
+   ]
+  },
+  {
+   "term": "jakob poulsen",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Brabrands pokaleventyr sluttede i Vejlby",
+     "url": "https://www.tv2ostjylland.dk/aarhus/brabrands-pokaleventyr-sluttede-i-vejlby-77e4a",
+     "source": "TV2 Østjylland"
+    },
+    {
+     "title": "– Ærgerligt hvis han skal slutte af med en skade",
+     "url": "https://www.tipsbladet.dk/nyhed/superliga/aergerligt-hvis-han-skal-slutte-af-med-en-skade",
+     "source": "Tipsbladet.dk"
+    },
+    {
+     "title": "VIDERE I POKALEN EFTER SEJR I LOKALOPGØR",
+     "url": "https://agf.dk/nyheder/2026/december/videre-i-pokalen-efter-sejr-i-lokalopgor",
+     "source": "AGF"
+    }
+   ]
+  },
+  {
+   "term": "li auto l8 suv",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "China’s new SUV leaves journo in tears",
+     "url": "https://www.news.com.au/technology/motoring/on-the-road/final-wakeup-call-car-expert-weeps-over-chinese-ev-threat-to-western-brands/news-story/eb45858d97efb12c34ecd7497bb74a0b",
+     "source": "News.com.au"
+    },
+    {
+     "title": "I drove a Chinese EV that you can't buy in America. I couldn't stop accidentally opening its fridge.",
+     "url": "https://www.businessinsider.com/chinese-ev-li-auto-l8-livis-review-2026-12",
+     "source": "Business Insider"
+    },
+    {
+     "title": "Car reviewer bursts into tears as he gets a glimpse of a depressing future while test-driving a Chinese EV",
+     "url": "https://www.whichcar.com.au/news/car-reviewer-tears-cries-crying-chinese-ev-germany-li-auto-l8",
+     "source": "WhichCar"
+    }
+   ]
+  },
+  {
+   "term": "who killed jonbenét",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Wild new theories emerge in JonBenét drama",
+     "url": "https://www.news.com.au/entertainment/tv/wild-new-theories-emerge-in-jonbent-ramsey-true-crime-drama/news-story/274ffd6d2905db0243c40b03eda77634",
+     "source": "News.com.au"
+    },
+    {
+     "title": "JonBenét Ramsey’s Brother and Father React to Netflix Series in Statements to TODAY",
+     "url": "https://www.today.com/popculture/tv/jonbenet-ramsey-netflix-show-father-brother-reaction-rcna613738",
+     "source": "TODAY.com"
+    },
+    {
+     "title": "JonBenét Ramsey’s Father Breaks Down Police’s ‘Clueless’ Theory That Wife Patsy Murdered Their Daughter While He Covered Up the Crime (Exclusive)",
+     "url": "https://people.com/jonbenet-ramsey-s-father-breaks-down-police-clueless-theory-that-wife-patsy-murdered-daughter-while-he-covered-exclusive-12367657",
+     "source": "People.com"
+    }
+   ]
+  },
+  {
+   "term": "state pension",
    "countries": [
     "UK"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "Part of M25 near Staines closes with delays due to lorry fire",
-     "url": "https://www.bbc.co.uk/news/articles/c3x29z0grgpno",
-     "source": "BBC"
+     "title": "I paid several years of SERPs through my NI - have I made a mistake?",
+     "url": "https://www.thisismoney.co.uk/money/pensions/article-16362657/I-paid-years-SERPS-NI-told-qualify-state-pension-mistake-STEVE-WEBB-replies.html",
+     "source": "This is Money"
     },
     {
-     "title": "Huge lorry fire closes section of M25 near Heathrow - LIVE",
-     "url": "https://www.standard.co.uk/news/london/gatwick-airport-trains-tube-latest-tfl-b1308902.html",
-     "source": "London Evening Standard"
+     "title": "The pensioner perks stuck in the past – leaving retirees £600 out of pocket",
+     "url": "https://www.telegraph.co.uk/money/pensions/news/how-britain-pensioners-lost-600-a-year-to-inflation/",
+     "source": "The Telegraph"
     },
     {
-     "title": "M25 traffic RECAP: Closure chaos in Staines as fire crews scrambled - 45min delays",
-     "url": "https://www.express.co.uk/news/uk/2274000/m25-traffic-live-closure-delays-staines",
-     "source": "Daily Express"
+     "title": "Raising state pension age to 68 at short notice risks new Waspi crisis",
+     "url": "https://inews.co.uk/news/politics/raising-state-pension-age-to-68-at-short-notice-risks-new-waspi-crisis-4972744",
+     "source": "The i Paper"
     }
    ]
   },
   {
-   "term": "feyenoord rotterdam",
+   "term": "forsvaret",
    "countries": [
     "Norway"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "'Journalist assaulted and robbed by Feyenoord fans at 1908 on Sunday evening'",
-     "url": "https://www.goal.com/en/news/journalist-assaulted-and-robbed-by-feyenoord-fans-at-1908-on-sunday-evening/blt36ef8b2419953535",
-     "source": "Goal.com"
+     "title": "Mener lovbrudd er nødvendig for trening av ukrainere",
+     "url": "https://www.forsvaretsforum.no/flo-forsvaret-forsvarsmateriell/brudd-eller-bortfall/537429",
+     "source": "forsvaretsforum"
     },
     {
-     "title": "Video: angry Feyenoord fans block team bus in Rotterdam",
-     "url": "https://www.goal.com/en-za/news/video-angry-feyenoord-fans-block-team-bus-in-rotterdam/blt9e94c0c08220ecd5",
-     "source": "Goal.com"
+     "title": "Forsvaret: Lønn skal ikke være grunn til å bytte stilling",
+     "url": "https://bfo.no/siste-nytt/nyheter/forsvaret-lonn-skal-ikke-vaere-grunn-til-a-bytte-stilling",
+     "source": "Befalets Fellesorganisasjon"
     },
     {
-     "title": "'Journalist assaulted and robbed by Feyenoord fans at Varkenoord on Sunday evening'",
-     "url": "https://www.goal.com/en/news/journalist-assaulted-and-robbed-by-feyenoord-fans-at-varkenoord-on-sunday-evening/blt36ef8b2419953535",
-     "source": "Goal.com"
+     "title": "Krever bedre lønn for militære teknikere",
+     "url": "https://bfo.no/siste-nytt/nyheter/krever-bedre-lonn-for-militaere-teknikere",
+     "source": "Befalets Fellesorganisasjon"
     }
    ]
   },
   {
-   "term": "arnór atlason",
+   "term": "christian berthelsen",
    "countries": [
     "Denmark"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "Efter fyring: Ny træner til Aalborg | Håndbold | Sport",
-     "url": "https://www.bt.dk/haandbold/efter-fyring-ny-traener-tilaalborg?gaa_at=eafs&gaa_n=AWgc1eO_bd0z-sKY8FmFDOaJnwOFN8TB---_3Kk1LuHtl74mb-3EwzEbdPsW&gaa_ts=6b1ff1db&gaa_sig=91wenLRk7XwH_D17eJA_gex37rkZIXQMmiW7WTbgP9lo4HUxhzNHwnAIQL1so9TiaC0aFigE8TBFBOxjaPWWrw%3D%3D",
-     "source": "B.T."
+     "title": "Rigspolitiet åbner personalesag efter konge-kommentar",
+     "url": "https://nyheder.tv2.dk/krimi/2026-12-14-rigspolitiet-aabner-personalesag-efter-konge-kommentar",
+     "source": "tv2.dk"
     },
     {
-     "title": "Aalborg Håndbold gør Arnór Atlason til ny cheftræner",
-     "url": "https://aalborghaandbold.dk/aalborg-haandbold-goer-arnor-atlason-til-ny-cheftraener/",
-     "source": "Aalborg Håndbold"
+     "title": "»Komplet tossedumt«: Politibetjent erkender brud på tavshedspligt efter anekdote om kongen",
+     "url": "https://politiken.dk/danmark/art11096836/%C2%BBKomplet-tossedumt%C2%AB-Politibetjent-erkender-brud-p%C3%A5-tavshedspligt-efter-anekdote-om-kongen",
+     "source": "Politiken"
     },
     {
-     "title": "Jan Larsen fortæller: - Han var vores førsteprioritet",
-     "url": "https://www.tv2nord.dk/aalborg/jan-larsen-fortaeller-han-var-vores-forsteprioritet-df2b7",
-     "source": "TV2 Nord"
+     "title": "Christian Berthelsen fortryder efter afsløring om kongen: Jeg tænkte mig ikke om",
+     "url": "https://www.billedbladet.dk/kongelige/danmark/christian-berthelsen-fortryder-efter-afsloering-om-kongen-jeg-taenkte-mig-ikke-om",
+     "source": "BILLED-BLADET"
     }
    ]
   },
   {
-   "term": "canada india trade deal immigration",
+   "term": "robert pattinson",
    "countries": [
-    "Canada"
+    "Australia"
    ],
-   "traffic": 1000,
+   "traffic": 500,
    "news": [
     {
-     "title": "Canada, India sign agreement to streamline visas. What does it mean for Canada’s immigration cap?",
-     "url": "https://www.ctvnews.ca/canada/article/canada-india-sign-agreement-to-streamline-visas-what-does-it-mean-for-canadas-immigration-cap/",
-     "source": "CTV News"
+     "title": "Robert Pattinson's co-star says he'd 'jump at the chance' to be in James Bond",
+     "url": "https://www.themirror.com/entertainment/robert-pattinson-adam-croasdell-bond-2134600",
+     "source": "The Mirror US"
     },
     {
-     "title": "Factsheet on deliverables announced during the visit of Prime Minister Modi to Canada",
-     "url": "https://www.pm.gc.ca/en/news/backgrounders/2026/12/12/factsheet-deliverables-announced-during-visit-prime-minister-modi",
-     "source": "www.pm.gc.ca"
+     "title": "Robert Pattinson is not a misogynist. Will this be a problem if he’s playing James Bond?",
+     "url": "https://www.theguardian.com/film/2026/dec/14/robert-pattinson-is-not-a-misogynist-james-bond",
+     "source": "The Guardian"
     },
     {
-     "title": "Canadian pulse growers keen on new economic partnership with India",
-     "url": "https://vancouver.citynews.ca/2026/12/13/canadian-pulse-growers-keen-on-new-economic-partnership-with-india/",
-     "source": "CityNews Vancouver"
-    }
-   ]
-  },
-  {
-   "term": "ottawa news",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Mrazova scores 3 times in shootout to lift Ottawa Charge to victory over Hamilton Havoc",
-     "url": "https://www.cbc.ca/sports/hockey/pwhl/ottawa-charge-hamilton-havoc-recap-dec13-9.7460158",
-     "source": "CBC"
-    },
-    {
-     "title": "Opinion | Havoc put on good show but still have to find scoring touch",
-     "url": "https://www.thespec.com/sports/hockey/havoc-put-on-good-show-but-still-have-to-find-scoring-touch/article_f59bb7a2-aa1d-5e12-904a-3e1cac6b98ef.html",
-     "source": "The Spec"
-    },
-    {
-     "title": "Hockey elbows its way back into Hamilton’s sports scene",
-     "url": "https://www.theglobeandmail.com/sports/hockey/article-hamilton-hockey-scene-pwhl-havoc-ahl-hammers-td-coliseum/",
-     "source": "The Globe and Mail"
-    }
-   ]
-  },
-  {
-   "term": "clima",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 1000,
-   "news": []
-  },
-  {
-   "term": "nvidia",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Nvidia investors may be walking into a dangerous trap",
-     "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html",
-     "source": "Yahoo Finance"
-    },
-    {
-     "title": "Is Nvidia Stock a Once-in-a-Decade Buying Opportunity Heading Into 2027?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-once-decade-buying-110101478.html",
-     "source": "Yahoo Finance"
-    },
-    {
-     "title": "Still looking to pick a hot stock? Let Nvidia be your wake-up call",
-     "url": "https://www.theglobeandmail.com/investing/personal-finance/article-hot-stock-nvidia-wake-up-call-diverse-portfolio/",
-     "source": "The Globe and Mail"
+     "title": "Robert Pattinson’s James Bond Casting Is a ‘Real Win for the Ladies’ Because ‘He’s the Least Misogynistic Man I Could Imagine,’ Says Christina Ricci",
+     "url": "https://variety.com/2026/film/news/robert-pattinson-james-bond-christina-ricci-misogynistic-1236973531/",
+     "source": "Variety"
     }
    ]
   },
@@ -274,146 +314,74 @@
    ]
   },
   {
-   "term": "who killed jonbenét",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Wild new theories emerge in JonBenét drama",
-     "url": "https://www.news.com.au/entertainment/tv/wild-new-theories-emerge-in-jonbent-ramsey-true-crime-drama/news-story/274ffd6d2905db0243c40b03eda77634",
-     "source": "News.com.au"
-    },
-    {
-     "title": "JonBenét Ramsey’s Father Breaks Down Police’s ‘Clueless’ Theory That Wife Patsy Murdered Their Daughter While He Covered Up the Crime (Exclusive)",
-     "url": "https://people.com/jonbenet-ramsey-s-father-breaks-down-police-clueless-theory-that-wife-patsy-murdered-daughter-while-he-covered-exclusive-12367657",
-     "source": "People.com"
-    },
-    {
-     "title": "JonBenét Ramsey’s Brother and Father React to Netflix Series in Statements to TODAY",
-     "url": "https://www.today.com/popculture/tv/jonbenet-ramsey-netflix-show-father-brother-reaction-rcna613738",
-     "source": "TODAY.com"
-    }
-   ]
-  },
-  {
-   "term": "electric vehicle",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Charging bottlenecks predicted on major highway as EV numbers surge",
-     "url": "https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-    },
-    {
-     "title": "EV boom leaves $2.85b budget hole as Pocock warns on charger queuing",
-     "url": "https://www.afr.com/politics/federal/ev-boom-leaves-2-85b-budget-hole-as-pocock-warns-on-charger-queuing-20261214-p61m6q",
-     "source": "AFR"
-    },
-    {
-     "title": "Tensions grow between electric and traditional vehicle drivers as EV sales soar",
-     "url": "https://www.theage.com.au/environment/climate-change/tensions-grow-between-electric-and-traditional-vehicle-drivers-as-ev-sales-soar-20261209-p61kfj.html",
-     "source": "The Age"
-    }
-   ]
-  },
-  {
-   "term": "state pension",
+   "term": "drumsheds london",
    "countries": [
     "UK"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "I paid several years of SERPs through my NI - have I made a mistake?",
-     "url": "https://www.thisismoney.co.uk/money/pensions/article-16362657/I-paid-years-SERPS-NI-told-qualify-state-pension-mistake-STEVE-WEBB-replies.html",
-     "source": "This is Money"
+     "title": "London club DRUMSHEDS to halt music programme after this season · News ⟋ RA",
+     "url": "https://ra.co/news/86581",
+     "source": "Resident Advisor"
     },
     {
-     "title": "Raising state pension age to 68 at short notice risks new Waspi crisis",
-     "url": "https://inews.co.uk/news/politics/raising-state-pension-age-to-68-at-short-notice-risks-new-waspi-crisis-4972744",
-     "source": "The i Paper"
+     "title": "London superclub Drumsheds is shutting down as a music venue",
+     "url": "https://www.timeout.com/london/news/drumsheds-music-programme-ending-broadwick-121426",
+     "source": "Time Out Worldwide"
     },
     {
-     "title": "Millions face working into their 70s in ‘unfair’ postcode lottery - who'll be hit hardest",
-     "url": "https://www.express.co.uk/finance/personalfinance/2272203/retirement-age-increase-unfair-postcode-lottery",
-     "source": "Daily Express"
+     "title": "Broadwick Live to cease music programming at London’s DRUMSHEDS in 2027",
+     "url": "https://mixmag.net/read/broadwick-live-music-programming-end-london-drumsheds-2027-news",
+     "source": "Mixmag"
     }
    ]
   },
   {
-   "term": "santa",
+   "term": "john stones",
    "countries": [
     "UK"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Sleigh bells ringing, glasses clinking: Santa pays the tab in Helena at the 2026 SantaCon",
-     "url": "https://helenair.com/news/local/article_2ffc69f7-0a78-48fd-b5b2-12023777f34e.html",
-     "source": "The Independent Record"
+     "title": "John Stones transfer news: Inter Milan willing to let former Man City defender leave in January after just six months",
+     "url": "https://www.skysports.com/football/news/13623724/john-stones-transfer-news-inter-milan-willing-to-let-former-man-city-defender-leave-in-january-after-just-six-months",
+     "source": "Sky Sports"
     },
     {
-     "title": "Sioux Falls SantaCon 2026",
-     "url": "https://www.keloland.com/keloland-living/sioux-falls-santacon-2026/",
-     "source": "KELOLAND.com"
+     "title": "Inter disappointed by Stones as January exit becomes possible",
+     "url": "https://www.goal.com/en/news/inter-disappointed-by-stones-as-january-exit-becomes-possible/blt249b9365ba51557e",
+     "source": "Goal.com"
     },
     {
-     "title": "Santa comes to Helena for SantaCon, in photos",
-     "url": "https://helenair.com/news/local/collection_9dbc7a24-f3e1-4444-83e4-849916099963.html",
-     "source": "The Independent Record"
+     "title": "Turkish media: Besiktas JK eye Inter defender John Stones in winter centre-back search",
+     "url": "https://m.dongqiudi.com/en/article/100087322",
+     "source": "懂球帝"
     }
    ]
   },
   {
-   "term": "new look christmas orders halted",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
-     "url": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Northampton builders merchant Travis Perkins hit by cyber-attack",
-     "url": "https://www.bbc.co.uk/news/articles/c95y1znl3k70o",
-     "source": "BBC"
-    },
-    {
-     "title": "New Look hit by suspected cyber attack as Christmas orders halted",
-     "url": "https://www.independent.co.uk/news/uk/home-news/new-look-cyber-attack-b3102192.html",
-     "source": "The Independent"
-    }
-   ]
-  },
-  {
-   "term": "politiet",
+   "term": "viking fotballklubb",
    "countries": [
     "Norway"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Drapssiktet skal ha stukket av på avdødes sykkel",
-     "url": "https://www.vg.no/nyheter/i/vkAvxj/sunnhordaland-funn-av-doed-person-etterforsker-drap",
-     "source": "VG"
-    },
-    {
-     "title": "Drapssiktet mann internasjonalt etterlyst",
-     "url": "https://www.nrk.no/artikkel/drapssiktet-mann-internasjonalt-etterlyst-1535909",
+     "title": "Kniven på strupen for HamKam: – Fotball er fotball. Alt er mogleg",
+     "url": "https://www.nrk.no/artikkel/kniven-pa-strupen-for-hamkam-fotball-er-fotball-alt-er-mogleg-1535695",
      "source": "NRK"
     },
     {
-     "title": "Krim, Sveio | Sveio-drapet: – Mann siktet, men ikke pågrepet",
-     "url": "https://www.h-avis.no/sveio-drapet-person-siktet-men-ikke-pagrepet/s/80-62-64353",
-     "source": "Haugesunds Avis"
+     "title": "Debatt, Sport | Dette skulle vært kvelden vi kunne puste ut",
+     "url": "https://www.h-a.no/dette-skulle-vart-kvelden-vi-kunne-puste-ut/o/80-139-123457",
+     "source": "Hamar Arbeiderblad"
+    },
+    {
+     "title": "Solbakkens frykt: – Må be til høyere makter",
+     "url": "https://www.tv2.no/sport/solbakkens-frykt-ma-be-til-hoyere-makter/19522936/",
+     "source": "TV 2"
     }
    ]
   },
@@ -425,19 +393,19 @@
    "traffic": 500,
    "news": [
     {
-     "title": "Kommer til Ålesund",
-     "url": "https://www.smp.no/kultur/n/pMp6jE/a1-til-aalesund",
+     "title": "NÅ: Funnet i sjøen på Åndalsnes",
+     "url": "https://www.rbnett.no/nyheter/n/7P505K/falt-i-sjoeen-paa-aandalsnes",
+     "source": "rbnett.no"
+    },
+    {
+     "title": "Livreddende førstehjelp pågår etter fall i sjøen",
+     "url": "https://www.andalsnes-avis.no/nyheter/n/nLwaaQ/livreddende-foersthjel-paagaar-etter-fall-i-sjoeen",
+     "source": "andalsnes-avis.no"
+    },
+    {
+     "title": "Person hentet opp av sjøen",
+     "url": "https://www.smp.no/nyheter/n/pMpLAR/person-hentet-opp-av-sjoeen",
      "source": "smp.no"
-    },
-    {
-     "title": "A1 til Terminalen Byscene",
-     "url": "https://bypatrioten.com/nyheter/a1-til-terminalen-byscene/",
-     "source": "Bypatrioten"
-    },
-    {
-     "title": "Sjøforsvaret skal få disse fartøyene",
-     "url": "https://www.tu.no/forsvar/sjoforsvaret-skal-fa-disse-fartoyene/7194459",
-     "source": "Teknisk Ukeblad"
     }
    ]
   },
@@ -449,7 +417,7 @@
    "traffic": 500,
    "news": [
     {
-     "title": "Nabo om oppbudet: –⁠ Dette er veldig overraskende",
+     "title": "Nabo om konkursen: –⁠ Dette er veldig overraskende",
      "url": "https://www.bt.no/byliv/i/53nVd6/bergen-street-food-har-meldt-oppbud",
      "source": "Bergens Tidende"
     },
@@ -490,26 +458,26 @@
    ]
   },
   {
-   "term": "forsvaret",
+   "term": "finans",
    "countries": [
-    "Norway"
+    "Denmark"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Mener lovbrudd er nødvendig for trening av ukrainere",
-     "url": "https://www.forsvaretsforum.no/flo-forsvaret-forsvarsmateriell/brudd-eller-bortfall/537429",
-     "source": "forsvaretsforum"
+     "title": "Mavi finansman nedir, neden şimdi gündemde?",
+     "url": "https://www.diken.com.tr/mavi-finansman-nedir-neden-simdi-gundemde/",
+     "source": "Diken"
     },
     {
-     "title": "Forsvaret: Lønn skal ikke være grunn til å bytte stilling",
-     "url": "https://bfo.no/siste-nytt/nyheter/forsvaret-lonn-skal-ikke-vaere-grunn-til-a-bytte-stilling",
-     "source": "Befalets Fellesorganisasjon"
+     "title": "SON DAKİKA | Gram altın 2027’de ne kadar olacak? Uzman isim ons altın tahminlerine işaret ederek açıkladı",
+     "url": "https://www.sabah.com.tr/trend/galeri/ekonomi/son-dakika-gram-altin-2027de-ne-kadar-olacak-uzman-isim-ons-altin-tahminlerini-isaret-ederek-acikladi",
+     "source": "Sabah"
     },
     {
-     "title": "Krever bedre lønn for militære teknikere",
-     "url": "https://bfo.no/siste-nytt/nyheter/krever-bedre-lonn-for-militaere-teknikere",
-     "source": "Befalets Fellesorganisasjon"
+     "title": "Altın uzmanı İslam Memiş altın için tarih ve rakam verdi",
+     "url": "https://www.odakgazetesi.com/altin-uzmani-islam-memis-altin-icin-tarih-ve-rakam-verdi",
+     "source": "Odakgazetesi"
     }
    ]
   },
@@ -521,14 +489,14 @@
    "traffic": 500,
    "news": [
     {
-     "title": "Forsvaret vækker opsigt: 69.000 følger med | Samfund | Nyheder",
-     "url": "https://www.bt.dk/samfund/forsvaret-vaekker-opsigt-69000-foelger-med?gaa_at=eafs&gaa_n=AWgc1eNLa0rErw_cq5gUsDgHGBXh62B1O0gq0khU7LJwOTrOApOC9ktaWi8l&gaa_ts=6b1ff0a5&gaa_sig=06hmStreRfdiXOjQx2LjkUkypq28SgUqibwkFvEyhUNMuBtSECxiD1htL93kMjpabeZVu7-Zcbc61P9sQY0z5g%3D%3D",
-     "source": "B.T."
-    },
-    {
      "title": "Kig op! Kampfly flyver i juletræsformation over Danmark",
      "url": "https://ekstrabladet.dk/nyheder/samfund/kig-op-kampfly-flyver-i-juletraesformation-over-danmark/11384209",
      "source": "Ekstra Bladet"
+    },
+    {
+     "title": "Forsvaret vækker opsigt: 69.000 følger med | Samfund | Nyheder",
+     "url": "https://www.bt.dk/samfund/forsvaret-vaekker-opsigt-69000-foelger-med?gaa_at=eafs&gaa_n=AWgc1eP5eXI7TfsrlAAeUpqzXCEaKXlIFjgl2cdOgu4nvuZQ4iwUoWoCa2cT&gaa_ts=6b1ffcd4&gaa_sig=mMqc_5WdykcYJ8EOSIyIGi9nXuepfNUNWtL2Ni2fGtA02pM_xSA_mwyF1Wi4U2Rzit3g0cKbpkdB7TU0TSpeRA%3D%3D",
+     "source": "B.T."
     },
     {
      "title": "Vildt syn over København i dag: Her skal du huske at kigge op",
@@ -538,122 +506,51 @@
    ]
   },
   {
-   "term": "elselskab",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Omstridt elselskab får forbud mod at få nye kunder",
-     "url": "https://www.dr.dk/nyheder/penge/omstridt-elselskab-faar-forbud-mod-faa-nye-kunder",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Eksformand i skandaleramte Velkommen er tilbage: Sælger nu strøm for selskab, der overtog kunderne",
-     "url": "https://www.berlingske.dk/dine-penge/eksformand-i-skandaleramte-velkommen-er-tilbage-saelger-nu-stroem-for-selskab-der-overtog-kunderne?gaa_at=eafs&gaa_n=AWgc1eMasVL-T8kJ9HusUpV9XJiP3McRErDkF4jTpSjPnvLK4sDdF_e_OPEj&gaa_ts=6b1fefc7&gaa_sig=uu4iFB8E_SuHFDkaVylXrOA-D5Q1PLruhFPczA3FYbpAYkk_qOUohsJ0CxRHg-GRFRBU3itoJ6xcvR_2d-pcrQ%3D%3D",
-     "source": "Berlingske"
-    },
-    {
-     "title": "Elselskab får karantæne - kan ikke hverve nye kunder",
-     "url": "https://nyheder.tv2.dk/live/business/2026-06-30-udskaeldte-elselskaber-gaar-konkurs?entry=040e9c96-50d3-4d02-9e7e-6f9a9658d59e",
-     "source": "tv2.dk"
-    }
-   ]
-  },
-  {
-   "term": "playstation plus",
+   "term": "canada pension plan",
    "countries": [
     "Canada"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "PlayStation Officially Makes Single-Player Game 100% Free Without PS Plus",
-     "url": "https://screenrant.com/playstation-free-single-player-game-no-ps-plus/",
-     "source": "ScreenRant"
+     "title": "The final Canada Pension Plan payment of the year is coming. Here’s how much you could get",
+     "url": "https://www.thestar.com/news/canada/the-final-canada-pension-plan-payment-of-the-year-is-coming-here-s-how-much-you-could-get/article_5374d705-3fdf-4d6d-9e1d-9c9067476504.html",
+     "source": "Toronto Star"
     },
     {
-     "title": "Back Then - Official Accolades Trailer",
-     "url": "https://www.ign.com/videos/back-then-official-accolades-trailer",
-     "source": "IGN"
+     "title": "Your last CPP and OAS payments arrive early in December: Here's when",
+     "url": "https://www.insidehalton.com/news/cpp-oas-payment-dates-december-2026/article_b45d8385-adf2-50c6-83c1-c9dd1bff503e.html",
+     "source": "Inside Halton"
     },
     {
-     "title": "Octopus Embrace Makes Back Then Permanently Free",
-     "url": "https://demokratis.co.id/en/octopus-embrace-back-then-free",
-     "source": "Demokratis.co.id"
+     "title": "Canadians could get an extra $200 next week through this benefit",
+     "url": "https://dailyhive.com/canada/benefit-canada-government-cdb-december-2026",
+     "source": "Daily Hive"
     }
    ]
   },
   {
-   "term": "robert pattinson",
+   "term": "kim chiu",
    "countries": [
-    "Australia"
+    "Australia",
+    "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Robert Pattinson is not a misogynist. Will this be a problem if he’s playing James Bond?",
-     "url": "https://www.theguardian.com/film/2026/dec/14/robert-pattinson-is-not-a-misogynist-james-bond",
-     "source": "The Guardian"
+     "title": "Kim Chiu ends months of speculation, confirms pregnancy",
+     "url": "https://manilastandard.net/showbiz/314830795/kim-chiu-ends-months-of-speculation-confirms-pregnancy.html",
+     "source": "Manila Standard"
     },
     {
-     "title": "Robert Pattinson’s James Bond Casting Is a ‘Real Win for the Ladies’ Because ‘He’s the Least Misogynistic Man I Could Imagine,’ Says Christina Ricci",
-     "url": "https://variety.com/2026/film/news/robert-pattinson-james-bond-christina-ricci-misogynistic-1236973531/",
-     "source": "Variety"
+     "title": "Kim Chiu confirms she’s expecting her first child",
+     "url": "https://cebudailynews.inquirer.net/794173/kim-chiu-confirms-shes-expecting-her-first-child",
+     "source": "Cebu Daily News"
     },
     {
-     "title": "Christina Ricci calls Robert Pattinson 007 casting a ‘win for the ladies’",
-     "url": "https://www.thepinknews.com/2026/12/14/christina-ricci-bond-misogyny/",
-     "source": "PinkNews"
-    }
-   ]
-  },
-  {
-   "term": "li auto l8 suv",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "China’s new SUV leaves journo in tears",
-     "url": "https://www.news.com.au/technology/motoring/on-the-road/final-wakeup-call-car-expert-weeps-over-chinese-ev-threat-to-western-brands/news-story/eb45858d97efb12c34ecd7497bb74a0b",
-     "source": "News.com.au"
-    },
-    {
-     "title": "I drove a Chinese EV that you can't buy in America. I couldn't stop accidentally opening its fridge.",
-     "url": "https://www.businessinsider.com/chinese-ev-li-auto-l8-livis-review-2026-12",
-     "source": "Business Insider"
-    },
-    {
-     "title": "Car reviewer bursts into tears as he gets a glimpse of a depressing future while test-driving a Chinese EV",
-     "url": "https://www.whichcar.com.au/news/car-reviewer-tears-cries-crying-chinese-ev-germany-li-auto-l8",
-     "source": "WhichCar"
-    }
-   ]
-  },
-  {
-   "term": "patsy ramsey",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Full timeline of Ramsey family's $80m defamation battle over JonBenét's murder",
-     "url": "https://www.the-sun.com/news/17400818/john-patsy-ramsey-jonbenet-defamation-lawsuit-timeline/",
-     "source": "The Sun"
-    },
-    {
-     "title": "Patsy Ramsey Cause of Death: How Did JonBenet Ramsey's Mom Die?",
-     "url": "https://uk.news.yahoo.com/patsy-ramsey-cause-death-did-035356162.html",
-     "source": "Yahoo News UK"
-    },
-    {
-     "title": "Who Is John Ramsey’s Wife? All About JonBenét’s Dad’s Third Marriage",
-     "url": "https://www.imdb.com/news/ni66148125/?ref_=nwc_art_perm",
-     "source": "IMDb"
+     "title": "Kim Chiu confirms pregnancy in emotional vlog",
+     "url": "https://www.gmanetwork.com/entertainment/photos/kim-chiu-confirms-pregnancy-in-emotional-vlog/28645",
+     "source": "GMA Network"
     }
    ]
   },
@@ -670,14 +567,86 @@
      "source": "Windows Central"
     },
     {
+     "title": "Xbox Was Banning ‘GTA 6’ Players For A Vulgar Game Achievement",
+     "url": "https://www.forbes.com/sites/paultassi/2026/12/14/xbox-was-banning-gta-6-players-for-a-vulgar-game-achievement/",
+     "source": "Forbes"
+    },
+    {
      "title": "Unlocking a Profanity-Riddled GTA 6 Achievement Was All It Took to Get an Automatic Ban From Xbox's AI Moderation Tools",
      "url": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
      "source": "IGN"
+    }
+   ]
+  },
+  {
+   "term": "arsenal transfer news",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Arsenal transfer approved as Gunners ‘prepare bid’ for Serie A superstar in January",
+     "url": "https://www.football365.com/news/arsenal-transfer-approved-thuram-inter-milan",
+     "source": "Football365"
     },
     {
-     "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
-     "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
-     "source": "The Verge"
+     "title": "'30 in August. No Thanks' 'This Guy Is A Chump' Fans React To Shock Claims That Arsenal Will Bid For £50M Rated Striker",
+     "url": "https://goonernews.com/blog/arsenal-transfer-news-marcus-thuram-fans/",
+     "source": "GoonerNews.com | Latest Arsenal News and Transfers"
+    },
+    {
+     "title": "Arsenal prepare January bid for Inter striker Marcus Thuram",
+     "url": "https://m.dongqiudi.com/en/news/422639",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  {
+   "term": "kerala blasters vs punjab",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Kerala Blasters – Punjab FC – live · stream · lineups | Indian Super League | All Football",
+     "url": "https://m.dongqiudi.com/en/live/4655892",
+     "source": "懂球帝"
+    },
+    {
+     "title": "Punjab FC target crucial three points against Kerala Blasters in ISL",
+     "url": "https://thesamaja.com/en/news/punjab-fc-target-crucial-three-points-against-kerala-blasters-in-isl",
+     "source": "thesamaja.com"
+    },
+    {
+     "title": "Punjab FC have won on their last three visits to Kochi, and Kerala Blasters are unbeaten in four before Monday’s game",
+     "url": "https://www.sportsadda.asia/football/news-football/punjab-fc-have-won-on-their-last-three-visits-to-kochi-and-kerala-blasters-are-unbeaten-in-four-before-mondays-game/",
+     "source": "SportsAdda"
+    }
+   ]
+  },
+  {
+   "term": "tommy robinson",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Tommy Robinson denies failing to give phone Pin code to police",
+     "url": "https://www.bbc.co.uk/news/articles/c6742k7n0483o",
+     "source": "BBC"
+    },
+    {
+     "title": "UK anti-immigration activist Tommy Robinson faces trial next year over terrorism offence",
+     "url": "https://www.reuters.com/world/uk/uk-anti-immigration-activist-tommy-robinson-faces-trial-next-year-over-terrorism-2026-12-14/",
+     "source": "Reuters"
+    },
+    {
+     "title": "Tommy Robinson denies failing to hand over Pin code after Russia trip",
+     "url": "https://www.telegraph.co.uk/news/2026/12/14/tommy-robinson-deny-failing-hand-over-pin-code-russia-trip/",
+     "source": "The Telegraph"
     }
    ]
   },
@@ -706,30 +675,6 @@
    ]
   },
   {
-   "term": "john stones",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "John Stones transfer news: Inter Milan willing to let former Man City defender leave in January after just six months",
-     "url": "https://www.skysports.com/football/news/13623724/john-stones-transfer-news-inter-milan-willing-to-let-former-man-city-defender-leave-in-january-after-just-six-months",
-     "source": "Sky Sports"
-    },
-    {
-     "title": "Turkish media: Besiktas JK eye Inter defender John Stones in winter centre-back search",
-     "url": "https://m.dongqiudi.com/en/article/100087322",
-     "source": "懂球帝"
-    },
-    {
-     "title": "John Stones offered to Beşiktaş, but fitness doubts linger",
-     "url": "https://www.tufutbolero.com/en/news/john-stones-offered-to-besiktas-but-fitness-doubts-linger-48e702",
-     "source": "Tu Futbolero"
-    }
-   ]
-  },
-  {
    "term": "national trust gen z merchandise",
    "countries": [
     "UK"
@@ -754,26 +699,45 @@
    ]
   },
   {
-   "term": "drumsheds",
+   "term": "politimann",
    "countries": [
-    "UK"
+    "Norway"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "London club DRUMSHEDS to halt music programme after this season · News ⟋ RA",
-     "url": "https://ra.co/news/86581",
-     "source": "Resident Advisor"
+     "title": "Dansk politimann brøt taushetsplikten – avslørte kongeråkjøring",
+     "url": "https://www.vg.no/rampelys/i/wd8PA5/dansk-politimann-broet-taushetsplikten-avsloerte-kongeraakjoering",
+     "source": "VG"
     },
     {
-     "title": "London superclub Drumsheds is shutting down as a music venue",
-     "url": "https://www.timeout.com/london/news/drumsheds-music-programme-ending-broadwick-121426",
-     "source": "Time Out Worldwide"
+     "title": "Delte kongehistorie: Innrømmer brudd på taushetsplikten",
+     "url": "https://www.tv2.no/underholdning/delte-kongehistorie-innrommer-brudd-pa-taushetsplikten/19529354/",
+     "source": "TV 2"
     },
     {
-     "title": "Broadwick Live to cease music programming at London’s DRUMSHEDS in 2027",
-     "url": "https://mixmag.net/read/broadwick-live-music-programming-end-london-drumsheds-2027-news",
-     "source": "Mixmag"
+     "title": "Enebolig brant ned i Larvik",
+     "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b1f2ca226c9ac36c062d9d4/enebolig-i-full-fyr-i-larvik",
+     "source": "TV 2"
+    }
+   ]
+  },
+  {
+   "term": "fjellinjen",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Bompengejuks for 50 millioner",
+     "url": "https://www.nettavisen.no/nyheter/bompengejuks-for-50-millioner/s/80-95-336002",
+     "source": "Nettavisen"
+    },
+    {
+     "title": "Bompengejuks for 50 millioner fra Wolt og Foodora",
+     "url": "https://www.frifagbevegelse.no/nyheter/bompengejuks-for-50-millioner-fra-wolt-og-foodora/2744655",
+     "source": "Frifagbevegelse"
     }
    ]
   },
@@ -782,7 +746,7 @@
    "countries": [
     "Norway"
    ],
-   "traffic": 500,
+   "traffic": 200,
    "news": [
     {
      "title": "Kongen får bygge ny bod på Skaugum",
@@ -802,194 +766,194 @@
    ]
   },
   {
-   "term": "christian berthelsen",
+   "term": "cathrine instebø",
    "countries": [
-    "Denmark"
+    "Norway"
    ],
-   "traffic": 500,
+   "traffic": 200,
    "news": [
     {
-     "title": "Rigspolitiet åbner personalesag efter konge-kommentar",
-     "url": "https://nyheder.tv2.dk/krimi/2026-12-14-rigspolitiet-aabner-personalesag-efter-konge-kommentar",
-     "source": "tv2.dk"
+     "title": "Cathrine Instebø blir ny daglig leder i Lillestrøm Sportsklubb",
+     "url": "https://www.lsk.no/nyheter/cathrine-instebo-blir-ny-daglig-leder-i-lillestrom-sportsklubb",
+     "source": "LSK.no"
     },
     {
-     "title": "»Komplet tossedumt«: Politibetjent erkender brud på tavshedspligt efter anekdote om kongen",
-     "url": "https://politiken.dk/danmark/art11096836/%C2%BBKomplet-tossedumt%C2%AB-Politibetjent-erkender-brud-p%C3%A5-tavshedspligt-efter-anekdote-om-kongen",
-     "source": "Politiken"
+     "title": "Langrennssjef Cathrine Instebø slutter i Skiforbundet",
+     "url": "https://www.sportsidioten.no/langrenn/langrennssjef-cathrine-instebo-slutter-i-skiforbundet/",
+     "source": "Sportsidioten.no"
     },
     {
-     "title": "Christian Berthelsen fortryder efter afsløring om kongen: Jeg tænkte mig ikke om",
-     "url": "https://www.billedbladet.dk/kongelige/danmark/christian-berthelsen-fortryder-efter-afsloering-om-kongen-jeg-taenkte-mig-ikke-om",
-     "source": "BILLED-BLADET"
+     "title": "Slutter: – Ingen god nyhet for norsk langrenn",
+     "url": "https://www.adressa.no/sport/langrenn/i/6PknOz/slutter-som-langrennssjef",
+     "source": "adressa.no"
     }
    ]
   },
   {
-   "term": "millionær",
+   "term": "steinar pedersen",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Steinar Pedersen ferdig som sportssjef i Vålerenga",
+     "url": "https://www.fvn.no/sport/start/s/vkOmwl/steinar-pedersen-ferdig-som-sportssjef-i-vaalerenga",
+     "source": "fvn.no"
+    },
+    {
+     "title": "Sport, Steinar Pedersen | Ferdig i Vålerenga – vender hjem til Kristiansand",
+     "url": "https://www.krs.no/ferdig-i-valerenga-vender-hjem-til-kristiansand/s/80-157-81477",
+     "source": "KRS - Avisen Kristiansand"
+    },
+    {
+     "title": "Steinar Pedersen fratrer som sportsdirektør i Vålerenga",
+     "url": "https://vif-damefotball.no/nyheter/steinar-pedersen-fratrer-som-sportsdirektor-i-valerenga",
+     "source": "Vålerenga Fotball Damer"
+    }
+   ]
+  },
+  {
+   "term": "landbrugsavisen",
    "countries": [
     "Denmark"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Fynbo er blevet mangemillionær | TV 2 Fyn | Fynske nyheder - lokalt hver dag",
-     "url": "https://www.tv2fyn.dk/faaborg-midtfyn/fynbo-er-blevet-mangemillionaer-b05da",
+     "title": "Rema: Billige flæskestege er vores gave til forbrugerne",
+     "url": "https://landbrugsavisen.dk/rema-billige-flaeskestege-er-vores-gave-til-forbrugerne-352709",
+     "source": "LandbrugsAvisen"
+    },
+    {
+     "title": "Juleand til 79 kroner og flæskesteg til under 14 kroner kiloet: Her kan du spare på julemiddagen",
+     "url": "https://fjordavisen.nu/juleand-til-79-kroner-og-flaeskesteg-til-under-14-kroner-kiloet-her-kan-du-spare-paa-julemiddagen/",
+     "source": "Fjordavisen"
+    },
+    {
+     "title": "Slagter fælder dom: Jo billigere, desto bedre",
+     "url": "https://www.tv2fyn.dk/fyn/slagter-faelder-dom-jo-billigere-desto-bedre-5ec22",
      "source": "TV 2 Fyn"
-    },
-    {
-     "title": "Heldig Lotto-spiller vinder milliongevinst lige op til jul",
-     "url": "https://www.tv2east.dk/kalundborg/heldig-lotto-spiller-vinder-milliongevinst-lige-op-til-jul-6ef5d",
-     "source": "TV2 ØST"
-    },
-    {
-     "title": "Katjing: Helsingør-borger vinder kæmpe beløb",
-     "url": "https://helsingordagblad.dk/helsingoer/katjing-helsingoer-borger-vinder-kaempe-beloeb",
-     "source": "Helsingør Dagblad"
     }
    ]
   },
   {
-   "term": "volvo",
+   "term": "frédéric vasseur",
    "countries": [
     "Denmark"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Volvo i krise",
-     "url": "https://nyheder.tv2.dk/live/business/2026-12-14-volvo-i-krise",
+     "title": "Ferrari announce shock resignation of Vasseur as team boss",
+     "url": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
+     "source": "Formula 1"
+    },
+    {
+     "title": "Vasseur resigns as Ferrari team boss after difficult season",
+     "url": "https://www.bbc.com/sport/formula1/articles/c6lywezvrrn8o",
+     "source": "BBC"
+    },
+    {
+     "title": "Ferrari team principal Fred Vasseur resigns after season of driver clashes",
+     "url": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+     "source": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "volodymyr zelenskyj",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Trump presser igen Zelenskyj – men noget har ændret sig",
+     "url": "https://nyheder.tv2.dk/udland/2026-12-13-trump-presser-igen-zelenskyj-men-noget-har-aendret-sig",
      "source": "tv2.dk"
     },
     {
-     "title": "Bilgigant indkalder til krisemøde | Virksomheder | Penge",
-     "url": "https://www.bt.dk/virksomheder/bilgigant-indkalder-til-krisemoede?gaa_at=eafs&gaa_n=AWgc1ePV-lt5LE7XkS-CpBJtR6yvy1Nprka4P-75Vn-zFy6IxTeIXy7oxr32&gaa_ts=6b1fefb4&gaa_sig=7na20AJVAEOqlCuOCVuOD0VcTFdZ3InX77Wwh96jmICvveDSqujaDAF1SgFiB8GeuaVxPYs52E_U3Zna6d0BEQ%3D%3D",
-     "source": "B.T."
+     "title": "Ukraine og Rusland støtter Trumps forslag om våbenhviler over jul og nytår",
+     "url": "https://www.dr.dk/nyheder/udland/ukraine-og-rusland-stoetter-trumps-forslag-om-vaabenhviler-over-jul-og-nytaar",
+     "source": "dr.dk"
     },
     {
-     "title": "Svensk bilaktie dykker til laveste niveau nogensinde efter rygter om krisemøde",
-     "url": "https://www.euroinvestor.dk/nyheder/svensk-bilaktie-dykker-til-laveste-niveau-nogensinde-efter-rygter-om-krisemoede?gaa_at=eafs&gaa_n=AWgc1eNEcGisO32mNWJtZq2FPc18xJ9Brj-X8_lmbgN4L_3mpV1pBrVRm-Qy&gaa_ts=6b1fefb4&gaa_sig=YYCC82_kqwRcrl5LApqJUzRxirknmd35arjyYnpBaZLwh_VkStzxjRXTkm_Cx85xr-IZ-haOtA0fLfFWzogENg%3D%3D",
-     "source": "Euroinvestor"
+     "title": "Krig i Europa – følg udviklingen her | Internationalt | Samfund",
+     "url": "https://www.berlingske.dk/internationalt/krig-i-europa--foelg-udviklingen-her-84?gaa_at=eafs&gaa_n=AWgc1eNnl0MlWMybXKzOYda5wdrx1OaoKGoRx-u8myeOIYKtp3opRQj1heuU&gaa_ts=6b1fff65&gaa_sig=7YluiRzYQMZMc8CwforShEqGY-Lfb5M-YlDwfKBLZTck-DPuo6aEWwMmKlZ4NlvJeooO-fhg4lYYef5b8rBdJQ%3D%3D",
+     "source": "Berlingske"
     }
    ]
   },
   {
-   "term": "semifinale",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Ballando con le stelle 2026, cos'è successo il 12 dicembre: ecco chi sono i 7 finalisti",
-     "url": "https://www.gazzetta.it/spettacolo-tv-gossip/storie/13-12-2026/ballando-con-le-stelle-2026-eliminati-e-classifica-12-dicembre/assente-nbsp-carolyn-smith.shtml",
-     "source": "La Gazzetta dello Sport"
-    },
-    {
-     "title": "Come sta Carolyn Smith, il gesto per Noemi Bocchi e gli altri dopo l'assenza a Ballando con le Stelle",
-     "url": "https://www.corrieredellosport.it/news/attualit/spettacolo/2026/12/14-153295702/come_sta_carolyn_smith_il_gesto_per_noemi_bocchi_e_gli_altri_dopo_l_assenza_a_ballando_con_le_stelle",
-     "source": "Corriere dello Sport"
-    },
-    {
-     "title": "Ballando con le stelle: Aurora Ramazzotti, Alessandro Matri e Alberto Ravagnani volano in finale",
-     "url": "https://www.ilgiorno.it/magazine/ballando-con-le-stelle-finale-ac5ejyq1",
-     "source": "Il Giorno"
-    }
-   ]
-  },
-  {
-   "term": "volvo cars",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Volvo Cars shares fall as CEO says it faces critical situation",
-     "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
-     "source": "Reuters"
-    },
-    {
-     "title": "Volvo CEO Hakan Samuelsson said to warn staff of ‘critical’ situation amid losses, falling sales",
-     "url": "https://www.autonews.com/volvo/ane-volvo-cars-ceo-critical-situation-staff-meeting-1211/",
-     "source": "Automotive News"
-    },
-    {
-     "title": "Volvo Car Flags More Cost Savings Efforts After Report",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-11/volvo-car-falls-on-reports-ceo-calling-staff-for-crisis-meeting",
-     "source": "Bloomberg"
-    }
-   ]
-  },
-  {
-   "term": "jake reiner",
+   "term": "concert",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
-     "url": "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien",
+     "title": "Azealia Banks’s Show Is Canceled After Her Racist Posts About Liang",
+     "url": "https://www.nytimes.com/2026/12/13/nyregion/azealia-banks-liang-canceled.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Azealia Banks Gets Reality Check After Vile Subway Victim Rant",
+     "url": "https://www.yahoo.com/entertainment/music/concerts/articles/azealia-banks-gets-reality-check-132854368.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Azealia Banks show postponed after remarks on slain chef Jacky Liang",
+     "url": "https://abc7ny.com/post/azealia-banks-show-postponed-remarks-slain-chef-jacky-liang/20154852/",
+     "source": "ABC7 New York"
+    }
+   ]
+  },
+  {
+   "term": "youlin chen",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "An American scientist went to China for his mom’s birthday and never came back. His wife is counting on Trump to free him",
+     "url": "https://www.cnn.com/2026/12/14/china/us-scientist-youlin-chen-detained-china-trump-xi-intl-hnk",
+     "source": "CNN"
+    },
+    {
+     "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+     "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
+     "url": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
      "source": "The Guardian"
-    },
-    {
-     "title": "Jake Reiner Shares Details About His Wedding Ahead of Anniversary of His Parents’ Deaths",
-     "url": "https://people.com/jake-reiner-shares-details-intimate-wedding-details-ahead-of-first-anniversary-parents-rob-michele-death-12377451",
-     "source": "People.com"
-    },
-    {
-     "title": "Jake Reiner speaks out 1 year after Rob and Michele Reiner’s deaths",
-     "url": "https://www.nbcnews.com/nightly-news/video/jake-reiner-speaks-out-1-year-after-rob-and-michele-reiner-s-deaths-275204165758",
-     "source": "NBC News"
     }
    ]
   },
   {
-   "term": "nissan skyline",
+   "term": "iran news al jazeera",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "See Exterior Photos of the New 2027 Nissan Skyline",
-     "url": "https://www.caranddriver.com/photos/a74687379/2027-nissan-skyline-revealed-exterior-gallery/",
-     "source": "Car and Driver"
+     "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib",
+     "source": "Al Jazeera"
     },
     {
-     "title": "Twin-turbo V6, six-speed manual, rear-drive: welcome to the new Nissan Skyline",
-     "url": "https://www.topgear.com/car-news/first-look/twin-turbo-v6-six-speed-manual-rear-drive-welcome-new-nissan-skyline",
-     "source": "Top Gear"
+     "title": "Iran claims drone attack on air base in Kuwait used by the U.S. military, and other Mideast news",
+     "url": "https://www.ctvnews.ca/world/mideast-conflict/article/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-us-military-and-other-mideast-news/",
+     "source": "CTV News"
     },
     {
-     "title": "The GT spirit lives on: Nissan unveils the new Skyline",
-     "url": "https://global.nissannews.com/en/releases/the-gt-spirit-lives-on_nissan-unveils-the-new-skyline",
-     "source": "日産自動車ニュースルーム"
-    }
-   ]
-  },
-  {
-   "term": "chasse",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Chasse illégale au Bas-Saint-Laurent : appel au calme lancé",
-     "url": "https://journallesoir.ca/2026/12/13/chasse-illegale-au-bas-saint-laurent-appel-au-calme-lance/",
-     "source": "Journal Le Soir"
-    },
-    {
-     "title": "La Nation Wolastoqiyq Washipekuk appelle au calme sur des territoires de chasse",
-     "url": "https://magaspesie.ca/2026/12/14/la-nation-wolastoqiyq-washipekuk-appelle-au-calme-sur-des-territoires-de-chasse/",
-     "source": "Ma Gaspésie"
-    },
-    {
-     "title": "Beaune – La chasse désormais interdite le dimanche après 13 heures sur les terrains communaux",
-     "url": "https://www.info-beaune.com/articles/2026/12/14/17610/beaune-la-chasse-desormais-interdite-le-dimanche-apres-13-heures-sur-les-terrains-communaux/",
-     "source": "Info-Beaune.com"
+     "title": "Trump’s War Boast Backfires as Iranian Military Strikes on Eve of G20 Summit",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-war-boast-backfires-iranian-104326672.html",
+     "source": "Yahoo"
     }
    ]
   },
@@ -1035,153 +999,177 @@
      "source": "Cricinfo"
     },
     {
-     "title": "Australia opt against Lyon recall after Cummins helps secure New Zealand draw",
-     "url": "https://www.theguardian.com/sport/2026/dec/13/australia-new-zealand-first-test-day-five-cricket-match-report",
+     "title": "Australia draw with New Zealand in first men’s Test, day five – as it happened | Australia cricket team",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/13/australia-v-new-zealand-first-test-day-five-cricket-optus-stadium-perth-live-updates",
      "source": "The Guardian"
     }
    ]
   },
   {
-   "term": "cathrine instebø",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Cathrine Instebø blir ny daglig leder i Lillestrøm Sportsklubb",
-     "url": "https://www.lsk.no/nyheter/cathrine-instebo-blir-ny-daglig-leder-i-lillestrom-sportsklubb",
-     "source": "LSK.no"
-    },
-    {
-     "title": "Slutter: – Ingen god nyhet for norsk langrenn",
-     "url": "https://www.adressa.no/sport/langrenn/i/6PknOz/slutter-som-langrennssjef",
-     "source": "adressa.no"
-    },
-    {
-     "title": "Langrennssjefen bytter jobb før VM: – Spennende mulighet",
-     "url": "https://www.dagsavisen.no/sport/langrennssjefen-bytter-jobb-for-vm-spennende-mulighet/10682619",
-     "source": "Dagsavisen"
-    }
-   ]
-  },
-  {
-   "term": "steinar pedersen",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Steinar Pedersen ferdig som sportssjef i Vålerenga",
-     "url": "https://www.fvn.no/sport/start/s/vkOmwl/steinar-pedersen-ferdig-som-sportssjef-i-vaalerenga",
-     "source": "fvn.no"
-    },
-    {
-     "title": "Sport, Steinar Pedersen | Ferdig i Vålerenga – vender hjem til Kristiansand",
-     "url": "https://www.krs.no/ferdig-i-valerenga-vender-hjem-til-kristiansand/s/80-157-81477",
-     "source": "KRS - Avisen Kristiansand"
-    },
-    {
-     "title": "Steinar Pedersen fratrer som sportsdirektør i Vålerenga",
-     "url": "https://vif-damefotball.no/nyheter/steinar-pedersen-fratrer-som-sportsdirektor-i-valerenga",
-     "source": "Vålerenga Fotball Damer"
-    }
-   ]
-  },
-  {
-   "term": "vidne",
+   "term": "biogas",
    "countries": [
     "Denmark"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Vidne til politiet: Efter dødsulykke ville nabo skaffe sig af med »de sidste beviser«",
-     "url": "https://jv.dk/aabenraa/vidne-til-politiet-efter-doedsulykke-ville-nabo-skaffe-sig-af-med-de-sidste-beviser",
-     "source": "JydskeVestkysten"
+     "title": "Praj Industries, JK Group to set up 100 TPD compressed biogas plants",
+     "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/praj-industries-jk-group-to-set-up-100-tpd-compressed-biogas-plants/136650198",
+     "source": "ET EnergyWorld"
     },
     {
-     "title": "Anklager kræver ubetinget fængsel for klokketyveri og uagtsomt manddrab",
-     "url": "https://avisendanmark.dk/krimi/anklager-kraever-ubetinget-faengsel-for-klokketyveri-og-uagtsomt-manddrab",
-     "source": "Avisen Danmark"
+     "title": "Praj Industries and JK India eAgriTech ink MoU for CBG projects",
+     "url": "https://renewablewatch.in/news/praj-industries-and-jk-india-eagritech-ink-mou-for-cbg-projects-12906536",
+     "source": "Renewable Watch"
     },
     {
-     "title": "Vidne til politiet: Efter dødsulykke ville nabo skaffe sig af med »de sidste beviser«",
-     "url": "https://avisendanmark.dk/krimi/vidne-til-politiet-efter-doedsulykke-ville-nabo-skaffe-sig-af-med-de-sidste-beviser",
-     "source": "Avisen Danmark"
+     "title": "Praj, JK India eAgriTech join hands to turn agricultural waste into clean energy; plan 100 TPD CBG capacity",
+     "url": "https://bioenergytimes.com/praj-jk-india-eagritech-join-hands-to-turn-agricultural-waste-into-clean-energy-plan-100-tpd-cbg-capacity/",
+     "source": "BioEnergy Times"
     }
    ]
   },
   {
-   "term": "morningstar",
+   "term": "topmøde",
    "countries": [
     "Denmark"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Advisors Can Use Morningstar Research in ChatGPT, Claude and Copilot",
-     "url": "https://401kspecialistmag.com/morningstar-ai-integration-financial-advisors/",
-     "source": "401k Specialist"
+     "title": "Trump opfordrer til at behandle Putin respektfuldt",
+     "url": "https://nyheder.tv2.dk/live/udland/2026-12-14-g20-topmoede-afholdes-i-usa/trump-opfordrer-til-at-behandle-putin-respektfuldt?entry=fbc98219-39c6-45b5-b4a6-106ec42dfa1c",
+     "source": "tv2.dk"
     },
     {
-     "title": "AI Product & Service Launches – 12/7/2026",
-     "url": "https://www.planadviser.com/ai-product-service-launches-12-7-2026/",
-     "source": "planadviser"
+     "title": "Trump opfordrer G20-ledere til at behandle Putin respektfuldt",
+     "url": "https://www.dr.dk/nyheder/udland/trump-opfordrer-g20-ledere-til-behandle-putin-respektfuldt",
+     "source": "dr.dk"
     },
     {
-     "title": "Morningstar (MORN) Could Be 4% Undervalued Following Its AI Push",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/morningstar-morn-could-4-undervalued-031438604.html",
-     "source": "Yahoo Finance"
+     "title": "Freden i Ukraine kommer først efter Trump | Udland | Samfund",
+     "url": "https://www.weekendavisen.dk/udland/freden-i-ukraine-kommer-foerst-efter-trump?gaa_at=eafs&gaa_n=AWgc1eMYzAW5ky17UNheMXf5uCxtMGacKUsuSX7hDK_mpa9PNOXr61ImXg7e&gaa_ts=6b1ffcd5&gaa_sig=fCe5yl3HHIUIfHA3ZqHVnPIhCJ1PdIjPdf1CNyEnI-355yoUwm4dtogq0PHLwn1Tvw8KEDohT5PQytu8ubkaTg%3D%3D",
+     "source": "Weekendavisen"
     }
    ]
   },
   {
-   "term": "날씨",
+   "term": "homelander",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "‘패딩 못 입는’ 12월 날씨…겨울 장마 아직 안 끝났다",
-     "url": "https://news.jtbc.co.kr/article/NB12332918",
-     "source": "JTBC"
+     "title": "The Boys Officially Returns & Immediately Replaces Homelander",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/boys-officially-returns-immediately-replaces-195918875.html",
+     "source": "Yahoo"
     },
     {
-     "title": "'하늘 아래 첫 동네' 강릉 안반데기 고립 40대 남녀 구조",
-     "url": "https://www.newsis.com/view/NISX20261214_0003908678",
-     "source": "뉴시스"
+     "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+     "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+     "source": "Ars Technica"
     },
     {
-     "title": "12월에 1미터 폭설‥북동풍과 따뜻한 동해가 부른 '초겨울 눈 폭탄'",
-     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000497_37004.html",
-     "source": "MBC 뉴스"
+     "title": "Jensen Ackles' New 8-Part Prime Video Series Is Already the Action TV Event of 2027",
+     "url": "https://www.cbr.com/vought-rising-best-2027-prime-video-show/",
+     "source": "Comic Book Resources"
     }
    ]
   },
   {
-   "term": "becky lynch",
+   "term": "ridley scott",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "UNSEEN: CM Punk & Seth Rollins post-match: Wrestlepalooza: Perth highlights",
-     "url": "https://www.wwe.com/videos/unseen-cm-punk-seth-rollins-post-match-wrestlepalooza-perth-highlights",
-     "source": "WWE"
+     "title": "Ridley Scott’s Near-Perfect Sci-Fi Movie Lands on Free Streaming",
+     "url": "https://collider.com/ridley-scott-blade-runner-streaming-success-december-2026/",
+     "source": "Collider"
     },
     {
-     "title": "Becky Lynch Responds to AJ Lee After CM Punk Kisses Seth Rollins on Video from WWE Wrestlepalooza",
-     "url": "https://bleacherreport.com/articles/25544660-becky-lynch-responds-aj-lee-after-cm-punk-kisses-seth-rollins-video-wwe-wrestlepalooza",
-     "source": "Bleacher Report"
+     "title": "Ridley Scott's $268M Biblical Epic With One Of His Best Casts Is Now Streaming For Free",
+     "url": "https://screenrant.com/ridley-scott-exodus-gods-kings-stream-free-tubi-december-2026/",
+     "source": "ScreenRant"
     },
     {
-     "title": "Seth Rollins and CM Punk Kiss After WWE Wrestlepalooza Ends",
-     "url": "https://www.si.com/fannation/wrestling/wwe/seth-rollins-and-cm-punk-kiss-after-wwe-wrestlepalooza-ends",
-     "source": "Sports Illustrated"
+     "title": "Ridley Scott & Christian Bale's \"Banned\" 150-Minute Action Epic Is Officially Streaming Free",
+     "url": "https://movieweb.com/exodus-gods-and-kings-ridley-scott-stream-free-december-2026/",
+     "source": "MovieWeb"
+    }
+   ]
+  },
+  {
+   "term": "george russell",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "George Russell urged to find another F1 home as 'new position' established",
+     "url": "https://racingnews365.com/george-russell-urged-to-find-another-f1-home-as-new-position-established",
+     "source": "RacingNews365"
+    },
+    {
+     "title": "George Russell reveals his dream car in heartwarming FIA awards video",
+     "url": "https://www.motorsport.com/culture/news/george-russell-reveals-his-dream-car-daily-driver-and-biggest-dream-in-heartwarming-fia-awards-chat/10882645/",
+     "source": "Motorsport.com"
+    },
+    {
+     "title": "Claire Williams: 'Bad luck has a way of sticking to people in F1. I hope it doesn’t stick to George'",
+     "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/claire-williams-bad-luck-has-a-way-of-sticking-to-some-people-in-f1-i-hope-it-doesnt-stick-to-george/",
+     "source": "Motor Sport Magazine"
+    }
+   ]
+  },
+  {
+   "term": "séisme",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Un violent séisme dans le nord-ouest de la Chine fait au moins 39 morts",
+     "url": "https://www.lavoixdelest.ca/monde/2026/12/14/un-violent-seisme-dans-le-nord-ouest-de-la-chine-fait-au-moins-14-morts-KAIN7ZYJNRCMHF65DFZFSF2AGY/",
+     "source": "La Voix de l'Est"
+    },
+    {
+     "title": "🔴 L'UE sanctionne l'Iran après les cyberattaques contre des réfrigérateurs en France",
+     "url": "https://www.france24.com/fr/info-en-continu/20261214-%F0%9F%94%B4-l-ue-sanctionne-l-iran-apr%C3%A8s-les-cyberattaques-contre-des-r%C3%A9frig%C3%A9rateurs-en-france",
+     "source": "France 24"
+    },
+    {
+     "title": "Un séisme fait au moins 61 morts dans le nord-ouest de la Chine",
+     "url": "https://ici.radio-canada.ca/article/info/2307191/seisme-morts-chine-gansu",
+     "source": "Radio-Canada"
+    }
+   ]
+  },
+  {
+   "term": "gta vi game",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Grand Theft Auto VI - A Vulgar Display Of Power (Review)",
+     "url": "https://www.thejimquisition.com/post/grand-theft-auto-vi-a-vulgar-display-of-power-review",
+     "source": "The Jimquisition"
+    },
+    {
+     "title": "GTA 6 Has Players Experiencing Something Bizarre. A Psychologist Weighs In.",
+     "url": "https://slate.com/technology/2026/12/gta-6-video-game-psychosis.html",
+     "source": "Slate"
+    },
+    {
+     "title": "Grand Theft Auto VI’s Satire Even Targets Video Games",
+     "url": "https://www.nytimes.com/2026/12/12/arts/tenebrae-lux-grand-theft-auto-vi.html",
+     "source": "The New York Times"
     }
    ]
   }
