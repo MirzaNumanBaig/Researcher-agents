@@ -5,7 +5,7 @@ seo_title: "Warren Buffett Alphabet: The 1993 Quote Behind Berkshire's Bet"
 seo_description: "Why did Berkshire make Alphabet its biggest 2026 buy? A Warren Buffett Alphabet link goes back to a 1993 shareholder letter. Here's the quote."
 focus_keyword: "Warren Buffett Alphabet"
 permalink: "warren-buffett-alphabet"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-14 14:00"
 celebrity: "Warren Buffett"
@@ -17,8 +17,14 @@ sources:
   - "https://www.fool.com/investing/2026/07/10/greg-abel-built-a-31-billion-stake-in-alphabet/"
 outlets_n: 2
 image: "images/2026-12-14-14-00-warren-buffett.webp"
-image_alt: "Warren Buffett: No explanation needed."
-image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_with_Fisher_College_of_Business_Student_-_4395166906.jpg\" rel=\"noopener\">Aaron Friedman</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_with_Fisher_College_of_Business_Student_-_4395166906.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+image_alt: "Warren Buffett: Warren Buffett at the 2015 SelectUSA Investment Summit"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg\" rel=\"noopener\">USA International Trade Administration</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg\" rel=\"noopener\">Public domain</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5458
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-14-14-00-warren-buffett-768x432.webp"
+wp_id: 5459
+wp_link: "https://moduscarry.com/warren-buffett-alphabet/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Bond Movie: The Decision That Mattered Most"
 seo_description: "The Denis Villeneuve Bond movie hinged on one call. He explains why casting took up to a year and why he feels 'absolutely free' making Bond 26."
 focus_keyword: "Denis Villeneuve Bond movie"
 permalink: "denis-villeneuve-bond-movie"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-14 14:00"
 celebrity: "Denis Villeneuve"
@@ -16,8 +16,14 @@ sources:
   - "https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288/"
 outlets_n: 2
 image: "images/2026-12-14-14-00-denis-villeneuve.webp"
-image_alt: "Denis Villeneuve: _MG_6742.jpg"
-image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Tabercil from Canadian</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5454
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-14-14-00-denis-villeneuve-768x432.webp"
+wp_id: 5455
+wp_link: "https://moduscarry.com/denis-villeneuve-bond-movie/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
