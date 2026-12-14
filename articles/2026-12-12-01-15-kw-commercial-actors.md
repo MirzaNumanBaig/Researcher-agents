@@ -6,7 +6,7 @@ seo_description: "The highest paid actors in commercials, ranked. Johnny Depp's 
 focus_keyword: "highest paid actors in commercials"
 permalink: "highest-paid-actors-in-commercials"
 status: sent
-wp_status: draft
+wp_status: publish
 batch: "2026-12-12 01:15"
 celebrity: "Johnny Depp"
 keyword_group: "Commercial actors"
@@ -89,8 +89,8 @@ image_credit: "Photo: <a href=\"https://www.flickr.com/photos/151401612@N04/3474
 wp_media_id: 5371
 wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-01-15-kw-commercial-actors-768x432.webp"
 wp_id: 5372
-wp_link: "https://moduscarry.com/?p=5372"
-wp_synced: draft
+wp_link: "https://moduscarry.com/highest-paid-actors-in-commercials/"
+wp_synced: publish
 seo_synced: 1
 embed_checked: 1
 update_pending: 0

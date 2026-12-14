@@ -25,6 +25,7 @@ wp_id: 5459
 wp_link: "https://moduscarry.com/warren-buffett-alphabet/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
