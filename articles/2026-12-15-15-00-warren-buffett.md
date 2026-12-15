@@ -24,6 +24,7 @@ wp_id: 5522
 wp_link: "https://moduscarry.com/warren-buffett-will-2/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
