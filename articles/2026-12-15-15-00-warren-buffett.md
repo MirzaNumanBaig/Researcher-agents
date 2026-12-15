@@ -16,8 +16,8 @@ sources:
   - "https://aapnews.aap.com.au/news/buffett-s-will-reveals-who-he-set-money-aside-for"
 outlets_n: 3
 image: "images/2026-12-15-15-00-warren-buffett.webp"
-image_alt: "Warren Buffett: Warren Buffett speaking to a group of students from the University of Kansas School of Business"
-image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg\" rel=\"noopener\">Mark Hirschey</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+image_alt: "Warren Buffett: No explanation needed."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_with_Fisher_College_of_Business_Student_-_4395166906.jpg\" rel=\"noopener\">Aaron Friedman</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_with_Fisher_College_of_Business_Student_-_4395166906.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 ---
 
 **Quick summary**

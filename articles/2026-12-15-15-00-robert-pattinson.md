@@ -19,7 +19,7 @@ sources:
 outlets_n: 1
 image: "images/2026-12-15-15-00-robert-pattinson.webp"
 image_alt: "Robert Pattinson: Robert Pattinson"
-image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/8112101922\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/8112101922\" rel=\"noopener\">Flickr</a> (cropped)"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/8112312798\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/8112312798\" rel=\"noopener\">Flickr</a> (cropped)"
 ---
 
 **Quick summary**
