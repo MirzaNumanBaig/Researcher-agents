@@ -5,7 +5,7 @@ seo_title: "Warren Buffett will leave $100,000 to every HQ employee"
 seo_description: "Warren Buffett will leave US$100 million to his wife and at least US$100,000 to each Berkshire HQ employee. See who else is named in the will."
 focus_keyword: "Warren Buffett will"
 permalink: "warren-buffett-will"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-12-15 12:00"
 celebrity: "Warren Buffett"
@@ -18,6 +18,9 @@ sources:
   - "https://www.businessinsider.com/warren-buffett-will-employee-payments-2026-12"
   - "https://www.thewrap.com/media-platforms/journalism/cnbc-becky-quick-warren-buffett-will-trust-response/"
 outlets_n: 9
+image: "images/2026-12-15-12-00-warren-buffett.webp"
+image_alt: "Warren Buffett: Warren Buffett speaking to a group of students from the University of Kansas School of Business"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg\" rel=\"noopener\">Mark Hirschey</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 ---
 
 **Quick summary**

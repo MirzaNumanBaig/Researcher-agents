@@ -5,7 +5,7 @@ seo_title: "Warren Buffett Will: Who Gets Millions, Who Gets Nothing"
 seo_description: "The Warren Buffett will names his assistant, a CNBC reporter and a bridge partner. See who gets millions and who was left out."
 focus_keyword: "Warren Buffett will"
 permalink: "warren-buffett-will"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-12-15 15:00"
 celebrity: "Warren Buffett"
@@ -15,6 +15,9 @@ image_prompt: "A quiet wooden desk in a study with a sealed legal envelope, a fo
 sources:
   - "https://aapnews.aap.com.au/news/buffett-s-will-reveals-who-he-set-money-aside-for"
 outlets_n: 3
+image: "images/2026-12-15-15-00-warren-buffett.webp"
+image_alt: "Warren Buffett: No explanation needed."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_with_Fisher_College_of_Business_Student_-_4395166906.jpg\" rel=\"noopener\">Aaron Friedman</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_with_Fisher_College_of_Business_Student_-_4395166906.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 ---
 
 **Quick summary**

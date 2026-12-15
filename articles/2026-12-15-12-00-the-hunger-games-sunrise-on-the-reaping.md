@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Streaming: When to Watch at Home"
 seo_description: "Sunrise on the Reaping streaming dates are not official yet, but reports point to a digital release by the end of December. Here is what we know."
 focus_keyword: "Sunrise on the Reaping streaming"
 permalink: "sunrise-on-the-reaping-streaming"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-12-15 12:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"
@@ -17,6 +17,9 @@ sources:
   - "https://www.hercampus.com/school/bu/my-thoughts-on-the-hunger-games-sunrise-on-the-reaping/"
   - "https://en.wikipedia.org/wiki/The_Hunger_Games%3A_Sunrise_on_the_Reaping"
 outlets_n: 3
+image: "images/2026-12-15-12-00-the-hunger-games-sunrise-on-the-reaping.webp"
+image_alt: "The Hunger Games: Sunrise on the Reaping: Sunrise on the Reaping loses 426 cinemas but still tops box office"
+image_credit: "Image: <a href=\"https://www.justjared.com/2026/12/14/hunger-games-sunrise-on-the-reaping-dropped-theaters-streaming/\" rel=\"nofollow noopener\">justjared.com</a> (cropped)"
 ---
 
 **Quick summary**
