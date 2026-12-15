@@ -105,7 +105,8 @@
     "Paul McCartney",
     "Pedro Pascal",
     "Martin Clunes",
-    "Jason Statham"
+    "Jason Statham",
+    "Jeffrey Dean Morgan"
   ],
   "general_feeds": [
     "https://www.theguardian.com/au/culture/rss",
@@ -443,24 +444,7 @@
   "max_age_hours": 48,
   "headline_must_name": true,
   "ai_images": false,
-  "embed_accounts": [
-    "netflix",
-    "netflixfilm",
-    "marvel",
-    "marvelstudios",
-    "a24",
-    "hbo",
-    "max",
-    "disney",
-    "disneystudios",
-    "universalpictures",
-    "warnerbros",
-    "sonypictures",
-    "paramountpics",
-    "primevideo",
-    "applestudios",
-    "neonrated"
-  ],
+  "embed_accounts": ["netflix", "netflixfilm", "marvel", "marvelstudios", "a24", "hbo", "max", "disney", "disneystudios", "universalpictures", "warnerbros", "sonypictures", "paramountpics", "primevideo", "applestudios", "neonrated"],
   "image_pipeline": {
     "enabled": true,
     "real_photos": true,
@@ -529,7 +513,8 @@
     "Paul McCartney": "2026-12-11",
     "Pedro Pascal": "2026-12-11",
     "Martin Clunes": "2026-12-11",
-    "Jason Statham": "2026-12-12"
+    "Jason Statham": "2026-12-12",
+    "Jeffrey Dean Morgan": "2026-12-15"
   },
   "movies": [
     "The Take",
@@ -644,7 +629,8 @@
     "Paul McCartney": "UK",
     "Pedro Pascal": "USA",
     "Martin Clunes": "UK",
-    "Jason Statham": "UK"
+    "Jason Statham": "UK",
+    "Jeffrey Dean Morgan": "USA"
   },
   "social": {
     "platforms": [
