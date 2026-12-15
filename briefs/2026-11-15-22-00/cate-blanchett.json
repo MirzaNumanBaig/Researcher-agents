@@ -23,5 +23,31 @@
       "image": "https://www.glam.com/img/gallery/quote-of-the-day-by-cate-blanchett-we-all-say-a-lot-of-things-about-who-we-are-and-how-we-think-but/l-intro-1794429867.jpg",
       "image_source": "https://www.glam.com/2314238/quote-of-the-day-cate-blanchett-actions-reveal-character/"
     }
-  ]
+  ],
+  "google_trends": {
+    "searches": [
+      "cate blanchett"
+    ],
+    "countries": [
+      "UK"
+    ],
+    "approx_searches": 500,
+    "headlines": [
+      {
+        "title": "Cate Blanchett, Penélope Cruz, Fernanda Torres to Star in 'The Maids'",
+        "url": "https://variety.com/2026/film/news/cate-blanchett-penelope-cruz-fernanda-torres-the-maids-1236949766/",
+        "source": "Variety"
+      },
+      {
+        "title": "Todd Haynes could be setting up a Carol reunion with the casting of his next movie",
+        "url": "https://www.empireonline.com/movies/news/cate-blanchett-penelope-cruz-and-fernanda-torres-circling-todd-haynes-movie-the-maids/",
+        "source": "Empire"
+      },
+      {
+        "title": "Cate Blanchett, Penelope Cruz, & Fernanda Torres in Talks to Star in ‘The Maids’ Movie Adaptation",
+        "url": "https://www.imdb.com/news/ni66154575/?ref_=nwc_art_perm",
+        "source": "IMDb"
+      }
+    ]
+  }
 }
