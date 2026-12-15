@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette Rogue: Channing Tatum's X-Men Wish"
 seo_description: "Inde Navarrette Rogue casting gets Channing Tatum's backing, plus her Mississippi plan for the X-Men role. See what both said to E! News."
 focus_keyword: "Inde Navarrette Rogue"
 permalink: "inde-navarrette-rogue-x-men"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-15 12:00"
 celebrity: "Inde Navarrette"
@@ -17,7 +17,13 @@ sources:
 outlets_n: 2
 image: "images/2026-12-15-12-00-inde-navarrette.webp"
 image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
-image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_02.jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_02.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03.jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_03.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5503
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-15-12-00-inde-navarrette-768x432.webp"
+wp_id: 5504
+wp_link: "https://moduscarry.com/inde-navarrette-rogue-x-men/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

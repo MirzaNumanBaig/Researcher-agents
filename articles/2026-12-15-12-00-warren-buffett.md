@@ -5,7 +5,7 @@ seo_title: "Warren Buffett will leave $100,000 to every HQ employee"
 seo_description: "Warren Buffett will leave US$100 million to his wife and at least US$100,000 to each Berkshire HQ employee. See who else is named in the will."
 focus_keyword: "Warren Buffett will"
 permalink: "warren-buffett-will"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-15 12:00"
 celebrity: "Warren Buffett"
@@ -19,8 +19,14 @@ sources:
   - "https://www.thewrap.com/media-platforms/journalism/cnbc-becky-quick-warren-buffett-will-trust-response/"
 outlets_n: 9
 image: "images/2026-12-15-12-00-warren-buffett.webp"
-image_alt: "Warren Buffett: Warren Buffett speaking to a group of students from the University of Kansas School of Business"
-image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg\" rel=\"noopener\">Mark Hirschey</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+image_alt: "Warren Buffett: No explanation needed."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_with_Fisher_College_of_Business_Student_-_4395166906.jpg\" rel=\"noopener\">Aaron Friedman</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_with_Fisher_College_of_Business_Student_-_4395166906.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5509
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-15-12-00-warren-buffett-768x432.webp"
+wp_id: 5510
+wp_link: "https://moduscarry.com/warren-buffett-will/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

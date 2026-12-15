@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Batman Answer Gets Chalamet Roasting Him"
 seo_description: "Robert Pattinson Batman moment: Timothée Chalamet joked about his co-star's ego in a Vanity Fair Dune: Part Three cast interview. See what was said."
 focus_keyword: "Robert Pattinson Batman"
 permalink: "robert-pattinson-batman-chalamet-ego"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-15 15:00"
 celebrity: "Robert Pattinson"
@@ -19,7 +19,13 @@ sources:
 outlets_n: 1
 image: "images/2026-12-15-15-00-robert-pattinson.webp"
 image_alt: "Robert Pattinson: Robert Pattinson"
-image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/8112101922\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/8112101922\" rel=\"noopener\">Flickr</a> (cropped)"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/8112312798\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/8112312798\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5517
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-15-15-00-robert-pattinson-768x432.webp"
+wp_id: 5518
+wp_link: "https://moduscarry.com/robert-pattinson-batman-chalamet-ego/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

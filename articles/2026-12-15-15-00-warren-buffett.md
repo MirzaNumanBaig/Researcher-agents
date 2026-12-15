@@ -5,7 +5,7 @@ seo_title: "Warren Buffett Will: Who Gets Millions, Who Gets Nothing"
 seo_description: "The Warren Buffett will names his assistant, a CNBC reporter and a bridge partner. See who gets millions and who was left out."
 focus_keyword: "Warren Buffett will"
 permalink: "warren-buffett-will"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-15 15:00"
 celebrity: "Warren Buffett"
@@ -16,8 +16,14 @@ sources:
   - "https://aapnews.aap.com.au/news/buffett-s-will-reveals-who-he-set-money-aside-for"
 outlets_n: 3
 image: "images/2026-12-15-15-00-warren-buffett.webp"
-image_alt: "Warren Buffett: No explanation needed."
-image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_with_Fisher_College_of_Business_Student_-_4395166906.jpg\" rel=\"noopener\">Aaron Friedman</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_with_Fisher_College_of_Business_Student_-_4395166906.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+image_alt: "Warren Buffett: Tilman Versch with a Warren Buffett book"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Tilman-versch-buffett-book.jpg\" rel=\"noopener\">Good-investing</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Tilman-versch-buffett-book.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5521
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-15-15-00-warren-buffett-768x432.webp"
+wp_id: 5522
+wp_link: "https://moduscarry.com/warren-buffett-will-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

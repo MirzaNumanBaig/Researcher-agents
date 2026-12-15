@@ -6,7 +6,7 @@ seo_description: "Highest paid TV actors per episode in 2026: four stars tie at 
 focus_keyword: "highest paid tv actors per episode"
 permalink: "highest-paid-tv-actors-per-episode"
 status: sent
-wp_status: draft
+wp_status: publish
 batch: "2026-12-12 01:00"
 celebrity: "Sylvester Stallone"
 keyword_group: "TV actors - per episode"
@@ -134,8 +134,8 @@ image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/48406
 wp_media_id: 5399
 wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/Sylvester-Stallone-at-a-Comic-Con-panel-Gage-Skidmore-CC-BY-SA-2.0-768x512.jpg"
 wp_id: 5379
-wp_link: "https://moduscarry.com/?p=5379"
-wp_synced: draft
+wp_link: "https://moduscarry.com/highest-paid-tv-actors-per-episode/"
+wp_synced: publish
 seo_synced: 1
 embed_checked: 1
 update_pending: 0
