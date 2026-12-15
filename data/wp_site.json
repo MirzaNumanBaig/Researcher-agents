@@ -1,6 +1,18 @@
 {
   "categories": [
     {
+      "id": 1103,
+      "name": "Actors",
+      "count": 0,
+      "link": "https://moduscarry.com/category/celebrity-profiles/actors/"
+    },
+    {
+      "id": 1107,
+      "name": "Australian",
+      "count": 0,
+      "link": "https://moduscarry.com/category/celebrity-profiles/australian/"
+    },
+    {
       "id": 34,
       "name": "Breaking",
       "count": 0,
@@ -9,8 +21,20 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1758,
+      "count": 1765,
       "link": "https://moduscarry.com/category/celebrities/"
+    },
+    {
+      "id": 1102,
+      "name": "Celebrity profiles",
+      "count": 0,
+      "link": "https://moduscarry.com/category/celebrity-profiles/"
+    },
+    {
+      "id": 1105,
+      "name": "Directors",
+      "count": 0,
+      "link": "https://moduscarry.com/category/celebrity-profiles/directors/"
     },
     {
       "id": 32,
@@ -21,7 +45,7 @@
     {
       "id": 29,
       "name": "Movies",
-      "count": 1029,
+      "count": 1032,
       "link": "https://moduscarry.com/category/movies/"
     },
     {
@@ -31,16 +55,28 @@
       "link": "https://moduscarry.com/category/music/"
     },
     {
+      "id": 1104,
+      "name": "Musicians",
+      "count": 0,
+      "link": "https://moduscarry.com/category/celebrity-profiles/musicians/"
+    },
+    {
       "id": 27,
       "name": "News",
-      "count": 128,
+      "count": 130,
       "link": "https://moduscarry.com/category/news/"
     },
     {
       "id": 28,
       "name": "TV & Dramas",
-      "count": 332,
+      "count": 333,
       "link": "https://moduscarry.com/category/tv-dramas/"
+    },
+    {
+      "id": 1106,
+      "name": "TV stars",
+      "count": 0,
+      "link": "https://moduscarry.com/category/celebrity-profiles/tv-stars/"
     },
     {
       "id": 1,
@@ -71,19 +107,19 @@
     {
       "id": 383,
       "name": "Robert Pattinson",
-      "count": 142,
+      "count": 144,
       "link": "https://moduscarry.com/tag/robert-pattinson/"
     },
     {
       "id": 108,
       "name": "James Bond",
-      "count": 139,
+      "count": 140,
       "link": "https://moduscarry.com/tag/james-bond/"
     },
     {
       "id": 111,
       "name": "Denis Villeneuve",
-      "count": 115,
+      "count": 116,
       "link": "https://moduscarry.com/tag/denis-villeneuve/"
     },
     {
@@ -95,19 +131,19 @@
     {
       "id": 441,
       "name": "Russell Brand",
-      "count": 106,
+      "count": 107,
       "link": "https://moduscarry.com/tag/russell-brand/"
     },
     {
       "id": 196,
       "name": "Marvel Studios",
-      "count": 101,
+      "count": 102,
       "link": "https://moduscarry.com/tag/marvel-studios/"
     },
     {
       "id": 73,
       "name": "Marvel",
-      "count": 97,
+      "count": 98,
       "link": "https://moduscarry.com/tag/marvel/"
     },
     {
@@ -149,7 +185,7 @@
     {
       "id": 53,
       "name": "Nicole Kidman",
-      "count": 70,
+      "count": 71,
       "link": "https://moduscarry.com/tag/nicole-kidman/"
     },
     {
@@ -251,8 +287,26 @@
     {
       "id": 105,
       "name": "Strictly Come Dancing",
-      "count": 47,
+      "count": 48,
       "link": "https://moduscarry.com/tag/strictly-come-dancing/"
+    },
+    {
+      "id": 104,
+      "name": "Delta Goodrem",
+      "count": 47,
+      "link": "https://moduscarry.com/tag/delta-goodrem/"
+    },
+    {
+      "id": 478,
+      "name": "Johnny Depp",
+      "count": 47,
+      "link": "https://moduscarry.com/tag/johnny-depp/"
+    },
+    {
+      "id": 500,
+      "name": "Scarlett Johansson",
+      "count": 47,
+      "link": "https://moduscarry.com/tag/scarlett-johansson/"
     },
     {
       "id": 505,
@@ -261,28 +315,10 @@
       "link": "https://moduscarry.com/tag/sylvester-stallone/"
     },
     {
-      "id": 104,
-      "name": "Delta Goodrem",
-      "count": 46,
-      "link": "https://moduscarry.com/tag/delta-goodrem/"
-    },
-    {
-      "id": 478,
-      "name": "Johnny Depp",
-      "count": 46,
-      "link": "https://moduscarry.com/tag/johnny-depp/"
-    },
-    {
       "id": 479,
       "name": "Ebenezer",
       "count": 46,
       "link": "https://moduscarry.com/tag/ebenezer/"
-    },
-    {
-      "id": 500,
-      "name": "Scarlett Johansson",
-      "count": 46,
-      "link": "https://moduscarry.com/tag/scarlett-johansson/"
     },
     {
       "id": 109,
@@ -537,6 +573,12 @@
       "link": "https://moduscarry.com/tag/rebel-wilson/"
     },
     {
+      "id": 658,
+      "name": "Brad Pitt",
+      "count": 16,
+      "link": "https://moduscarry.com/tag/brad-pitt/"
+    },
+    {
       "id": 238,
       "name": "Heath Ledger",
       "count": 15,
@@ -559,12 +601,6 @@
       "name": "Troye Sivan",
       "count": 14,
       "link": "https://moduscarry.com/tag/troye-sivan/"
-    },
-    {
-      "id": 658,
-      "name": "Brad Pitt",
-      "count": 14,
-      "link": "https://moduscarry.com/tag/brad-pitt/"
     },
     {
       "id": 39,
@@ -653,11 +689,102 @@
     {
       "id": 280,
       "name": "Denzel Washington",
-      "count": 9,
+      "count": 10,
       "link": "https://moduscarry.com/tag/denzel-washington/"
     }
   ],
   "recent_posts": [
+    {
+      "title": "10 Highest Paid Actors in Game of Thrones and 10 Highest Paid Marvel Actors in 2026 and the Paycheque You Will Not Believe Hollywood Agreed To",
+      "link": "https://moduscarry.com/highest-paid-actors-game-of-thrones-marvel-2/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        47,
+        73,
+        196,
+        518,
+        1035
+      ]
+    },
+    {
+      "title": "13 Highest Paid Actors in Commercials in 2026 and the Dior Deal You Never Knew Broke a Record",
+      "link": "https://moduscarry.com/highest-paid-actors-in-commercials/",
+      "categories": [
+        31
+      ],
+      "tags": [
+        658,
+        478,
+        349,
+        53,
+        383
+      ]
+    },
+    {
+      "title": "Warren Buffett’s 1993 Lesson Explains Berkshire’s Alphabet Bet",
+      "link": "https://moduscarry.com/warren-buffett-alphabet/",
+      "categories": [
+        31,
+        27
+      ],
+      "tags": [
+        1069
+      ]
+    },
+    {
+      "title": "Laura Gallacher Rejects Claim She Is Russell Brand’s Mouthpiece",
+      "link": "https://moduscarry.com/laura-gallacher-mouthpiece/",
+      "categories": [
+        31,
+        27
+      ],
+      "tags": [
+        441
+      ]
+    },
+    {
+      "title": "Denis Villeneuve Calls Casting Bond 26 His Most Important Decision",
+      "link": "https://moduscarry.com/denis-villeneuve-bond-movie/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        111,
+        108,
+        383
+      ]
+    },
+    {
+      "title": "Only 1 of the 20 Highest Paid Actors 2025 Cracked US$48 Million, and the Name Above Tom Cruise Will Make You Look Twice",
+      "link": "https://moduscarry.com/highest-paid-actors-2025/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        658,
+        362,
+        280,
+        500,
+        810
+      ]
+    },
+    {
+      "title": "Lacey Turner quit Strictly with a suspected broken rib",
+      "link": "https://moduscarry.com/lacey-turner-strictly-rib-injury/",
+      "categories": [
+        31,
+        28
+      ],
+      "tags": [
+        104,
+        105
+      ]
+    },
     {
       "title": "Lacey Turner out of Strictly semi-final after injury on the day",
       "link": "https://moduscarry.com/lacey-turner-strictly-injury-2/",
@@ -1852,100 +1979,6 @@
         48,
         201,
         377
-      ]
-    },
-    {
-      "title": "Keira Knightley’s Atonement Green Dress Goes to Auction Today",
-      "link": "https://moduscarry.com/keira-knightley-green-dress/",
-      "categories": [
-        31,
-        32
-      ],
-      "tags": [
-        274,
-        452
-      ]
-    },
-    {
-      "title": "Inde Navarrette Golden Globe nod: ‘overjoyed’ and in disguise",
-      "link": "https://moduscarry.com/inde-navarrette-golden-globe-disguise/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        331,
-        547,
-        490,
-        447
-      ]
-    },
-    {
-      "title": "Hugh Jackman and Ryan Reynolds Hit Bondi, Then Sydney Harbour",
-      "link": "https://moduscarry.com/hugh-jackman-ryan-reynolds-bondi/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        48,
-        196,
-        201,
-        377
-      ]
-    },
-    {
-      "title": "Hudson Williams Nominates Ksenia Kharlamova for Toronto honour",
-      "link": "https://moduscarry.com/ksenia-kharlamova-hudson-williams-toronto/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        170,
-        171,
-        172
-      ]
-    },
-    {
-      "title": "Amanda Seyfried: Loved Ones Doubted Elizabeth Holmes Doc",
-      "link": "https://moduscarry.com/amanda-seyfried-elizabeth-holmes-doc/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        446,
-        490,
-        447
-      ]
-    },
-    {
-      "title": "Martin Short on Meryl Streep: ‘A Dream Come True’ on Set",
-      "link": "https://moduscarry.com/martin-short-meryl-streep/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        182,
-        361,
-        329,
-        357
-      ]
-    },
-    {
-      "title": "Hugh Jackman’s Real Steel Returns to Netflix 15 Years On",
-      "link": "https://moduscarry.com/hugh-jackman-real-steel-netflix/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        331,
-        48,
-        70,
-        201
       ]
     }
   ]
