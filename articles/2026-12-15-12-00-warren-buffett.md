@@ -19,8 +19,8 @@ sources:
   - "https://www.thewrap.com/media-platforms/journalism/cnbc-becky-quick-warren-buffett-will-trust-response/"
 outlets_n: 9
 image: "images/2026-12-15-12-00-warren-buffett.webp"
-image_alt: "Warren Buffett: Tilman Versch with a Warren Buffett book"
-image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Tilman-versch-buffett-book.jpg\" rel=\"noopener\">Good-investing</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Tilman-versch-buffett-book.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+image_alt: "Warren Buffett: Warren Buffett speaking to a group of students from the University of Kansas School of Business"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg\" rel=\"noopener\">Mark Hirschey</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 ---
 
 **Quick summary**
