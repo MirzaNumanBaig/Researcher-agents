@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-24",
-   "time": "2026-11-24T04:06:56+00:00",
-   "batch": "2026-11-24 14:00",
-   "celebrity": "David Walliams",
-   "article": "2026-11-24-14-00-david-walliams.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 1092,
-   "cache_read_tokens": 150471,
-   "cache_write_tokens": 21045,
-   "turns": 9,
-   "seconds": 11,
-   "cost_usd": 0.1104
-  },
-  {
-   "date": "2026-11-24",
    "time": "2026-11-24T04:09:22+00:00",
    "batch": "2026-11-24 14:00",
    "celebrity": "Delta Goodrem",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 6,
    "cost_usd": 0.0831
+  },
+  {
+   "date": "2026-12-15",
+   "time": "2026-12-15T06:21:43+00:00",
+   "batch": "2026-12-15 12:00",
+   "celebrity": "Inde Navarrette",
+   "article": "2026-12-15-12-00-inde-navarrette.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3746,
+   "cache_read_tokens": 50878,
+   "cache_write_tokens": 26958,
+   "turns": 2,
+   "seconds": 25,
+   "cost_usd": 0.1523
   }
  ]
 }
