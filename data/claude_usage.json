@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-24",
-   "time": "2026-11-24T03:57:30+00:00",
-   "batch": "2026-11-24 14:00",
-   "celebrity": "Brendan Fraser",
-   "article": "2026-11-24-14-00-brendan-fraser.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 919,
-   "cache_read_tokens": 81883,
-   "cache_write_tokens": 22927,
-   "turns": 6,
-   "seconds": 8,
-   "cost_usd": 0.1092
-  },
-  {
-   "date": "2026-11-24",
    "time": "2026-11-24T03:59:49+00:00",
    "batch": "2026-11-24 14:00",
    "celebrity": "Callum Turner",
@@ -23999,6 +23983,22 @@
    "turns": 4,
    "seconds": 28,
    "cost_usd": 0.1605
+  },
+  {
+   "date": "2026-12-15",
+   "time": "2026-12-15T06:16:02+00:00",
+   "batch": "2026-12-15 15:00",
+   "celebrity": "Ryan Reynolds",
+   "article": "2026-12-15-15-00-ryan-reynolds.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4046,
+   "cache_read_tokens": 51047,
+   "cache_write_tokens": 27487,
+   "turns": 2,
+   "seconds": 27,
+   "cost_usd": 0.1574
   }
  ]
 }
