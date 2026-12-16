@@ -1077,6 +1077,71 @@
      "at": "2026-12-01T00:19:01+00:00"
     }
    ]
+  },
+  "5522": {
+   "at": "2026-12-16T03:13:30+00:00",
+   "post": "6b2201d7fe12fefa54257971",
+   "title": "Warren Buffett's will leaves millions to assistants and a bridge partner",
+   "link": "https://moduscarry.com/warren-buffett-will-2/",
+   "platforms": [
+    {
+     "platform": "pinterest",
+     "url": "https://www.pinterest.com/pin/236157574208997826/",
+     "at": "2026-12-16T03:13:30+00:00"
+    }
+   ]
+  },
+  "5520": {
+   "at": "2026-12-16T03:25:32+00:00",
+   "post": "6b2204aaf3f9248d34fa0d69",
+   "title": "Ryan Reynolds Revives Thor Mystery Days Before Doomsday",
+   "link": "https://moduscarry.com/ryan-reynolds-thor-mystery/",
+   "platforms": [
+    {
+     "platform": "pinterest",
+     "url": "https://www.pinterest.com/pin/236157574208997947/",
+     "at": "2026-12-16T03:25:32+00:00"
+    }
+   ]
+  },
+  "5518": {
+   "at": "2026-12-16T03:37:34+00:00",
+   "post": "6b22077c969d730470356f26",
+   "title": "Robert Pattinson Batman pick draws Chalamet's 'ego' jab",
+   "link": "https://moduscarry.com/robert-pattinson-batman-chalamet-ego/",
+   "platforms": [
+    {
+     "platform": "pinterest",
+     "url": "https://www.pinterest.com/pin/236157574208998084/",
+     "at": "2026-12-16T03:37:34+00:00"
+    }
+   ]
+  },
+  "5516": {
+   "at": "2026-12-16T03:49:37+00:00",
+   "post": "6b220a4e1d362a25ee6068ad",
+   "title": "Pedro Pascal and Robert Downey Jr. reunite at Doomsday premiere",
+   "link": "https://moduscarry.com/pedro-pascal-avengers-doomsday/",
+   "platforms": [
+    {
+     "platform": "pinterest",
+     "url": "https://www.pinterest.com/pin/236157574208998138/",
+     "at": "2026-12-16T03:49:37+00:00"
+    }
+   ]
+  },
+  "5514": {
+   "at": "2026-12-16T04:01:39+00:00",
+   "post": "6b220d2144c30cc94dc30749",
+   "title": "Hugh Jackman and Ryan Reynolds Face Live Fan Questions in Sydney",
+   "link": "https://moduscarry.com/hugh-jackman-sydney-audience-with/",
+   "platforms": [
+    {
+     "platform": "pinterest",
+     "url": "https://www.pinterest.com/pin/236157574208998199/",
+     "at": "2026-12-16T04:01:39+00:00"
+    }
+   ]
   }
  },
  "log": [
@@ -1148,8 +1213,14 @@
   "2026-11-30T23:42:02+00:00",
   "2026-11-30T23:54:24+00:00",
   "2026-12-01T00:06:54+00:00",
-  "2026-12-01T00:19:01+00:00"
+  "2026-12-01T00:19:01+00:00",
+  "2026-12-16T03:13:30+00:00",
+  "2026-12-16T03:25:32+00:00",
+  "2026-12-16T03:37:34+00:00",
+  "2026-12-16T03:49:37+00:00",
+  "2026-12-16T04:01:39+00:00"
  ],
- "missing": [],
- "error": "Zernio HTTP 403: "
+ "missing": [
+  "threads"
+ ]
 }
