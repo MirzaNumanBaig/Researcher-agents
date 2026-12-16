@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried Ted: Why She Said Yes to the Return"
 seo_description: "Amanda Seyfried Ted return explained: she and Jessica Barth reprise Sam and Tami-Lynn in the Peacock animated series, premiering 17 December."
 focus_keyword: "Amanda Seyfried Ted"
 permalink: "amanda-seyfried-ted-animated-series"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-16 09:00"
 celebrity: "Amanda Seyfried"
@@ -16,6 +16,15 @@ sources:
   - "https://comicbook.com/tv-shows/feature/ted-stars-amanda-seyfried-and-jessica-barth-talk-returning-for-new-animated-series-more/"
   - "https://www.gofugyourself.com/amanda-seyfried-is-doing-quick-promo-for-ted/"
 outlets_n: 3
+image: "images/2026-12-16-09-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried, actor, at the 2025 Toronto International Film Festival (TIFF) for the movie The Testament of Ann Lee ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._03_(cropped).jpg\" rel=\"noopener\">Sara Komatsu</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._03_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5526
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-16-09-00-amanda-seyfried-768x432.webp"
+wp_id: 5527
+wp_link: "https://moduscarry.com/amanda-seyfried-ted-animated-series-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

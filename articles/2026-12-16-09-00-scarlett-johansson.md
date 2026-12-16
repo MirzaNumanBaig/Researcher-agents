@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Paper Tiger: What She Told Vanity Fair"
 seo_description: "Scarlett Johansson Paper Tiger interview: she and Adam Driver reveal why they said yes, and what the Batman and X-Men jobs mean next."
 focus_keyword: "Scarlett Johansson Paper Tiger"
 permalink: "scarlett-johansson-paper-tiger"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-16 09:00"
 celebrity: "Scarlett Johansson"
@@ -16,6 +16,15 @@ sources:
   - "https://www.vanityfair.com/story/scarlett-johansson-and-adam-driver-paper-tiger-interview"
   - "https://www.thewrap.com/creative-content/movies/james-grays-paper-tiger-set-for-november-release-by-neon/"
 outlets_n: 2
+image: "images/2026-12-16-09-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/9363881948\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/9363881948\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5540
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-16-09-00-scarlett-johansson-768x432.webp"
+wp_id: 5541
+wp_link: "https://moduscarry.com/scarlett-johansson-paper-tiger-5/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

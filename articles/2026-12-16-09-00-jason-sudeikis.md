@@ -5,7 +5,7 @@ seo_title: "Jason Sudeikis Charlie Day Rom-Com Wraps Filming"
 seo_description: "Jason Sudeikis and Alison Brie lead Charlie Day's new rom-com It's Only a Love Story, now shot in LA. See the full cast and what's next."
 focus_keyword: "Jason Sudeikis Charlie Day"
 permalink: "jason-sudeikis-charlie-day-movie"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-16 09:00"
 celebrity: "Jason Sudeikis"
@@ -15,6 +15,15 @@ image_prompt: "A quiet film set at dusk with a director's chair, string lights a
 sources:
   - "https://www.comingsoon.net/movies/news/2246139-jason-sudeikis-alison-brie-more-a-listers-charlie-day-comedy-movie"
 outlets_n: 2
+image: "images/2026-12-16-09-00-jason-sudeikis.webp"
+image_alt: "Jason Sudeikis: Jason Sudeikis"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/52309209@N02/47346790961\" rel=\"noopener\">DannyB Photos</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://www.flickr.com/photos/52309209@N02/47346790961\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5528
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-16-09-00-jason-sudeikis-768x432.webp"
+wp_id: 5529
+wp_link: "https://moduscarry.com/jason-sudeikis-charlie-day-movie/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Wild Horse Nine Ending: How McDonagh Shot It Gently"
 seo_description: "The Wild Horse Nine ending was never re-cut, says Martin McDonagh. Hear how he and editor Mikkel Nielsen found the quiet final shot."
 focus_keyword: "Wild Horse Nine ending"
 permalink: "wild-horse-nine-ending"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-16 09:00"
 celebrity: "Martin McDonagh"
@@ -15,6 +15,15 @@ image_prompt: "A windswept grassy hillside on a remote island at dusk, wild hors
 sources:
   - "https://variety.com/2026/artisans/news/wild-horse-nine-martin-mcdonagh-mikkel-nielsen-editing-end-1236975426/"
 outlets_n: 3
+image: "images/2026-12-16-09-00-martin-mcdonagh.webp"
+image_alt: "Martin McDonagh: Martin McDonagh attends the \"Wild Horse Nine\" Screening during the 83rd Venice International Film Festival, at Sala Grande on September 03, 2026 in Venice, Italy"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Martin_McDonagh_Venice_Film_Festival.jpg\" rel=\"noopener\">Colleen Sturtevant</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Martin_McDonagh_Venice_Film_Festival.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5532
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-16-09-00-martin-mcdonagh-768x432.webp"
+wp_id: 5533
+wp_link: "https://moduscarry.com/wild-horse-nine-ending/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

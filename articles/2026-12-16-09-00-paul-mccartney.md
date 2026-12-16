@@ -5,7 +5,7 @@ seo_title: "Paul McCartney Interview: Loss, Lennon and Wings Revisited"
 seo_description: "A Paul McCartney interview with Terry Gross covers his mother's death, his bond with John Lennon and the start of Wings. Here's what he said."
 focus_keyword: "Paul McCartney interview"
 permalink: "paul-mccartney-interview"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-16 09:00"
 celebrity: "Paul McCartney"
@@ -16,6 +16,15 @@ sources:
   - "https://wmgk.com/2026/12/15/paul-mccartney-talks-about-loss-john-lennon-and-wings-in-onstage-interview/"
   - "https://957benfm.com/2026/12/15/paul-mccartney-talks-about-loss-john-lennon-and-wings-in-onstage-interview/"
 outlets_n: 2
+image: "images/2026-12-16-09-00-paul-mccartney.webp"
+image_alt: "Paul McCartney: John Lennon and Paul McCartney at Kennedy Airport."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Lennon-McCartney.JPG\" rel=\"noopener\">United Press International, photographer unknown</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Lennon-McCartney.JPG\" rel=\"noopener\">Public domain</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Lennon-McCartney.JPG\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5534
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-16-09-00-paul-mccartney-768x432.webp"
+wp_id: 5535
+wp_link: "https://moduscarry.com/paul-mccartney-interview/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

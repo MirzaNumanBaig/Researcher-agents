@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Doomsday premiere: kids say 'back to earth'"
 seo_description: "Chris Hemsworth at the Avengers: Doomsday premiere with Elsa Pataky says fatherhood changed his Thor. Read what he told E! News about his kids."
 focus_keyword: "Chris Hemsworth Doomsday premiere"
 permalink: "chris-hemsworth-doomsday-premiere"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-16 12:00"
 celebrity: "Chris Hemsworth"
@@ -15,6 +15,15 @@ image_prompt: "A glowing red carpet at night outside a Los Angeles cinema, with 
 sources:
   - "https://www.eonline.com/news/1438860/chris-hemsworth-elsa-pataky-do-date-night-at-avengers-doomsday-premiere"
 outlets_n: 1
+image: "images/2026-12-16-12-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/14616106198\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/14616106198\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5542
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-16-12-00-chris-hemsworth-768x432.webp"
+wp_id: 5543
+wp_link: "https://moduscarry.com/chris-hemsworth-doomsday-premiere/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
