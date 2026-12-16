@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-24",
-   "time": "2026-11-24T05:09:26+00:00",
-   "batch": "2026-11-24 14:00",
-   "celebrity": "Russell Brand",
-   "article": "2026-11-24-14-00-russell-brand.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 18,
-   "output_tokens": 8351,
-   "cache_read_tokens": 361269,
-   "cache_write_tokens": 34906,
-   "turns": 12,
-   "seconds": 54,
-   "cost_usd": 0.2594
-  },
-  {
-   "date": "2026-11-24",
    "time": "2026-11-24T05:11:31+00:00",
    "batch": "2026-11-24 14:00",
    "celebrity": "Ryan Gosling",
@@ -23999,6 +23983,22 @@
    "turns": 4,
    "seconds": 28,
    "cost_usd": 0.1608
+  },
+  {
+   "date": "2026-12-16",
+   "time": "2026-12-16T22:28:14+00:00",
+   "batch": "2026-12-17 06:00",
+   "celebrity": "Hugh Jackman",
+   "article": "2026-12-17-06-00-hugh-jackman.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3403,
+   "cache_read_tokens": 51247,
+   "cache_write_tokens": 27006,
+   "turns": 2,
+   "seconds": 23,
+   "cost_usd": 0.1491
   }
  ]
 }
