@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-24",
-   "time": "2026-11-24T05:27:17+00:00",
-   "batch": "2026-11-19 06:00",
-   "celebrity": "Pamela Anderson",
-   "article": "2026-11-19-06-00-pamela-anderson.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 988,
-   "cache_read_tokens": 78516,
-   "cache_write_tokens": 19602,
-   "turns": 6,
-   "seconds": 9,
-   "cost_usd": 0.0963
-  },
-  {
-   "date": "2026-11-24",
    "time": "2026-11-24T14:35:55+00:00",
    "batch": "2026-11-25 01:00",
    "celebrity": "Alexander Skarsg\u00e5rd",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 5,
    "cost_usd": 0.0804
+  },
+  {
+   "date": "2026-12-16",
+   "time": "2026-12-16T22:44:27+00:00",
+   "batch": "2026-12-17 06:00",
+   "celebrity": "Rebel Wilson",
+   "article": "2026-12-17-06-00-rebel-wilson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4120,
+   "cache_read_tokens": 62401,
+   "cache_write_tokens": 38900,
+   "turns": 2,
+   "seconds": 26,
+   "cost_usd": 0.206
   }
  ]
 }
