@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-24",
-   "time": "2026-11-24T04:58:49+00:00",
-   "batch": "2026-11-24 14:00",
-   "celebrity": "Nathan Fielder",
-   "article": "2026-11-24-14-00-nathan-fielder.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 14,
-   "output_tokens": 4638,
-   "cache_read_tokens": 254306,
-   "cache_write_tokens": 30591,
-   "turns": 10,
-   "seconds": 35,
-   "cost_usd": 0.1943
-  },
-  {
-   "date": "2026-11-24",
    "time": "2026-11-24T05:01:31+00:00",
    "batch": "2026-11-24 14:00",
    "celebrity": "Nicole Kidman",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 27,
    "cost_usd": 0.146
+  },
+  {
+   "date": "2026-12-16",
+   "time": "2026-12-16T22:20:34+00:00",
+   "batch": "2026-12-17 09:00",
+   "celebrity": "Warren Buffett",
+   "article": "2026-12-17-09-00-warren-buffett.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 3430,
+   "cache_read_tokens": 114970,
+   "cache_write_tokens": 24289,
+   "turns": 4,
+   "seconds": 29,
+   "cost_usd": 0.1563
   }
  ]
 }
