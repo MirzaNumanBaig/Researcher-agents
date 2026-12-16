@@ -1,0 +1,78 @@
+---
+title: "Robert Pattinson oral history: directors on his 'unpredictability'"
+description: "The Ringer's oral history of Robert Pattinson has directors explaining how a Twilight vampire became the next James Bond."
+seo_title: "Robert Pattinson Oral History: Why Directors Call Him Weird"
+seo_description: "A new Robert Pattinson oral history from The Ringer has Bong Joon-ho, Josh Safdie and others on how he went from Twilight to Bond. Read the details."
+focus_keyword: "Robert Pattinson oral history"
+permalink: "robert-pattinson-oral-history"
+status: pending
+wp_status: publish
+batch: "2026-12-17 06:00"
+celebrity: "Robert Pattinson"
+categories: ["Actors", "Movies"]
+tags: ["Robert Pattinson", "James Bond", "Denis Villeneuve"]
+image_prompt: "A dimly lit empty cinema with rows of red seats and a glowing projector beam cutting through dust, moody and cinematic"
+sources:
+  - "https://www.theringer.com/2026/12/16/movies/robert-pattinson-oral-history-twilight-good-time-dune-part-three-james-bond"
+  - "https://en.wikipedia.org/wiki/Robert_Pattinson"
+outlets_n: 2
+---
+
+**Quick summary**
+
+- The Ringer published a Robert Pattinson oral history on 16 December 2026, built from interviews with directors who have worked with him.
+- It describes him as "Hollywood's greatest working actor" at 40.
+- The piece says Amazon MGM Studios and director Denis Villeneuve cast him as the new James Bond last month.
+- Directors including Bong Joon-ho, Josh Safdie and Robert Eggers credit his unpredictability.
+
+A new Robert Pattinson oral history from The Ringer, published on 16 December 2026, asks how the actor went from a teenage vampire to the next James Bond. The answer, according to the directors it quotes, is that he keeps choosing the strange option.
+
+## The year Robert Pattinson is having
+
+[Robert Pattinson](https://en.wikipedia.org/wiki/Robert_Pattinson) has had a crowded 2026, according to [The Ringer](https://www.theringer.com/2026/12/16/movies/robert-pattinson-oral-history-twilight-good-time-dune-part-three-james-bond). He played a Boston museum curator in The Drama, the Greek schemer Antinous in The Odyssey, and the To Catch a Predator host [Chris Hansen](https://en.wikipedia.org/wiki/Chris_Hansen) in Primetime. He also appears as Scytale in Dune: Part Three.
+
+Then came the biggest piece of news. The Ringer reports that last month Amazon MGM Studios and director [Denis Villeneuve](https://en.wikipedia.org/wiki/Denis_Villeneuve) officially cast him as the new [James Bond](https://en.wikipedia.org/wiki/James_Bond).
+
+Primetime has also done well on the numbers in our records. It was made for a reported US$14.5 million and has grossed US$64.2 million, with an 86% Rotten Tomatoes score.
+
+So what do the people who hired him say?
+
+## What the directors say
+
+The Ringer opens with a story from the making of Good Time in 2016. Director [Josh Safdie](https://en.wikipedia.org/wiki/Josh_Safdie) says Pattinson once gave an Uber driver in New York a fake name and a generic American accent, and the driver never worked out who was in the back seat. "He's able to kind of shape-shift," Safdie says.
+
+[Robert Eggers](https://en.wikipedia.org/wiki/Robert_Eggers), who directed him in The Lighthouse, says Pattinson "understands the irony of how ridiculous it is to just be a person." [Mike Newell](https://en.wikipedia.org/wiki/Mike_Newell_(director)), who directed him in Harry Potter and the Goblet of Fire, says he could have kept playing handsome leads, but his audience would have shrunk. Instead, Newell says, "he starts to make extraordinary choices."
+
+[Bong Joon-ho](https://en.wikipedia.org/wiki/Bong_Joon_Ho), who directed Mickey 17, puts it in one word: unpredictability. "He always shatters our expectations," he says through a translator.
+
+Pattinson's own line, from 2017, is quoted too: "I don't really have a comfort zone."
+
+## From Twilight to Bond
+
+The oral history also goes back to the beginning. [Catherine Hardwicke](https://en.wikipedia.org/wiki/Catherine_Hardwicke), who directed Twilight, recalls a reading where about 500 girls started screaming at the mere mention of "Edward", before any actor had been chosen. Finding someone to live up to that was her big challenge.
+
+Bong compares his rough edge and sense of solitude to [Steve McQueen](https://en.wikipedia.org/wiki/Steve_McQueen), and his sensitive eyes to [David Hemmings](https://en.wikipedia.org/wiki/David_Hemmings) in Blow-Up. Villeneuve says he needed someone with a "Machiavellian, hypnotic glint" for Scytale.
+
+## Johansson wants a reunion
+
+Separately, People reported on 16 December that [Scarlett Johansson](https://en.wikipedia.org/wiki/Scarlett_Johansson) has talked about The Batman sequel and said she has wanted to work with Pattinson "for a long time". We could not open that article, so only its headline is cited here.
+
+## What happens next
+
+Pattinson's next release is The Take, directed by Fernando Meirelles with Daisy Edgar-Jones, due on 15 January 2027. For more, see [our Robert Pattinson coverage](https://moduscarry.com/tag/robert-pattinson/) and our earlier piece on [Pattinson on The Take and Bond](https://moduscarry.com/robert-pattinson-the-take-2/).
+
+## Frequently asked questions
+
+### What is The Ringer's Robert Pattinson oral history?
+It is a feature published on 16 December 2026 that collects comments from directors who have worked with Robert Pattinson, tracing his career from Twilight to Bond.
+
+### Who has cast Robert Pattinson as James Bond?
+According to The Ringer, Amazon MGM Studios and director Denis Villeneuve officially cast him last month.
+
+### When is Robert Pattinson's next film out?
+The Take, directed by Fernando Meirelles, is listed for release on 15 January 2027.
+
+## Sources
+
+- [The Ringer: the oral history of Robert Pattinson](https://www.theringer.com/2026/12/16/movies/robert-pattinson-oral-history-twilight-good-time-dune-part-three-james-bond)
+- [Robert Pattinson on Wikipedia](https://en.wikipedia.org/wiki/Robert_Pattinson)
