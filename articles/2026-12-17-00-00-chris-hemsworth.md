@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Doomsday training: 'I got too big'"
 seo_description: "Chris Hemsworth Doomsday training changed after he got 'too big' for Thor. He also reunited with old friends and narrated a WWE promo."
 focus_keyword: "Chris Hemsworth Doomsday training"
 permalink: "chris-hemsworth-doomsday-training"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-17 00:00"
 celebrity: "Chris Hemsworth"
@@ -17,6 +17,15 @@ sources:
   - "https://ca.style.yahoo.com/chris-hemsworth-reunited-old-friends-070000825.html"
   - "https://sports.yahoo.com/wrestling/articles/marvel-thor-star-chris-hemsworth-162755424.html"
 outlets_n: 4
+image: "images/2026-12-17-00-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/14615968870\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/14615968870\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5545
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-17-00-00-chris-hemsworth-768x432.webp"
+wp_id: 5546
+wp_link: "https://moduscarry.com/chris-hemsworth-doomsday-training/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
