@@ -25,6 +25,7 @@ wp_id: 5541
 wp_link: "https://moduscarry.com/scarlett-johansson-paper-tiger-5/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

@@ -25,6 +25,7 @@ wp_id: 5535
 wp_link: "https://moduscarry.com/paul-mccartney-interview/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

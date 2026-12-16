@@ -24,6 +24,7 @@ wp_id: 5529
 wp_link: "https://moduscarry.com/jason-sudeikis-charlie-day-movie/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
