@@ -12,6 +12,12 @@
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ITUJwdm9leWhnYk9lbmhYZmxNOUt1MUZGQ1JKQmN3QmFYcTJ1c0ZLTU1kQzVXbVVQNmRNVmgxNllTRF9PMUFQQ1c0RXVtNEZWVTlBWkh0LVJZYVozUzVzT1BGd2Y4ajNCZXFQOU5WUXhXQnhXcDZINDdB?oc=5",
           "article_url": "https://uk.news.yahoo.com/katy-perry-unveils-bold-micro-181335808.html",
           "image": "https://s.yimg.com/lo/mysterio/api/4518aac09ae778144893a1087a5be9bce4b8ab2b92657993c4c804984a2496a0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finstyle_846%2Ff778a2f0c33e5f23f793dc2699c5625e.jpg"
+        },
+        {
+          "source": "InStyle",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNVlXdXVxeEhQZmNqZFc3MVVGNUN5WFg1UUVlb2s4eDhNZWpIdVIyMEd6a3ZJY1RETXFqS09xMFd6dFppRFE4T1ZPakRGYkE5T2FKNkdfNk96X01DRFlfM2cwZWRRQ21NeWhRMldFQzItZDI5UVVxZFNzTXg2TVItbWtXN3d1UQ?oc=5",
+          "article_url": "",
+          "image": ""
         }
       ],
       "image": "https://s.yimg.com/lo/mysterio/api/4518aac09ae778144893a1087a5be9bce4b8ab2b92657993c4c804984a2496a0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finstyle_846%2Ff778a2f0c33e5f23f793dc2699c5625e.jpg",
@@ -32,5 +38,31 @@
       "image": "",
       "image_source": ""
     }
-  ]
+  ],
+  "google_trends": {
+    "searches": [
+      "katy perry"
+    ],
+    "countries": [
+      "Canada"
+    ],
+    "approx_searches": 500,
+    "headlines": [
+      {
+        "title": "Katy Perry’s Partner Justin Trudeau Breaks Silence on the Russell Brand Case",
+        "url": "https://parade.com/news/katy-perrys-partner-justin-trudeau-breaks-silence-on-the-russell-brand-case",
+        "source": "Parade Magazine"
+      },
+      {
+        "title": "Katy Perry fears Russell Brand marriage will wreck future with Justin Trudeau – his reaction is telling",
+        "url": "https://heatworld.com/celebrity/news/katy-perry-fears-russell-brand-marriage-will-wreck-future-with-justin-trudeau-his-reaction-is-telling/",
+        "source": "Heatworld"
+      },
+      {
+        "title": "Katy Perry Allegedly Dragging Feet On Coughing Up $4 Million Owed on Home Sale",
+        "url": "https://www.tmz.com/2026/12/15/katy-perry-allegedly-still-owes-4-million-on-home-sale/",
+        "source": "TMZ"
+      }
+    ]
+  }
 }
