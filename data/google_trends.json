@@ -1,198 +1,101 @@
 {
- "updated": "2026-12-16T16:03:51+00:00",
+ "updated": "2026-12-16T17:22:00+00:00",
  "terms": [
   {
-   "term": "psg vs mamelodi sundowns",
+   "term": "adelaide strikers vs sydney thunder standings",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 10000,
+   "news": [
+    {
+     "title": "BBL previews: Stokes vs Warner to start Strikers, Thunder seasons",
+     "url": "https://www.cricinfo.com/story/bbl-previews-ben-stokes-vs-david-warner-to-start-adelaide-strikers-sydney-thunder-seasons-1566504",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "Full Highlights: Sydney Thunder vs Adelaide Strikers | BBL 2026-27",
+     "url": "https://www.cricbuzz.com/cricket-videos/224414/syt-vs-ads-3rd-match-long-highlights",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "Cameron Bancroft and David Warner combine for 71-run partnership in Sydney Thunder’s opening BBL game",
+     "url": "https://thewest.com.au/sport/cricket/cameron-bancroft-and-david-warner-combine-for-71-run-partnership-in-sydney-thunders-opening-bbl-game-c-23309133",
+     "source": "The West Australian"
+    }
+   ]
+  },
+  {
+   "term": "trusselsvurdering",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "FE advarer: Rusland planlægger likvideringer i Europas forsvarsindustri",
+     "url": "https://www.dr.dk/nyheder/indland/fe-advarer-rusland-planlaegger-likvideringer-i-europas-forsvarsindustri",
+     "source": "dr.dk"
+    },
+    {
+     "title": "Truslerne mod Danmark skærpes: Én rammer direkte dansk kerneværdi",
+     "url": "https://jyllands-posten.dk/international/ECE19926332/fe-ny-udvikling-forstaerker-trusler-mod-danmark-og-lige-nu-har-fjenden-en-fordel/",
+     "source": "Jyllandsposten"
+    },
+    {
+     "title": "Risikoen for militært angreb fra Rusland stiger, vurderer FE",
+     "url": "https://nyheder.tv2.dk/live/samfund/2026-09-24-truslen-fra-rusland-oeges/risikoen-for-militaert-angreb-fra-rusland-stiger-vurderer-fe?entry=d713cef0-8043-4c7e-9f60-eadb383217e8",
+     "source": "tv2.dk"
+    }
+   ]
+  },
+  {
+   "term": "psg",
    "countries": [
     "Australia",
     "UK",
     "Canada"
    ],
-   "traffic": 10000,
+   "traffic": 1000,
    "news": [
     {
-     "title": "Intercontinental Cup: Luis Enrique sends PSG warning over 'surprise' finalists",
-     "url": "https://www.espn.com.au/football/story/_/id/50791035/intercontinental-cup-final-2026-psg-mamelodi-sundowns",
-     "source": "ESPN"
+     "title": "Combien va toucher le PSG en cas de victoire à la Coupe intercontinentale ?",
+     "url": "https://www.lequipe.fr/Football/Actualites/Combien-va-toucher-le-psg-en-cas-de-victoire-a-la-coupe-intercontinentale/1751275",
+     "source": "L'Équipe"
     },
+    {
+     "title": "DIRECT. PSG-Mamelodi Sundowns: un modèle de but qui lance Paris au meilleur moment",
+     "url": "https://rmcsport.bfmtv.com/football/coupe-intercontinentale/direct-psg-mamelodi-sundowns-suivez-la-finale-de-la-coupe-intercontinentale-en-live_LS-202612160355.html",
+     "source": "RMC Sport"
+    },
+    {
+     "title": "La presse sud-africaine rêve d’un exploit historique contre le PSG, l’Europe stupéfaite par Rayan Cherki",
+     "url": "https://www.footmercato.net/a3776110691701168500-la-presse-sud-africaine-reve-dun-exploit-historique-contre-le-psg-leurope-stupefaite-par-rayan-cherki",
+     "source": "Foot Mercato"
+    }
+   ]
+  },
+  {
+   "term": "psg vs mamelodi sundowns",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 1000,
+   "news": [
     {
      "title": "Paris Saint-Germain vs Mamelodi Sundowns: FIFA Intercontinental Cup stats & head-to-head",
      "url": "https://www.bbc.com/sport/football/live/crz9d77wkvyxt",
      "source": "BBC"
     },
     {
-     "title": "PSG vs Mamelodi Sundown LIVE: FIFA Intercontinental Cup Final",
+     "title": "PSG vs Mamelodi Sundowns LIVE: FIFA Intercontinental Cup Final",
      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final",
      "source": "Al Jazeera"
-    }
-   ]
-  },
-  {
-   "term": "oksekød",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 5000,
-   "news": [
-    {
-     "title": "Oksekød tilbagekaldes fra supermarkeder",
-     "url": "https://nyheder.tv2.dk/samfund/2026-12-16-oksekoed-tilbagekaldes-fra-supermarkeder",
-     "source": "tv2.dk"
     },
     {
-     "title": "Oksekød tilbagekaldes – risiko for små stykker blå plast | Samfund | Nyheder",
-     "url": "https://www.bt.dk/samfund/oksekoed-tilbagekaldes--risiko-for-smaa-stykker-blaa-plast?gaa_at=eafs&gaa_n=AWgc1ePMMhQIknbfYnNdUG8NI2Jgej-UVCDSsGegU9TGwerH-xHxcgFYu-En&gaa_ts=6b22b8be&gaa_sig=9t_nDfJHAxEM20AL9MVi6HxGgl5D_yqlss-auOz8S49To0hkoDj8QOqOtkLGhEGRtkvimLyfevni5lFQundyjg%3D%3D",
-     "source": "B.T."
-    },
-    {
-     "title": "Tilbagekalder oksekød efter chokfund",
-     "url": "https://ekstrabladet.dk/nyheder/samfund/tilbagekalder-oksekoed-efter-chokfund/11386496",
-     "source": "Ekstra Bladet"
-    }
-   ]
-  },
-  {
-   "term": "dunith wellalage",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 5000,
-   "news": [
-    {
-     "title": "Ball by Ball Commentary & Live Score - IND vs SL, 2nd ODI",
-     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/ball-by-ball-commentary",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "Ind vs SL, 2nd ODI Live: Hasaranga's 35-ball fifty puts India under pressure",
-     "url": "https://www.rediff.com/sports/commentary/2026/dec/16/liveupdates.htm",
-     "source": "Rediff.com"
-    },
-    {
-     "title": "IND vs SRI: India vs Sri Lanka, 2nd ODI, 16 Dec 2026 – Commentary | Sri Lanka in India 2026/27 | Match Centre",
-     "url": "https://www.bcci.tv/matches/ee1fba4f-cc43-4e48-bdfb-82ebed42b075/india-vs-sri-lanka/commentary",
-     "source": "BCCI"
-    }
-   ]
-  },
-  {
-   "term": "grand theft auto vi",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "How to Start Both No Flushers Quests in GTA 6",
-     "url": "https://www.vice.com/en/article/gta-6-no-flushers-quests-how-to-start/",
-     "source": "VICE"
-    },
-    {
-     "title": "GTA 6: All 15 No Flusher Tags and How to Get Andrew Node’s Thrax",
-     "url": "https://space4games.com/en/games-en/gta-6-andrew-nodes-thrax-no-flusher-locations/",
-     "source": "space4games"
-    },
-    {
-     "title": "All 10 No Flusher Tag Locations in GTA 6 and How to Find Andrew Node’s Thrax",
-     "url": "https://www.gtaboom.com/gta-6-no-flusher-locations-andrew-nodes-thrax-1a99",
-     "source": "GTA BOOM"
-    }
-   ]
-  },
-  {
-   "term": "josh rock",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "World Darts Championship: Kevin Doets, Josh Rock, Raymond van Barneveld, Luke Humphries all in first-round action at Alexandra Palace",
-     "url": "https://www.skysports.com/darts/live-blog/13623759/world-darts-championship-kevin-doets-josh-rock-raymond-van-barneveld-luke-humphries-all-in-first-round-action-at-alexandra-palace",
-     "source": "Sky Sports"
-    },
-    {
-     "title": "World Darts Championship Day Six Tips: Back Humphries in Cool 8/1 treble & big 16/1 afternoon Acca",
-     "url": "https://betting.betfair.com/other-sports/darts/2027-world-darts-championship-daily-betting-tips-day-six-wednesday-preview-predictions-best-bets-141226-1063.html",
-     "source": "Betfair"
-    },
-    {
-     "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
-     "url": "https://www.pdc.tv/news/2026/december/15/2026-27-paddy-power-world-darts-championship---day-five-latest/",
-     "source": "PDC"
-    }
-   ]
-  },
-  {
-   "term": "al-fayha vs al-nassr",
-   "countries": [
-    "UK",
-    "Canada"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Al Fayha vs Al Nassr: Saudi Pro League stats & head-to-head",
-     "url": "https://www.bbc.co.uk/sport/football/live/cre3dqlegepwt",
-     "source": "BBC"
-    },
-    {
-     "title": "Cristiano Ronaldo learns new kick-off times for three 2027 Al-Nassr Saudi Pro League fixtures after seeing ...",
-     "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-learns-new-kick-off-times-for-three-2027-al-nassr-saudi-pro-league-fixtures-after-seeing-al-fayha-clash-brought-forward/",
-     "source": "World Soccer Talk"
-    },
-    {
-     "title": "Al Fayha - Al Nassr Live - Saudi Arabian Premier League: Football Scores & Highlights - 16/12/2026",
-     "url": "https://www.tntsports.co.uk/football/saudi-arabian-premier-league/2026-2027/al-fayha-al-nassr_mtc21923597/live.shtml",
-     "source": "TNT Sports"
-    }
-   ]
-  },
-  {
-   "term": "vaksine",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Høgre-politikar reagerer på vaksine-forlenging: – Sabotasje",
-     "url": "https://www.nrk.no/artikkel/hogre-politikar-reagerer-pa-vaksine-forlenging-sabotasje-1536162",
-     "source": "NRK"
-    },
-    {
-     "title": "Norge fortsetter med HPV-vaksinen Cervarix enda ett år",
-     "url": "https://www.aftenposten.no/norge/i/vkOrLm/norge-fortsetter-med-hpv-vaksinen-cervarix-enda-ett-aar",
-     "source": "Aftenposten"
-    },
-    {
-     "title": "GSKs HPV-vaksine skal ut av markedet",
-     "url": "https://medwatch.no/nyheter/legemidler_biotek/article19923910.ece",
-     "source": "MEDWATCH.no"
-    }
-   ]
-  },
-  {
-   "term": "thomas kristensen",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Efter chokfyring: Fjernet fra Mikkel Hansen-foredrag | Håndbold | Sport",
-     "url": "https://www.bt.dk/haandbold/efter-chokfyring-fjernet-fra-mikkel-hansen-foredrag?gaa_at=eafs&gaa_n=AWgc1eOz80uCMXWjPRYoIoB784MfuJnmUt-WFdqPcRn9imYH6zNFHQaIAyXF&gaa_ts=6b22b89c&gaa_sig=Rq9gMTOLUaiJzihU5blZZ6y95YyANvFQzMNQIZAuqn5Kn7kg7mvki9fo0CNHsWIEjEhLTRLpUeNQeOiPfTnHGQ%3D%3D",
-     "source": "B.T."
-    },
-    {
-     "title": "TV 2-bombe: 'Har snakket med ham'",
-     "url": "https://ekstrabladet.dk/sport/haandbold/morten-ankerdal-efter-fyring-vi-snakker-selvfoelgelig-sammen/11385564",
-     "source": "Ekstra Bladet"
-    },
-    {
-     "title": "Aflyser med Thomas Kristensen fra TV2 efter bombe: - Det eneste rigtige at gøre",
-     "url": "https://jv.dk/esbjerg/musikhus-aflyser-med-thomas-kristensen-fra-tv2-det-eneste-rigtige-at-goere",
-     "source": "JydskeVestkysten"
+     "title": "PSG prepare to defend Intercontinental Cup crown",
+     "url": "https://www.news.com.au/sport/psg-prepare-to-defend-intercontinental-cup-crown/video/6dce50b1b36b7475dcdedd574c31cef0",
+     "source": "News.com.au"
     }
    ]
   },
@@ -221,410 +124,189 @@
    ]
   },
   {
-   "term": "secret wars release date",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Secret Wars Directors Reveal If Doomsday Response Will Change the Next MCU Movie [EXCLUSIVE]",
-     "url": "https://comicbook.com/movies/news/secret-wars-directors-reveal-if-doomsday-response-will-change-the-next-mcu-movie-exclusive/",
-     "source": "ComicBook.com"
-    },
-    {
-     "title": "Joe Russo Explains How Connected Secret Wars Will Be to Avengers: Doomsday",
-     "url": "https://www.cbr.com/joe-russo-explains-direct-secret-wars-connection-avengers-doomsday/",
-     "source": "Comic Book Resources"
-    },
-    {
-     "title": "Avengers: Doomsday directors say they expect fan backlash: ‘We know where the controversy will lie’",
-     "url": "https://www.independent.co.uk/arts-entertainment/films/news/avengers-doomsday-joe-russo-secret-wars-script-b3102738.html",
-     "source": "The Independent"
-    }
-   ]
-  },
-  {
-   "term": "liverpool vs bournemouth",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Liverpool vs Bournemouth: League Cup stats & head-to-head",
-     "url": "https://www.bbc.co.uk/sport/football/live/ckj0532ndnrpt",
-     "source": "BBC"
-    },
-    {
-     "title": "LFC injury update: Virgil van Dijk, Ryan Gravenberch and Wataru Endo",
-     "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
-     "source": "Liverpool FC"
-    },
-    {
-     "title": "Liverpool desperate for win but stars need rest — Iraola faces juggling act",
-     "url": "https://www.thetimes.com/sport/football/article/andoni-iraola-florian-wirtz-alexander-isak-liverpool-bournemouth-qhpxq8t57",
-     "source": "The Times"
-    }
-   ]
-  },
-  {
-   "term": "henrik kristoffersen",
+   "term": "smitte",
    "countries": [
     "Norway"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "Aamodt slår alarm om Henrik Kristoffersen: – Fundamentalt feil",
-     "url": "https://www.tv2.no/sport/slar-alarm-aldri-sett-ham-sa-svak/19540804/",
-     "source": "TV 2"
+     "title": "Bakterieutbrot på sjukehuset kan vare i årevis",
+     "url": "https://www.nrk.no/artikkel/bakterieutbrot-pa-sjukehuset-kan-vare-i-arevis-1536044",
+     "source": "NRK"
     },
     {
-     "title": "Skadesmell og formsvikt for alpinistene: –⁠ Bekymret for VM",
-     "url": "https://www.vg.no/sport/i/kM3JEB/skadesmell-og-formsvikt-for-alpinistene-bekymret-for-vm",
-     "source": "VG"
+     "title": "Smitten øker kraftig",
+     "url": "https://www.smp.no/nyheter/n/AR3drE/mange-nye-smittetilfeller-ved-snr",
+     "source": "smp.no"
     },
     {
-     "title": "Se stjernenes hilsninger: «Dette er tøft, men du er tøffest»",
-     "url": "https://www.opp.no/nyheter/n/JnE1lm/dette-er-toeft-men-du-er-toeffest",
-     "source": "opp.no"
+     "title": "Utbruddet på SNR: Nye tiltak",
+     "url": "https://www.rbnett.no/nyheter/n/Xo6q6B/utbruddet-paa-snr-tester-regelmessig",
+     "source": "rbnett.no"
     }
    ]
   },
   {
-   "term": "trusselsvurdering",
+   "term": "ild",
    "countries": [
     "Denmark"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "FE i ny risikovurdering: Truslen fra Rusland stiger i Østersøen",
-     "url": "https://www.dr.dk/nyheder/indland/fe-i-ny-risikovurdering-truslen-fra-rusland-stiger-i-oestersoeen",
-     "source": "dr.dk"
+     "title": "42-årig dømt: Satte ild til campingvogn mens hemmelig elsker var i den",
+     "url": "https://www.tv2fyn.dk/nyborg/satte-ild-campingvogn-mens-hemmelig-elsker-var-i-den-77d29",
+     "source": "TV 2 Fyn"
     },
     {
-     "title": "Risikoen for militært angreb fra Rusland stiger, vurderer FE",
-     "url": "https://nyheder.tv2.dk/live/samfund/2026-09-24-truslen-fra-rusland-oeges/risikoen-for-militaert-angreb-fra-rusland-stiger-vurderer-fe?entry=d713cef0-8043-4c7e-9f60-eadb383217e8",
-     "source": "tv2.dk"
+     "title": "Beboer var i livsfare: 37-årig satte ild til trappeopgang",
+     "url": "https://www.tv2nord.dk/broenderslev/37-arig-satte-ild-til-trappeopgang-063de",
+     "source": "TV2 Nord"
     },
     {
-     "title": "FE-chef: Ny udvikling forstærker trusler mod Danmark, og lige nu har fjenden en fordel",
-     "url": "https://jyllands-posten.dk/international/ECE19926332/fe-ny-udvikling-forstaerker-trusler-mod-danmark-og-lige-nu-har-fjenden-en-fordel/",
-     "source": "Jyllandsposten"
+     "title": "- Min kæreste råber til mig, at jeg skal ringe 112",
+     "url": "https://www.tv2east.dk/odsherred/niels-peter-slog-alarm-da-nedlagt-virksomhed-brod-i-flammer-94f4a",
+     "source": "TV2 ØST"
     }
    ]
   },
   {
-   "term": "games",
+   "term": "samuel montembeault",
    "countries": [
     "Canada"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "Electronic Arts-Savvy Games Merger Under New Company, Andrew Wilson CEO",
-     "url": "https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095/",
-     "source": "Variety"
+     "title": "Le mystère Montembeault continue de planer",
+     "url": "https://www.tvasports.ca/article/le-mystere-montembeault-continue-de-planer-2034712082",
+     "source": "TVA Sports"
     },
     {
-     "title": "Saudi’s PIF to Unite EA and Savvy to Create Video Game Giant",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-s-pif-to-unite-ea-and-savvy-to-create-video-game-giant",
-     "source": "Bloomberg.com"
+     "title": "Triste nouvelle pour Samuel Montembeault chez les Red Wings",
+     "url": "https://www.rumeursdetransaction.com/equipe-lnh/canadiens-de-montreal/triste-nouvelle-pour-samuel-montembeault-chez-les-red-wings",
+     "source": "Rumeurs de Transaction"
     },
     {
-     "title": "Electronic Arts Merging With Saudi Arabia’s Savvy Games",
-     "url": "https://deadline.com/2026/12/electronic-arts-merging-saudi-savvy-entertainment-1237251996/",
-     "source": "Deadline"
+     "title": "L'énigmatique situation de Samuel Montembeault à Detroit",
+     "url": "https://www.habsolumentfan.com/canadiens/lenigmatique-situation-de-samuel-montembeault-a-detroit",
+     "source": "HabsolumentFan"
     }
    ]
   },
   {
-   "term": "big bash league",
+   "term": "l'ia pour tous",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Littératie numérique et intelligence artificielle | Ottawa lance un cours sur l’IA gratuit et accessible à tous",
+     "url": "https://www.lapresse.ca/affaires/techno/2026-12-15/litteratie-numerique-et-intelligence-artificielle/ottawa-lance-un-cours-sur-l-ia-gratuit-et-accessible-a-tous.php",
+     "source": "La Presse"
+    },
+    {
+     "title": "«On est passé à côté d'une occasion en or d'utiliser l'IA pour expliquer l'IA»",
+     "url": "https://www.985fm.ca/audio/822425/on-est-passe-a-cote-d-une-occasion-en-or-d-utiliser-l-ia-pour-expliquer-l-ia",
+     "source": "98.5 Montréal"
+    },
+    {
+     "title": "LIA : quand l’intelligence artificielle débarque chez toi | DEHORS 2026",
+     "url": "https://ici.radio-canada.ca/jeunesse/maj/2307372/dehors-revue-annee-sketch-intelligence-artificielle",
+     "source": "Radio-Canada"
+    }
+   ]
+  },
+  {
+   "term": "al-fayha vs al-nassr",
    "countries": [
     "Australia"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Seifert returns from ILT20 | BBL Squad Update",
-     "url": "https://www.sydneysixers.com.au/news/4623381/seifert-returns-from-ilt20-bbl-squad-update",
-     "source": "Sydney Sixers"
+     "title": "Licensable picture: Saudi Pro League - Al Fayha v Al Nassr",
+     "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-fayha-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxQkdPOEg",
+     "source": "Reuters Connect"
     },
     {
-     "title": "Edwards, Philippe fire as Sixers topple the Heat",
-     "url": "https://www.cricket.com.au/news/4624074/brisbane-heat-v-sydney-sixers-big-bash-league-bbl16-match-2-report-scores-highlights-philippe-edwards",
-     "source": "cricket.com.au"
+     "title": "Licensable picture: Thailand holds royal cremation rites for Queen Mother Sirikit a year after her death",
+     "url": "https://www.reutersconnect.com/item/thailand-holds-royal-cremation-rites-for-queen-mother-sirikit-a-year-after-her-death/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjQ5UEFaNUpVTw",
+     "source": "Reuters Connect"
     },
     {
-     "title": "Edwards equals BBL record with 15 ball half-ton!",
-     "url": "https://www.theaustralian.com.au/sport/cricket/edwards-equals-bbl-record-with-15-ball-halfton/video/1e2a2c2cac865119ff136f6ec4e8cb4a",
-     "source": "The Australian"
+     "title": "Licensable picture: A drone view shows Davos ahead of the WEF",
+     "url": "https://www.reutersconnect.com/item/a-drone-view-shows-davos-ahead-of-the-wef/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlo4UEE0MlZMRg",
+     "source": "Reuters Connect"
     }
    ]
   },
   {
-   "term": "sonny baker",
+   "term": "illegal dumping",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "IPL auction: Ben Stokes signed & Sonny Baker most expensive England player",
-     "url": "https://www.bbc.com/sport/cricket/articles/cmz9d824x33vo",
-     "source": "BBC"
+     "title": "400-tonne mountain of rubbish dumped on London Green Belt land as man arrested",
+     "url": "https://www.standard.co.uk/news/london/fly-tip-woodford-green-redbridge-illegal-waste-b1309236.html",
+     "source": "London Evening Standard"
     },
     {
-     "title": "DC’s IPL Auction Review: Baker & Beardman to solve Delhi’s pace woes?",
-     "url": "https://m.cricbuzz.com/cricket-videos/224482/dcs-ipl-auction-review-baker-beardman-to-solve-delhis-pace-woes",
-     "source": "Cricbuzz"
+     "title": "Fly-tippers dump 400 tonne mountain of rubbish in woodland as man arrested",
+     "url": "https://www.lbc.co.uk/article/fly-tippers-dump-400-tonnes-rubbish-5HjdpZ9_2/",
+     "source": "LBC"
     },
     {
-     "title": "Fast-rising Sonny Baker becomes IPL’s most expensive England player",
-     "url": "https://www.theguardian.com/sport/2026/dec/16/england-sonny-baker-signed-delhi-capitals-ipl-auction-cricket",
-     "source": "The Guardian"
+     "title": "Fly-Tippers Dump 400 Tonnes of Waste in Redbridge Woodland",
+     "url": "https://demokratis.co.id/en/redbridge-woodland-illegal-dumping",
+     "source": "Demokratis.co.id"
     }
    ]
   },
   {
-   "term": "adresseavisen",
+   "term": "cinema",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "BFI announces Islands in the Light: The Tides of Caribbean Cinema – a “major” new season",
+     "url": "https://britishcinematographer.co.uk/bfi-announces-islands-in-the-light/",
+     "source": "British Cinematographer"
+    },
+    {
+     "title": "BFi puts ‘Caribbean Cinema’ in focus",
+     "url": "https://www.voice-online.co.uk/entertainment/2026/12/16/bfi-puts-caribbean-cinema-in-focus/",
+     "source": "The Voice Online"
+    },
+    {
+     "title": "BFI Showcases Caribbean Cinema in Major Film Season",
+     "url": "https://demokratis.co.id/en/bfi-caribbean-cinema-season",
+     "source": "Demokratis.co.id"
+    }
+   ]
+  },
+  {
+   "term": "hashim abdi",
    "countries": [
     "Norway"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Busskø i Trondheim: – Står omtrent stille",
-     "url": "https://www.adressa.no/nyheter/trondheim/i/2v3VV4/busskoe-i-trondheim-staar-omtrent-stille",
-     "source": "adressa.no"
+     "title": "Ap-politiker anklages for «brunbeising» etter Facebook-innlegg",
+     "url": "https://www.vg.no/nyheter/i/4EzBxo/innvandrings-debatt-anklages-for-brunbeising",
+     "source": "VG"
     },
     {
-     "title": "Midtbyen, Buss | Store bussforsinkelser i sentrum: – Det er kaos stort sett hver dag",
-     "url": "https://www.nidaros.no/store-bussforsinkelser-i-sentrum-det-er-kaos-stort-sett-hver-dag/s/80-113-66371",
-     "source": "Nidaros"
-    },
-    {
-     "title": "Busskaos i Midtbyen: – Har ikke rørt på seg på 10 minutter",
-     "url": "https://www.nidaros.no/busskaos-i-midtbyen-har-ikke-rort-seg-pa-10-minutter/s/80-113-66311",
-     "source": "Nidaros"
-    }
-   ]
-  },
-  {
-   "term": "tennis",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "ATP: Landaluce lands Next Gen Finals accolade",
-     "url": "https://www.rolandgarros.com/en-us/article/atp-next-gen-finals-martin-landaluce-victory-title-future-career",
-     "source": "Roland Garros"
-    },
-    {
-     "title": "Tennis Mailbag: Was a Star Born at the 2026 Next Gen ATP Finals?",
-     "url": "https://www.si.com/tennis/tennis-mailbag-was-star-born-2026-next-gen-atp-finals",
-     "source": "Sports Illustrated"
-    },
-    {
-     "title": "Martin Landaluce has a prediction he’s certain will come true about Darwin Blanch after winning the Next Gen Finals",
-     "url": "https://sports.yahoo.com/tennis/articles/martin-landaluce-message-darwin-blanch-183000510.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "term": "årgang 0",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "'Årgang 0'-Stephanie afslører: Afvist af 'Paradise Hotel' | Danske kendte | Underholdning",
-     "url": "https://www.bt.dk/danske-kendte/aargang-0-stephanie-afsloerer-afvist-af-paradise-hotel?gaa_at=eafs&gaa_n=AWgc1eMyhJifenoWLVbo_lHcxZ8YBa6Z8ISTyK8g1tt7BvDvGKM8PxFBVbHe&gaa_ts=6b22b75c&gaa_sig=IIJ50NYpLOfuACHfF36FAmZgllCOe3d0CiMetOEdb9digOWjYzee2gScGQKsPRpfc9fAIMsq-PMuyPLJphCSYQ%3D%3D",
-     "source": "B.T."
-    },
-    {
-     "title": "Klapper ad TV 2: - Det klinger hult",
-     "url": "https://ekstrabladet.dk/underholdning/filmogtv/klapper-ad-tv-2-det-klinger-hult/11384089",
-     "source": "Ekstra Bladet"
-    },
-    {
-     "title": "'Årgang 0'-Stephanie har mødt en ny fyr: 'Jeg lå med røven bar' | Danske kendte | Underholdning",
-     "url": "https://www.bt.dk/danske-kendte/aargang-0-stephanie-har-moedt-en-ny-fyr-jeg-laa-med-roeven-bar?gaa_at=eafs&gaa_n=AWgc1eMdkQR4tl2s_FTzOD6H-BZXqzYFLITBJ5RAtKbJSMTsGqodNJ6fFfue&gaa_ts=6b22b75c&gaa_sig=Lib6l8rgHr7sskHokgo0L87sFBLm5KMxsZzpbPDs485P_dhgF_zBnpReJCL_rOqxUgJNrqYLbw9BG0vLbGgR2A%3D%3D",
-     "source": "B.T."
-    }
-   ]
-  },
-  {
-   "term": "christmas",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "All the Royals Who Attended King Charles’ Annual Pre-Christmas Lunch at Buckingham Palace",
-     "url": "https://people.com/all-royals-attended-king-charles-annual-pre-christmas-lunch-12378680",
-     "source": "People.com"
-    },
-    {
-     "title": "Prince Harry and Meghan miss royal family’s pre-Christmas lunch at Buckingham Palace",
-     "url": "https://au.news.yahoo.com/prince-harry-meghan-miss-royal-145223032.html",
-     "source": "Yahoo News Australia"
-    },
-    {
-     "title": "Prince William, Kate Middleton lead royals attending King Charles’ pre-Christmas lunch",
-     "url": "https://pagesix.com/2026/12/16/royal-family/prince-william-kate-middleton-lead-royals-attending-king-charles-pre-christmas-lunch/",
-     "source": "Page Six"
-    }
-   ]
-  },
-  {
-   "term": "secret wars movie",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Tom Holland’s Fred Astaire Movie Delays Filming to Fall 2027",
-     "url": "https://variety.com/2026/film/news/tom-holland-fred-astaire-movie-delays-filming-sony-1236976014/",
-     "source": "Variety"
-    },
-    {
-     "title": "Tom Holland & Sabrina Carpenter's New Movie Hits Filming Delay After 5 Years in Development",
-     "url": "https://www.cbr.com/tom-holland-fred-astaire-movie-filming-delay/",
-     "source": "Comic Book Resources"
-    },
-    {
-     "title": "Tom Holland's Fred Astaire biopic delayed until autumn 2027",
-     "url": "https://uk.movies.yahoo.com/tom-hollands-fred-astaire-biopic-080000873.html",
-     "source": "Yahoo Entertainment UK"
-    }
-   ]
-  },
-  {
-   "term": "steam replay 2026",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Valve lance Steam Replay 2026, avec un nouveau bloc consacré aux succès",
-     "url": "https://gagadget.com/fr/738461-valve-lance-steam-replay-2026-avec-un-nouveau-bloc-consacre-aux-succes/",
-     "source": "Gagadget.com"
-    },
-    {
-     "title": "Top des ventes de jeux vidéo sur Steam",
-     "url": "https://www.gamalive.com/actus/57624-top-ventes-jeux-video-pc-steam-classement.htm",
-     "source": "Gamalive"
-    },
-    {
-     "title": "Rétrospective Steam 2026 : à quel jeu avez-vous le plus joué ?",
-     "url": "https://news.instant-gaming.com/fr/articles/23613-retrospective-steam-2026-a-quel-jeu-avez-vous-le-plus-joue?utm_source=igStore&utm_campaign=home",
-     "source": "Instant Gaming News"
-    }
-   ]
-  },
-  {
-   "term": "wanindu hasaranga",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Hasaranga signs deal with Gladiators; Pathirana opts for IPL over PSL",
-     "url": "https://www.cricinfo.com/story/ipl-2027-auction-matheesha-pathirana-rejects-psl-wanindu-hasaranga-signs-with-quetta-gladiators-1567117",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "Wanindu Hasaranga set for PSL debut after signing with Quetta Gladiators",
-     "url": "https://www.cricbuzz.com/cricket-news/141297/wanindu-hasaranga-set-for-psl-debut-after-signing-with-quetta-gladiators-cricbuzzcom",
-     "source": "Cricbuzz"
-    },
-    {
-     "title": "Pathirana turns down 'substantial' PSL offer ahead of IPL auction | The IPL 2027 auction will be held on Wednesday | Inshorts",
-     "url": "https://inshorts.com/en/news/pathirana-turns-down--substantial--psl-offer-ahead-of-ipl-auction-1797347474107",
-     "source": "Inshorts"
-    }
-   ]
-  },
-  {
-   "term": "police recover stolen nvidia hardware",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Police recover $200m worth of Nvidia chips after chasing stolen tractor in the US",
-     "url": "https://news.sky.com/story/police-recover-200m-worth-of-nvidia-chips-after-chasing-stolen-tractor-in-the-us-13623966",
-     "source": "Sky News"
-    },
-    {
-     "title": "Stolen Nvidia chips worth $200 million recovered from trailers in California",
-     "url": "https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868",
-     "source": "NBC News"
-    },
-    {
-     "title": "California police recover over $200M in stolen Nvidia chips, charge two men",
-     "url": "https://www.foxbusiness.com/fox-news-tech/california-police-recover-200m-stolen-nvidia-chips-charge-two-men",
-     "source": "Fox Business"
-    }
-   ]
-  },
-  {
-   "term": "search for roger birch colemere",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "MISSING | Have you seen Roger?",
-     "url": "https://www.westmercia.police.uk/news/west-mercia/news/2026/december/missing--have-you-seen-roger/",
-     "source": "West Mercia Police"
-    },
-    {
-     "title": "Police search Colesmere for Roger Birch, 59, missing from Shrewsbury",
-     "url": "https://www.bbc.co.uk/news/articles/cjx2r3k0574po",
-     "source": "BBC"
-    },
-    {
-     "title": "‘Increased police presence’ near Shropshire nature reserve in search for missing man",
-     "url": "https://www.shropshirestar.com/news/west-mercia-police-missing-man-search-colemere-ellesmere-shrewsbury-9507118",
-     "source": "Shropshire Star"
-    }
-   ]
-  },
-  {
-   "term": "evri fraud",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Two arrests in Leeds as Serious Fraud Office investigates courier firm Evri",
-     "url": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Evri accused of defrauding ‘hundreds of couriers’ as senior staff arrested",
-     "url": "https://www.itv.com/news/2026-12-16/evri-accused-of-defrauding-hundreds-of-couriers-as-senior-staff-arrested",
-     "source": "ITVX"
-    },
-    {
-     "title": "Investigation into fraud at courier company Evri",
-     "url": "https://www.gov.uk/government/news/investigation-into-fraud-at-courier-company-evri",
-     "source": "GOV.UK"
+     "title": "Kalte forfatter «sjarlatan» på Facebook – nå beklager Abdi (Ap) ordvalget",
+     "url": "https://www.f-b.no/hashim-abdi-ap-fra-fredrikstad-beklager-sjarlatan-utspill/s/80-59-146140",
+     "source": "Fredriksstad Blad"
     }
    ]
   },
@@ -633,46 +315,22 @@
    "countries": [
     "Norway"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
-     "title": "PSG - Mamelodi Sundowns : une grande première dans l'histoire va être inaugurée lors de la finale",
-     "url": "https://www.onzemondial.com/coupe-du-monde/psg-mamelodi-sundowns-une-grande-premiere-dans-lhistoire-va-etre-inauguree-lors-de-la-finale-1015564",
-     "source": "Onze Mondial"
+     "title": "PSG - Mamelodi Sundowns : les compositions officielles",
+     "url": "https://www.footmercato.net/a664678225103799905-psg-mamelodi-sundowns-les-compositions-officielles",
+     "source": "Foot Mercato"
+    },
+    {
+     "title": "Palmarès et format de la Coupe intercontinentale : tous les vainqueurs depuis 1960",
+     "url": "https://www.topmercato.com/2163039-palmares-coupe-intercontinentale/",
+     "source": "TOP Mercato"
     },
     {
      "title": "Onze de départ à Al Rayyan",
      "url": "https://www.psg.fr/content/composition-paris-saint-germain-mamelodi-sundowns-fc-road-to-the-final-by-visit-qatar-coupe-intercontinentale-de-la-fifa-2026/",
      "source": "Paris Saint-Germain"
-    },
-    {
-     "title": "L'Équipe du Soir du 15 décembre",
-     "url": "https://www.lequipe.fr/Tous-sports/Video/L-equipe-du-soir-replay-l-equipe-du-soir-du-15-decembre/20247794",
-     "source": "L'Équipe"
-    }
-   ]
-  },
-  {
-   "term": "kristoffer reitan",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Reitan ble historisk – vant prestisjetung pris",
-     "url": "https://www.vg.no/sport/i/Vx1glp/reitan-ble-historisk-vant-prestisjetung-pris",
-     "source": "VG"
-    },
-    {
-     "title": "Klar for Rosenborg",
-     "url": "https://www.tv2.no/direkte/0nr51/sportsdognet-live/6b214be3e33716e890a277b5/klar-for-rosenborg",
-     "source": "TV 2"
-    },
-    {
-     "title": "Kristoffer Reitan kåret til årets nykommer",
-     "url": "https://www.norskgolf.no/nyheter/kristoffer-reitan-karet-til-arets-nykommer/325846",
-     "source": "Norsk golf"
     }
    ]
   },
@@ -681,7 +339,7 @@
    "countries": [
     "Norway"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
      "title": "Rory McIlroy and Gil Hanse to Design 2031 Ryder Cup Course at Camiral",
@@ -705,7 +363,7 @@
    "countries": [
     "Norway"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
      "title": "Flere spillere forlater Vålerenga",
@@ -713,86 +371,14 @@
      "source": "Vålerenga"
     },
     {
-     "title": "TV2: På veg fra AaFK til utenlandsk klubb",
-     "url": "https://www.smp.no/sport/n/3B69xd/tv2-spilte-for-aafk-paa-veg-til-utlandet",
-     "source": "smp.no"
-    },
-    {
      "title": "VIF-spiller solgt til rumensk klubb",
      "url": "https://www.folkebladet.no/norgeogverden/n/nLw1yJ/vif-spiller-solgt-til-rumensk-klubb",
      "source": "folkebladet.no"
-    }
-   ]
-  },
-  {
-   "term": "davos",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Carl storms to 5km Heat Mass Start victory in Davos",
-     "url": "https://www.fis-ski.com/cross-country/news/2026-27/carl-storms-to-5km-heat-mass-start-victory-in-davos",
-     "source": "International Ski and Snowboard Federation (FIS)"
     },
     {
-     "title": "Carl Solos to 5 k Victory, Kern Third in Davos",
-     "url": "https://fasterskier.com/2026/12/carl-solos-to-5-k-victory-kern-third-in-davos",
-     "source": "FasterSkier"
-    },
-    {
-     "title": "Germany's Carl win first World Cup race since doping comeback",
-     "url": "https://sports.yahoo.com/olympics/articles/germanys-carl-win-first-world-150321344.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "term": "høyesterett",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Sykepleier vant i Høyesterett i sak om juleferie",
-     "url": "https://www.nrk.no/artikkel/sykepleier-vant-i-hoyesterett-i-sak-om-juleferie-1536223",
-     "source": "NRK"
-    },
-    {
-     "title": "Sykepleier vant mot Time kommune i Høyesterett",
-     "url": "https://www.aftenbladet.no/lokalt/i/qOR65g/sykepleier-vant-mot-time-kommune-i-hoeyesterett",
-     "source": "Stavanger Aftenblad"
-    },
-    {
-     "title": "Seniorer kan ikke nektes ferie på røde dager: – Et endelig punktum for tøyset mange av våre medlemmer har opplevd",
-     "url": "https://www.aftenposten.no/norge/politikk/i/Ebwlba/seniorer-kan-ikke-nektes-ferie-paa-roede-dager-et-endelig-punktum-for-toeyset-mange-av-vaare-medlemmer-har-opplevd",
-     "source": "Aftenposten"
-    }
-   ]
-  },
-  {
-   "term": "doomsday anmeldelse",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "«Avengers: Doomsday»: Størrelsen er et problem",
-     "url": "https://www.nrk.no/artikkel/avengers-doomsday-storrelsen-er-et-problem-1536129",
-     "source": "NRK"
-    },
-    {
-     "title": "Forventer tusenvis av besøkende: – Utsolgt i lang tid",
-     "url": "https://www.varden.no/kultur/n/wd8rr4/solgte-over-1-000-billetter-til-foerste-dag-utsolgt-i-lang-tid",
-     "source": "varden.no"
-    },
-    {
-     "title": "Sentrum, Kino | Kompisen tok ut feriedag for å se film om natten: – For meg blir det mange kaffekopper",
-     "url": "https://www.sandnesposten.no/kompisen-tok-ut-feriedag-for-a-se-film-om-natten-for-meg-blir-det-mange-kaffekopper/s/80-105-39140",
-     "source": "Sandnesposten"
+     "title": "TV 2 erfarer: Vålerenga-spiller selges",
+     "url": "https://www.tv2.no/sport/tv-2-erfarer-valerenga-spiller-selges/19536376/",
+     "source": "TV 2"
     }
    ]
   },
@@ -801,7 +387,7 @@
    "countries": [
     "Denmark"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
      "title": "PSG - Mamelodi Sundowns : une grande première dans l'histoire va être inaugurée lors de la finale",
@@ -809,134 +395,292 @@
      "source": "Onze Mondial"
     },
     {
+     "title": "Palmarès et format de la Coupe intercontinentale : tous les vainqueurs depuis 1960",
+     "url": "https://www.topmercato.com/2163039-palmares-coupe-intercontinentale/",
+     "source": "TOP Mercato"
+    },
+    {
      "title": "Onze de départ à Al Rayyan",
      "url": "https://www.psg.fr/content/composition-paris-saint-germain-mamelodi-sundowns-fc-road-to-the-final-by-visit-qatar-coupe-intercontinentale-de-la-fifa-2026/",
      "source": "Paris Saint-Germain"
-    },
-    {
-     "title": "L'Équipe du Soir du 15 décembre",
-     "url": "https://www.lequipe.fr/Tous-sports/Video/L-equipe-du-soir-replay-l-equipe-du-soir-du-15-decembre/20247794",
-     "source": "L'Équipe"
     }
    ]
   },
   {
-   "term": "bbc",
+   "term": "nikolaj jacobsen",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "'Nikolaj vil gå rigtig langt for Lauge'",
+     "url": "https://www.viaplaysportnews.dk/sport/haandbold/nikolaj-vil-ga-rigtig-langt-for-lauge",
+     "source": "Viaplay Sport News"
+    }
+   ]
+  },
+  {
+   "term": "patrice roy",
    "countries": [
     "Canada"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Patrice Roy confirme qu’il ne pourra revenir en ondes avant janvier",
+     "url": "https://www.noovomoi.ca/en-vedette/actualites-potins/article/patrice-roy-confirme-quil-ne-pourra-revenir-en-ondes-avant-janvier/",
+     "source": "Noovo Moi"
+    },
+    {
+     "title": "Patrice Roy doit prolonger son absence du «Téléjournal» pour des raisons de santé",
+     "url": "https://www.7jours.ca/2026/12/14/patrice-roy-doit-prolonger-son-absence-du-telejournal-pour-des-raisons-de-sante",
+     "source": "7 Jours"
+    },
+    {
+     "title": "Julie Drolet annonce un changement de plan concernant le retour de Patrice Roy",
+     "url": "https://www.petitpetitgamin.com/2026/12/14/julie-drolet-annonce-un-changement-de-plan-concernant-le-retour-de-patrice-roy/",
+     "source": "Petit Petit Gamin"
+    }
+   ]
+  },
+  {
+   "term": "when does secret wars come out",
+   "countries": [
+    "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Pay $200 to watch TV or risk going to court. Welcome to Britain’s new reality",
-     "url": "https://www.cnn.com/2026/12/16/business/bbc-license-fee-public-broadcaster-intl",
-     "source": "CNN"
+     "title": "Avengers: Secret Wars has IMAX dibs for December 17, 2027, per @Kalshi_Film, citing THR",
+     "url": "https://digg.com/entertainment/ex340arb",
+     "source": "Digg"
     },
     {
-     "title": "What really happens if you’re prosecuted for not having a TV licence",
-     "url": "https://www.independent.co.uk/bulletin/news/tv-licence-prosecutions-court-prison-b3103810.html",
+     "title": "LOTR Fans Are Already Throwing Out Nicknames For Avengers: Secret Wars Coinciding With The Hunt For Gollum",
+     "url": "https://www.cinemablend.com/movies/lotr-fans-already-throwing-out-nicknames-avengers-secret-wars-coinciding-the-hunt-for-gollum",
+     "source": "Cinemablend"
+    },
+    {
+     "title": "Avengers: Secret Wars Release Fixes 1 Major Issue After Doomsday’s Missed Opportunity",
+     "url": "https://screenrant.com/avengers-secret-wars-release-imax-exclusivity-report/",
+     "source": "ScreenRant"
+    }
+   ]
+  },
+  {
+   "term": "christmas",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Kate Middleton and Prince William Arrive at Buckingham Palace in Style for Royal Family’s Annual Pre-Christmas Lunch",
+     "url": "https://people.com/kate-middleton-prince-william-arrive-luxury-car-buckingham-palace-royal-christmas-lunch-12378671",
+     "source": "People.com"
+    },
+    {
+     "title": "All the Royals Who Attended King Charles’s Christmas Lunch Today",
+     "url": "https://www.harpersbazaar.com/celebrity/latest/a74720429/royal-family-king-charles-christmas-lunch-guests-prince-william-kate-middleton-photos/",
+     "source": "Harper's BAZAAR"
+    },
+    {
+     "title": "Beatrice and Eugenie at King’s Christmas lunch — but Andrew stays away",
+     "url": "https://www.thetimes.com/uk/royal-family/article/princess-beatrice-eugenie-kate-prince-william-christmas-lunch-buckingham-palace-wx7j893ss",
+     "source": "The Times"
+    }
+   ]
+  },
+  {
+   "term": "secret wars movie",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Tom Holland’s Fred Astaire Movie Delays Filming to Fall 2027",
+     "url": "https://variety.com/2026/film/news/tom-holland-fred-astaire-movie-delays-filming-sony-1236976014/",
+     "source": "Variety"
+    },
+    {
+     "title": "Long-awaited Tom Holland film delayed due to ‘scheduling conflicts’",
+     "url": "https://www.independent.co.uk/arts-entertainment/films/news/tom-holland-fred-astaire-film-delay-b3103793.html",
      "source": "The Independent"
     },
     {
-     "title": "TV licence evaders often convicted despite insisting they ‘only watch Netflix’",
-     "url": "https://www.the-gazette.co.uk/news/national/uk-today/26810650.tv-licence-evaders-often-convicted-despite-only-watching-netflix/",
-     "source": "Renfrewshire Gazette"
+     "title": "Licensable video: UNCAPTIONED: Tom Holland's Fred Astaire biopic beset by delay",
+     "url": "https://www.reutersconnect.com/item/uncaptioned-tom-hollands-fred-astaire-biopic-beset-by-delay/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTc0ODQ",
+     "source": "Reuters Connect"
     }
    ]
   },
   {
-   "term": "mu stock",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Micron’s AI Memory Prices Could Double in 2027. Can MU Stock Do the Same?",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/MU/pressreleases/9308272/microns-ai-memory-prices-could-double-in-2027-can-mu-stock-do-the-same/",
-     "source": "The Globe and Mail"
-    },
-    {
-     "title": "Micron vs. Sandisk: Which Memory Stock Is the Better Buy for 2027?",
-     "url": "https://www.fool.com/investing/2026/12/16/micron-vs-sandisk-which-memory-stock-is-the-better-buy-for-2027/",
-     "source": "The Motley Fool"
-    },
-    {
-     "title": "Here’s Some Incredible News for Micron Stock Investors. Is This the Time to Buy the Stock Hand Over Fist Before 2027?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/incredible-news-micron-stock-investors-102002422.html",
-     "source": "Yahoo Finance"
-    }
-   ]
-  },
-  {
-   "term": "tommy robinson",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "‘When you move, I’ll find you’: Tommy Robinson’s intimidation playbook",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-far-right-intimidation-playbook",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
-     "url": "https://www.bbc.com/news/articles/cj62pyx5w6qgo",
-     "source": "BBC"
-    },
-    {
-     "title": "Far-right British activist avoids jail for harassing journalists",
-     "url": "https://www.abc.net.au/news/2026-12-17/tommy-robinson-sentenced-harassing-journalists/107509304",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-    }
-   ]
-  },
-  {
-   "term": "britney spears",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "JT breaks silence on bombshell Britney claim",
-     "url": "https://www.news.com.au/entertainment/celebrity-life/justin-timberlake-finally-breaks-silence-on-britney-spears-bombshell-abortion-claims/news-story/d97f8e5700c099e90ae8ee429441b2e8",
-     "source": "News.com.au"
-    },
-    {
-     "title": "What Has Britney Spears Said About Justin Timberlake’s New Documentary?",
-     "url": "https://www.marieclaire.com.au/news/celebrity/justin-timberlake-britney-spears-documentary/",
-     "source": "Marie Claire"
-    },
-    {
-     "title": "Justin Timberlake says it’s unfair to blame his song for Britney Spears’ mental health decline",
-     "url": "https://www.latimes.com/entertainment-arts/story/2026-12-15/justin-timberlake-his-role-britney-spears-mental-health-decline",
-     "source": "Los Angeles Times"
-    }
-   ]
-  },
-  {
-   "term": "peter parker yuill",
+   "term": "watford f.c.",
    "countries": [
     "UK"
    ],
-   "traffic": 100,
+   "traffic": 200,
    "news": [
     {
-     "title": "Two arrested over death of man who was struck by car",
-     "url": "https://www.bbc.co.uk/news/articles/cr15ej1v993po",
+     "title": "Watford owner Pozzo in talks to sell Championship club",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo",
      "source": "BBC"
     },
     {
-     "title": "Online survivalist Peter Parker Yuill dies after suspected hit and run",
-     "url": "https://www.independent.co.uk/news/uk/home-news/peter-parker-yuill-death-cause-b3103928.html",
-     "source": "The Independent"
+     "title": "EFL club reach takeover agreement that could end owner's controversial reign",
+     "url": "https://talksport.com/football/4771816/watford-takeover-agreement-negotiations-consortium-pozzo/",
+     "source": "talkSPORT"
     },
     {
-     "title": "Man dead 'after being hit by car' in Scots town as two suspects arrested & streets locked down",
-     "url": "https://www.thescottishsun.co.uk/news/17204267/man-dies-hit-by-car-kilmarnock-two-arrested/",
-     "source": "The Scottish Sun"
+     "title": "Latest: Watford in advanced talks over consortium takeover",
+     "url": "https://www.watfordobserver.co.uk/sport/26823876.watford-consortium-takeover-latest-updates-reaction/",
+     "source": "Watford Observer"
+    }
+   ]
+  },
+  {
+   "term": "military strike",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+     "source": "BBC"
+    },
+    {
+     "title": "Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria",
+     "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Israeli military 'inadvertently' strikes UN facility in Syria - killing two peacekeepers",
+     "url": "https://news.sky.com/story/israeli-military-inadvertently-strikes-un-facility-in-syria-13621611",
+     "source": "Sky News"
+    }
+   ]
+  },
+  {
+   "term": "emisjon",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "(+) StrongPoint hentet over 80 millioner i emisjon",
+     "url": "https://www.cw.no/emisjon-finans-oslo-bors/strongpoint-hentet-over-80-millioner-i-emisjon/2480336",
+     "source": "Computerworld"
+    },
+    {
+     "title": "Hamstrer i børsmygg – 85 aksjer under flaggegrensen",
+     "url": "https://www.finansavisen.no/teknologi/2026/12/16/8404067/hamstrer-i-borsmygg-85-aksjer-under-flaggegrensen",
+     "source": "Finansavisen"
+    },
+    {
+     "title": "Strongpoint vil hente 100 millioner",
+     "url": "https://www.finansavisen.no/teknologi/2026/12/15/8403774/strongpoint-vil-hente-100-millioner",
+     "source": "Finansavisen"
+    }
+   ]
+  },
+  {
+   "term": "goldman sachs",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Goldman, Apollo Weigh $17 Billion Chip Debt Deal for Anthropic",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic",
+     "source": "Bloomberg.com"
+    },
+    {
+     "title": "Anthropic in talks to borrow $17B to buy Nvidia chips, Bloomberg says",
+     "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone",
+     "source": "The Next Web"
+    },
+    {
+     "title": "Goldman Sachs and Apollo reportedly weigh $17 billion chip debt deal for Anthropic",
+     "url": "https://cryptobriefing.com/goldman-apollo-anthropic-17-billion-chip-debt/",
+     "source": "Crypto Briefing"
+    }
+   ]
+  },
+  {
+   "term": "kristoffer reitan",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Reitan ble historisk – vant prestisjetung pris",
+     "url": "https://www.vg.no/sport/i/Vx1glp/reitan-ble-historisk-vant-prestisjetung-pris",
+     "source": "VG"
+    },
+    {
+     "title": "Vant prestisjepris",
+     "url": "https://www.dagbladet.no/sport/vant-prestisjepris/85562476",
+     "source": "Dagbladet"
+    },
+    {
+     "title": "Kristoffer Reitan vant prisen som årets nykommer på PGA-touren",
+     "url": "https://www.eurosport.no/golf/kristoffer-reitan-skrev-golfhistorie-ble-karet-til-arets-nykommer-pa-pga-touren_sto23364570/story.shtml",
+     "source": "Eurosport"
+    }
+   ]
+  },
+  {
+   "term": "rosenkrantz gate",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Stor lekkasje i Oslo: En alvorlig skadet",
+     "url": "https://www.nrk.no/artikkel/stor-lekkasje-i-oslo-en-alvorlig-skadet-1536232",
+     "source": "NRK"
+    },
+    {
+     "title": "Dampdrama i Oslo sentrum: –⁠ Sprutet asfalt",
+     "url": "https://www.vg.no/nyheter/i/z0rOWb/utrykning-i-oslo-sentrum",
+     "source": "VG"
+    },
+    {
+     "title": "Fjernvarmelekkasje i Oslo sentrum: Stort område sperres av – en person skadet",
+     "url": "https://www.aftenposten.no/norge/i/kM30qB/fjernvarmelekkasje-i-oslo-sentrum-stort-omraade-sperres-av-en-person-skadet",
+     "source": "Aftenposten"
+    }
+   ]
+  },
+  {
+   "term": "influenza",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Influenzatilfælde stiger og er nu på et højt niveau",
+     "url": "https://www.dr.dk/nyheder/seneste/influenzatilfaelde-stiger-og-er-nu-paa-et-hoejt-niveau",
+     "source": "dr.dk"
+    },
+    {
+     "title": "Antallet af influenzatilfælde er på et højt niveau",
+     "url": "https://livsstil.tv2.dk/live/2025-12-01-danskernes-sundhed?entry=19868cae-61b8-454c-9666-698f5b2c463e",
+     "source": "livsstil.tv2.dk"
+    },
+    {
+     "title": "SSI: Influenzatilfælde og -indlæggelser stiger – 'højt niveau' | Samfund | Nyheder",
+     "url": "https://www.bt.dk/samfund/ssi-influenzatilfaelde-og-indlaeggelser-stiger--hoejt-niveau?gaa_at=eafs&gaa_n=AWgc1eMnAlkpFLF8im53Ia6Y1hNB8kJSM09rdvLuQtmkrq4s-fY_hbgusAOP&gaa_ts=6b22cb99&gaa_sig=CYJ6dUmFPcnpbG2Ng6iiXM-ss3zULAC2aFMi9oVhYBQLqrvLLREkimzljIo_EB-uuH14l7O5a5jaIEqpKFvLEA%3D%3D",
+     "source": "B.T."
     }
    ]
   },
@@ -945,7 +689,7 @@
    "countries": [
     "Denmark"
    ],
-   "traffic": 100,
+   "traffic": 200,
    "news": [
     {
      "title": "Dansk økonomi buldrer frem: Men væksten bliver halveret næste år",
@@ -961,6 +705,270 @@
      "title": "»Stærk vækst så langt øjet rækker«: Regeringen opjusterer sit skøn for væksten",
      "url": "https://jyllands-posten.dk/erhverv/ECE19926412/staerk-vaekst-saa-langt-oejet-raekker-regeringen-opjusterer-sit-skoen-for-vaeksten/",
      "source": "Jyllandsposten"
+    }
+   ]
+  },
+  {
+   "term": "virgil van dijk",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Liverpool vs Bournemouth: League Cup stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/ckj0532ndnrpt",
+     "source": "BBC"
+    },
+    {
+     "title": "LFC injury update: Virgil van Dijk, Ryan Gravenberch and Wataru Endo",
+     "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
+     "source": "Liverpool FC"
+    },
+    {
+     "title": "Liverpool desperate for win but stars need rest — Iraola faces juggling act",
+     "url": "https://www.thetimes.com/sport/football/article/andoni-iraola-florian-wirtz-alexander-isak-liverpool-bournemouth-qhpxq8t57",
+     "source": "The Times"
+    }
+   ]
+  },
+  {
+   "term": "mohammed siraj",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "IND vs SL, 2nd ODI, Sri Lanka tour of India, 2026 - Live Stream",
+     "url": "https://www.cricbuzz.com/live-cricket-stream/151624/ind-vs-sl-2nd-odi-sri-lanka-tour-of-india-2026",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "India look to restore normalcy as Sri Lanka eye milestone win",
+     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match",
+     "url": "https://www.thestar.com/sports/cricket/sri-lanka-wins-the-toss-and-decides-to-bowl-against-india-in-the-second-odi-cricket-match/article_51872dc1-9305-5488-ad0e-70baf63d7566.html",
+     "source": "Toronto Star"
+    }
+   ]
+  },
+  {
+   "term": "stock market today",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Nasdaq Jumps on Chip Hopes",
+     "url": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2",
+     "source": "WSJ"
+    },
+    {
+     "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Trump Backs Jensen Huang Amid China Chip Probe — HEI, NDSN, PRAX in Focus",
+     "url": "https://www.tradingview.com/news/benzinga:cfaee122d094b:0-stock-market-today-dow-jones-s-p-500-futures-rise-as-trump-backs-jensen-huang-amid-china-chip-probe-hei-ndsn-prax-in-focus/",
+     "source": "TradingView"
+    },
+    {
+     "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chip Probe—HEI, NDSN, PRAX in Focus (UPDATED)",
+     "url": "https://www.newsbreak.com/benzinga-520061/5073313391740-stock-market-today-dow-jones-s-p-500-nasdaq-100-trade-mixed-as-trump-backs-jensen-huang-amid-china-chip-probe-hei-ndsn-prax-in-focus-updated",
+     "source": "NewsBreak: Local News & Alerts"
+    }
+   ]
+  },
+  {
+   "term": "tommy robinson",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Tommy Robinson given suspended sentence for campaign of harassment against journalists",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-suspended-entence-harassment-journalists",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Far-right British activist avoids jail for harassing journalists",
+     "url": "https://www.abc.net.au/news/2026-12-17/tommy-robinson-sentenced-harassing-journalists/107509304",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
+     "url": "https://www.bbc.com/news/articles/cj62pyx5w6qgo",
+     "source": "BBC"
+    }
+   ]
+  },
+  {
+   "term": "is tom holland in avengers doomsday",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Who’s Who (and Where) Heading Into Avengers: Doomsday?",
+     "url": "https://www.vulture.com/article/avengers-doomsday-character-guide-mcu-catchup-heroes-background-theories.html",
+     "source": "Vulture"
+    },
+    {
+     "title": "Reed Richards (Pedro Pascal, far left), Shang-Chi (Simu Liu), Yelena (Florence Pugh) and Sam Wilson (Anthony Mackie) make up an unlikely team of heroes in \"Avengers: Doomsday.\"",
+     "url": "https://lufkindailynews.com/news_reuters/national/reed-richards-pedro-pascal-far-left-shang-chi-simu-liu-yelena-florence-pugh-and-sam/image_bbf65755-84e3-5984-9549-e3ff66846f08.html",
+     "source": "The Lufkin Daily News"
+    },
+    {
+     "title": "'Avengers: Doomsday' stars, Marvel celebrities who lived in Florida",
+     "url": "https://www.palmbeachpost.com/picture-gallery/entertainment/2026/12/15/avengers-doomsday-florida-downey-channing-kelsey-ramirez-kathryn-newton/93244658007/",
+     "source": "The Palm Beach Post"
+    }
+   ]
+  },
+  {
+   "term": "woolworths group",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+     "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo",
+     "source": "BBC"
+    },
+    {
+     "title": "Revealed: Woolworths cyber-attack far greater than reported, with CCTV and checks on hot chickens hit",
+     "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Woolworths says it has emergency court order as stolen data allegedly shared online",
+     "url": "https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    }
+   ]
+  },
+  {
+   "term": "williams 2027 livery reveal",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Williams announce 2027 season launch and livery reveal date",
+     "url": "https://www.formula1.com/en/latest/article/williams-announce-2027-season-launch-and-livery-reveal-date.LNfEmk6vVetEm3hsBmtfK",
+     "source": "Formula 1"
+    },
+    {
+     "title": "Williams chooses 50th anniversary for 2027 season launch date",
+     "url": "https://www.autosport.com/f1/news/williams-to-unveil-f1-2027-livery-in-february/10883003/",
+     "source": "Motorsport.com"
+    },
+    {
+     "title": "Williams breaks ranks from F1 2027 season launch in new announcement",
+     "url": "https://www.planetf1.com/news/williams-fw50-livery-launch-f1-2027-season-launch-milan",
+     "source": "PlanetF1"
+    }
+   ]
+  },
+  {
+   "term": "dushmantha chameera",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+     "url": "https://www.cricbuzz.com/player-match-performance/match/151624/player/1413/batting",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "Chameera Falls Hit Wicket as Sri Lanka Chase 398 Against India",
+     "url": "https://demokratis.co.id/en/chameera-hit-wicket-sri-lanka-chase",
+     "source": "Demokratis.co.id"
+    },
+    {
+     "title": "Wellalage Leads Sri Lanka Fightback Against India in Bengaluru ODI",
+     "url": "https://beritajejaring.co.id/en/wellalage-sri-lanka-india-fightback",
+     "source": "BeritaJejaring.co.id"
+    }
+   ]
+  },
+  {
+   "term": "liverpool chelsea transfer target battle",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "If Koné moves to Chelsea in January, Roma have already identified his replacement",
+     "url": "https://www.repubblica.it/en/sport/football/transfers/2026/12/16/news/if_kone_moves_to_chelsea_in_january_roma_have_already_identified_his_replacement-425799727/",
+     "source": "la Repubblica"
+    },
+    {
+     "title": "Chelsea open talks to sign £50m Roma star in January transfer window",
+     "url": "https://metro.co.uk/2026/12/16/chelsea-open-talk-sign-50m-roma-star-january-transfer-window-29852946/",
+     "source": "Metro.co.uk"
+    },
+    {
+     "title": "Liverpool rocked as midfielder says YES to Chelsea: ‘Official offer’ imminent",
+     "url": "https://www.teamtalk.com/chelsea/manu-kone-liverpool-chelsea-as-roma-january-transfer",
+     "source": "TEAMtalk"
+    }
+   ]
+  },
+  {
+   "term": "datainnbrudd",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Norgesgruppen stanser gavekortsalg etter datainnbrudd",
+     "url": "https://e24.no/naeringsliv/i/z0rl5K/norgesgruppen-stanser-gavekortsalg-etter-datainnbrudd",
+     "source": "E24"
+    },
+    {
+     "title": "E24: Har stanset salg av gavekort etter datainnbrudd",
+     "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b22a16dabbe57b9f37e2350/e24-har-stanset-salg-av-gavekort-etter-datainnbrudd",
+     "source": "TV 2"
+    },
+    {
+     "title": "Gavekortene virker ikke. Hva skjer med pengene?",
+     "url": "https://www.aftenposten.no/okonomi/i/g30Pp1/ti-dager-til-jul-gavekorttroebbelet-fortsetter",
+     "source": "Aftenposten"
+    }
+   ]
+  },
+  {
+   "term": "midtbanespiller",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Dansk midtbanespiller skifter til RB Leipzig",
+     "url": "https://www.fodboldforpiger.dk/2026/12/dansk-midtbanespiller-skifter-til-rb-leipzig/",
+     "source": "Fodbold for piger"
+    },
+    {
+     "title": "Bekræftet: Marcussen skifter til RB Leipzig",
+     "url": "https://bold.dk/fodbold/nyheder/bekraeftet-marcussen-skifter-til-rb-leipzig",
+     "source": "Bold"
+    },
+    {
+     "title": "Marcussen er enig med RB Leipzig",
+     "url": "https://bold.dk/fodbold/nyheder/marcussen-er-enig-med-rb-leipzig",
+     "source": "Bold"
     }
    ]
   },
@@ -984,30 +992,6 @@
    ]
   },
   {
-   "term": "virgil van dijk",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Liverpool v Bournemouth: Carabao Cup team news",
-     "url": "https://www.liverpoolfc.com/news/liverpool-v-bournemouth-carabao-cup-team-news",
-     "source": "Liverpool FC"
-    },
-    {
-     "title": "Liverpool desperate for win but stars need rest — Iraola faces juggling act",
-     "url": "https://www.thetimes.com/sport/football/article/andoni-iraola-florian-wirtz-alexander-isak-liverpool-bournemouth-qhpxq8t57",
-     "source": "The Times"
-    },
-    {
-     "title": "Liverpool vs Bournemouth: League Cup stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/ckj0532ndnrpt",
-     "source": "BBC"
-    }
-   ]
-  },
-  {
    "term": "copenhell",
    "countries": [
     "Denmark"
@@ -1020,110 +1004,134 @@
      "source": "dr.dk"
     },
     {
-     "title": "Copenhell fjerner Marilyn Manson fra plakaten | Musik | Underholdning",
-     "url": "https://www.bt.dk/musik/copenhell-fjerner-marilyn-manson-fra-plakaten?gaa_at=eafs&gaa_n=AWgc1eOu41sB3Ol6MdVicWYGO0XgarkbCuj0cNw8RXHIT-QpStPStkQ7ZszG&gaa_ts=6b22b89c&gaa_sig=b0fIkXAii815KKNcK_4bUuLpj6NlF66-VM5pqbnSxSLi295hUzIqUZwC3EnAUrp0OhjstZQ_gUpTpDvRCwZg2g%3D%3D",
-     "source": "B.T."
+     "title": "Copenhell fjerner skandaliseret hovednavn fra plakaten – men sender ham til et andet spillested",
+     "url": "https://politiken.dk/kultur/musik/art11101744/Copenhell-fjerner-skandaliseret-hovednavn-fra-plakaten-%E2%80%93-men-sender-ham-til-et-andet-spillested",
+     "source": "Politiken"
     },
     {
-     "title": "Hovednavn flytter fra Copenhell til K.B. Hallen",
-     "url": "https://politiken.dk/kultur/musik/art11101744/Hovednavn-flytter-fra-Copenhell-til-K.B.-Hallen",
-     "source": "Politiken"
+     "title": "Marilyn Mansons koncert flyttes væk fra Copenhell",
+     "url": "https://www.tv2kosmopol.dk/koebenhavn/marilyn-mansons-koncert-flyttes-vaek-fra-copenhell-f5a98",
+     "source": "TV 2 Kosmopol"
     }
    ]
   },
   {
-   "term": "anthrax",
+   "term": "guantánamo bay",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Anthrax outbreak: Five die in Kenya after eating infected hippo meat",
-     "url": "https://www.bbc.com/news/articles/c6205rz9np0ro",
-     "source": "BBC"
+     "title": "U.S. planning to send hundreds of troops to Guantanamo Bay to conduct training, officials say",
+     "url": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/",
+     "source": "CBS News"
     },
     {
-     "title": "12-Year-Old Girl Among 5 People Dead After Eating Anthrax-Infected Hippo Meat",
-     "url": "https://people.com/5-dead-including-12-year-old-girl-after-eating-anthrax-infected-hippo-meat-12385005",
+     "title": "Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in?",
+     "url": "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "A Cuban Coup for the Holidays",
+     "url": "https://www.theatlantic.com/national-security/2026/12/cuba-regime-venezuela-trump/689758/",
+     "source": "The Atlantic"
+    }
+   ]
+  },
+  {
+   "term": "jim hiller responds mckenna usage",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "‘Does overtime not count?’ Hiller fires back when questioned about McKenna’s late-game usage",
+     "url": "https://www.tsn.ca/nhl/article/does-overtime-not-count-hiller-fires-back-when-questioned-about-mckennas-late-game-usage/",
+     "source": "TSN"
+    },
+    {
+     "title": "Jim Hiller on why Gavin McKenna played just two shifts in the third vs. Minnesota: \"Because I just decided that’s what he was going to get... No other reason besides that\"",
+     "url": "https://mapleleafshotstove.com/2026/12/16/jim-hiller-on-why-gavin-mckenna-played-just-two-shifts-in-the-third-vs-minnesota/",
+     "source": "Maple Leaf Hot Stove"
+    },
+    {
+     "title": "Former NHL GM rips into Toronto Maple Leafs coach over Gavin McKenna",
+     "url": "https://www.blogto.com/sports_play/2026/12/former-gm-rips-toronto-maple-leafs-coach/",
+     "source": "blogTO"
+    }
+   ]
+  },
+  {
+   "term": "pamela smart",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Gregg Smart Threatened to Divorce Pamela Smart, Then She Plotted His Murder. Inside the Shocking Crime",
+     "url": "https://people.com/pamela-smart-husband-gregg-smart-murder-what-to-know-12378800",
      "source": "People.com"
     },
     {
-     "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
-     "url": "https://www.ctvnews.ca/health/article/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya/",
-     "source": "CTV News"
+     "title": "‘A Deadly Affair: The Pamela Smart Story’ Review: Netflix Revisits a Sordid Crime",
+     "url": "https://www.wsj.com/arts-culture/television/a-deadly-affair-the-pamela-smart-story-review-netflix-revisits-a-sordid-crime-ccae6b45",
+     "source": "WSJ"
+    },
+    {
+     "title": "What to watch tonight: 33 new shows and movies just added to Netflix, Prime Video and more — including a shocking true crime documentary (Dec. 16)",
+     "url": "https://www.tomsguide.com/entertainment/streaming/what-to-watch-tonight-33-new-shows-and-movies-just-added-to-netflix-prime-video-and-more-including-a-shocking-true-crime-documentary-dec-16",
+     "source": "Tom's Guide"
     }
    ]
   },
   {
-   "term": "peel police stolen property recovery",
+   "term": "wanindu hasaranga",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "2 arrested, $200K in stolen goods recovered after investigation: Peel police",
-     "url": "https://www.cbc.ca/news/canada/toronto/two-arrested-good-recovered-after-investigation-9.7463825",
-     "source": "CBC"
+     "title": "Hasaranga signs deal with Gladiators; Pathirana opts for IPL over PSL",
+     "url": "https://www.cricinfo.com/story/ipl-2027-auction-matheesha-pathirana-rejects-psl-wanindu-hasaranga-signs-with-quetta-gladiators-1567117",
+     "source": "Cricinfo"
     },
     {
-     "title": "Two suspects arrested after over $200K in stolen merchandise recovered: police",
-     "url": "https://www.cp24.com/local/peel/2026/12/15/two-suspects-arrested-after-over-200k-in-stolen-merchandise-recovered-police/",
-     "source": "CP24"
+     "title": "Wanindu Hasaranga set for PSL debut after signing with Quetta Gladiators",
+     "url": "https://www.cricbuzz.com/cricket-news/141297/wanindu-hasaranga-set-for-psl-debut-after-signing-with-quetta-gladiators-cricbuzzcom",
+     "source": "Cricbuzz"
     },
     {
-     "title": "Two arrested in months long probe into retail merchandise thefts",
-     "url": "https://www.ctvnews.ca/toronto/video/2026/12/16/two-arrested-in-months-long-probe-into-retail-merchandise-thefts/",
-     "source": "CTV News"
+     "title": "Hasaranga signs Quetta Gladiators deal while Pathirana rejects PSL offer",
+     "url": "https://tob.news/hasaranga-signs-quetta-gladiators-deal-while-pathirana-rejects-psl-offer/",
+     "source": "Daily Times Of Bangladesh"
     }
    ]
   },
   {
-   "term": "cupertino",
+   "term": "micron stock",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Midpen swears in new representative for Sunnyvale, Cupertino",
-     "url": "https://www.eastbaytimes.com/2026/12/16/midpen-swears-in-new-representative-for-sunnyvale-cupertino/",
-     "source": "East Bay Times"
+     "title": "Apple announces $8.5 billion deal with Micron for memory",
+     "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+     "source": "CNBC"
     },
     {
-     "title": "Cupertino buys land from school district for park",
-     "url": "https://www.mercurynews.com/2026/12/16/cupertino-buys-land-from-school-district-for-park/",
-     "source": "The Mercury News"
+     "title": "Why Micron Stock Popped Again Today",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/9313533/why-micron-stock-popped-again-today/",
+     "source": "The Globe and Mail"
     },
     {
-     "title": "Cupertino Purchases $11.8M Property For New Neighborhood Park",
-     "url": "https://patch.com/california/cupertino/cupertino-purchases-11-8m-property-new-neighborhood-park",
-     "source": "Patch"
-    }
-   ]
-  },
-  {
-   "term": "ministre anne nguyen",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Anne Nguyen | Les diplômes d’une ministre mis en doute",
-     "url": "https://www.lapresse.ca/actualites/politique/2026-12-16/anne-nguyen/les-diplomes-d-une-ministre-mis-en-doute.php",
-     "source": "La Presse"
-    },
-    {
-     "title": "Les diplômes de la ministre déléguée à l'IA et au Numérique remis en question…",
-     "url": "https://www.qub.ca/video/20261216-06-44-39-466-1279858685",
-     "source": "QUB radio"
-    },
-    {
-     "title": "Les diplômes de la ministre Anne Nguyen mis en doute",
-     "url": "https://www.journallenord.com/actualite/les-diplomes-de-la-ministre-anne-nguyen-mis-en-doute/",
-     "source": "Journal Le Nord"
+     "title": "Apple and Micron Enter $8.5 Billion Partnership for Memory Product",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
+     "source": "Bloomberg.com"
     }
    ]
   }
