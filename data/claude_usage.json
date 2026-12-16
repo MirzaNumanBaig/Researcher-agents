@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-24",
-   "time": "2026-11-24T05:23:41+00:00",
-   "batch": "2026-11-24 14:00",
-   "celebrity": "Tom Hardy",
-   "article": "2026-11-24-14-00-tom-hardy.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4611,
-   "cache_read_tokens": 134417,
-   "cache_write_tokens": 34158,
-   "turns": 7,
-   "seconds": 33,
-   "cost_usd": 0.1963
-  },
-  {
-   "date": "2026-11-24",
    "time": "2026-11-24T05:26:30+00:00",
    "batch": "2026-11-24 14:00",
    "celebrity": "Zara Larsson",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 20,
    "cost_usd": 0.1294
+  },
+  {
+   "date": "2026-12-16",
+   "time": "2026-12-16T22:40:56+00:00",
+   "batch": "2026-12-17 06:00",
+   "celebrity": "Nicole Kidman",
+   "article": "2026-12-17-06-00-nicole-kidman.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 3100,
+   "cache_read_tokens": 116509,
+   "cache_write_tokens": 24648,
+   "turns": 4,
+   "seconds": 31,
+   "cost_usd": 0.1547
   }
  ]
 }
