@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-24",
-   "time": "2026-11-24T05:02:39+00:00",
-   "batch": "2026-11-24 14:00",
-   "celebrity": "Other Mommy",
-   "article": "2026-11-24-14-00-other-mommy.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 1481,
-   "cache_read_tokens": 197185,
-   "cache_write_tokens": 26450,
-   "turns": 9,
-   "seconds": 15,
-   "cost_usd": 0.1405
-  },
-  {
-   "date": "2026-11-24",
    "time": "2026-11-24T05:05:41+00:00",
    "batch": "2026-11-24 14:00",
    "celebrity": "Robert Pattinson",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 25,
    "cost_usd": 0.1549
+  },
+  {
+   "date": "2026-12-16",
+   "time": "2026-12-16T22:24:55+00:00",
+   "batch": "2026-12-17 06:00",
+   "celebrity": "Chris Hemsworth",
+   "article": "2026-12-17-06-00-chris-hemsworth.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3940,
+   "cache_read_tokens": 51487,
+   "cache_write_tokens": 27687,
+   "turns": 2,
+   "seconds": 25,
+   "cost_usd": 0.1572
   }
  ]
 }
