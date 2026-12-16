@@ -14,7 +14,7 @@ tags: ["Breaking"]
 image_prompt: "A quiet wooden desk in a study with a sealed legal envelope, a fountain pen and a deck of playing cards under warm lamp light"
 sources:
   - "https://aapnews.aap.com.au/news/buffett-s-will-reveals-who-he-set-money-aside-for"
-outlets_n: 3
+outlets_n: 5
 image: "images/2026-12-15-15-00-warren-buffett.webp"
 image_alt: "Warren Buffett: Tilman Versch with a Warren Buffett book"
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Tilman-versch-buffett-book.jpg\" rel=\"noopener\">Good-investing</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Tilman-versch-buffett-book.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
@@ -23,8 +23,10 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-15-15-00-wa
 wp_id: 5522
 wp_link: "https://moduscarry.com/warren-buffett-will-2/"
 wp_synced: publish
-seo_synced: 1
 embed_checked: 1
+update_pending: 1
+updates: 1
+updated_at: 2026-12-16T03:08:10Z
 ---
 
 **Quick summary**
