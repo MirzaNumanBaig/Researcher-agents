@@ -3,7 +3,7 @@
     {
       "id": 1103,
       "name": "Actors",
-      "count": 3,
+      "count": 7,
       "link": "https://moduscarry.com/category/celebrity-profiles/actors/"
     },
     {
@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1772,
+      "count": 1777,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -33,7 +33,7 @@
     {
       "id": 1105,
       "name": "Directors",
-      "count": 0,
+      "count": 1,
       "link": "https://moduscarry.com/category/celebrity-profiles/directors/"
     },
     {
@@ -45,19 +45,19 @@
     {
       "id": 29,
       "name": "Movies",
-      "count": 1039,
+      "count": 1045,
       "link": "https://moduscarry.com/category/movies/"
     },
     {
       "id": 30,
       "name": "Music",
-      "count": 157,
+      "count": 158,
       "link": "https://moduscarry.com/category/music/"
     },
     {
       "id": 1104,
       "name": "Musicians",
-      "count": 0,
+      "count": 1,
       "link": "https://moduscarry.com/category/celebrity-profiles/musicians/"
     },
     {
@@ -69,7 +69,7 @@
     {
       "id": 28,
       "name": "TV & Dramas",
-      "count": 334,
+      "count": 336,
       "link": "https://moduscarry.com/category/tv-dramas/"
     },
     {
@@ -95,7 +95,7 @@
     {
       "id": 70,
       "name": "Netflix",
-      "count": 237,
+      "count": 238,
       "link": "https://moduscarry.com/tag/netflix/"
     },
     {
@@ -107,7 +107,7 @@
     {
       "id": 383,
       "name": "Robert Pattinson",
-      "count": 145,
+      "count": 146,
       "link": "https://moduscarry.com/tag/robert-pattinson/"
     },
     {
@@ -125,7 +125,7 @@
     {
       "id": 147,
       "name": "Red carpet",
-      "count": 109,
+      "count": 110,
       "link": "https://moduscarry.com/tag/red-carpet/"
     },
     {
@@ -137,13 +137,13 @@
     {
       "id": 196,
       "name": "Marvel Studios",
-      "count": 105,
+      "count": 106,
       "link": "https://moduscarry.com/tag/marvel-studios/"
     },
     {
       "id": 73,
       "name": "Marvel",
-      "count": 102,
+      "count": 104,
       "link": "https://moduscarry.com/tag/marvel/"
     },
     {
@@ -179,7 +179,7 @@
     {
       "id": 331,
       "name": "Box Office",
-      "count": 75,
+      "count": 76,
       "link": "https://moduscarry.com/tag/box-office/"
     },
     {
@@ -191,7 +191,7 @@
     {
       "id": 446,
       "name": "Amanda Seyfried",
-      "count": 70,
+      "count": 71,
       "link": "https://moduscarry.com/tag/amanda-seyfried/"
     },
     {
@@ -201,16 +201,16 @@
       "link": "https://moduscarry.com/tag/heated-rivalry/"
     },
     {
+      "id": 431,
+      "name": "Sam Rockwell",
+      "count": 69,
+      "link": "https://moduscarry.com/tag/sam-rockwell/"
+    },
+    {
       "id": 668,
       "name": "Joseph Zada",
       "count": 68,
       "link": "https://moduscarry.com/tag/joseph-zada/"
-    },
-    {
-      "id": 431,
-      "name": "Sam Rockwell",
-      "count": 67,
-      "link": "https://moduscarry.com/tag/sam-rockwell/"
     },
     {
       "id": 179,
@@ -227,7 +227,7 @@
     {
       "id": 43,
       "name": "Chris Hemsworth",
-      "count": 58,
+      "count": 59,
       "link": "https://moduscarry.com/tag/chris-hemsworth/"
     },
     {
@@ -237,16 +237,16 @@
       "link": "https://moduscarry.com/tag/hudson-williams/"
     },
     {
+      "id": 195,
+      "name": "X-Men",
+      "count": 58,
+      "link": "https://moduscarry.com/tag/x-men/"
+    },
+    {
       "id": 461,
       "name": "David Walliams",
       "count": 58,
       "link": "https://moduscarry.com/tag/david-walliams/"
-    },
-    {
-      "id": 195,
-      "name": "X-Men",
-      "count": 57,
-      "link": "https://moduscarry.com/tag/x-men/"
     },
     {
       "id": 447,
@@ -279,6 +279,12 @@
       "link": "https://moduscarry.com/tag/cate-blanchett/"
     },
     {
+      "id": 505,
+      "name": "Sylvester Stallone",
+      "count": 49,
+      "link": "https://moduscarry.com/tag/sylvester-stallone/"
+    },
+    {
       "id": 81,
       "name": "Margot Robbie",
       "count": 48,
@@ -291,10 +297,16 @@
       "link": "https://moduscarry.com/tag/strictly-come-dancing/"
     },
     {
-      "id": 505,
-      "name": "Sylvester Stallone",
+      "id": 478,
+      "name": "Johnny Depp",
       "count": 48,
-      "link": "https://moduscarry.com/tag/sylvester-stallone/"
+      "link": "https://moduscarry.com/tag/johnny-depp/"
+    },
+    {
+      "id": 500,
+      "name": "Scarlett Johansson",
+      "count": 48,
+      "link": "https://moduscarry.com/tag/scarlett-johansson/"
     },
     {
       "id": 104,
@@ -303,21 +315,9 @@
       "link": "https://moduscarry.com/tag/delta-goodrem/"
     },
     {
-      "id": 478,
-      "name": "Johnny Depp",
-      "count": 47,
-      "link": "https://moduscarry.com/tag/johnny-depp/"
-    },
-    {
-      "id": 500,
-      "name": "Scarlett Johansson",
-      "count": 47,
-      "link": "https://moduscarry.com/tag/scarlett-johansson/"
-    },
-    {
       "id": 479,
       "name": "Ebenezer",
-      "count": 46,
+      "count": 47,
       "link": "https://moduscarry.com/tag/ebenezer/"
     },
     {
@@ -325,6 +325,12 @@
       "name": "Callum Turner",
       "count": 45,
       "link": "https://moduscarry.com/tag/callum-turner/"
+    },
+    {
+      "id": 486,
+      "name": "Martin McDonagh",
+      "count": 45,
+      "link": "https://moduscarry.com/tag/martin-mcdonagh/"
     },
     {
       "id": 507,
@@ -351,10 +357,10 @@
       "link": "https://moduscarry.com/tag/pamela-anderson/"
     },
     {
-      "id": 486,
-      "name": "Martin McDonagh",
+      "id": 487,
+      "name": "Wild Horse Nine",
       "count": 43,
-      "link": "https://moduscarry.com/tag/martin-mcdonagh/"
+      "link": "https://moduscarry.com/tag/wild-horse-nine/"
     },
     {
       "id": 482,
@@ -367,12 +373,6 @@
       "name": "Inde Navarrette",
       "count": 42,
       "link": "https://moduscarry.com/tag/inde-navarrette/"
-    },
-    {
-      "id": 487,
-      "name": "Wild Horse Nine",
-      "count": 41,
-      "link": "https://moduscarry.com/tag/wild-horse-nine/"
     },
     {
       "id": 106,
@@ -567,6 +567,12 @@
       "link": "https://moduscarry.com/tag/street-fighter/"
     },
     {
+      "id": 39,
+      "name": "Breaking",
+      "count": 16,
+      "link": "https://moduscarry.com/tag/breaking/"
+    },
+    {
       "id": 122,
       "name": "Rebel Wilson",
       "count": 16,
@@ -577,12 +583,6 @@
       "name": "Brad Pitt",
       "count": 16,
       "link": "https://moduscarry.com/tag/brad-pitt/"
-    },
-    {
-      "id": 39,
-      "name": "Breaking",
-      "count": 15,
-      "link": "https://moduscarry.com/tag/breaking/"
     },
     {
       "id": 238,
@@ -609,6 +609,12 @@
       "link": "https://moduscarry.com/tag/troye-sivan/"
     },
     {
+      "id": 548,
+      "name": "Jason Sudeikis",
+      "count": 14,
+      "link": "https://moduscarry.com/tag/jason-sudeikis/"
+    },
+    {
       "id": 77,
       "name": "Paramount+",
       "count": 13,
@@ -619,6 +625,12 @@
       "name": "Catherine O'Hara",
       "count": 13,
       "link": "https://moduscarry.com/tag/catherine-ohara/"
+    },
+    {
+      "id": 200,
+      "name": "Star Wars",
+      "count": 13,
+      "link": "https://moduscarry.com/tag/star-wars/"
     },
     {
       "id": 460,
@@ -639,22 +651,10 @@
       "link": "https://moduscarry.com/tag/taboo/"
     },
     {
-      "id": 548,
-      "name": "Jason Sudeikis",
-      "count": 13,
-      "link": "https://moduscarry.com/tag/jason-sudeikis/"
-    },
-    {
       "id": 194,
       "name": "Renate Reinsve",
       "count": 12,
       "link": "https://moduscarry.com/tag/renate-reinsve/"
-    },
-    {
-      "id": 200,
-      "name": "Star Wars",
-      "count": 12,
-      "link": "https://moduscarry.com/tag/star-wars/"
     },
     {
       "id": 361,
@@ -694,6 +694,142 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "The Top 10 Highest Paid Actors in 2026 by Every Forbes List Since 2013, and the Comedian Who Made the List More Often Than Anyone",
+      "link": "https://moduscarry.com/top-10-highest-paid-actors/",
+      "categories": [
+        31
+      ],
+      "tags": [
+        719,
+        810
+      ]
+    },
+    {
+      "title": "The 15 Highest Paid TV Actors of All Time in 2026 and the Star Who Turned Down US$5 Million an Episode",
+      "link": "https://moduscarry.com/highest-paid-tv-actors-of-all-time/",
+      "categories": [
+        31
+      ],
+      "tags": [
+        606,
+        719,
+        222,
+        505
+      ]
+    },
+    {
+      "title": "Chris Hemsworth on Doomsday premiere: kids keep him grounded",
+      "link": "https://moduscarry.com/chris-hemsworth-doomsday-premiere/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        43,
+        73,
+        196,
+        147
+      ]
+    },
+    {
+      "title": "Scarlett Johansson and Adam Driver on Paper Tiger and Franchises",
+      "link": "https://moduscarry.com/scarlett-johansson-paper-tiger-5/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        383,
+        500,
+        195
+      ]
+    },
+    {
+      "title": "Sam Rockwell’s Wild Horse Nine ending was found in first assembly",
+      "link": "https://moduscarry.com/sam-rockwell-wild-horse-nine-ending/",
+      "categories": [
+        1103,
+        29
+      ],
+      "tags": [
+        486,
+        431,
+        487
+      ]
+    },
+    {
+      "title": "Pedro Pascal’s Mandalorian gets own Disney sub-brand after film",
+      "link": "https://moduscarry.com/pedro-pascal-mandalorian-sub-brand/",
+      "categories": [
+        1103,
+        29
+      ],
+      "tags": [
+        331,
+        73,
+        552,
+        200
+      ]
+    },
+    {
+      "title": "Paul McCartney opens up on his mother’s death and John Lennon",
+      "link": "https://moduscarry.com/paul-mccartney-interview/",
+      "categories": [
+        30,
+        1104
+      ],
+      "tags": []
+    },
+    {
+      "title": "Martin McDonagh on How the Wild Horse Nine Ending Was Cut",
+      "link": "https://moduscarry.com/wild-horse-nine-ending/",
+      "categories": [
+        1105,
+        29
+      ],
+      "tags": [
+        486,
+        431,
+        487
+      ]
+    },
+    {
+      "title": "Johnny Depp Netflix docuseries: Allen Hughes says ‘nothing was off limits’",
+      "link": "https://moduscarry.com/johnny-depp-netflix-docuseries/",
+      "categories": [
+        31,
+        28
+      ],
+      "tags": [
+        39,
+        479,
+        478,
+        70
+      ]
+    },
+    {
+      "title": "Jason Sudeikis joins Charlie Day’s new rom-com It’s Only a Love Story",
+      "link": "https://moduscarry.com/jason-sudeikis-charlie-day-movie/",
+      "categories": [
+        1103,
+        29
+      ],
+      "tags": [
+        548
+      ]
+    },
+    {
+      "title": "Amanda Seyfried returns as Sam in Ted animated series on 17 Dec",
+      "link": "https://moduscarry.com/amanda-seyfried-ted-animated-series-2/",
+      "categories": [
+        1103,
+        28
+      ],
+      "tags": [
+        446
+      ]
+    },
     {
       "title": "Warren Buffett’s will leaves millions to assistants and a bridge partner",
       "link": "https://moduscarry.com/warren-buffett-will-2/",
@@ -1843,147 +1979,6 @@
         70,
         197,
         200
-      ]
-    },
-    {
-      "title": "Evangeline Lilly’s Real Steel returns to Netflix top 10",
-      "link": "https://moduscarry.com/evangeline-lilly-real-steel/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        331,
-        1098,
-        48,
-        70
-      ]
-    },
-    {
-      "title": "Dune: Part Three Reviews Praise Villeneuve’s Spectacle, Doubt the Story",
-      "link": "https://moduscarry.com/dune-part-three-review/",
-      "categories": [
-        29
-      ],
-      "tags": [
-        62,
-        111
-      ]
-    },
-    {
-      "title": "Jack Black calls Cate Blanchett best actor alive, meant Kate Winslet",
-      "link": "https://moduscarry.com/jack-black-cate-blanchett/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        62
-      ]
-    },
-    {
-      "title": "Russell Crowe and Jason Segel Set Sail in Comedy Salty Dogs",
-      "link": "https://moduscarry.com/russell-crowe-salty-dogs/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        39,
-        126
-      ]
-    },
-    {
-      "title": "Robert Pattinson on Bond: ‘Beyond My Imagination’",
-      "link": "https://moduscarry.com/robert-pattinson-james-bond-dune/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        331,
-        111,
-        108,
-        383
-      ]
-    },
-    {
-      "title": "Michael J. Fox and Tracy Pollan: 38 Years After Family Ties",
-      "link": "https://moduscarry.com/michael-j-fox-marriage/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        246,
-        513,
-        186
-      ]
-    },
-    {
-      "title": "Keira Knightley leads dark comedy The Worst at Sundance 2027",
-      "link": "https://moduscarry.com/keira-knightley-sundance-2027/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        446,
-        170,
-        171,
-        452
-      ]
-    },
-    {
-      "title": "Guy Pearce on Playing Rupert Murdoch in Danny Boyle’s Ink",
-      "link": "https://moduscarry.com/guy-pearce-ink-rupert-murdoch/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        944,
-        70
-      ]
-    },
-    {
-      "title": "Connor Storrie to Star in Turpentine at Sundance 2027",
-      "link": "https://moduscarry.com/connor-storrie-turpentine/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        446,
-        170,
-        171,
-        452
-      ]
-    },
-    {
-      "title": "Callum Turner’s Neuromancer gets new teaser ahead of 22 January",
-      "link": "https://moduscarry.com/callum-turner-neuromancer-teaser/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        109
-      ]
-    },
-    {
-      "title": "Amanda Seyfried to sing in Octet at Sundance 2027 in Boulder",
-      "link": "https://moduscarry.com/amanda-seyfried-octet/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        446,
-        170,
-        171,
-        452,
-        447
       ]
     }
   ]
