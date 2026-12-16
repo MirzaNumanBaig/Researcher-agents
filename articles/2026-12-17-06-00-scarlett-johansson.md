@@ -1,0 +1,87 @@
+---
+title: "Scarlett Johansson Told to 'Charge Into Darkness' in Exorcist: Martyrs"
+description: "Mike Flanagan says Scarlett Johansson was asked to hold fear inside and charge into the dark in The Exorcist: Martyrs, out 12 March 2027."
+seo_title: "Scarlett Johansson Exorcist Martyrs: Flanagan's Dark Ask"
+seo_description: "Scarlett Johansson Exorcist Martyrs: Mike Flanagan reveals what he asked of his star, plus a new crime scene image. See what we know before March 2027."
+focus_keyword: "Scarlett Johansson Exorcist Martyrs"
+permalink: "scarlett-johansson-exorcist-martyrs"
+status: pending
+wp_status: publish
+batch: "2026-12-17 06:00"
+celebrity: "Scarlett Johansson"
+categories: ["Movies", "Celebrities"]
+tags: ["Scarlett Johansson"]
+image_prompt: "A dark, rain-soaked city street at night with police tape and a single flickering streetlight outside an old stone church"
+sources:
+  - "https://www.empireonline.com/movies/news/the-exorcist-martyrs-scarlett-johansson-charge-into-darkness-mike-flanagan-exclusive/"
+  - "https://www.dreadcentral.com/images/601017/scarlett-johansson-investigates-a-crime-scene-in-fresh-look-at-the-exorcist-martyrs/"
+  - "https://www.yahoo.com/entertainment/celebrity/interviews/articles/scarlett-johansson-says-seeing-chris-162500680.html"
+outlets_n: 6
+---
+
+**Quick summary**
+
+- Director Mike Flanagan told Empire he asked Scarlett Johansson to "charge into that darkness" in The Exorcist: Martyrs.
+- Empire also released a new image of Johansson investigating a crime scene.
+- Johansson plays New York detective Julie Miller, who faces a new killer 13 years after taking down Father Sunday.
+- The film opens in cinemas on 12 March 2027.
+
+The Scarlett Johansson Exorcist Martyrs role demanded something she doesn't usually do: step into horror. Writer-director [Mike Flanagan](https://en.wikipedia.org/wiki/Mike_Flanagan_(filmmaker)) told Empire, in an exclusive published on 16 December, that he asked [Scarlett Johansson](https://en.wikipedia.org/wiki/Scarlett_Johansson) to hold fear inside "as tightly as she can" and go after it.
+
+It is a notable pairing. Flanagan is the filmmaker behind Midnight Mass, The Haunting of Hill House, Gerald's Game and Doctor Sleep, according to Empire. Johansson, by contrast, isn't a regular in the genre, and Empire reports she isn't much of a horror viewer. His script won her over anyway.
+
+## What did Flanagan ask of Johansson?
+
+"This is someone I'm asking to take that fear, hold it inside as tightly as she can, and charge into that darkness after it," Flanagan told Empire.
+
+He also drew on his own upbringing. "Demonology was something baked into the instruction and education I was given as a child," he said, adding that this is "unique to the Catholic Church". Empire notes that Flanagan has long been drawn to the meeting point of the sacred and the occult, as seen in Midnight Mass and his recent series adaptation of Carrie.
+
+Flanagan said that background shaped "not only the thesis of the movie and the plot of the movie" but also Julie's own journey through the investigation.
+
+That journey now has a first visual to go with it.
+
+## What does the new image show?
+
+Empire released a fresh still of Johansson at a crime scene, shrouded in darkness. [Dread Central](https://en.wikipedia.org/wiki/Dread_Central) said the footage so far has "serious Se7en energy".
+
+The site also pointed to details in the first trailer: a Kinderman nameplate and a framed photograph that apparently shows George C. Scott's detective from The Exorcist III. That led Dread Central to float the idea that Johansson's character is his grown-up daughter. A second photograph prompted talk of a possible glimpse of Linda Blair's Regan MacNeil.
+
+Dread Central stresses both ideas remain theories, and a blurry photograph doesn't confirm a returning cast member. Flanagan has said the team discussed The Exorcist III during development, and he has called Martyrs the scariest film he has made, the outlet reports.
+
+## Who plays what in the film?
+
+Johansson plays Julie Miller, a New York City detective who brought down satanic serial killer Father Sunday 13 years earlier. When a new murderer writes her name in blood at a crime scene, she is dragged back into a case she thought was finished, per Dread Central.
+
+John Leguizamo plays Father Sunday. The cast also includes [Chiwetel Ejiofor](https://en.wikipedia.org/wiki/Chiwetel_Ejiofor), [Diane Lane](https://en.wikipedia.org/wiki/Diane_Lane), [Sasha Calle](https://en.wikipedia.org/wiki/Sasha_Calle), Jacobi Jupe and Laurence Fishburne.
+
+It is a busy stretch for Johansson. Earlier this month she spoke about her screen work in our coverage of [Ray Gunn and why film noir keeps calling her](https://moduscarry.com/scarlett-johansson-ray-gunn-noir-interview/), and you can follow everything else in our [Scarlett Johansson archive](https://moduscarry.com/tag/scarlett-johansson/).
+
+## A word on her off-screen news
+
+Separately, Johansson told an interviewer, reported by Yahoo, that seeing her friend Chris Evans become a father "brings me deep joy". Evans and his wife, Alba Baptista, welcomed daughter Alma in 2025. "It's so great to see Chris become a dad because he's wanted kids for such a long time," Johansson said.
+
+The two have worked together on Marvel films, and we have also covered their [Monopoly Go! reunion](https://moduscarry.com/scarlett-johansson-monopoly-go-2/).
+
+## What happens next
+
+Empire's full Exorcist: Martyrs story runs in its 2027 Preview issue, on sale Thursday 17 December. The film is due in UK cinemas and US theatres on 12 March 2027, according to Empire and Dread Central. An Australian release date was not given in the sources. More film news is on our [Movies page](https://moduscarry.com/category/movies/).
+
+## Frequently asked questions
+
+### When is The Exorcist: Martyrs released?
+
+The film opens in cinemas on 12 March 2027, according to Empire and Dread Central. Neither source gave an Australian date.
+
+### Who does Scarlett Johansson play in The Exorcist: Martyrs?
+
+She plays Julie Miller, a New York City detective who took down serial killer Father Sunday 13 years earlier and is pulled back into a new case.
+
+### Who directed The Exorcist: Martyrs?
+
+Mike Flanagan wrote and directed it. He previously made Midnight Mass, Gerald's Game and Doctor Sleep.
+
+## Sources
+
+- [Empire: The Exorcist: Martyrs Asked Scarlett Johansson To 'Charge Into Darkness'](https://www.empireonline.com/movies/news/the-exorcist-martyrs-scarlett-johansson-charge-into-darkness-mike-flanagan-exclusive/)
+- [Dread Central: Scarlett Johansson Investigates a Crime Scene in Fresh Look at 'The Exorcist: Martyrs'](https://www.dreadcentral.com/images/601017/scarlett-johansson-investigates-a-crime-scene-in-fresh-look-at-the-exorcist-martyrs/)
+- [Yahoo: Scarlett Johansson Says Seeing Chris Evans as a Dad 'Brings Me Deep Joy'](https://www.yahoo.com/entertainment/celebrity/interviews/articles/scarlett-johansson-says-seeing-chris-162500680.html)
