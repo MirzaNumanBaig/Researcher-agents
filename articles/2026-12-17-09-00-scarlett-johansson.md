@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson The Outset Gets a New Owner"
 seo_description: "Scarlett Johansson The Outset skincare is back under new ownership, three months after it closed. See who bought it and what is still unclear."
 focus_keyword: "Scarlett Johansson The Outset"
 permalink: "scarlett-johansson-the-outset"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-17 09:00"
 celebrity: "Scarlett Johansson"
@@ -16,6 +16,15 @@ sources:
   - "https://beautymatter.com/articles/scarlett-johanssons-skincare-brand-the-outset-has-a-new-owner"
   - "https://www.thedailybeast.com/scarlett-johansson-shuts-down-the-outset-beauty-brand-after-4-years"
 outlets_n: 5
+image: "images/2026-12-17-09-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson smoking 4"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/9355127@N07/35593707562\" rel=\"noopener\">Nicholas R. Andrew</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" rel=\"noopener\">Public domain</a>, via <a href=\"https://www.flickr.com/photos/9355127@N07/35593707562\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5581
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-17-09-00-scarlett-johansson-768x432.webp"
+wp_id: 5582
+wp_link: "https://moduscarry.com/scarlett-johansson-the-outset/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

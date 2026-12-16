@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Oral History: Why Directors Call Him Weird"
 seo_description: "A new Robert Pattinson oral history from The Ringer has Bong Joon-ho, Josh Safdie and others on how he went from Twilight to Bond. Read the details."
 focus_keyword: "Robert Pattinson oral history"
 permalink: "robert-pattinson-oral-history"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-17 06:00"
 celebrity: "Robert Pattinson"
@@ -16,6 +16,15 @@ sources:
   - "https://www.theringer.com/2026/12/16/movies/robert-pattinson-oral-history-twilight-good-time-dune-part-three-james-bond"
   - "https://en.wikipedia.org/wiki/Robert_Pattinson"
 outlets_n: 2
+image: "images/2026-12-17-06-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/8112101922\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/8112101922\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5569
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-17-06-00-robert-pattinson-768x432.webp"
+wp_id: 5570
+wp_link: "https://moduscarry.com/robert-pattinson-oral-history/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

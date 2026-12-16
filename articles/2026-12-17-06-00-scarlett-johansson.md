@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Exorcist Martyrs: Flanagan's Dark Ask"
 seo_description: "Scarlett Johansson Exorcist Martyrs: Mike Flanagan reveals what he asked of his star, plus a new crime scene image. See what we know before March 2027."
 focus_keyword: "Scarlett Johansson Exorcist Martyrs"
 permalink: "scarlett-johansson-exorcist-martyrs"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-17 06:00"
 celebrity: "Scarlett Johansson"
@@ -17,6 +17,15 @@ sources:
   - "https://www.dreadcentral.com/images/601017/scarlett-johansson-investigates-a-crime-scene-in-fresh-look-at-the-exorcist-martyrs/"
   - "https://www.yahoo.com/entertainment/celebrity/interviews/articles/scarlett-johansson-says-seeing-chris-162500680.html"
 outlets_n: 6
+image: "images/2026-12-17-06-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/48471903327\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/48471903327\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5573
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-17-06-00-scarlett-johansson-768x432.webp"
+wp_id: 5574
+wp_link: "https://moduscarry.com/scarlett-johansson-exorcist-martyrs-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

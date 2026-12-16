@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Doomsday Premiere: Family Steals the Night"
 seo_description: "Chris Hemsworth brought wife Elsa Pataky, son Tristan and his parents to the Avengers: Doomsday premiere. See who was there and what he said."
 focus_keyword: "Chris Hemsworth Doomsday premiere"
 permalink: "chris-hemsworth-doomsday-premiere-family"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-17 06:00"
 celebrity: "Chris Hemsworth"
@@ -17,6 +17,15 @@ sources:
   - "https://ew.com/florence-pugh-fumbles-over-her-words-chris-hemsworth-in-doomsday-12385568"
   - "https://www.hellomagazine.com/us/941014/chris-hemsworth-and-elsa-pataky-look-incredible-at-la-premiere-with-son-tristan-and-his-parents/"
 outlets_n: 3
+image: "images/2026-12-17-06-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/7400859836\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/7400859836\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5551
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-17-06-00-chris-hemsworth-768x432.webp"
+wp_id: 5552
+wp_link: "https://moduscarry.com/chris-hemsworth-doomsday-premiere-family/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

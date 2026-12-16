@@ -5,7 +5,7 @@ seo_title: "Sylvester Stallone Frisco King: Jackson's One-Word Verdict"
 seo_description: "Sylvester Stallone Frisco King: Samuel L. Jackson sums up life next door to Stallone in one word ahead of the Paramount+ premiere. Read what he said."
 focus_keyword: "Sylvester Stallone Frisco King"
 permalink: "sylvester-stallone-frisco-king-neighbour"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-17 06:00"
 celebrity: "Sylvester Stallone"
@@ -16,6 +16,15 @@ sources:
   - "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/16/samuel-jackson-sylvester-stallone-neighbors-frisco-king/93148691007/"
   - "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUUNOX2d6NUo0SVpTZWVFc2dYSGMxSTFwSmdja2Y5NlNERHRGVzJySnJGaGkwei1RcW9QMGVsMVFteFpLeFFMakk3UTNUN2cwX21UMjVUWVgtVmY2VTVRYlEtbi1aT0lJM3VselJKbDZPa0x2RjZ3NjRZcVRJbURNbGhFZnBfOUN1bHc?oc=5"
 outlets_n: 3
+image: "images/2026-12-17-06-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/7588440614\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/7588440614\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5575
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-17-06-00-sylvester-stallone-768x432.webp"
+wp_id: 5576
+wp_link: "https://moduscarry.com/sylvester-stallone-frisco-king-neighbour/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

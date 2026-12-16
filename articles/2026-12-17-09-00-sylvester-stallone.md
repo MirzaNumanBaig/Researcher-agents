@@ -5,7 +5,7 @@ seo_title: "Sylvester Stallone Golden Eve: Pacino, Jackson Join Tribute"
 seo_description: "Sylvester Stallone Golden Eve special adds Al Pacino, Samuel L. Jackson and Carol Burnett. See who else joins the CBS tribute and when it airs."
 focus_keyword: "Sylvester Stallone Golden Eve"
 permalink: "sylvester-stallone-golden-eve"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-17 09:00"
 celebrity: "Sylvester Stallone"
@@ -16,6 +16,15 @@ sources:
   - "https://mynewsla.com/hollywood/2026/12/16/pacino-jackson-burnett-join-golden-globes-special-2/"
   - "https://ew.com/samuel-l-jackson-topic-is-off-limits-sylvester-stallone-12386394"
 outlets_n: 3
+image: "images/2026-12-17-09-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/7588424132\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/7588424132\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5583
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-17-09-00-sylvester-stallone-768x432.webp"
+wp_id: 5584
+wp_link: "https://moduscarry.com/sylvester-stallone-golden-eve/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

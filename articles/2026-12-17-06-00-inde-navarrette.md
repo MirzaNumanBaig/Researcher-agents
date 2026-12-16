@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette Obsession: The Audition She Feared Failed"
 seo_description: "Inde Navarrette Obsession audition: the Zoom read she thought she'd blown won the lead in a US$500 million hit. See what she said and what's next."
 focus_keyword: "Inde Navarrette Obsession"
 permalink: "inde-navarrette-obsession-audition"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-17 06:00"
 celebrity: "Inde Navarrette"
@@ -16,6 +16,15 @@ sources:
   - "https://creepycatalog.com/the-obsession-audition-inde-navarrette-thought-shed-blown/"
   - "https://www.hollywoodreporter.com/movies/movie-features/inde-navarrette-interview-obsession-marvel-rogue-1236777320/"
 outlets_n: 3
+image: "images/2026-12-17-06-00-inde-navarrette.webp"
+image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_02.jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_02.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5557
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-17-06-00-inde-navarrette-768x432.webp"
+wp_id: 5558
+wp_link: "https://moduscarry.com/inde-navarrette-obsession-audition/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

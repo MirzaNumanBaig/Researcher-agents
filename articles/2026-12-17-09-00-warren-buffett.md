@@ -5,7 +5,7 @@ seo_title: "Warren Buffett Will: Millions to Family, Billions to Charity"
 seo_description: "The Warren Buffett will gives $100 million to his widow and $20 million to each child, while billions go to charity. See who gets what."
 focus_keyword: "Warren Buffett will"
 permalink: "warren-buffett-will-charity-billions"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-17 09:00"
 celebrity: "Warren Buffett"
@@ -16,6 +16,15 @@ sources:
   - "https://www.usatoday.com/story/money/personal-finance/2026/12/15/warren-buffett-will-family-wife-children-charities/93245402007/"
   - "https://www.ibtimes.com/warren-buffett-will-family-employees-charity-3810885"
 outlets_n: 2
+image: "images/2026-12-17-09-00-warren-buffett.webp"
+image_alt: "Warren Buffett: Warren Buffett speaking to a group of students from the University of Kansas School of Business"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg\" rel=\"noopener\">Mark Hirschey</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5585
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-17-09-00-warren-buffett-768x432.webp"
+wp_id: 5586
+wp_link: "https://moduscarry.com/warren-buffett-will-charity-billions/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
