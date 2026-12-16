@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-24",
-   "time": "2026-11-24T04:16:18+00:00",
-   "batch": "2026-11-24 14:00",
-   "celebrity": "Elizabeth Debicki",
-   "article": "2026-11-24-14-00-elizabeth-debicki.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4195,
-   "cache_read_tokens": 132928,
-   "cache_write_tokens": 33544,
-   "turns": 7,
-   "seconds": 29,
-   "cost_usd": 0.1896
-  },
-  {
-   "date": "2026-11-24",
    "time": "2026-11-24T04:16:56+00:00",
    "batch": "2026-11-24 14:00",
    "celebrity": "Heath Ledger",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 24,
    "cost_usd": 0.1766
+  },
+  {
+   "date": "2026-12-16",
+   "time": "2026-12-16T02:50:01+00:00",
+   "batch": "2026-12-16 12:00",
+   "celebrity": "Chris Hemsworth",
+   "article": "2026-12-16-12-00-chris-hemsworth.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 3158,
+   "cache_read_tokens": 114335,
+   "cache_write_tokens": 26534,
+   "turns": 4,
+   "seconds": 28,
+   "cost_usd": 0.1625
   }
  ]
 }
