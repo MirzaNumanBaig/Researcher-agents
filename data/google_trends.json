@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:02:30+00:00",
+ "updated": "2026-12-16T04:04:04+00:00",
  "terms": [
   {
    "term": "police",
@@ -26,30 +26,6 @@
    ]
   },
   {
-   "term": "trump",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-     "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo",
-     "source": "BBC"
-    },
-    {
-     "title": "UK ambassador: Trump’s ‘friendship’ with Putin is blocking peace in Ukraine",
-     "url": "https://www.thetimes.com/uk/politics/article/us-ambassador-trump-putin-friendship-5z5dnjm78",
-     "source": "The Times"
-    },
-    {
-     "title": "Trump’s ‘friendship’ with Putin blocking Ukraine progress, UK ambassador told Burnham",
-     "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador",
-     "source": "The Guardian"
-    }
-   ]
-  },
-  {
    "term": "man city vs bradford city",
    "countries": [
     "Norway"
@@ -68,7 +44,7 @@
     },
     {
      "title": "Licensable picture: Carabao Cup - Quarter Final - Manchester City v Bradford City",
-     "url": "https://www.reutersconnect.com/item/carabao-cup-quarter-final-manchester-city-v-bradford-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0YxT0QyMzE",
+     "url": "https://www.reutersconnect.com/item/carabao-cup-quarter-final-manchester-city-v-bradford-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0YxSlE4MUg",
      "source": "Reuters Connect"
     }
    ]
@@ -110,14 +86,38 @@
      "source": "RTVE.es"
     },
     {
-     "title": "Ibai Gómez: \"Hemos defendido el escudo como se merece, es un espectáculo\"",
-     "url": "https://www.aragonplay.es/aragondeporte/futbol/real-zaragoza/ibai-gomez-hemos-defendido-escudo-merece-espectaculo.html",
+     "title": "Un adiós copero con mucho honor",
+     "url": "https://www.aragonplay.es/aragondeporte/futbol/real-zaragoza/adios-copero-honor.html",
      "source": "Aragón Play"
     },
     {
-     "title": "🔥 ¡Atento, Ancelotti! Gabriel Jesus vuelve a brillar con el Barcelona",
-     "url": "https://es-us.noticias.yahoo.com/deportes/atento-ancelotti-gabriel-jesus-vuelve-215900107.html",
-     "source": "Yahoo"
+     "title": "Ibai Gómez: \"Estoy muy orgulloso de los chicos\"",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/15/ibai-gomez-estoy-muy-orgulloso-de-los-chicos/",
+     "source": "Infobae"
+    }
+   ]
+  },
+  {
+   "term": "man city - bradford",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Manchester City 5-0 Bradford City: Rayan Cherki stars as holders reach Carabao Cup semi-finals",
+     "url": "https://www.bbc.com/sport/football/live/cr2kly8xeg2vt",
+     "source": "BBC"
+    },
+    {
+     "title": "Man City 5-0 Bradford: Enzo Maresca's side ease into Carabao Cup semi-finals",
+     "url": "https://www.skysports.com/football/news/13624192/man-city-5-0-bradford-enzo-marescas-side-ease-into-carabao-cup-semi-finals",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "Licensable picture: Carabao Cup - Quarter Final - Manchester City v Bradford City",
+     "url": "https://www.reutersconnect.com/item/carabao-cup-quarter-final-manchester-city-v-bradford-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0YxT0QyMzE",
+     "source": "Reuters Connect"
     }
    ]
   },
@@ -154,7 +154,7 @@
    "news": [
     {
      "title": "Hackere er allerede i gang – Microsoft udsender hasterettelse | Virksomheder | Business",
-     "url": "https://www.berlingske.dk/virksomheder/hackere-er-allerede-i-gang--microsoft-udsender-hasterettelse?gaa_at=eafs&gaa_n=AWgc1eMre54j4dP5_N2HvFosml-oyW8sF1DEZo0OJz-iZlI8qJ1GoCsoFrIL&gaa_ts=6b220f6b&gaa_sig=nY-gaP9jJVam1gxGVYlH_RGrIrZrPDJBtoiaeUXRq9hnaBHZeHe1kXo_VfDXC16IMA1fMibzZb18kw7TMfvfww%3D%3D",
+     "url": "https://www.berlingske.dk/virksomheder/hackere-er-allerede-i-gang--microsoft-udsender-hasterettelse?gaa_at=eafs&gaa_n=AWgc1eN4Bfrx2cHAohXyC61mnnz774hx4y1DJiG1tp4iU3DsEQBWv6I_fSmG&gaa_ts=6b221138&gaa_sig=taJA_JtMu84R3GJdoHIfe_lPPn1lgk2U6SFqXsjk6QFElJ9dyifMHrkG5axoUc6Yzw7-WsBiwKnJo2_cHvtgAg%3D%3D",
      "source": "Berlingske"
     },
     {
@@ -250,7 +250,7 @@
    "news": [
     {
      "title": "Reagerer på Gravesens hårde Eriksen-dom: 'Han er virkelig gal på den' | Fodbold | Sport",
-     "url": "https://www.bt.dk/fodbold/reagerer-paa-gravesens-haarde-eriksen-dom-han-er-virkelig-gal-paa-den?gaa_at=eafs&gaa_n=AWgc1eMdmsRlPY065TRfbHWRtaOOD3eqhPijqUcDn-L8egRKt19R6X64QmS6&gaa_ts=6b220f6b&gaa_sig=VXAV7i21-Wil_e7OR-1RqU9u_Mi5yJ5g0pBmdUoaxitQ6o2L6WEqnE4C_0pBJU3azMpl9KzHY7q6fyf-PRU2sg%3D%3D",
+     "url": "https://www.bt.dk/fodbold/reagerer-paa-gravesens-haarde-eriksen-dom-han-er-virkelig-gal-paa-den?gaa_at=eafs&gaa_n=AWgc1eMvMgrccMFDRK6IQMqalrr7z39_jqccxNELYVHMJJCrQ680oc_g95Kp&gaa_ts=6b221138&gaa_sig=6E7kPiH9g9GVqcGj_sHGCga0Y8_W97vjW5vPxQ8xlahVWQUr2xCyCiZT1ktrahuc57ko1zxYMkuMYnlNpdAY_w%3D%3D",
      "source": "B.T."
     },
     {
@@ -260,7 +260,7 @@
     },
     {
      "title": "Ydmyg mester",
-     "url": "https://www.weekendavisen.dk/kultur/ydmyg-mester?gaa_at=eafs&gaa_n=AWgc1eOqkxka3lINia3Z4dNXvCTd5zXnOskfjNdtleQZMIaSrn7lnX8Y6RF7&gaa_ts=6b220f6b&gaa_sig=Lw8JsPPIK0_YfDktieOlJWfzSVnLcmvP-fNgU-MUoK-gBbpOt_qGHHNyZk4EaRV5SHLajq0jBNFh8XdR1cNUCw%3D%3D",
+     "url": "https://www.weekendavisen.dk/kultur/ydmyg-mester?gaa_at=eafs&gaa_n=AWgc1eOLvz05Q8qm2ew454GEg4qmMi5YPteWllWSrkyoKdOa3BnHtdtejwdM&gaa_ts=6b221138&gaa_sig=yGSu6K3iWeRStB0VjVzZMAqyPc5qybZzbWr2sOL-7mMNudfF5kjTu6tHuoWbccs07kPVKQHY3gnfkcJW8ud7Nw%3D%3D",
      "source": "Weekendavisen"
     }
    ]
@@ -423,14 +423,14 @@
      "source": "Ekstra Bladet"
     },
     {
-     "title": "Tv-boss stopper som formand efter 'Alle elsker Rasmus'-skandalen | Danske kendte | Underholdning",
-     "url": "https://www.bt.dk/danske-kendte/tv-boss-stopper-som-formand-efter-alle-elsker-rasmus-skandalen?gaa_at=eafs&gaa_n=AWgc1eMp-zP8Xeq5L7Y8hBqkQbxyrU9-wGZvWDEveZV97AVArcgsSECb9qnq&gaa_ts=6b220f25&gaa_sig=8cNRosnWcQHaridRa5mdyueJd4bQ3kHjtnw9UA6YBmyTngyARhJhVIDQvdaSyoCDHn64w6HHcHNdq2ebwB_7EQ%3D%3D",
-     "source": "B.T."
-    },
-    {
      "title": "Producentforeningens formand trækker sig efter 'Alle elsker Rasmus'-skandale",
      "url": "https://politiken.dk/kultur/medier/art11100439/Producentforeningens-formand-tr%C3%A6kker-sig-efter-Alle-elsker-Rasmus-skandale",
      "source": "Politiken"
+    },
+    {
+     "title": "B.T. erfarer: Dramatisk møde i gang – Kasper Fredshavns fremtid diskuteres | Film, TV og streaming | Underholdning",
+     "url": "https://www.bt.dk/film-tv-og-streaming/bt-erfarer-dramatisk-moede-i-gang--kasper-fredshavns-fremtid-diskuteres?gaa_at=eafs&gaa_n=AWgc1ePZt7UoBfFarrjg8Vh7zkSCvgoXf_XLkPILGQT0QPOarfqUbiqb9oXT&gaa_ts=6b221138&gaa_sig=pAGWzn_5PNiupwlop9Hm9_PIG6OFEOpsH4P_3qKEferSYREJn_cd0W27sq-OJ62epcVXtVwl057scvKA5y_ASw%3D%3D",
+     "source": "B.T."
     }
    ]
   },
@@ -615,14 +615,14 @@
      "source": "People.com"
     },
     {
-     "title": "#PressPlay: Kim said my baddddd, boo! 🌚😂 #KimKardashian is taking back her words from an iconic moment with her sister #KourtneyKardashian after Kourtney sold her company for $1 billion. 👏🏾 (✍🏾: #TSRStaffLG)",
-     "url": "https://www.instagram.com/p/Dg--6t3gdu5/",
-     "source": "Instagram"
-    },
-    {
      "title": "Kourtney Kardashian Celebrates $1 Billion Career Milestone in a Plunging Office Siren-Coded Look",
      "url": "https://www.instyle.com/kourtney-kardashian-lemme-brand-acquired-1-billion-quality-group-12383257",
      "source": "InStyle"
+    },
+    {
+     "title": "#PressPlay: Kim said my baddddd, boo! 🌚😂 #KimKardashian is taking back her words from an iconic moment with her sister #KourtneyKardashian after Kourtney sold her company for $1 billion. 👏🏾 (✍🏾: #TSRStaffLG)",
+     "url": "https://www.instagram.com/p/Dg--6t3gdu5/",
+     "source": "Instagram"
     }
    ]
   },
@@ -677,19 +677,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Avengers: Doomsday Post-Credits Scene Limited to Infinity Vision Screenings Only",
-     "url": "https://sea.ign.com/avengers-the-kang-dynasty/253395/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only",
-     "source": "IGN Southeast Asia"
-    },
-    {
      "title": "Avengers: Doomsday Post-Credits Scene Insider Update Will Massively Disappoint MCU Fans",
      "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-post-credits-scene-171012330.html",
      "source": "Yahoo"
     },
     {
-     "title": "‘Avengers: Doomsday’ Post-Credits Scene Reportedly Exclusive to Infinity Vision Screenings",
-     "url": "https://www.murphysmultiverse.com/avengers-doomsday-infinity-vision-post-credits-scene-exclusive/",
-     "source": "Murphy's Multiverse"
+     "title": "Avengers: Doomsday Post-Credits Scene Limited to Infinity Vision Screenings Only",
+     "url": "https://sea.ign.com/avengers-the-kang-dynasty/253395/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only",
+     "source": "IGN Southeast Asia"
+    },
+    {
+     "title": "Avengers: Doomsday in Dolby, ScreenX or 4DX? How to choose a screen without IMAX",
+     "url": "https://www.nacionale.com/en/articles/avengers-doomsday-dolby-cinema-vs-infinity-vision-screenx-4dx-which-screen-aspect-ratio",
+     "source": "Nacionale"
     }
    ]
   },
@@ -742,17 +742,36 @@
    ]
   },
   {
+   "term": "avengers secret wars",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Secret Wars Directors Reveal If Doomsday Response Will Change the Next MCU Movie [EXCLUSIVE]",
+     "url": "https://comicbook.com/movies/news/secret-wars-directors-reveal-if-doomsday-response-will-change-the-next-mcu-movie-exclusive/",
+     "source": "ComicBook.com"
+    },
+    {
+     "title": "‘Avengers: Doomsday’ Criticisms Won’t Change ‘Secret Wars’ Story, Say Directors: ‘We Know Where the Controversy Will Lie. Those Are Premeditated’",
+     "url": "https://variety.com/2026/film/news/avengers-doomsday-criticisms-wont-change-secret-wars-plot-1236973801/",
+     "source": "Variety"
+    },
+    {
+     "title": "Joe Russo Explains How Connected Secret Wars Will Be to Avengers: Doomsday",
+     "url": "https://www.cbr.com/joe-russo-explains-direct-secret-wars-connection-avengers-doomsday/",
+     "source": "Comic Book Resources"
+    }
+   ]
+  },
+  {
    "term": "bløggerne",
    "countries": [
     "Norway"
    ],
    "traffic": 200,
    "news": [
-    {
-     "title": "Saltdal, Fiskere | Se Sara (32) i ny NRK-satsing: - Slitsomt og veldig gøy",
-     "url": "https://www.an.no/se-sara-32-i-ny-nrk-satsing-slitsomt-og-veldig-goy/s/80-4-88109",
-     "source": "Avisa Nordland"
-    },
     {
      "title": "-Stolt av å vise frem",
      "url": "https://fiskarlaget.no/stolt-av-a-vise-frem/",
@@ -762,6 +781,11 @@
      "title": "– Man kan egentlig ikke se det på meg",
      "url": "https://www.itromso.no/nyheter/n/BrlAJ0/det-sikkert-er-flere-enn-meg-som-har-moett-paa-utfordringer-i-livet-selv-om-de-kanskje-ikke-har-klumpfot",
      "source": "itromso.no"
+    },
+    {
+     "title": "Saltdal, Fiskere | Se Sara (32) i ny NRK-satsing: - Slitsomt og veldig gøy",
+     "url": "https://www.an.no/se-sara-32-i-ny-nrk-satsing-slitsomt-og-veldig-goy/s/80-4-88109",
+     "source": "Avisa Nordland"
     }
    ]
   },
@@ -983,9 +1007,9 @@
      "source": "Cricbuzz"
     },
     {
-     "title": "Super Test",
-     "url": "https://www.cricketetal.com/p/super-test",
-     "source": "Cricket Et Al | Substack"
+     "title": "IPL 2027 auction hit by fresh withdrawals! Who's pulled out?",
+     "url": "https://www.rediff.com/cricket/report/ipl-2027-auction-hit-by-fresh-withdrawals-whos-pulled-out/20261215.htm",
+     "source": "Rediff.com"
     }
    ]
   },
@@ -1117,8 +1141,8 @@
    "traffic": 100,
    "news": [
     {
-     "title": "Spurs' Harrison Barnes: Reverting to bench role vs. Cavs",
-     "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-harrison-barnes-reverting-to-bench-role-vs-cavs/",
+     "title": "Spurs' Carter Bryant: Starting Tuesday",
+     "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-carter-bryant-starting-tuesday/",
      "source": "CBS Sports"
     },
     {
@@ -1127,8 +1151,8 @@
      "source": "NBC Sports"
     },
     {
-     "title": "Carter Bryant News: Starting Tuesday",
-     "url": "https://www.rotowire.com/basketball/headlines/carter-bryant-news-starting-tuesday-543851",
+     "title": "Harrison Barnes News: Reverting to bench role vs. Cavs",
+     "url": "https://www.rotowire.com/basketball/headlines/harrison-barnes-news-reverting-to-bench-role-vs-cavs-543852",
      "source": "RotoWire"
     }
    ]
