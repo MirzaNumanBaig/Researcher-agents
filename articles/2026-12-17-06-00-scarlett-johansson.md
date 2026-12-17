@@ -10,23 +10,26 @@ wp_status: publish
 batch: "2026-12-17 06:00"
 celebrity: "Scarlett Johansson"
 categories: ["Movies", "Celebrities"]
-tags: ["Scarlett Johansson"]
+tags: ["Scarlett Johansson", "Robert Pattinson"]
 image_prompt: "A dark, rain-soaked city street at night with police tape and a single flickering streetlight outside an old stone church"
 sources:
   - "https://www.empireonline.com/movies/news/the-exorcist-martyrs-scarlett-johansson-charge-into-darkness-mike-flanagan-exclusive/"
   - "https://www.dreadcentral.com/images/601017/scarlett-johansson-investigates-a-crime-scene-in-fresh-look-at-the-exorcist-martyrs/"
+  - "https://people.com/scarlett-johansson-on-the-batman-sequel-wanting-to-work-with-robert-pattinson-for-a-long-time-12385820"
   - "https://www.yahoo.com/entertainment/celebrity/interviews/articles/scarlett-johansson-says-seeing-chris-162500680.html"
-outlets_n: 6
-image: "images/2026-12-17-06-00-scarlett-johansson.webp"
-image_alt: "Scarlett Johansson: Scarlett Johansson"
-image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/48471903327\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/48471903327\" rel=\"noopener\">Flickr</a> (cropped)"
-wp_media_id: 5573
-wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-17-06-00-scarlett-johansson-768x432.webp"
+outlets_n: 8
 wp_id: 5574
 wp_link: "https://moduscarry.com/scarlett-johansson-exorcist-martyrs-2/"
 wp_synced: publish
-seo_synced: 1
+wp_media_id: 5573
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-17-06-00-scarlett-johansson-768x432.webp"
+image: "images/2026-12-17-06-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/48471903327\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/48471903327\" rel=\"noopener\">Flickr</a> (cropped)"
 embed_checked: 1
+update_pending: 1
+updates: 1
+updated_at: 2026-12-17T21:17:54Z
 ---
 
 **Quick summary**
@@ -35,10 +38,13 @@ embed_checked: 1
 - Empire also released a new image of Johansson investigating a crime scene.
 - Johansson plays New York detective Julie Miller, who faces a new killer 13 years after taking down Father Sunday.
 - The film opens in cinemas on 12 March 2027.
+- Separately, Johansson told Vanity Fair she asked Robert Pattinson for a role in The Batman: Part II.
+
+*Updated 17 December 2026: Johansson's Vanity Fair comments on joining The Batman: Part II, as reported by People.*
 
 The Scarlett Johansson Exorcist Martyrs role demanded something she doesn't usually do: step into horror. Writer-director [Mike Flanagan](https://en.wikipedia.org/wiki/Mike_Flanagan_(filmmaker)) told Empire, in an exclusive published on 16 December, that he asked [Scarlett Johansson](https://en.wikipedia.org/wiki/Scarlett_Johansson) to hold fear inside "as tightly as she can" and go after it.
 
-It is a notable pairing. Flanagan is the filmmaker behind Midnight Mass, The Haunting of Hill House, Gerald's Game and Doctor Sleep, according to Empire. Johansson, by contrast, isn't a regular in the genre, and Empire reports she isn't much of a horror viewer. His script won her over anyway.
+It is a notable pairing. Flanagan is the filmmaker behind Midnight Mass, The Haunting of Hill House, Gerald's Game and Doctor Sleep, according to Empire. Johansson isn't a regular in the genre, and Empire reports she isn't much of a horror viewer. His script won her over anyway.
 
 ## What did Flanagan ask of Johansson?
 
@@ -64,7 +70,15 @@ Johansson plays Julie Miller, a New York City detective who brought down satanic
 
 John Leguizamo plays Father Sunday. The cast also includes [Chiwetel Ejiofor](https://en.wikipedia.org/wiki/Chiwetel_Ejiofor), [Diane Lane](https://en.wikipedia.org/wiki/Diane_Lane), [Sasha Calle](https://en.wikipedia.org/wiki/Sasha_Calle), Jacobi Jupe and Laurence Fishburne.
 
-It is a busy stretch for Johansson. Earlier this month she spoke about her screen work in our coverage of [Ray Gunn and why film noir keeps calling her](https://moduscarry.com/scarlett-johansson-ray-gunn-noir-interview/), and you can follow everything else in our [Scarlett Johansson archive](https://moduscarry.com/tag/scarlett-johansson/).
+Horror isn't her only new genre. Her next big project is a superhero sequel.
+
+## What did she say about The Batman: Part II?
+
+In an interview with Adam Driver, her Paper Tiger co-star, published by Vanity Fair on 15 December, Johansson said she joined The Batman: Part II because she admires director Matt Reeves and had wanted to work with [Robert Pattinson](https://en.wikipedia.org/wiki/Robert_Pattinson) "for a long time", People reports.
+
+"We've tried to develop a few things together," she said. When she heard Pattinson was doing Batman, she asked if there was anything for her. He told her there was "a great role" for her, and she then contacted Reeves, according to People.
+
+Her character hasn't been revealed. She told Entertainment Tonight in November that it was the role that pushed her furthest from her comfort zone, calling it "a tough role in a lot of ways", People notes. Our earlier piece covers [how Pattinson led her to Batman II](https://moduscarry.com/scarlett-johansson-batman-robert-pattinson/).
 
 ## A word on her off-screen news
 
@@ -74,7 +88,7 @@ The two have worked together on Marvel films, and we have also covered their [Mo
 
 ## What happens next
 
-Empire's full Exorcist: Martyrs story runs in its 2027 Preview issue, on sale Thursday 17 December. The film is due in UK cinemas and US theatres on 12 March 2027, according to Empire and Dread Central. An Australian release date was not given in the sources. More film news is on our [Movies page](https://moduscarry.com/category/movies/).
+Empire's full Exorcist: Martyrs story runs in its 2027 Preview issue, on sale Thursday 17 December. The film is due in UK cinemas and US theatres on 12 March 2027, according to Empire and Dread Central. An Australian release date was not given in the sources. Follow everything else in our [Scarlett Johansson archive](https://moduscarry.com/tag/scarlett-johansson/) and on our [Movies page](https://moduscarry.com/category/movies/).
 
 ## Frequently asked questions
 
@@ -86,12 +100,13 @@ The film opens in cinemas on 12 March 2027, according to Empire and Dread Centra
 
 She plays Julie Miller, a New York City detective who took down serial killer Father Sunday 13 years earlier and is pulled back into a new case.
 
-### Who directed The Exorcist: Martyrs?
+### Is Scarlett Johansson in The Batman: Part II?
 
-Mike Flanagan wrote and directed it. He previously made Midnight Mass, Gerald's Game and Doctor Sleep.
+Yes. Her casting was announced in May, and she told Vanity Fair she asked Robert Pattinson about a role, according to People. Her character hasn't been revealed.
 
 ## Sources
 
 - [Empire: The Exorcist: Martyrs Asked Scarlett Johansson To 'Charge Into Darkness'](https://www.empireonline.com/movies/news/the-exorcist-martyrs-scarlett-johansson-charge-into-darkness-mike-flanagan-exclusive/)
 - [Dread Central: Scarlett Johansson Investigates a Crime Scene in Fresh Look at 'The Exorcist: Martyrs'](https://www.dreadcentral.com/images/601017/scarlett-johansson-investigates-a-crime-scene-in-fresh-look-at-the-exorcist-martyrs/)
+- [People: Scarlett Johansson on 'The Batman' Sequel, Wanting to Work with Robert Pattinson 'for a Long Time'](https://people.com/scarlett-johansson-on-the-batman-sequel-wanting-to-work-with-robert-pattinson-for-a-long-time-12385820)
 - [Yahoo: Scarlett Johansson Says Seeing Chris Evans as a Dad 'Brings Me Deep Joy'](https://www.yahoo.com/entertainment/celebrity/interviews/articles/scarlett-johansson-says-seeing-chris-162500680.html)
