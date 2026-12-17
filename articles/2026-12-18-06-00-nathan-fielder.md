@@ -5,7 +5,7 @@ seo_title: "Nathan Fielder Bond villain: Villeneuve's 'terrifying' verdict"
 seo_description: "Would a Nathan Fielder Bond villain work? Denis Villeneuve called the idea 'terrifying' in a Variety chat, and Chipotle has joined the buzz."
 focus_keyword: "Nathan Fielder Bond villain"
 permalink: "nathan-fielder-bond-villain"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-18 06:00"
 celebrity: "Nathan Fielder"
@@ -17,6 +17,15 @@ sources:
   - "https://www.the-independent.com/arts-entertainment/films/news/denis-villeneuve-nathan-fielder-bond-villain-b3104826.html"
   - "https://www.marketingdive.com/news/chipotle-helps-filmmaker-nathan-fielder-fulfill-2013-social-media-ask/886111/"
 outlets_n: 3
+image: "images/2026-12-18-06-00-nathan-fielder.webp"
+image_alt: "Nathan Fielder: Nathan Fielder at a Summit Ice pop-up store in Vancouver, British Columbia on March 26, 2017"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Northwest</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5649
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-18-06-00-nathan-fielder-768x432.webp"
+wp_id: 5650
+wp_link: "https://moduscarry.com/nathan-fielder-bond-villain/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

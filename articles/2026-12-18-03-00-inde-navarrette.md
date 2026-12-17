@@ -5,7 +5,7 @@ seo_title: "Inde Navarrette Rogue: the personal pain behind X-Men"
 seo_description: "Inde Navarrette Rogue interview: the actress explains the deep sadness she shares with her X-Men role and why she calls herself stubborn."
 focus_keyword: "Inde Navarrette Rogue"
 permalink: "inde-navarrette-rogue-sadness"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-18 03:00"
 celebrity: "Inde Navarrette"
@@ -17,6 +17,15 @@ sources:
   - "https://www.superherohype.com/movies/717406-inde-navarrette-personal-pain-marvel-rogue-x-men"
   - "https://www.femalefirst.co.uk/celebrity/hollywood-star-inde-navarrette-admits-stubborn-1455349.html"
 outlets_n: 6
+image: "images/2026-12-18-03-00-inde-navarrette.webp"
+image_alt: "Inde Navarrette: Inde Navarrette at the 2025 Toronto International Film Festival (TIFF) for the movie Obsession ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_01.jpg\" rel=\"noopener\">Kevin Payravi</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Inde_Navarrette_at_the_2025_Toronto_International_Film_Festival_01.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5639
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-18-03-00-inde-navarrette-768x432.webp"
+wp_id: 5640
+wp_link: "https://moduscarry.com/inde-navarrette-rogue-sadness/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

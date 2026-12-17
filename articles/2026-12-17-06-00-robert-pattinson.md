@@ -26,9 +26,10 @@ wp_id: 5570
 wp_link: "https://moduscarry.com/robert-pattinson-oral-history/"
 wp_synced: publish
 embed_checked: 1
-update_pending: 1
+update_pending: 0
 updates: 1
 updated_at: 2026-12-17T21:19:31Z
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -27,9 +27,10 @@ image: "images/2026-12-17-06-00-scarlett-johansson.webp"
 image_alt: "Scarlett Johansson: Scarlett Johansson"
 image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/48471903327\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/48471903327\" rel=\"noopener\">Flickr</a> (cropped)"
 embed_checked: 1
-update_pending: 1
+update_pending: 0
 updates: 1
 updated_at: 2026-12-17T21:17:54Z
+seo_synced: 1
 ---
 
 **Quick summary**

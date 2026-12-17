@@ -5,7 +5,7 @@ seo_title: "Keira Knightley Love Actually: Curtis Rethinks Casting"
 seo_description: "Richard Curtis says the Keira Knightley Love Actually casting might be different today, while still calling her perfect. Here is what both said."
 focus_keyword: "Keira Knightley Love Actually"
 permalink: "keira-knightley-love-actually"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-18 06:00"
 celebrity: "Keira Knightley"
@@ -16,6 +16,15 @@ sources:
   - "https://peradaban.id/en/curtis-knightley-casting-age"
   - "https://cwibc.co.id/en/curtis-reassesses-knightley-casting"
 outlets_n: 2
+image: "images/2026-12-18-06-00-keira-knightley.webp"
+image_alt: "Keira Knightley: Madame Tussauds London - Keira Knightley"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/36708987@N06/3430590331\" rel=\"noopener\">the12thplaya</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener\">CC BY 2.0</a>, via <a href=\"https://www.flickr.com/photos/36708987@N06/3430590331\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5647
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-18-06-00-keira-knightley-768x432.webp"
+wp_id: 5648
+wp_link: "https://moduscarry.com/keira-knightley-love-actually-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

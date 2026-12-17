@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Bond Villain: Why Nathan Fielder Fits"
 seo_description: "Denis Villeneuve Bond villain pick? The director called Nathan Fielder 'terrifying' and said he'll have the time of his life making 007."
 focus_keyword: "Denis Villeneuve Bond villain"
 permalink: "denis-villeneuve-bond-villain"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-18 06:00"
 celebrity: "Denis Villeneuve"
@@ -17,6 +17,15 @@ sources:
   - "https://www.the-independent.com/arts-entertainment/films/news/denis-villeneuve-nathan-fielder-bond-villain-b3104826.html"
   - "https://www.dreadcentral.com/news/601227/denis-villeneuve-inde-navarrette-obsession-first-take/"
 outlets_n: 3
+image: "images/2026-12-18-06-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5645
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-18-06-00-denis-villeneuve-768x432.webp"
+wp_id: 5646
+wp_link: "https://moduscarry.com/denis-villeneuve-bond-villain/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

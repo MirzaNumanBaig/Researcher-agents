@@ -5,7 +5,7 @@ seo_title: "Pamela Anderson Baby Bangs: The Micro Fringe Trend"
 seo_description: "Pamela Anderson baby bangs are being cited in the micro fringe trend. A celebrity stylist explains who suits them and how to style the cut."
 focus_keyword: "Pamela Anderson baby bangs"
 permalink: "pamela-anderson-baby-bangs"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-18 03:00"
 celebrity: "Pamela Anderson"
@@ -16,6 +16,15 @@ sources:
   - "https://www.aol.com/articles/everyone-zendaya-pamela-anderson-rocking-130000000.html"
   - "https://shopping.yahoo.com/beauty/hair/articles/everyone-zendaya-pamela-anderson-rocking-130000193.html"
 outlets_n: 3
+image: "images/2026-12-18-03-00-pamela-anderson.webp"
+image_alt: "Pamela Anderson: Pamela Anderson at Berlin Film Festival 2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson_at_Berlin_Film_Festival_2026,_(P1230509).jpg\" rel=\"noopener\">User:Celestinesucess</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson_at_Berlin_Film_Festival_2026,_(P1230509).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5641
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-18-03-00-pamela-anderson-768x432.webp"
+wp_id: 5642
+wp_link: "https://moduscarry.com/pamela-anderson-baby-bangs/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
