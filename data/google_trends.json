@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:06:17+00:00",
+ "updated": "2026-12-17T13:20:12+00:00",
  "terms": [
   {
    "term": "house of lords",
@@ -9,18 +9,18 @@
    "traffic": 10000,
    "news": [
     {
+     "title": "Burnham Vows to Scrap U.K. House of Lords and Replace It With Elected Senate",
+     "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Britain to replace House of Lords with an elected senate, prime minister says",
+     "url": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl",
+     "source": "CNN"
+    },
+    {
      "title": "At a glance: What's in Andy Burnham's 10-year plan?",
-     "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o",
-     "source": "BBC"
-    },
-    {
-     "title": "Senate of the nations to replace House of Lords under Burnham’s 10-year plan",
-     "url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan",
-     "source": "The Guardian"
-    },
-    {
-     "title": "House of Lords to be scrapped says PM, as he sets out 10-year plan covering transport, housing and AI",
-     "url": "https://www.bbc.com/news/live/c6n4e8gd77yrt",
+     "url": "https://www.bbc.com/news/articles/cry866qv85q1o",
      "source": "BBC"
     }
    ]
@@ -28,10 +28,9 @@
   {
    "term": "vice president sara duterte impeachment",
    "countries": [
-    "Australia",
-    "Canada"
+    "Australia"
    ],
-   "traffic": 5000,
+   "traffic": 2000,
    "news": [
     {
      "title": "Sara Duterte: Impeachment court votes to oust Philippine vice-president",
@@ -51,50 +50,26 @@
    ]
   },
   {
-   "term": "interest rate",
+   "term": "sygdom",
    "countries": [
-    "UK"
-   ],
-   "traffic": 5000,
-   "news": [
-    {
-     "title": "Bank of England interest decision live: Bank of England holds interest rates at 4%",
-     "url": "https://www.bbc.co.uk/news/live/cmd61edqd39yt",
-     "source": "BBC"
-    },
-    {
-     "title": "UK interest rates latest: Bank of England keeps rates on hold",
-     "url": "https://www.telegraph.co.uk/business/2026/12/17/uk-interest-rates-bank-of-england-pound-ftse-100-markets/",
-     "source": "The Telegraph"
-    },
-    {
-     "title": "Bank of England's pre-Christmas cheer could yet be a rate hike postponed",
-     "url": "https://news.sky.com/story/bank-of-englands-pre-christmas-cheer-could-yet-be-a-rate-hike-postponed-13624727",
-     "source": "Sky News"
-    }
-   ]
-  },
-  {
-   "term": "nvidia",
-   "countries": [
-    "Norway"
+    "Denmark"
    ],
    "traffic": 2000,
    "news": [
     {
-     "title": "Lutnick Slams Bessent to Senators Ahead of Nvidia Hearing Next Week",
-     "url": "https://www.wsj.com/politics/national-security/lutnick-slams-bessent-to-senators-ahead-of-nvidia-hearing-next-week-6d0a52cc",
-     "source": "WSJ"
+     "title": "Kong Haakon aflyser julebesøg | Royale | Underholdning",
+     "url": "https://www.bt.dk/royale/kong-haakon-aflyser-julebesoeg?gaa_at=eafs&gaa_n=AWgc1eMazzQeGkIX8wtPLThLsVHQKzf4lb-ePQeGdXYQ8oLJEBA-RiZhQmEU&gaa_ts=6b23e510&gaa_sig=Gs-GCf64XTysco4aDZ9DFNjlm8T12dCL2KPZ6T3xBFavh90IbPi5pgENjgnf7hQ-3Zlp7WebEWy-F-HycXqVfw%3D%3D",
+     "source": "B.T."
     },
     {
-     "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-     "url": "https://www.bbc.com/news/articles/cm742kd8j9qyo",
-     "source": "BBC"
+     "title": "Prins Sverre Magnus må også melde afbud: Ramt af samme sygdom som sin far",
+     "url": "https://www.seoghoer.dk/kongelige/prins-sverre-magnus-maa-ogsaa-melde-afbud-ramt-af-samme-sygdom-som-sin-far",
+     "source": "SE og HØR"
     },
     {
-     "title": "Howard Lutnick’s ‘personal counsel’ issued a statement ahead of his Senate testimony. But it wasn’t his lawyer",
-     "url": "https://www.cnn.com/2026/12/15/politics/howard-lutnick-lawyer-unauthorized-statement-senate-testimony",
-     "source": "CNN"
+     "title": "Norges dronning Sonja må melde fra til Nobel-fest",
+     "url": "https://www.dr.dk/nyheder/seneste/norges-dronning-sonja-maa-melde-fra-til-nobel-fest",
+     "source": "dr.dk"
     }
    ]
   },
@@ -123,54 +98,6 @@
    ]
   },
   {
-   "term": "tv 2 nyheter",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Vil Rødt skyte røde ekorn?",
-     "url": "https://www.aftenposten.no/meninger/kommentar/i/g30k9q/politisk-drama-skal-jakt-paa-ekorn-forbys",
-     "source": "Aftenposten"
-    },
-    {
-     "title": "Stortingsflertall for å forby ekornjakt – Siste nytt",
-     "url": "https://www.nrk.no/nyheter/stortingsflertall-for-a-forby-ekornjakt-1.18097258",
-     "source": "NRK"
-    },
-    {
-     "title": "Ekornjakt kan bli forbode",
-     "url": "https://www.firdatidend.no/nyhende/ekornjakt-kan-bli-forbode/555018",
-     "source": "Firda Tidend"
-    }
-   ]
-  },
-  {
-   "term": "sygdom",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Kong Haakon aflyser julebesøg | Royale | Underholdning",
-     "url": "https://www.bt.dk/royale/kong-haakon-aflyser-julebesoeg?gaa_at=eafs&gaa_n=AWgc1eMJwKyxPsVYxZhCPw4ZV9Jsk5zWeF7rX0VtU4TN4LNLF_wqIYJhGiob&gaa_ts=6b23e075&gaa_sig=UFqEFNj8hnO6BkpZczmXH9a73fUF6Sujm1ltRiTEJoQHfd21WKKhtCGoE16SbkTKDLiZFdDcVfwRYc0xIwG78Q%3D%3D",
-     "source": "B.T."
-    },
-    {
-     "title": "Prins Sverre Magnus må også melde afbud: Ramt af samme sygdom som sin far",
-     "url": "https://www.seoghoer.dk/kongelige/prins-sverre-magnus-maa-ogsaa-melde-afbud-ramt-af-samme-sygdom-som-sin-far",
-     "source": "SE og HØR"
-    },
-    {
-     "title": "Norges dronning Sonja må melde fra til Nobel-fest",
-     "url": "https://www.dr.dk/nyheder/seneste/norges-dronning-sonja-maa-melde-fra-til-nobel-fest",
-     "source": "dr.dk"
-    }
-   ]
-  },
-  {
    "term": "euroinvestor",
    "countries": [
     "Denmark"
@@ -184,61 +111,13 @@
     },
     {
      "title": "Elon Musk afviser chip-nyhed: 'Det er ikke sandt'",
-     "url": "https://www.euroinvestor.dk/nyheder/elon-musk-afviser-chip-nyhed-det-er-ikke-sandt?gaa_at=eafs&gaa_n=AWgc1eNwhJZ1RE3-rG5YveuEBa87_QxkFGvaa57qbqEgOk9ZT_jcxWUOZ8M6&gaa_ts=6b23e075&gaa_sig=ap2bru3v0JAAAGQHzlY6h8xs52GO5OX3WAVAP7yBLmbar1OayvBq5c_sdtWpqerWKVwkV7rg90yuctRhAV3jBQ%3D%3D",
+     "url": "https://www.euroinvestor.dk/nyheder/elon-musk-afviser-chip-nyhed-det-er-ikke-sandt?gaa_at=eafs&gaa_n=AWgc1eNVW0HHazJUlJpGGtArNiimj2kCJPa3e7EX0JRV1cRbX7cz-LVqN-nc&gaa_ts=6b23e4fd&gaa_sig=C9cAvcBuZ60_3_UxTS6_oA9VHWN1zU72Hi7MVRgpSeKDe8zVxNe1F_TwqSMPX-wtQcBfkXp1aefv1bOmLpiraQ%3D%3D",
      "source": "Euroinvestor"
     },
     {
      "title": "Dansk rigmand køber stort op i aktie",
-     "url": "https://www.euroinvestor.dk/nyheder/dansk-rigmand-koeber-stort-op-i-aktie?gaa_at=eafs&gaa_n=AWgc1eMI-ALAhTtSdfIPamrjEA3DscWbcabk73bx3j6gaOBAJbE2VbJ6c7wL&gaa_ts=6b23e075&gaa_sig=mwyEH33OHoZbLnej7mWm_zo09tSilTAgmNA3I_vcQehkB2w24ghcGkOhLcNTuU-RxzgclLVioxi31MZ1tcqbQA%3D%3D",
+     "url": "https://www.euroinvestor.dk/nyheder/dansk-rigmand-koeber-stort-op-i-aktie?gaa_at=eafs&gaa_n=AWgc1eMj2rrwLaAQP60AiwSWrfPBo1Bf1MT-zQIAQjSnelD2Po0t_rwMVzhC&gaa_ts=6b23e4fd&gaa_sig=mY5nSyjHG3c2dtntFKw0w2cjJlAiV-kpSZeFyY9c8IMY8Cw5WLfV2kjCCYHA2XddU8EwfUMh0B3zPkLsKLUfSQ%3D%3D",
      "source": "Euroinvestor"
-    }
-   ]
-  },
-  {
-   "term": "cathrine laudrup-dufour",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Laudrup-Dufour frygter for sin sports fremtid",
-     "url": "https://www.dr.dk/sporten/seneste-sport/laudrup-dufour-frygter-sin-sports-fremtid",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Rideformand er fortrøstningsfuld trods OL-usikkerhed",
-     "url": "https://ekstrabladet.dk/sport/rideformand-er-fortroestningsfuld-trods-ol-usikkerhed/11386515",
-     "source": "Ekstra Bladet"
-    },
-    {
-     "title": "Ridesporten under lup frem mod OL i 2032",
-     "url": "https://www.ridehesten.com/nyheder/ridesporten-under-lup-frem-mod-ol-i-2032/121425",
-     "source": "Ridehesten.com"
-    }
-   ]
-  },
-  {
-   "term": "roxanne lapointe sherbrooke",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "« Je me suis effondré » : le conjoint de la femme morte à l’Hôtel-Dieu veut des réponses",
-     "url": "https://ici.radio-canada.ca/article/info/2307956/mort-hopital-sherbrooke-enquete",
-     "source": "Radio-Canada"
-    },
-    {
-     "title": "Il raconte la mort de Roxanne pour éviter d’autres drames en psychiatrie",
-     "url": "https://www.latribune.ca/actualites/sante/2026/12/17/il-raconte-la-mort-de-roxanne-pour-eviter-dautres-drames-en-psychiatrie-HO5FOL6MGVANXHH45T24GFXKC4/",
-     "source": "La Tribune"
-    },
-    {
-     "title": "Une patiente meurt dans une salle d’isolement de l’urgence psychiatrique de l’Hôtel-Dieu de Sherbrooke",
-     "url": "https://www.tvanouvelles.ca/2026/12/16/une-patiente-meurt-dans-une-salle-disolement-de-lurgence-psychiatrique-de-lhotel-dieu-de-sherbrooke",
-     "source": "TVA Nouvelles"
     }
    ]
   },
@@ -263,6 +142,30 @@
      "title": "Jack Bostock set to sign three-year deal with Knights",
      "url": "https://www.watoday.com.au/sport/nrl/nrl-around-the-clubs-december-week-three-20261214-p61m83.html",
      "source": "WAtoday"
+    }
+   ]
+  },
+  {
+   "term": "hurtigbåt",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Har ingen is-løsning for hurtigbåten",
+     "url": "https://www.folkebladet.no/nyheter/n/6Pzr93/har-ingen-is-loesning-for-hurtigbaaten",
+     "source": "folkebladet.no"
+    },
+    {
+     "title": "Setter inn buss for hurtigbåt",
+     "url": "https://www.ht.no/nyheter/n/AR3z4n/setter-inn-buss-for-hurtigbaat",
+     "source": "ht.no"
+    },
+    {
+     "title": "Trafikk, Næringsliv | Måtte vente på været: – Tåler hurtigbåtene mindre enn før?",
+     "url": "https://www.iharstad.no/matte-vente-pa-varet-taler-hurtigbatene-mindre-enn-for/s/80-126-43792",
+     "source": "iHarstad"
     }
    ]
   },
@@ -303,14 +206,14 @@
      "source": "LandbrugsAvisen"
     },
     {
-     "title": "Rapport: Udfordringen for grisene er i højere grad afregning end produktionsomkostninger",
-     "url": "https://landbrugsavisen.dk/gris/rapport-udfordringen-for-grisene-er-i-hoejere-grad-afregning-end-produktionsomkostninger-339924",
-     "source": "LandbrugsAvisen"
-    },
-    {
      "title": "Pensioneret griseproducent med i radio-podcast: Vi bliver nødt til at få samtalen i gang igen",
      "url": "https://landbrugsavisen.dk/gris/pensioneret-griseproducent-med-i-radiopodcast-vi-bliver-noedt-til-at-faa-samtalen-i-gang-igen-355373",
      "source": "LandbrugsAvisen"
+    },
+    {
+     "title": "Julefred på noteringen: Markant lavere slagtekapacitet i næste uge",
+     "url": "https://effektivtlandbrug.landbrugnet.dk/artikler/marked/126934/markant-lavere-slagtekapacitet-i-naeste-uge",
+     "source": "Effektivt Landbrug"
     }
    ]
   },
@@ -327,14 +230,14 @@
      "source": "MS NOW"
     },
     {
-     "title": "See Chris Jansing’s Emotional Farewell to Ms Now After 28 Years",
-     "url": "https://www.imdb.com/news/ni66157058/?ref_=nwc_art_perm",
-     "source": "IMDb"
-    },
-    {
      "title": "Chris Jansing Signs Off From MS NOW After Years of Delivering News to Viewers",
      "url": "https://variety.com/2026/tv/news/chris-jansing-signs-off-ms-now-1236976280/",
      "source": "Variety"
+    },
+    {
+     "title": "See Chris Jansing’s Emotional Farewell to Ms Now After 28 Years",
+     "url": "https://www.imdb.com/news/ni66157058/?ref_=nwc_art_perm",
+     "source": "IMDb"
     }
    ]
   },
@@ -346,11 +249,6 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Moment nine-year-old plunges up to 10m from indoor climbing centre wall",
-     "url": "https://www.nine.com.au/australia-news/a-current-affair/moment-nine-year-old-plunges-up-to-10m-from-indoor-climbing-centre-wall-20261217-p61nej.html",
-     "source": "Nine.com.au"
-    },
-    {
      "title": "Watch A Current Affair - Season 2026 - Boy survives terrifying indoor climbing wall fall",
      "url": "https://www.9now.com.au/a-current-affair/season-2026/clip-cmxranqah000b0gqs0jio058f",
      "source": "9Now"
@@ -359,6 +257,11 @@
      "title": "Boy plunges up to 10 metres from indoor climbing centre wall",
      "url": "https://www.smh.com.au/national/boy-plunges-up-to-10-metres-from-indoor-climbing-centre-wall-20261217-p61net.html",
      "source": "SMH.com.au"
+    },
+    {
+     "title": "Moment nine-year-old plunges up to 10m from indoor climbing centre wall",
+     "url": "https://www.nine.com.au/australia-news/a-current-affair/moment-nine-year-old-plunges-up-to-10m-from-indoor-climbing-centre-wall-20261217-p61nej.html",
+     "source": "Nine.com.au"
     }
    ]
   },
@@ -407,6 +310,30 @@
      "title": "How to Get Pepp Sprite in Fortnite (& What It Does)",
      "url": "https://gamerant.com/fortnite-pepp-sprite-location-how-to-get-effect-drop-rate/",
      "source": "GameRant"
+    }
+   ]
+  },
+  {
+   "term": "a259",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Mile-long traffic queues on A259 as workers dig trench in key seaside road",
+     "url": "https://www.theargus.co.uk/news/26825895.a259-facing-mile-long-traffic-due-two-day-roadworks/",
+     "source": "The Argus"
+    },
+    {
+     "title": "Bexhill traffic: Temporary traffic lights cause long delays",
+     "url": "https://www.sussexexpress.co.uk/news/transport/bexhill-traffic-temporary-traffic-lights-cause-long-delays-9499518",
+     "source": "SussexWorld"
+    },
+    {
+     "title": "A259 roadworks cause severe delays in East Sussex",
+     "url": "https://www.sussexexpress.co.uk/news/transport/a259-roadworks-cause-severe-delays-in-east-sussex-9494149",
+     "source": "SussexWorld"
     }
    ]
   },
@@ -507,6 +434,30 @@
    ]
   },
   {
+   "term": "romsdals budstikke",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Tok til tårene: – Dere har vært viktige støttespillere",
+     "url": "https://www.rbnett.no/nyheter/n/z0r0l5/tok-til-taarene-dere-har-vaert-viktige-stoettespillere",
+     "source": "rbnett.no"
+    },
+    {
+     "title": "Torve gir seg",
+     "url": "https://www.driva.no/nyheter/n/yz7gPR/torve-gir-seg",
+     "source": "driva.no"
+    },
+    {
+     "title": "Sponsar kvart hus med 37.000 kroner",
+     "url": "https://www.rbnett.no/nyheter/n/dJmvbz/sponsar-kvart-hus-med-37-000-kroner-for-betre-breiband",
+     "source": "rbnett.no"
+    }
+   ]
+  },
+  {
    "term": "kjevik",
    "countries": [
     "Norway"
@@ -531,26 +482,50 @@
    ]
   },
   {
-   "term": "hurtigbåt",
+   "term": "stellantis",
    "countries": [
-    "Norway"
+    "Denmark"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Har ingen is-løsning for hurtigbåten",
-     "url": "https://www.folkebladet.no/nyheter/n/6Pzr93/har-ingen-is-loesning-for-hurtigbaaten",
-     "source": "folkebladet.no"
+     "title": "Italy government to summon Stellantis to review company plans for the country",
+     "url": "https://www.reuters.com/world/italy-government-summon-stellantis-january-review-company-plans-country-2026-12-17/",
+     "source": "Reuters"
     },
     {
-     "title": "Setter inn buss for hurtigbåt",
-     "url": "https://www.ht.no/nyheter/n/AR3z4n/setter-inn-buss-for-hurtigbaat",
-     "source": "ht.no"
+     "title": "Mirafiori: the city council and regional government are pressing the national government. Lo Russo: 15,000 jobs are at risk; Meloni must act",
+     "url": "https://torino.repubblica.it/en/news/2026/12/16/news/mirafiori_the_city_council_and_regional_government_are_pressing_the_national_government_lo_russo_15000_jobs_are_at_risk-425799334/",
+     "source": "la Repubblica"
     },
     {
-     "title": "Trafikk, Næringsliv | Måtte vente på været: – Tåler hurtigbåtene mindre enn før?",
-     "url": "https://www.iharstad.no/matte-vente-pa-varet-taler-hurtigbatene-mindre-enn-for/s/80-126-43792",
-     "source": "iHarstad"
+     "title": "Italy's industry minister will summon Stellantis representatives in January to review the company's plans for Italy, according to officials",
+     "url": "https://www.marketscreener.com/news/italy-s-industry-minister-will-summon-stellantis-representatives-in-january-to-review-the-company-s-ce7850ddd989f525",
+     "source": "marketscreener.com"
+    }
+   ]
+  },
+  {
+   "term": "kontanter",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Ekspert reagerer på opråb fra Finanstilsynet: Der ligger en kæmpe opgave foran bankerne",
+     "url": "https://www.dr.dk/nyheder/indland/ekspert-reagerer-paa-opraab-fra-finanstilsynet-der-ligger-en-kaempe-opgave-foran-bankerne",
+     "source": "dr.dk"
+    },
+    {
+     "title": "Cybertrussel risikerer at føre til lukning af netbanker",
+     "url": "https://nyheder.tv2.dk/live/tech/2026-10-07-cyberangreb-truer-danmark/cybertrussel-risikerer-at-foere-til-lukning-af-netbanker?entry=f296e3e8-c6d5-4f75-b908-02f5018ac7a1",
+     "source": "tv2.dk"
+    },
+    {
+     "title": "Advarer danskerne: Hav kontanter klar | Samfund | Nyheder",
+     "url": "https://www.bt.dk/samfund/advarer-danskerne-hav-kontanter-klar?gaa_at=eafs&gaa_n=AWgc1eOyFQxkSbnre5Fi7mitdGV6cYvleat46CJGbpesxFcA8uO4lr-RpB7R&gaa_ts=6b23e48b&gaa_sig=5REpkPgls2rWKMg4QKeqQn7j2r_S9zzujfpgQk_L8BH_G1YIiNiR7PYbuDOJtuwvPwbxw9qA_DPHf9BjIP11og%3D%3D",
+     "source": "B.T."
     }
    ]
   },
@@ -573,7 +548,7 @@
     },
     {
      "title": "17. december 2026. En skændsel for det danske folkestyre | Ledere | Opinion",
-     "url": "https://www.berlingske.dk/ledere/17-december-2026-en-skaendsel-for-det-danske-folkestyre?gaa_at=eafs&gaa_n=AWgc1eNRLRhqMkmu4CDxUFSYOoaomVPmBi71nfDOMvD-suM24D-woU42xby8&gaa_ts=6b23e075&gaa_sig=tVJtU1lK0lppX4xDx8rliQUbPPS5GIeCVIE6RG506Zg9ZQ-33MOPHobMxTPSD01VAUb_93Jd1C_8As05lC8KSA%3D%3D",
+     "url": "https://www.berlingske.dk/ledere/17-december-2026-en-skaendsel-for-det-danske-folkestyre?gaa_at=eafs&gaa_n=AWgc1eNPO-htkxfhAZepZvmLHODBinJoZ6ZP2H9xq-vkJrN_KPfXJNIE1rkD&gaa_ts=6b23e2c6&gaa_sig=5M6MZvzn05qQ-5ehM-j6raGvtPr_8cfbV9lIIzbIMvL6gku4XxeaZ22AL9p3Mzegj_lMXvvZIVu2JhTaXZmBRQ%3D%3D",
      "source": "Berlingske"
     }
    ]
@@ -586,19 +561,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Ambulance og flere politibiler: Derfor var de til stede i Ødsted",
-     "url": "https://vafo.dk/alarm112/ambulance-og-flere-politibiler-til-stede-i-oedsted",
-     "source": "Vejle Amts Folkeblad"
+     "title": "Ny møgsag deler vandene i Tønder: - Han er ikke værdig",
+     "url": "https://www.tvsyd.dk/toender/ny-mogsag-deler-vandene-i-tonder-han-er-ikke-vaerdig-b8a5e",
+     "source": "tvSyd"
     },
     {
-     "title": "Offer fundet udsat for forbrydelse i Vejle",
-     "url": "https://presse-fotos.dk/offer-fundet-udsat-for-forbrydelse-i-vejle/",
-     "source": "Presse-fotos.dk"
+     "title": "Politiet advarer: - Vi har brug for borgernes hjælp",
+     "url": "https://jv.dk/kolding/politiet-advarer-vi-har-brug-for-borgernes-hjaelp",
+     "source": "JydskeVestkysten"
     },
     {
-     "title": "Ambulance og flere politibiler til stede i Ødsted",
-     "url": "https://frdb.dk/alarm112/ambulance-og-flere-politibiler-til-stede-i-oedsted",
-     "source": "Fredericia Dagblad"
+     "title": "82 indbrud på tre måneder i Randers: Nu opfordrer Nabohjælp til at holde øje",
+     "url": "https://amtsavisen.dk/randers/82-indbrud-paa-tre-maaneder-i-randers-nu-opfordrer-nabohjaelp-til-at-holde-oeje",
+     "source": "Randers Amtsavis"
     }
    ]
   },
@@ -610,33 +585,14 @@
    "traffic": 200,
    "news": [
     {
+     "title": "Exhibition season extends into 2027 as Zverev, Tsitsipas, Svitolina and Wozniacki head to New York",
+     "url": "https://tennisuptodate.com/atp/exhibition-season-extends-into-2027-as-zverev-tsitsipas-svitolina-and-wozniacki-head-to-new-york",
+     "source": "Tennisuptodate.com"
+    },
+    {
      "title": "Wozniacki klar til showkamp mod topspiller",
      "url": "https://sport.tv2.dk/live/tennis/2026-08-26-seneste-nyt-om-tennis-og-de-danske-spillere/wozniacki-klar-til-showkamp-mod-topspiller?entry=0361b405-0088-4d46-80fb-b70c0ede0070",
      "source": "tv2.dk"
-    }
-   ]
-  },
-  {
-   "term": "tiempo",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Cambio radical de tiempo en Catalunya: nieve y lluvia a raudales, cojan el paraguas",
-     "url": "https://www.elnacional.cat/es/tiempo-hoy/tiempo-catalunya-jueves-17-diciembre-cambio-radical-tiempo-catalunya-nieve-lluvia-raudales-cojan-paraguas_1741320_102.html",
-     "source": "El Nacional.cat"
-    },
-    {
-     "title": "El Pirineo catalán se prepara para la primera gran nevada de la temporada este fin de semana: cotas y zonas afectadas",
-     "url": "https://www.elperiodico.com/es/tiempo/20261217/nieve-tiempo-pirineo-catalan-precipitaciones-lluvia-tormenta-dv-137592456",
-     "source": "El Periódico"
-    },
-    {
-     "title": "Empeora la previsión de lluvias y el Meteocat acaba de activar avisos por intensidad en 9 comarcas",
-     "url": "https://laciutat.cat/es/cataluna/empeora-prevision-lluvias-meteocat-acaba-activar-avisos-por-intensidad-en-9-comarcas_907980_102.html",
-     "source": "La Ciutat"
     }
    ]
   },
@@ -768,14 +724,14 @@
    "traffic": 100,
    "news": [
     {
-     "title": "Lennon not ruling out Celtic ‘conversation’ as Parkhead privileges reflected upon",
-     "url": "https://www.glasgowworld.com/sport/football/celtic/neil-lennon-not-ruling-out-celtic-conversation-as-hoops-hero-reflects-on-parkhead-privilege-9511966",
-     "source": "GlasgowWorld"
-    },
-    {
      "title": "Neil Lennon unscarred by Celtic trauma as shock Parkhead return down to 'powers that be'",
      "url": "https://www.dailyrecord.co.uk/sport/football/football-news/neil-lennon-unscarred-celtic-trauma-37986901",
      "source": "Daily Record"
+    },
+    {
+     "title": "Lennon not ruling out Celtic ‘conversation’ as Parkhead privileges reflected upon",
+     "url": "https://www.glasgowworld.com/sport/football/celtic/neil-lennon-not-ruling-out-celtic-conversation-as-hoops-hero-reflects-on-parkhead-privilege-9511966",
+     "source": "GlasgowWorld"
     },
     {
      "title": "Neil Lennon’s Celtic Return Revelation - Celtic480 - 17 Dec - Celtic FC Video",
@@ -797,14 +753,14 @@
      "source": "BBC"
     },
     {
+     "title": "Chinese Gamers Hire African Players as Nairobi studio grows",
+     "url": "https://twaslnews1.twaslnews.com/9779053/",
+     "source": "شبكة تواصل الإخبارية"
+    },
+    {
      "title": "Meet three African youths hired by Chinese firms to play video games",
      "url": "https://www.vanguardngr.com/2026/12/meet-three-african-youths-hired-by-chinese-firms-to-play-video-games/",
      "source": "Vanguard News"
-    },
-    {
-     "title": "Chinese companies recruit African youths to play online games for Chinese gamers",
-     "url": "https://hirunews.lk/goldfmnews/507858/chinese-companies-recruit-african-youths-to-play-online-games-for-chinese-gamers",
-     "source": "Hiru News"
     }
    ]
   },
@@ -829,6 +785,25 @@
      "title": "Big money move",
      "url": "https://www.fijitimes.com.fj/big-money-move/",
      "source": "The Fiji Times"
+    }
+   ]
+  },
+  {
+   "term": "christer gardell",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Ser dystert på 2027: – Børsen er full av idiotpenger",
+     "url": "https://www.finansavisen.no/finans/2026/12/17/8403670/ser-dystert-pa-2027-borsen-er-full-av-idiotpenger",
+     "source": "Finansavisen"
+    },
+    {
+     "title": "Björkman om miljonregnet: ”Ger en bra grund”",
+     "url": "https://www.aftonbladet.se/sportbladet/a/xJ4RkV/bjorkman-om-miljonregnet-ger-en-bra-grund",
+     "source": "Aftonbladet"
     }
    ]
   },
@@ -919,28 +894,12 @@
    ]
   },
   {
-   "term": "bygdanytt",
+   "term": "elias hoff melkersen",
    "countries": [
     "Norway"
    ],
    "traffic": 100,
-   "news": [
-    {
-     "title": "Kraftige kutt: Avvikler ambulansen i Øygarden og Dale",
-     "url": "https://www.bt.no/nyheter/direkte/i/BR649v/nyheter-direkte?pinnedEntry=343569",
-     "source": "Bergens Tidende"
-    },
-    {
-     "title": "Blei ikkje høyrde",
-     "url": "https://www.bygdanytt.no/nyheiter/n/oM6kXa/avviklar-ambulansestasjonen-paa-dale",
-     "source": "bygdanytt.no"
-    },
-    {
-     "title": "Helse Bergen må spare flere hundre millioner: Det blir ambulansekutt",
-     "url": "https://www.ba.no/helse-bergen-ma-spare-flere-hundre-millioner-sporsmalet-blir-hvor-de-ma-kutte/s/80-8-158487",
-     "source": "Bergensavisen"
-    }
-   ]
+   "news": []
   },
   {
    "term": "bent nyegaard",
@@ -984,33 +943,57 @@
      "source": "Finans"
     },
     {
-     "title": "USTC sælger FREJA til schweizisk gigant",
-     "url": "https://www.maritimedanmark.dk/ustc-saelger-freja-til-schweizisk-gigant",
-     "source": "Maritime Danmark"
+     "title": "USTC vil \"intensivere\" shipping-aktiviteter i SDK efter salg af Freja",
+     "url": "https://shippingwatch.dk/logistik/article19935045.ece",
+     "source": "ShippingWatch"
     }
    ]
   },
   {
-   "term": "aktie",
+   "term": "kaliningrad",
    "countries": [
-    "Denmark"
+    "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Siemens Energy Aktie: ASTA ist jetzt auch in Brasilien gebunden",
-     "url": "https://www.boerse-express.com/news/articles/siemens-energy-aktie-asta-ist-jetzt-auch-in-brasilien-gebunden-972534",
-     "source": "Börse Express"
+     "title": "Russland: Wie Putin in Kaliningrad eine Drohkulisse aufbaut",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html",
+     "source": "tagesschau.de"
     },
     {
-     "title": "Kupferspezialist Asta sichert sich Langfristverträge in Lateinamerika Von dpa-AFX",
-     "url": "https://de.investing.com/news/stock-market-news/kupferspezialist-asta-sichert-sich-langfristvertrage-in-lateinamerika-3815665",
-     "source": "Investing.com Deutsch"
+     "title": "„Es hat bereits begonnen“: NATO-Spezialeinheit wappnet sich für spontanen Einsatz – Putin schickt Tausende Soldaten",
+     "url": "https://www.fr.de/politik/nato-spezialeinheit-bereitet-sich-auf-spontanen-einsatz-vor-94634779.html",
+     "source": "Frankfurter Rundschau"
     },
     {
-     "title": "ASTA Energy-Aktie stark: Kupferspezialist Asta verlängert Vertrag mit Siemens Energy bis 2032",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/asta-energy-aktie-stark-kupferspezialist-asta-verlangert-vertrag-mit-siemens-energy-bis-2032-1036845041",
-     "source": "finanzen.ch"
+     "title": "Schmaler Korridor: Für Putins Truppen ist der Landweg versperrt",
+     "url": "https://www.merkur.de/politik/versperrt-fuer-putins-truppen-ist-der-landweg-94634996.html",
+     "source": "Merkur.de"
+    }
+   ]
+  },
+  {
+   "term": "ina garten",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Ina Garten’s One-Pot Chicken and Orzo Tastes Like a $30 Restaurant Dinner",
+     "url": "https://www.simplyrecipes.com/ina-garten-one-pot-chicken-and-orzo-review-12383329",
+     "source": "Simply Recipes"
+    },
+    {
+     "title": "Ina Garten was ‘so excited’ to cameo on Gilmore Girls until she learned ‘they were going to murder me’",
+     "url": "https://ew.com/ina-garten-reveals-why-she-turned-down-gilmore-girls-cameo-12386987",
+     "source": "Entertainment Weekly"
+    },
+    {
+     "title": "Why Ina Garten Said No to a ‘Gilmore Girls’ Cameo",
+     "url": "https://people.com/ina-garten-turned-down-gilmore-girls-cameo-over-possible-character-death-12387153",
+     "source": "People.com"
     }
    ]
   },
@@ -1056,9 +1039,57 @@
      "source": "BBC"
     },
     {
-     "title": "Jersey cricketer makes England Test debut",
-     "url": "https://www.bailiwickexpress.com/sport/jersey-cricketer-makes-england-test-debut/",
-     "source": "Bailiwick Express"
+     "title": "England hand out Test debut vs South Africa in last-minute change after Jamie Smith ruled out through illness",
+     "url": "https://www.independent.co.uk/sport/cricket/england-south-africa-jamie-smith-asa-tribe-team-news-b3104315.html",
+     "source": "The Independent"
+    }
+   ]
+  },
+  {
+   "term": "체포",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "[속보] 나경원 “내란몰이 지긋지긋해”···‘윤석열 체포방해’ 첫 공판 시작",
+     "url": "https://www.khan.co.kr/article/202612171019001",
+     "source": "경향신문"
+    },
+    {
+     "title": "나경원·김기현·윤상현 등 ‘尹체포 방해 혐의’ 공판 시작",
+     "url": "https://www.donga.com/news/Politics/article/all/20261217/135215536/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "취재진 질문에 답하는 권영진 의원",
+     "url": "https://www.news1.kr/photos/8268105",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  {
+   "term": "天氣",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "【一週天氣】明再變天週末全台有雨 「這時間最凍」低溫8°C",
+     "url": "https://www.upmedia.mg/tw/focus/comprehensive/277063",
+     "source": "上報Up Media"
+    },
+    {
+     "title": "快關窗！大雨來了 2縣市警戒區曝光",
+     "url": "https://tw.news.yahoo.com/%E5%BF%AB%E9%97%9C%E7%AA%97-%E5%A4%A7%E9%9B%A8%E4%BE%86%E4%BA%86-2%E7%B8%A3%E5%B8%82%E8%AD%A6%E6%88%92%E5%8D%80%E6%9B%9D%E5%85%89-034700574.html",
+     "source": "Yahoo新聞"
+    },
+    {
+     "title": "天氣／冷高壓很強！台灣卻在「冷氣團強度邊緣」 鄭明典曝關鍵",
+     "url": "https://news.tvbs.com.tw/life/4066829",
+     "source": "TVBS新聞"
     }
    ]
   },
@@ -1131,30 +1162,6 @@
      "title": "南京江宁秣陵：文明实践暖寒冬 防雪防冻护平安",
      "url": "https://m.sohu.com/a/1115780865_362042?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
      "source": "Sohu"
-    }
-   ]
-  },
-  {
-   "term": "loblaws class action data breach",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Loblaw faces proposed class action lawsuits over massive data breach",
-     "url": "https://globalnews.ca/news/12194843/loblaw-class-action-data-breach/",
-     "source": "Global News"
-    },
-    {
-     "title": "Why The Loblaw Data Breach Lawsuits Hit Two Million Shoppers Hard",
-     "url": "https://geosirius.ifz.ru/loblaw-data-breach-lawsuits-hit-two-million-shoppers-hard",
-     "source": "ИФЗ РАН"
-    },
-    {
-     "title": "Loblaw Faces Two Class Action Lawsuits Over Data Breach",
-     "url": "https://cwibc.co.id/en/loblaw-data-breach-lawsuits",
-     "source": "cwibc.co.id"
     }
    ]
   }
