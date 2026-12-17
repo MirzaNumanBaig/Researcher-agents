@@ -25,6 +25,7 @@ wp_id: 5576
 wp_link: "https://moduscarry.com/sylvester-stallone-frisco-king-neighbour/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
