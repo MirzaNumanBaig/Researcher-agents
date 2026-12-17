@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-24",
-   "time": "2026-11-24T15:28:30+00:00",
-   "batch": "2026-11-25 01:00",
-   "celebrity": "Troye Sivan",
-   "article": "2026-11-25-01-00-troye-sivan.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3178,
-   "cache_read_tokens": 117555,
-   "cache_write_tokens": 24500,
-   "turns": 7,
-   "seconds": 22,
-   "cost_usd": 0.1417
-  },
-  {
-   "date": "2026-11-24",
    "time": "2026-11-24T15:29:12+00:00",
    "batch": "2026-11-23 16:00",
    "celebrity": "Martin McDonagh",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 24,
    "cost_usd": 0.1308
+  },
+  {
+   "date": "2026-12-17",
+   "time": "2026-12-17T16:20:04+00:00",
+   "batch": "2026-12-18 03:00",
+   "celebrity": "Chris Hemsworth",
+   "article": "2026-12-18-03-00-chris-hemsworth.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4119,
+   "cache_read_tokens": 51563,
+   "cache_write_tokens": 28036,
+   "turns": 2,
+   "seconds": 27,
+   "cost_usd": 0.1604
   }
  ]
 }
