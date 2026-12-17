@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson James Bond: Villeneuve's 'Rock Star' Pitch"
 seo_description: "Robert Pattinson James Bond will be a 'rock star' 007, says director Denis Villeneuve. Here is the trait he says won Pattinson the role."
 focus_keyword: "Robert Pattinson James Bond"
 permalink: "robert-pattinson-james-bond"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-12-17 15:00"
 celebrity: "Robert Pattinson"
@@ -18,6 +18,9 @@ sources:
   - "https://www.thewrap.com/creative-content/movies/denis-villeneuve-says-robert-pattinson-james-bond-will-be-rock-and-roll-star/"
   - "https://en.wikipedia.org/wiki/The_Take_(2027_film)"
 outlets_n: 4
+image: "images/2026-12-17-15-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Actor Robert Pattinson at the 75th Berlin International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65808.jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65808.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 ---
 
 **Quick summary**
