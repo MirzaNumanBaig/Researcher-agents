@@ -6,7 +6,7 @@ seo_description: "The highest paid Black actors in 2026: Johnson US$88m, Hart US
 focus_keyword: "highest paid black actors"
 permalink: "highest-paid-black-actors"
 status: sent
-wp_status: draft
+wp_status: publish
 batch: "2026-12-12 16:00"
 celebrity: "Dwayne Johnson"
 keyword_group: "Black actors"
@@ -91,8 +91,8 @@ image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Dwayne_J
 wp_media_id: 5416
 wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-12-16-00-kw-black-actors-768x432.webp"
 wp_id: 5417
-wp_link: "https://moduscarry.com/?p=5417"
-wp_synced: draft
+wp_link: "https://moduscarry.com/highest-paid-black-actors/"
+wp_synced: publish
 seo_synced: 1
 embed_checked: 1
 ---

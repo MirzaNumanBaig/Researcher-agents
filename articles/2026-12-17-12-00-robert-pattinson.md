@@ -25,6 +25,7 @@ wp_id: 5598
 wp_link: "https://moduscarry.com/scarlett-johansson-batman-robert-pattinson/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
