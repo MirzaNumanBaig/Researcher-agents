@@ -26,6 +26,7 @@ wp_id: 5552
 wp_link: "https://moduscarry.com/chris-hemsworth-doomsday-premiere-family/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
