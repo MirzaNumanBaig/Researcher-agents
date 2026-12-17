@@ -26,6 +26,7 @@ wp_id: 5623
 wp_link: "https://moduscarry.com/chris-hemsworth-avengers-doomsday-3/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
