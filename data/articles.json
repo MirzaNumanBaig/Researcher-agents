@@ -1,5 +1,127 @@
 [
   {
+    "path": "articles/2026-12-17-12-00-amanda-seyfried.md",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-17 12:00",
+    "celebrity": "Amanda Seyfried",
+    "skip_reason": "no readable source text; the only story is a 2015 Forbes highest-paid actresses gallery, which is old and not news",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-17-12-00-johnny-depp.md",
+    "title": "Johnny Depp docuseries: Netflix's four-part series due in 2027",
+    "description": "Netflix is making a four-part Johnny Depp docuseries with director Allen Hughes, drawing on the actor's journals, sketches and personal archive.",
+    "status": "approved",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-17 12:00",
+    "celebrity": "Johnny Depp",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "TV & Dramas"
+    ],
+    "slug": "johnny-depp-docuseries"
+  },
+  {
+    "path": "articles/2026-12-17-12-00-nicole-kidman.md",
+    "title": "Nicole Kidman's Daughter Sunday Rose Is Headed to USC",
+    "description": "Sunday Rose, 18, will study film and television production at USC's School of Cinematic Arts, her Nashville high school has announced.",
+    "status": "approved",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-17 12:00",
+    "celebrity": "Nicole Kidman",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Celebrity profiles"
+    ],
+    "slug": "sunday-rose-usc"
+  },
+  {
+    "path": "articles/2026-12-17-12-00-pedro-pascal.md",
+    "title": "Pedro Pascal on fighting Robert Downey Jr. in Doomsday: 'most fun part'",
+    "description": "Pedro Pascal says battling Robert Downey Jr. on screen in Avengers: Doomsday is easy because of their friendship, as a premiere kiss draws mixed reactions.",
+    "status": "approved",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-17 12:00",
+    "celebrity": "Pedro Pascal",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Actors"
+    ],
+    "slug": "pedro-pascal-avengers-doomsday-premiere"
+  },
+  {
+    "path": "articles/2026-12-17-12-00-robert-pattinson.md",
+    "title": "Scarlett Johansson says Robert Pattinson led her to Batman II",
+    "description": "Scarlett Johansson says Robert Pattinson told her there was a great part in The Batman: Part II, so she called director Matt Reeves.",
+    "status": "approved",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-17 12:00",
+    "celebrity": "Robert Pattinson",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Actors"
+    ],
+    "slug": "scarlett-johansson-batman-robert-pattinson"
+  },
+  {
+    "path": "articles/2026-12-17-12-00-scarlett-johansson.md",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-17 12:00",
+    "celebrity": "Scarlett Johansson",
+    "skip_reason": "no readable source text",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-17-12-00-sylvester-stallone.md",
+    "title": "Sylvester Stallone, Samuel L. Jackson agree: no politics",
+    "description": "Samuel L. Jackson says politics are off limits with Sylvester Stallone as Frisco King heads to Paramount+ on 18 December.",
+    "status": "approved",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-17 12:00",
+    "celebrity": "Sylvester Stallone",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "TV & Dramas"
+    ],
+    "slug": "sylvester-stallone-frisco-king"
+  },
+  {
     "path": "articles/2026-12-17-09-00-delta-goodrem.md",
     "title": "Delta Goodrem's Strictly final: Kai's eclipse tattoo pledge",
     "description": "Kai Widdrington has promised an eclipse tattoo if he and Delta Goodrem win the Strictly final on Saturday, and she's calling herself an honorary Brit.",
@@ -18,6 +140,26 @@
       "Australian"
     ],
     "slug": "delta-goodrem-strictly-final"
+  },
+  {
+    "path": "articles/2026-12-17-09-00-katy-perry.md",
+    "title": "Justin Trudeau on Katy Perry: Ten Days of Texts, Then a First Date",
+    "description": "Justin Trudeau says a mutual friend and ten days of texting led to his romance with Katy Perry, as a separate court dispute over a mansion sale continues.",
+    "status": "approved",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-17 09:00",
+    "celebrity": "Katy Perry",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Music"
+    ],
+    "slug": "justin-trudeau-katy-perry-romance"
   },
   {
     "path": "articles/2026-12-17-09-00-ryan-gosling.md",
