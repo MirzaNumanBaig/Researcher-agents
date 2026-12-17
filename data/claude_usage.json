@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-24",
-   "time": "2026-11-24T14:43:16+00:00",
-   "batch": "2026-11-25 01:00",
-   "celebrity": "Claes Bang",
-   "article": "2026-11-25-01-00-claes-bang.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 1068,
-   "cache_read_tokens": 150256,
-   "cache_write_tokens": 20831,
-   "turns": 8,
-   "seconds": 18,
-   "cost_usd": 0.1114
-  },
-  {
-   "date": "2026-11-24",
    "time": "2026-11-24T14:44:49+00:00",
    "batch": "2026-11-25 01:00",
    "celebrity": "Connor Storrie",
@@ -23999,6 +23983,22 @@
    "turns": 4,
    "seconds": 33,
    "cost_usd": 0.1765
+  },
+  {
+   "date": "2026-12-17",
+   "time": "2026-12-17T03:00:23+00:00",
+   "batch": "2026-12-17 12:00",
+   "celebrity": "Amanda Seyfried",
+   "article": "2026-12-17-12-00-amanda-seyfried.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 442,
+   "cache_read_tokens": 42617,
+   "cache_write_tokens": 19464,
+   "turns": 2,
+   "seconds": 4,
+   "cost_usd": 0.0878
   }
  ]
 }
