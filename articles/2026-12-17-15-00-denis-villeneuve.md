@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Bond 26: Pattinson a 'Rock Star' 007"
 seo_description: "Denis Villeneuve says Robert Pattinson's 007 will be a rock star with inner darkness and humour. Hear what he said about the Bond 26 call."
 focus_keyword: "Denis Villeneuve Bond 26"
 permalink: "denis-villeneuve-bond-26"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-17 15:00"
 celebrity: "Denis Villeneuve"
@@ -17,8 +17,14 @@ sources:
   - "https://theplaylist.net/denis-villeneuve-dune-part-three-bond-26-interview-20261216/"
 outlets_n: 3
 image: "images/2026-12-17-15-00-denis-villeneuve.webp"
-image_alt: "Denis Villeneuve: _MG_6742.jpg"
-image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Tabercil from Canadian</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5604
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-17-15-00-denis-villeneuve-768x432.webp"
+wp_id: 5605
+wp_link: "https://moduscarry.com/denis-villeneuve-bond-26/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
