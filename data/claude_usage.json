@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-24",
-   "time": "2026-11-24T15:08:34+00:00",
-   "batch": "2026-11-25 01:00",
-   "celebrity": "Liam Hemsworth",
-   "article": "2026-11-25-01-00-liam-hemsworth.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 1032,
-   "cache_read_tokens": 79578,
-   "cache_write_tokens": 20790,
-   "turns": 6,
-   "seconds": 9,
-   "cost_usd": 0.1016
-  },
-  {
-   "date": "2026-11-24",
    "time": "2026-11-24T15:09:57+00:00",
    "batch": "2026-11-25 01:00",
    "celebrity": "Martin Short",
@@ -23999,6 +23983,22 @@
    "turns": 4,
    "seconds": 28,
    "cost_usd": 0.1655
+  },
+  {
+   "date": "2026-12-17",
+   "time": "2026-12-17T09:39:47+00:00",
+   "batch": "2026-12-17 18:00",
+   "celebrity": "Russell Brand",
+   "article": "2026-12-17-18-00-russell-brand.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 489,
+   "cache_read_tokens": 44580,
+   "cache_write_tokens": 17705,
+   "turns": 2,
+   "seconds": 5,
+   "cost_usd": 0.0815
   }
  ]
 }
