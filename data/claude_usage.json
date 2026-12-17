@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T00:07:23+00:00",
-   "batch": "2026-11-25 10:00",
-   "celebrity": "Druski",
-   "article": "2026-11-25-10-00-druski.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3491,
-   "cache_read_tokens": 117957,
-   "cache_write_tokens": 24832,
-   "turns": 7,
-   "seconds": 25,
-   "cost_usd": 0.1462
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T00:10:15+00:00",
    "batch": "2026-11-25 10:00",
    "celebrity": "Elizabeth Debicki",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 6,
    "cost_usd": 0.0915
+  },
+  {
+   "date": "2026-12-17",
+   "time": "2026-12-17T21:00:51+00:00",
+   "batch": "2026-12-18 06:00",
+   "celebrity": "Denis Villeneuve",
+   "article": "2026-12-18-06-00-denis-villeneuve.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3770,
+   "cache_read_tokens": 51006,
+   "cache_write_tokens": 26925,
+   "turns": 2,
+   "seconds": 26,
+   "cost_usd": 0.1524
   }
  ]
 }
