@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Batman: Why Pattinson Got Her to Join"
 seo_description: "Scarlett Johansson Batman sequel news: she says Robert Pattinson tipped her off to a role in The Batman: Part II. Here is what she told Vanity Fair."
 focus_keyword: "Scarlett Johansson Batman"
 permalink: "scarlett-johansson-batman-robert-pattinson"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-17 12:00"
 celebrity: "Robert Pattinson"
@@ -17,8 +17,14 @@ sources:
   - "https://www.imdb.com/news/ni66157344/?ref_=nwc_art_perm"
 outlets_n: 3
 image: "images/2026-12-17-12-00-robert-pattinson.webp"
-image_alt: "Robert Pattinson: Actor Robert Pattinson at the 75th Berlin International Film Festival"
-image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65808.jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65808.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+image_alt: "Robert Pattinson: Robert Pattinson at Berlinale 2025"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_at_Berlinale_2025.jpg\" rel=\"noopener\">Elena Ternovaja</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_at_Berlinale_2025.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5597
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-17-12-00-robert-pattinson-768x432.webp"
+wp_id: 5598
+wp_link: "https://moduscarry.com/scarlett-johansson-batman-robert-pattinson/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

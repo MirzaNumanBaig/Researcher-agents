@@ -5,7 +5,7 @@ seo_title: "Sylvester Stallone Frisco King: Why Politics Stay Off Set"
 seo_description: "Sylvester Stallone Frisco King arrives on Paramount+ on 18 December, and Samuel L. Jackson says politics are off limits between the two stars."
 focus_keyword: "Sylvester Stallone Frisco King"
 permalink: "sylvester-stallone-frisco-king"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-17 12:00"
 celebrity: "Sylvester Stallone"
@@ -18,7 +18,13 @@ sources:
 outlets_n: 4
 image: "images/2026-12-17-12-00-sylvester-stallone.webp"
 image_alt: "Sylvester Stallone: Sylvester Stallone"
-image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/4840654690\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/4840654690\" rel=\"noopener\">Flickr</a> (cropped)"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/7588426252\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/7588426252\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5599
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-17-12-00-sylvester-stallone-768x432.webp"
+wp_id: 5600
+wp_link: "https://moduscarry.com/sylvester-stallone-frisco-king/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
