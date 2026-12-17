@@ -78,10 +78,42 @@
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5sbjhqNUhicTNvN2JwbmFrMDF0MnhIYTlpaEVCdzJRNzBySTRpRDlJQkxoRUgtWnVvT25ZZWoxQjRVNU9yZzMxTkh2QnY?oc=5",
           "article_url": "https://abc7.com/videoClip/20164308/",
           "image": "https://cdn.abcotvs.net/abcotv/assets/news/kabc/images/logos/default_1280x720.jpg?w=1600"
+        },
+        {
+          "source": "6abc Philadelphia",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MRTFMeXNSYW51bjFzZVd3cVRsRFhKcjMzdnFBY00wVkplX1cwQ280TEk1UW1vZ0J3cjR5Y293WGctTUV6WTJDbVkwM1I?oc=5",
+          "article_url": "https://6abc.com/videoClip/20164308/",
+          "image": "https://cdn.abcotvs.net/abcotv/assets/news/wpvi/images/logos/default_1280x720.jpg?w=1600"
         }
       ],
       "image": "https://cdn.abcotvs.net/abcotv/assets/news/wabc/images/logos/default_1280x720.jpg?w=1600",
       "image_source": "https://abc7ny.com/videoClip/20164308/"
     }
-  ]
+  ],
+  "google_trends": {
+    "searches": [
+      "chris hemsworth"
+    ],
+    "countries": [
+      "UK"
+    ],
+    "approx_searches": 500,
+    "headlines": [
+      {
+        "title": "Chris Hemsworth Reveals He Had to ‘Bribe’ Daughter India, 14, to Reprise Her Role in Avengers",
+        "url": "https://people.com/chris-hemsworth-reveals-he-had-to-bribe-daughter-to-reprise-her-role-in-avengers-12379369",
+        "source": "People.com"
+      },
+      {
+        "title": "‘Not Interested’: A Surprising Avengers: Doomsday Star Was Forced to Reprise Their MCU Role",
+        "url": "https://www.yahoo.com/entertainment/movies/articles/not-interested-surprising-avengers-doomsday-210255119.html",
+        "source": "Yahoo"
+      },
+      {
+        "title": "Chris Hemsworth Talks Daughter's Pay Dispute on \"You Quiz on the Block\"",
+        "url": "https://www.starnewskorea.com/en/broadcast-show/2026/12/16/2026121611371729975",
+        "source": "스타뉴스"
+      }
+    ]
+  }
 }

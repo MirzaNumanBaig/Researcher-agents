@@ -27,6 +27,12 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdE10a0NWaXFGcWtYVmNOUlh0SHRvSXBKV29TTlA5TUduVVp1OUx3QXhuTkg4NGh3UVAxb1hTUVM5TkctektuYzlyWldKTjFWUEJ5NE5DMFZ4X0RCWjJzbmExa2VEZ2paWVVrcl9aMENWOTBqY0RGaDNJclNtc3FqVDdmeTJiaTVWNDhnZ0JXamdFcG5UUmc?oc=5",
           "article_url": "https://www.menshealth.com/uk/fitness/a74638986/chris-hemsworth-avengers-doomsday-training/",
           "image": "https://hips.hearstapps.com/hmg-prod/images/596dd948-e185-4f08-8b71-d2afdb2c0ea7.png?crop=1xw:1xh;center,top&resize=1200:*"
+        },
+        {
+          "source": "Yahoo Life UK",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sUDNnLXJvODNQX2lDb3cxVGcwMndNTVlQclk2aWNQRm5mcUJzZG5aaEljSWxuTDg0ZkdHY3VUZWRzMEFQWlUtVjVlZkxMdGsyZ2g4dXV0LWVxaElvT2hwSHpUS3cyQWtNQTlna1RIQzB6elo1OExpTQ?oc=5",
+          "article_url": "https://uk.style.yahoo.com/chris-hemsworth-43-says-got-120000629.html",
+          "image": "https://s.yimg.com/lo/mysterio/api/307f9a3fc5feff4b0c6c9b8785f1b805921d10042f9b564e4edf4359cdaa00b7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmen_s_health_uk_articles_804%2F2f8547e05568b305282b88700060cf66.png"
         }
       ],
       "image": "https://hips.hearstapps.com/hmg-prod/images/596dd948-e185-4f08-8b71-d2afdb2c0ea7.png?crop=1xw:1xh;center,top&resize=1200:*",
@@ -62,5 +68,31 @@
       "image": "https://s.yimg.com/lo/mysterio/api/e2ef0a9cdc1073c0086f1adfa5f4c3b0295e17a2ad7ce3c0e5c4485683b1228a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwrestle_zone_910%2F675a117af16fbbbc0330e257715e930e.jpg_up.jpg",
       "image_source": "https://sports.yahoo.com/wrestling/articles/marvel-thor-star-chris-hemsworth-162755424.html"
     }
-  ]
+  ],
+  "google_trends": {
+    "searches": [
+      "chris hemsworth"
+    ],
+    "countries": [
+      "UK"
+    ],
+    "approx_searches": 500,
+    "headlines": [
+      {
+        "title": "Chris Hemsworth Reveals He Had to ‘Bribe’ Daughter India, 14, to Reprise Her Role in Avengers",
+        "url": "https://people.com/chris-hemsworth-reveals-he-had-to-bribe-daughter-to-reprise-her-role-in-avengers-12379369",
+        "source": "People.com"
+      },
+      {
+        "title": "‘Not Interested’: A Surprising Avengers: Doomsday Star Was Forced to Reprise Their MCU Role",
+        "url": "https://www.yahoo.com/entertainment/movies/articles/not-interested-surprising-avengers-doomsday-210255119.html",
+        "source": "Yahoo"
+      },
+      {
+        "title": "Chris Hemsworth Talks Daughter's Pay Dispute on \"You Quiz on the Block\"",
+        "url": "https://www.starnewskorea.com/en/broadcast-show/2026/12/16/2026121611371729975",
+        "source": "스타뉴스"
+      }
+    ]
+  }
 }
