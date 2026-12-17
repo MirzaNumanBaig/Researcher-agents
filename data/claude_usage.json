@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-24",
-   "time": "2026-11-24T14:51:01+00:00",
-   "batch": "2026-11-25 01:00",
-   "celebrity": "Delta Goodrem",
-   "article": "2026-11-25-01-00-delta-goodrem.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4216,
-   "cache_read_tokens": 140566,
-   "cache_write_tokens": 37425,
-   "turns": 7,
-   "seconds": 32,
-   "cost_usd": 0.2061
-  },
-  {
-   "date": "2026-11-24",
    "time": "2026-11-24T14:53:11+00:00",
    "batch": "2026-11-25 01:00",
    "celebrity": "Denis Villeneuve",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 22,
    "cost_usd": 0.132
+  },
+  {
+   "date": "2026-12-17",
+   "time": "2026-12-17T03:07:20+00:00",
+   "batch": "2026-12-17 12:00",
+   "celebrity": "Pedro Pascal",
+   "article": "2026-12-17-12-00-pedro-pascal.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4209,
+   "cache_read_tokens": 51480,
+   "cache_write_tokens": 28010,
+   "turns": 2,
+   "seconds": 29,
+   "cost_usd": 0.1612
   }
  ]
 }
