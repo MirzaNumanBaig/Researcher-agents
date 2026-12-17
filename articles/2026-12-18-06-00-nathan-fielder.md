@@ -26,6 +26,7 @@ wp_id: 5650
 wp_link: "https://moduscarry.com/nathan-fielder-bond-villain/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
