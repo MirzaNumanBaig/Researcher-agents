@@ -5,7 +5,7 @@ seo_title: "Sylvester Stallone Frisco King: Why Politics Stay Off Set"
 seo_description: "Sylvester Stallone Frisco King arrives on Paramount+ on 18 December, and Samuel L. Jackson says politics are off limits between the two stars."
 focus_keyword: "Sylvester Stallone Frisco King"
 permalink: "sylvester-stallone-frisco-king"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-12-17 12:00"
 celebrity: "Sylvester Stallone"
@@ -16,6 +16,9 @@ sources:
   - "https://www.yahoo.com/entertainment/celebrity/interviews/articles/samuel-l-jackson-opens-political-193217726.html"
   - "https://pagesix.com/2026/12/16/society/zach-braff-hits-new-nyc-jazz-club-samuel-l-jackson-and-sylvester-stallone-celebrate-their-hollywood-bromance-and-more-sightings/"
 outlets_n: 4
+image: "images/2026-12-17-12-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/4840654690\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/4840654690\" rel=\"noopener\">Flickr</a> (cropped)"
 ---
 
 **Quick summary**
