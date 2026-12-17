@@ -10,12 +10,13 @@ wp_status: publish
 batch: "2026-12-17 06:00"
 celebrity: "Robert Pattinson"
 categories: ["Actors", "Movies"]
-tags: ["Robert Pattinson", "James Bond", "Denis Villeneuve"]
+tags: ["Robert Pattinson", "James Bond", "Denis Villeneuve", "Scarlett Johansson"]
 image_prompt: "A dimly lit empty cinema with rows of red seats and a glowing projector beam cutting through dust, moody and cinematic"
 sources:
   - "https://www.theringer.com/2026/12/16/movies/robert-pattinson-oral-history-twilight-good-time-dune-part-three-james-bond"
+  - "https://people.com/scarlett-johansson-on-the-batman-sequel-wanting-to-work-with-robert-pattinson-for-a-long-time-12385820"
   - "https://en.wikipedia.org/wiki/Robert_Pattinson"
-outlets_n: 2
+outlets_n: 4
 image: "images/2026-12-17-06-00-robert-pattinson.webp"
 image_alt: "Robert Pattinson: Robert Pattinson"
 image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/8112101922\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/8112101922\" rel=\"noopener\">Flickr</a> (cropped)"
@@ -24,8 +25,10 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-17-06-00-ro
 wp_id: 5570
 wp_link: "https://moduscarry.com/robert-pattinson-oral-history/"
 wp_synced: publish
-seo_synced: 1
 embed_checked: 1
+update_pending: 1
+updates: 1
+updated_at: 2026-12-17T21:19:31Z
 ---
 
 **Quick summary**
@@ -34,6 +37,9 @@ embed_checked: 1
 - It describes him as "Hollywood's greatest working actor" at 40.
 - The piece says Amazon MGM Studios and director Denis Villeneuve cast him as the new James Bond last month.
 - Directors including Bong Joon-ho, Josh Safdie and Robert Eggers credit his unpredictability.
+- Scarlett Johansson told Vanity Fair she had tried to work with him "for a long time" before joining The Batman: Part II.
+
+*Updated 17 December 2026: People's full report on Scarlett Johansson's Vanity Fair comments about working with Pattinson on The Batman: Part II.*
 
 A new Robert Pattinson oral history from The Ringer, published on 16 December 2026, asks how the actor went from a teenage vampire to the next James Bond. The answer, according to the directors it quotes, is that he keeps choosing the strange option.
 
@@ -63,9 +69,13 @@ The oral history also goes back to the beginning. [Catherine Hardwicke](https://
 
 Bong compares his rough edge and sense of solitude to [Steve McQueen](https://en.wikipedia.org/wiki/Steve_McQueen), and his sensitive eyes to [David Hemmings](https://en.wikipedia.org/wiki/David_Hemmings) in Blow-Up. Villeneuve says he needed someone with a "Machiavellian, hypnotic glint" for Scytale.
 
-## Johansson wants a reunion
+## Scarlett Johansson wants to work with Pattinson
 
-Separately, People reported on 16 December that [Scarlett Johansson](https://en.wikipedia.org/wiki/Scarlett_Johansson) has talked about The Batman sequel and said she has wanted to work with Pattinson "for a long time". We could not open that article, so only its headline is cited here.
+Another actor has now said how much his work means to her. [Scarlett Johansson](https://en.wikipedia.org/wiki/Scarlett_Johansson), 42, told Vanity Fair in an interview alongside her Paper Tiger co-star [Adam Driver](https://en.wikipedia.org/wiki/Adam_Driver), published on 15 December, that she had been trying to find a project with Pattinson "for a long time", according to [People](https://people.com/scarlett-johansson-on-the-batman-sequel-wanting-to-work-with-robert-pattinson-for-a-long-time-12385820).
+
+"We've tried to develop a few things together," she said. When she heard he was doing Batman, she asked if there was anything for her. Pattinson told her, in her words, "There is a part that is a great role for you", and she then contacted director [Matt Reeves](https://en.wikipedia.org/wiki/Matt_Reeves).
+
+Her casting in The Batman: Part II was announced in May. Her role has not been revealed. She told Entertainment Tonight in November it was a "tough role in a lot of ways". Our earlier post covers [how Pattinson led her to Batman II](https://moduscarry.com/scarlett-johansson-batman-robert-pattinson/).
 
 ## What happens next
 
@@ -79,10 +89,14 @@ It is a feature published on 16 December 2026 that collects comments from direct
 ### Who has cast Robert Pattinson as James Bond?
 According to The Ringer, Amazon MGM Studios and director Denis Villeneuve officially cast him last month.
 
+### Why is Scarlett Johansson in The Batman: Part II?
+She told Vanity Fair she admires Matt Reeves and had wanted to work with Robert Pattinson for a long time, so she asked about a part once she heard he was playing Batman.
+
 ### When is Robert Pattinson's next film out?
 The Take, directed by Fernando Meirelles, is listed for release on 15 January 2027.
 
 ## Sources
 
 - [The Ringer: the oral history of Robert Pattinson](https://www.theringer.com/2026/12/16/movies/robert-pattinson-oral-history-twilight-good-time-dune-part-three-james-bond)
+- [People: Scarlett Johansson on The Batman sequel](https://people.com/scarlett-johansson-on-the-batman-sequel-wanting-to-work-with-robert-pattinson-for-a-long-time-12385820)
 - [Robert Pattinson on Wikipedia](https://en.wikipedia.org/wiki/Robert_Pattinson)
