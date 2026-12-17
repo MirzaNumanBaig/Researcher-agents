@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-24",
-   "time": "2026-11-24T23:50:01+00:00",
-   "batch": "2026-11-25 10:00",
-   "celebrity": "Bob Dylan",
-   "article": "2026-11-25-10-00-bob-dylan.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4302,
-   "cache_read_tokens": 129449,
-   "cache_write_tokens": 31846,
-   "turns": 7,
-   "seconds": 31,
-   "cost_usd": 0.1835
-  },
-  {
-   "date": "2026-11-24",
    "time": "2026-11-24T23:51:40+00:00",
    "batch": "2026-11-25 10:00",
    "celebrity": "Brendan Fraser",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 27,
    "cost_usd": 0.1472
+  },
+  {
+   "date": "2026-12-17",
+   "time": "2026-12-17T16:29:45+00:00",
+   "batch": "2026-12-18 03:00",
+   "celebrity": "Pedro Pascal",
+   "article": "2026-12-18-03-00-pedro-pascal.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3663,
+   "cache_read_tokens": 47788,
+   "cache_write_tokens": 23781,
+   "turns": 2,
+   "seconds": 24,
+   "cost_usd": 0.1381
   }
  ]
 }
