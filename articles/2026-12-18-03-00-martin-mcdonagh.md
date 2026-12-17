@@ -5,7 +5,7 @@ seo_title: "Martin McDonagh Roundtable: The Film That Shaped Him"
 seo_description: "The Martin McDonagh roundtable with Villeneuve and Wilde reveals the films that made him a director. See what he said about Badlands."
 focus_keyword: "Martin McDonagh roundtable"
 permalink: "martin-mcdonagh-roundtable"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-18 03:00"
 celebrity: "Martin McDonagh"
@@ -15,6 +15,15 @@ image_prompt: "A quiet studio set at night with six empty director's chairs in a
 sources:
   - "https://www.hollywoodreporter.com/movies/movie-features/director-roundtable-curry-barker-denis-villeneuve-watch-1236777332/"
 outlets_n: 2
+image: "images/2026-12-18-03-00-martin-mcdonagh.webp"
+image_alt: "Martin McDonagh: Director Martin McDonagh at the premiere of Seven Psychopaths, Toronto Film Festival 2012"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Seven_Psychopaths_29.jpg\" rel=\"noopener\">GabboT</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Seven_Psychopaths_29.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5628
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-18-03-00-martin-mcdonagh-768x432.webp"
+wp_id: 5629
+wp_link: "https://moduscarry.com/martin-mcdonagh-roundtable/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

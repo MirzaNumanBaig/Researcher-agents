@@ -5,7 +5,7 @@ seo_title: "Bond 26 Director: Pattinson's 007 Is a Rock and Roll Star"
 seo_description: "The Bond 26 director Denis Villeneuve says Robert Pattinson's 007 will be a rock and roll star with inner darkness. See what else he revealed."
 focus_keyword: "Bond 26 director"
 permalink: "bond-26-director"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-18 03:00"
 celebrity: "Denis Villeneuve"
@@ -18,6 +18,15 @@ sources:
   - "https://www.hollywoodreporter.com/movies/movie-features/director-roundtable-curry-barker-denis-villeneuve-watch-1236777332/"
   - "https://www.latimes.com/entertainment-arts/awards/story/2026-12-17/dune-part-three-denis-villeneuve-envelope-podcast"
 outlets_n: 5
+image: "images/2026-12-18-03-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: _MG_6742.jpg"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Tabercil from Canadian</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5624
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-18-03-00-denis-villeneuve-768x432.webp"
+wp_id: 5625
+wp_link: "https://moduscarry.com/bond-26-director/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

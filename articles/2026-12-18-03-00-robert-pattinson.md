@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson James Bond: Villeneuve's Bold Verdict"
 seo_description: "Robert Pattinson James Bond gets a first character sketch from Denis Villeneuve: a magnetic 'rock and roll star' with inner darkness. Read the details."
 focus_keyword: "Robert Pattinson James Bond"
 permalink: "robert-pattinson-james-bond-villeneuve"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-18 03:00"
 celebrity: "Robert Pattinson"
@@ -16,6 +16,15 @@ sources:
   - "https://www.avclub.com/robert-pattinson-james-bond-rock-and-roll-star-denis-villeneuve-007"
   - "https://deadline.com/2026/12/denis-villeneuve-robert-pattinson-james-bond-inner-darkness-1237253037/"
 outlets_n: 3
+image: "images/2026-12-18-03-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Actor Robert Pattinson at the 75th Berlin International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65808.jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson-65808.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5632
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-18-03-00-robert-pattinson-768x432.webp"
+wp_id: 5633
+wp_link: "https://moduscarry.com/robert-pattinson-james-bond-villeneuve-3/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

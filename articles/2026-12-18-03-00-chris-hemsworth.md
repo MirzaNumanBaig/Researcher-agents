@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Avengers Doomsday: The 'Sexy Alchemy' Set"
 seo_description: "Chris Hemsworth Avengers Doomsday: he, Paul Rudd and Chris Evans joke about life on set and nominate Robert Downey Jr. as Sexiest Man Alive."
 focus_keyword: "Chris Hemsworth Avengers Doomsday"
 permalink: "chris-hemsworth-avengers-doomsday"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-18 03:00"
 celebrity: "Chris Hemsworth"
@@ -17,6 +17,15 @@ sources:
   - "https://www.geo.tv/latest/695453-chris-hemsworth-elsa-pataky-address-split-buzz-with-rare-appearance"
   - "https://www.lofficielusa.com/film-tv/chris-hemsworth-interview-quotes-avengers-doomsday-thor-extraction-photos-age-family-children"
 outlets_n: 4
+image: "images/2026-12-18-03-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth at a Q&A for Crime 101 in Los Angeles, California"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Kevin Paul</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5622
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-18-03-00-chris-hemsworth-768x432.webp"
+wp_id: 5623
+wp_link: "https://moduscarry.com/chris-hemsworth-avengers-doomsday-3/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
