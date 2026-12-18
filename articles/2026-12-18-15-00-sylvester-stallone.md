@@ -5,7 +5,7 @@ seo_title: "Stallone Tulsa King Rewrite: What Samuel L. Jackson Saw"
 seo_description: "The Stallone Tulsa King rewrite habit revealed by Samuel L. Jackson, plus the one topic they never discuss as Frisco King launches."
 focus_keyword: "Stallone Tulsa King rewrite"
 permalink: "stallone-tulsa-king-rewrite"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-18 15:00"
 celebrity: "Sylvester Stallone"
@@ -16,6 +16,15 @@ sources:
   - "https://people.com/samuel-jackson-reveals-sylvester-stallone-does-rewrite-tulsa-king-scripts-before-cameras-roll-exclusive-12385745"
   - "https://www.huffpost.com/entry/samuel-l-jackson-sylvester-stallone-politics_n_6b24326be4b01f379566cdcf"
 outlets_n: 6
+image: "images/2026-12-18-15-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/4840654690\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/4840654690\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5673
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-18-15-00-sylvester-stallone-768x432.webp"
+wp_id: 5674
+wp_link: "https://moduscarry.com/stallone-tulsa-king-rewrite/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Thor Doomsday: Why He Feels 'Old' Now"
 seo_description: "Chris Hemsworth Thor Doomsday: the Aussie star says he now leads the Avengers 15 years on, and admits he's more tired than ever. Read more."
 focus_keyword: "Chris Hemsworth Thor Doomsday"
 permalink: "chris-hemsworth-thor-doomsday"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-18 15:00"
 celebrity: "Chris Hemsworth"
@@ -18,6 +18,15 @@ sources:
   - "https://7news.com.au/entertainment/chris-hemsworth-makes-personal-admission-amid-break-up-rumours-and-busy-filming-schedule-for-avengers-doomsday--c-23315795"
   - "https://www.nine.com.au/entertainment/celebrity/elsa-pataky-chris-hemsworth-split-rumours-debunked-rare-family-insight-exclusive-interview-20261218-p61ngj.html"
 outlets_n: 3
+image: "images/2026-12-18-15-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/7400860530\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/7400860530\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5659
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-18-15-00-chris-hemsworth-768x432.webp"
+wp_id: 5660
+wp_link: "https://moduscarry.com/chris-hemsworth-thor-doomsday-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

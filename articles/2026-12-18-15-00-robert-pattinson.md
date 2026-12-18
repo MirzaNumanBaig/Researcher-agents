@@ -5,7 +5,7 @@ seo_title: "The Hidden remake: Pattinson and Reeves team up again"
 seo_description: "The Hidden remake is Robert Pattinson's next producing project with Matt Reeves at New Line. See who is writing it and what is still unknown."
 focus_keyword: "The Hidden remake"
 permalink: "the-hidden-remake-robert-pattinson"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-18 15:00"
 celebrity: "Robert Pattinson"
@@ -17,6 +17,15 @@ sources:
   - "https://deadline.com/2026/12/robert-pattinson-remaking-the-hidden-matt-reeves-1237253859/"
   - "https://www.cinemablend.com/movies/robert-pattinson-reaction-timothee-chalamet-favorite-batman-film"
 outlets_n: 7
+image: "images/2026-12-18-15-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson attends the \"Primetime\" Screening during the 83rd Venice International Film Festival at Sala Grande on September 05, 2026 in Venice, Italy"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival.jpg\" rel=\"noopener\">Colleen Sturtevant</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5671
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-18-15-00-robert-pattinson-768x432.webp"
+wp_id: 5672
+wp_link: "https://moduscarry.com/the-hidden-remake-robert-pattinson/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
