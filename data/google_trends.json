@@ -1,52 +1,75 @@
 {
- "updated": "2026-12-18T07:10:11+00:00",
+ "updated": "2026-12-18T09:46:33+00:00",
  "terms": [
   {
-   "term": "weather",
+   "term": "volodymyr zelenskyy",
    "countries": [
-    "UK",
-    "Norway"
+    "UK"
    ],
-   "traffic": 50000,
+   "traffic": 10000,
    "news": [
     {
-     "title": "With one week to go will it be a white Christmas?",
-     "url": "https://www.bbc.co.uk/weather/articles/cq4gnne4p849o",
-     "source": "BBC"
+     "title": "Ukraine's Zelenskiy says European response this week was like first day of the war",
+     "url": "https://www.reuters.com/world/ukraines-zelenskiy-says-european-response-this-week-was-like-first-day-war-2026-12-17/",
+     "source": "Reuters"
     },
     {
-     "title": "Dreaming of a white Christmas? Here's how the forecast looks",
-     "url": "https://news.sky.com/video/will-the-uk-have-a-white-christmas-this-year-13624977",
-     "source": "Sky News"
+     "title": "EU urges Ukraine to 'keep up pace' of reforms as new financing awaits",
+     "url": "https://www.euronews.com/2026/12/17/eu-urges-ukraine-to-keep-up-the-pace-of-reforms-as-fresh-financing-awaits",
+     "source": "Euronews.com"
     },
     {
-     "title": "Met Office issues fresh Christmas snow verdict in latest 10-day forecast",
-     "url": "https://www.independent.co.uk/bulletin/news/christmas-snow-forecast-met-office-b3104781.html",
-     "source": "The Independent"
+     "title": "Ukraine: President Zelenskyy says he wants peace and that US President is Trump taking 'Russia's side'",
+     "url": "https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russias-side/live-80254829",
+     "source": "DW.com"
     }
    ]
   },
   {
-   "term": "tax",
+   "term": "lhuan-dre pretorius",
    "countries": [
-    "Australia"
+    "UK"
+   ],
+   "traffic": 5000,
+   "news": [
+    {
+     "title": "South Africa vs England LIVE: First Test, day two, Johannesburg - cricket score & updates",
+     "url": "https://www.bbc.co.uk/sport/cricket/live/cj9gd3wznvet",
+     "source": "BBC"
+    },
+    {
+     "title": "Snorting Nortje lets his 'snor' do the talking, as six-for singes England",
+     "url": "https://www.cricinfo.com/story/eng-vs-sa-tests-snorting-nortje-lets-his-snor-do-the-talking-as-six-for-singes-england-1567495",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "Bazball era is gone but entertainment remains as England battle South Africa",
+     "url": "https://www.telegraph.co.uk/cricket/2026/12/17/south-africa-vs-england-live-score-latest-1st-test-updates/",
+     "source": "The Telegraph"
+    }
+   ]
+  },
+  {
+   "term": "cancer",
+   "countries": [
+    "UK"
    ],
    "traffic": 2000,
    "news": [
     {
-     "title": "Older Aussies told to 'contribute a bit more' as workers carry tax burden",
-     "url": "https://au.finance.yahoo.com/news/higher-taxes-to-remain-the-reality-for-aussies-as-benefits-of-stage-3-income-tax-cuts-evaporate-011651039.html",
-     "source": "Yahoo Finance Australia"
+     "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+     "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+     "source": "CNBC"
     },
     {
-     "title": "Australia’s reliance on income taxes world’s second-highest as GST lags",
-     "url": "https://www.afr.com/policy/tax-and-super/australia-s-reliance-on-income-taxes-world-s-second-highest-as-gst-lags-20261215-p61mj5",
-     "source": "AFR"
+     "title": "An mRNA Vaccine Shows Promise for Bladder Cancer",
+     "url": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html",
+     "source": "The New York Times"
     },
     {
-     "title": "Australia relies on income taxes 61.7%",
-     "url": "https://grafa.com/en/news/australia/australia-relies-on-income-taxes-61-7",
-     "source": "grafa.com"
+     "title": "Moderna stock soars on early bladder cancer shot results",
+     "url": "https://finance.yahoo.com/healthcare/article/moderna-stock-soars-on-early-bladder-cancer-shot-results-131418080.html",
+     "source": "Yahoo Finance"
     }
    ]
   },
@@ -63,38 +86,62 @@
      "source": "VG"
     },
     {
+     "title": "– Det er mange som lurer, men dessverre har vi ikke et klart svar",
+     "url": "https://www.opp.no/nyheter/n/r8Wnbm/det-er-mange-som-lurer-men-dessverre-har-vi-ikke-et-klart-svar-ennaa",
+     "source": "opp.no"
+    },
+    {
      "title": "Får vi hvit jul i år? Dette sier meteorologen",
      "url": "https://www.rbnett.no/nyheter/n/2v3pEr/lite-tyder-paa-hvit-jul-i-molde",
      "source": "rbnett.no"
-    },
-    {
-     "title": "Været, Nyheter | – Det blir en salig suppe",
-     "url": "https://www.dt.no/det-blir-en-salig-suppe/s/80-57-86207",
-     "source": "Drammens Tidende"
     }
    ]
   },
   {
-   "term": "kaliningrad",
+   "term": "angreb",
    "countries": [
-    "Norway"
+    "Denmark"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Russisk guvernør bekræfter nyt angreb på Krimbroen - trafik stoppes | Internationalt | Samfund",
+     "url": "https://www.berlingske.dk/internationalt/russisk-guvernoer-bekraefter-nyt-angreb-paa-krimbroen-trafik-stoppes?gaa_at=eafs&gaa_n=AWgc1eNq_nQPViZR5wCP8W82aYvgA8dHtTRmvUFB2WYvkBtI_xr9VtjaMuwn&gaa_ts=6b250349&gaa_sig=U5DRzJYWEcQR_Yi3j17wYj4GFcYtA-iLqd3HntLeknXw4aPah3tzn6RAiru8wNhr0gCWV6CEhuro9hpFiRX-Vw%3D%3D",
+     "source": "Berlingske"
+    },
+    {
+     "title": "LIGE NU – Gigantisk melding fra Ukraine-krigen: Det er sket igen",
+     "url": "https://presse-fotos.dk/lige-nu-gigantisk-melding-fra-ukraine-krigen-det-er-sket-igen/",
+     "source": "Presse-fotos.dk"
+    },
+    {
+     "title": "Russisk guvernør bekræfter nyt angreb på Krimbroen - trafik stoppes",
+     "url": "https://stiften.dk/udland/guvernoer-ukraine-har-angrebet-krimbroen-trafik-stoppes",
+     "source": "Århus Stiftstidende"
+    }
+   ]
+  },
+  {
+   "term": "tyveri",
+   "countries": [
+    "Denmark"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "„Es hat bereits begonnen“: NATO-Spezialeinheit wappnet sich für spontanen Einsatz – Putin schickt Tausende Soldaten",
-     "url": "https://www.fr.de/politik/nato-spezialeinheit-bereitet-sich-auf-spontanen-einsatz-vor-94634779.html",
-     "source": "Frankfurter Rundschau"
+     "title": "Forældrene efter dom i jernbane-sag: 'Vi får sgu ikke vores Nicklas tilbage igen'",
+     "url": "https://www.dr.dk/nyheder/indland/foraeldrene-efter-dom-i-jernbane-sag-vi-faar-sgu-ikke-vores-nicklas-tilbage-igen",
+     "source": "dr.dk"
     },
     {
-     "title": "Schmaler Korridor: Putin schickt Tausende Soldaten – doch der Landweg ist tabu",
-     "url": "https://www.merkur.de/politik/putin-schickt-tausende-soldaten-doch-der-landweg-ist-tabu-94634996.html",
-     "source": "Merkur.de"
+     "title": "Hendes søn døde i togulykke: Trods frikendelse for uagtsomt manddrab er hun meget tilfreds med dom",
+     "url": "https://www.tvsyd.dk/soenderborg/hendes-son-dode-i-togulykke-trods-frikendelse-for-uagtsomt-manddrab-er-hun-meget-tilfreds-med-dom-f537c",
+     "source": "tvSyd"
     },
     {
-     "title": "Der Präsident Litauens zeigte sich skeptisch gegenüber den Warnungen von Wolodymyr Selenskyj bezüglich einer Aufstockung der russischen Truppen in Kaliningrad",
-     "url": "https://informat.ro/de/international/litauens-prasident-skeptisch-gegenuber-selenskyjs-warnung-152469",
-     "source": "Informat.ro"
+     "title": "Vidne til politiet: Efter dødsulykke ville nabo skaffe sig af med »de sidste beviser«",
+     "url": "https://jv.dk/aabenraa/vidne-til-politiet-efter-doedsulykke-ville-nabo-skaffe-sig-af-med-de-sidste-beviser",
+     "source": "JydskeVestkysten"
     }
    ]
   },
@@ -106,254 +153,139 @@
    "traffic": 1000,
    "news": [
     {
-     "title": "‘Dune: Part Three’ Spicing Up $17M+ U.S. Previews — Box Office Update",
+     "title": "‘Dune: Part Three’ Spicing Up $19M+ U.S. Previews — Box Office Update",
      "url": "https://deadline.com/2026/12/box-office-dune-part-three-1237252966/",
      "source": "Deadline"
     },
     {
-     "title": "‘Dune 3’ Director Denis Villeneuve on Finding His Bond on Arrakis, Anya Taylor-Joy’s ‘Psychotic’ Role, and Frank Herbert’s AI Prescience",
-     "url": "https://www.indiewire.com/features/interviews/dune-3-denis-villeneuve-robert-pattinson-bond-ai-1235237537/",
-     "source": "IndieWire"
+     "title": "The Major Differences Between Dune: Part Three and Its Book, Dune Messiah",
+     "url": "https://www.vanityfair.com/story/dune-part-three-book-vs-movie",
+     "source": "Vanity Fair"
     },
     {
-     "title": "Dune: Part Three Is an Astonishing Spectacle That Forgets Something Crucial",
-     "url": "https://slate.com/culture/2026/12/dune-part-3-movie-reviews-zendaya-timothee-chalamet-florence-pugh.html",
-     "source": "Slate"
+     "title": "In Denis Villeneuve and Tanya Lapointe's vast 'Dune' universe is a story close to home in Quebec",
+     "url": "https://www.thestar.com/entertainment/movies/in-denis-villeneuve-and-tanya-lapointe-s-vast-dune-universe-is-a-story-close-to-home-in-quebec/article_db253ac3-0229-5a9c-a26e-bfb58446b817.html",
+     "source": "Toronto Star"
     }
    ]
   },
   {
-   "term": "weather brisbane",
+   "term": "dune",
    "countries": [
     "Australia"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Here’s what the experts are forecasting for Christmas Day weather",
-     "url": "https://www.smh.com.au/national/nsw/here-s-what-the-experts-are-forecasting-for-christmas-day-weather-20261217-p61n6q.html",
+     "title": "Dune: Part Three doesn't know what to do with its women",
+     "url": "https://www.abc.net.au/news/2026-12-16/dune-part-three-review-zendaya-timothee-chalamet/107500282",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "A visual feast with meaty performances but honestly? It lacked a little spice",
+     "url": "https://www.canberratimes.com.au/story/9404466/a-visual-feast-with-meaty-performances-but-honestly-it-lacked-a-little-spice/",
+     "source": "The Canberra Times"
+    },
+    {
+     "title": "Find the biggest screen you can for the epic final chapter of Dune",
+     "url": "https://www.smh.com.au/culture/movies/find-the-biggest-screen-you-can-for-the-epic-final-chapter-of-dune-20261216-p61mw2.html",
      "source": "SMH.com.au"
-    },
-    {
-     "title": "Melbourne’s latest 2026 Christmas weather forecast – here’s what to expect",
-     "url": "https://www.timeout.com/melbourne/news/melbournes-2026-christmas-day-weather-forecast-has-changed-heres-the-latest-121726",
-     "source": "Time Out Worldwide"
-    },
-    {
-     "title": "Tropical cyclone threat as Qld coast faces Christmas drenching",
-     "url": "https://www.couriermail.com.au/news/queensland/far-north-qld-faces-boxing-day-tropical-cyclone-threat/news-story/937b5cf4b1c655ab1b9621089cfbcae7",
-     "source": "The Courier Mail"
     }
    ]
   },
   {
-   "term": "breakers vs jackjumpers",
+   "term": "armaguard",
    "countries": [
     "Australia"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "NBL STATEMENT: BNZ Breakers v Tasmania JackJumpers Round 13 Game Postponed",
-     "url": "https://www.jackjumpers.com.au/news/bnz-breakers-v-tasmania-jackjumpers-round-13-game-postponed",
-     "source": "Tasmania JackJumpers"
+     "title": "It’s the peak period for cash. But Armaguard is just about to go on strike",
+     "url": "https://www.afr.com/work-and-careers/workplace/pre-christmas-strike-threat-could-add-to-cyberattack-cash-woes-20261218-p61nh1",
+     "source": "AFR"
     },
     {
-     "title": "Playing surface forces NBL to postpone NZ Breakers clash vs. Tasmania JackJumpers",
-     "url": "https://www.espn.com.au/nbl/story/_/id/50815446/nbl-nz-breakers-tasmania-jackjumpers-clash-postponed",
-     "source": "ESPN"
+     "title": "Cash deliveries may halt two days before Christmas following NAB shutdown",
+     "url": "https://www.news24.com.au/business/finance/cash-deliveries-may-halt-two-days-before-christmas-following-nab-shutdown-with-armaguard-proposing-a-strike/news-story/61d0674e43356d86a6816ffe6b089adc",
+     "source": "News24"
     },
     {
-     "title": "Breakers vs JackJumpers Prediction & Tips: NBL27 Round 13",
-     "url": "https://www.beforeyoubet.com.au/breakers-vs-jackjumpers-prediction-tips-nbl27-round-13",
-     "source": "Before You Bet"
+     "title": "Who Keeps Cash Moving? Armaguard, Prosegur and Australia’s New Cash Rulebook",
+     "url": "https://kalkine.com.au/news/industrials/who-keeps-cash-moving-armaguard-prosegur-and-australias-new-cash-rulebook",
+     "source": "Kalkine"
     }
    ]
   },
   {
-   "term": "isuzu recall",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Fault with popular 4WDs could strand 19,000 owners",
-     "url": "https://www.drive.com.au/news/nearly-20000-isuzu-d-max-and-mu-x-vehicles-recalled-in-australia/",
-     "source": "Drive"
-    },
-    {
-     "title": "Isuzu D-Max and MU-X recalled",
-     "url": "https://www.carexpert.com.au/car-news/isuzu-d-max-and-mu-x-recalled-1",
-     "source": "CarExpert"
-    },
-    {
-     "title": "Isuzu recalls almost 19,000 D-Max and MU-X models over fault that could be a disaster for stranded drivers",
-     "url": "https://www.whichcar.com.au/news/isuzu-recall-australia-d-mac-mu-x-fault-jack",
-     "source": "WhichCar"
-    }
-   ]
-  },
-  {
-   "term": "artex ai",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-     "source": "BBC"
-    },
-    {
-     "title": "ARTEX Inside the Enterprise | Less Than the Hype, a Preview of What’s Coming",
-     "url": "https://www.sentinelone.com/blog/artex-inside-the-enterprise-less-than-the-hype-a-preview-of-whats-coming/",
-     "source": "SentinelOne"
-    },
-    {
-     "title": "Inception joins the ARTEX hacking party",
-     "url": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
-     "source": "The Register"
-    }
-   ]
-  },
-  {
-   "term": "погода",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Прогноз погоды в Нижнем Новгороде на пятницу, 18 декабря 2026 года",
-     "url": "https://newsnn.ru/news/2026-12-18/prognoz-pogody-v-nizhnem-novgorode-na-pyatnitsu-18-dekabrya-2026-goda-5761594",
-     "source": "newsnn.ru"
-    },
-    {
-     "title": "Морозы до -12 градусов придут в Нижний Новгород в выходные",
-     "url": "https://www.niann.ru/?id=649678",
-     "source": "НИА «Нижний Новгород"
-    },
-    {
-     "title": "В Нижегородской области 18 декабря ожидаются порывы ветра до 16 м/с",
-     "url": "https://newsroom24.ru/news/zhizn/2026/news_395089/",
-     "source": "Newsroom24"
-    }
-   ]
-  },
-  {
-   "term": "nz vs aus",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Australia v New Zealand: second men’s Test, day two – live",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Second Test live updates: Star’s position heavily questioned after latest failure",
-     "url": "https://www.nine.com.au/sport/cricket/australia-new-zealand-live-scores-first-test-day-two-highlights-results-latest-updates-20261218-p61nhf.html",
-     "source": "Nine.com.au"
-    },
-    {
-     "title": "Why Australia would be better with Head back at No.5",
-     "url": "https://thewest.com.au/sport/cricket/josh-kempton-australia-will-get-more-out-of-travis-head-in-the-middle-order-on-flatter-surfaces-c-23290242",
-     "source": "The West Australian"
-    }
-   ]
-  },
-  {
-   "term": "antonio nusa",
+   "term": "lewis pullman",
    "countries": [
     "Norway"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
-     "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
-     "source": "The Guardian"
+     "title": "Kaia Gerber Splits From Lewis Pullman, Now Seeing NHL Star Quinn Hughes",
+     "url": "https://www.tmz.com/2026/12/16/kaia-gerber-splits-with-lewis-pullman-now-dating-quinn-hughes/",
+     "source": "TMZ"
     },
     {
-     "title": "Chelsea out to DERAIL Arsenal's Antonio Nusa dream by offering MAJOR flop as swap deal bait - Exclusive",
-     "url": "https://www.teamtalk.com/chelsea/derail-arsenal-antonio-nusa-transfer-jamie-gitten-swap-deal-bait-exclusive",
-     "source": "TEAMtalk"
+     "title": "Kaia Gerber and Lewis Pullman Split After Nearly 2 Years of Dating, Source Says They Were ‘Drifting Apart’ (Exclusive)",
+     "url": "https://people.com/kaia-gerber-lewis-pullman-split-after-nearly-2-years-of-dating-12277960",
+     "source": "People.com"
     },
     {
-     "title": "Antonio Nusa really loves to dribble. That is exactly what Arsenal need",
-     "url": "https://www.nytimes.com/athletic/7867485/2026/12/16/antonio-nusa-arsenal-rb-leipzig-transfer/",
+     "title": "Kaia Gerber quietly splits from Lewis Pullman, finds new love with NHL star: report",
+     "url": "https://pagesix.com/2026/12/16/celebrity-news/kaia-gerber-quietly-splits-from-lewis-pullman-finds-new-love-with-nhl-star-report/",
+     "source": "Page Six"
+    }
+   ]
+  },
+  {
+   "term": "emilie enger mehl",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Nettavisen erfarer: Emilie Enger Mehl kan gjøre spektakulært comeback",
+     "url": "https://www.nettavisen.no/nyheter/nettavisen-erfarer-emilie-enger-mehl-kan-gjore-spektakulart-comeback/s/80-95-347275",
+     "source": "Nettavisen"
+    },
+    {
+     "title": "Opplysninger til VG: Mehl har uttrykt ambisjoner om å overta Sp i 2027",
+     "url": "https://www.vg.no/nyheter/i/JnEB4P/opplysninger-til-vg-emilie-enger-mehl-har-uttrykt-ambisjoner-om-aa-overta-senterpartiet-i-2027",
+     "source": "VG"
+    },
+    {
+     "title": "Har fullført master: - Stolt",
+     "url": "https://www.dagbladet.no/nyheter/har-fullfort-master-stolt/85567342",
+     "source": "Dagbladet"
+    }
+   ]
+  },
+  {
+   "term": "blood test",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+     "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
      "source": "The New York Times"
-    }
-   ]
-  },
-  {
-   "term": "konkurs",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Świąteczny konkurs z OSM w Łowiczu! Do wygrania 10 zestawów z produktami i gadżetami",
-     "url": "https://lowicz24.eu/artykul/swiateczny-konkurs-n1891902",
-     "source": "Lowicz24.eu"
     },
     {
-     "title": "Świąteczny konkurs z firmą Bracia Urbanek! Do wygrania 10 zestawów z produktami",
-     "url": "https://lowicz24.eu/artykul/swiateczny-konkurs-n1891435",
-     "source": "Lowicz24.eu"
+     "title": "FDA approves blood test that can look for cancer in healthy people. Here's what to know.",
+     "url": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
+     "source": "CBS News"
     },
     {
-     "title": "Świąteczny konkurs z Maspex Wadowice! Do wygrania 10 zestawów z produktami i gadżetami - WYNIKI KONKURSU",
-     "url": "https://lowicz24.eu/artykul/swiateczny-konkurs-n1891001",
-     "source": "Lowicz24.eu"
-    }
-   ]
-  },
-  {
-   "term": "tyv",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Købmand fulgte efter tyv - så trådte kunderne til",
-     "url": "https://www.tv2ostjylland.dk/norddjurs/kobmand-fulgte-efter-tyv-sa-tradte-kunderne-til-c3462",
-     "source": "TV2 Østjylland"
-    },
-    {
-     "title": "Købmanden blev rasende, da hun genkendte manden i butikken: Nu takker hun sine kunder",
-     "url": "https://amtsavisen.dk/erhverv/koebmanden-blev-rasende-da-hun-genkendte-manden-i-butikken-nu-takker-hun-sine-kunder",
-     "source": "Randers Amtsavis"
-    },
-    {
-     "title": "Købmanden blev rasende, da hun genkendte manden i butikken: Nu takker hun sine kunder",
-     "url": "https://avisendanmark.dk/erhverv/koebmanden-blev-rasende-da-hun-genkendte-manden-i-butikken-nu-takker-hun-sine-kunder",
-     "source": "Avisen Danmark"
-    }
-   ]
-  },
-  {
-   "term": "fcm",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "1985 Steven Spielberg Film, Turned Down by an '80s Rock Icon, Released 41 Years Ago Today",
-     "url": "https://www.mensjournal.com/news/1985-steven-spielberg-film-turned-down-by-an-80s-rock-icon-released-41-years-ago-today",
-     "source": "Men's Journal"
-    },
-    {
-     "title": "Steven Spielberg Says Stanley Kubrick Called Albert Brooks at 3 A.M. To Praise One of His Movies",
-     "url": "https://creepycatalog.com/steven-spielberg-says-stanley-kubrick-called-albert-brooks-at-3-a-m-to-praise-one-of-his-movies/",
-     "source": "Creepy Catalog"
+     "title": "FDA grants first approval to multicancer test for people 50 and older",
+     "url": "https://www.cnn.com/2026/12/15/health/fda-first-multicancer-detection-approval",
+     "source": "CNN"
     }
    ]
   },
@@ -365,283 +297,283 @@
    "traffic": 500,
    "news": [
     {
-     "title": "Anya Taylor-Joy Puts a Gothic Spin on Naked Dressing in Black Underboob-Baring Outfit",
-     "url": "https://www.instyle.com/anya-taylor-joy-wears-mugler-underboob-baring-ensemble-12389892",
-     "source": "InStyle"
-    },
-    {
-     "title": "Anya Taylor-Joy braves the winter chill in underboob-baring cutout dress",
-     "url": "https://pagesix.com/2026/12/17/style/anya-taylor-joy-braves-the-winter-chill-in-underboob-baring-cutout-dress/",
-     "source": "Page Six"
-    },
-    {
-     "title": "Anya Taylor-Joy Shows Off Major Skin as She Continues Promoting ‘Dune: Part Three’ in NYC (Photos)",
-     "url": "https://www.justjared.com/2026/12/17/anya-taylor-joy-shows-off-major-skin-as-she-continues-promoting-dune-part-three-in-nyc-photos/",
-     "source": "Just Jared"
-    }
-   ]
-  },
-  {
-   "term": "49ers standings",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
-     "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
-     "source": "ESPN"
-    },
-    {
-     "title": "NFL Playoff Bracket Picture 2026-27, Standings, Scenarios After 49ers' Win vs. Chargers",
-     "url": "https://bleacherreport.com/articles/25546490-nfl-playoff-bracket-picture-2026-27-standings-scenarios-after-49ers-win-vs-chargers",
-     "source": "Bleacher Report"
-    },
-    {
-     "title": "A Cowboys NFC East title, Bears-Broncos Super Bowl and more surprisingly possible scenarios",
-     "url": "https://www.nytimes.com/athletic/interactive/surprisingly-possible-nfl-playoff-scenarios-2026/",
-     "source": "The New York Times"
-    }
-   ]
-  },
-  {
-   "term": "nuggets",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Nuggets' David Adelman feels sting of trading away 'friend' Aaron Gordon",
-     "url": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
-     "source": "ESPN"
-    },
-    {
-     "title": "The Nuggets Made the Trade Nikola Jokic Needed",
-     "url": "https://www.theringer.com/2026/12/17/nba/aaron-gordon-trade-denver-nuggets-nikola-jokic-los-angeles-clippers",
-     "source": "The Ringer"
-    },
-    {
-     "title": "NUGGETS ACQUIRE RUI HACHIMURA, DERRICK JONES JR. AND KRIS DUNN | Denver Nuggets",
-     "url": "https://nuggets.com/news/nuggets-acquire-rui-hachimura-derrick-jones-jr-and-kris-dunn",
-     "source": "NBA.com"
-    }
-   ]
-  },
-  {
-   "term": "porsche nurburgring ev record broken",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "This 1582-HP Chinese Car Just Lapped the Famous Nürburgring Racetrack Faster Than Any Production EV",
-     "url": "https://www.caranddriver.com/news/a74736146/denza-z-racing-fastest-production-ev-nurburgring-time/",
-     "source": "Car and Driver"
-    },
-    {
-     "title": "BYD Denza Z Crushes Porsche's Nürburgring EV Record",
-     "url": "https://www.motor1.com/news/819172/denza-z-racing-nurburgring-record/",
-     "source": "Motor1.com"
-    },
-    {
-     "title": "Denza's 1,582bhp Z Racing snatches Nürburgring EV lap record from Porsche",
-     "url": "https://www.topgear.com/car-news/electric/denzas-1582bhp-z-racing-snatches-nurburgring-ev-lap-record-porsche",
-     "source": "Top Gear"
-    }
-   ]
-  },
-  {
-   "term": "alex carey",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "‘Devastated’ Carey reveals umpire gift after botched celebration",
-     "url": "https://www.nine.com.au/sport/cricket/news-australia-v-new-zealand-second-test-alex-carey-apology-gift-hitting-umpire-video-20261218-p61nk9.html",
-     "source": "Nine.com.au"
-    },
-    {
-     "title": "New Zealand rival responds to Alex Carey's 'sick' act as umpire moment leave Aussies stunned",
-     "url": "https://au.news.yahoo.com/new-zealand-rival-responds-to-alex-careys-sick-act-as-umpire-moment-leave-aussies-stunned-213608601.html",
-     "source": "Yahoo News Australia"
-    },
-    {
-     "title": "Umpire cops stray after wicket",
-     "url": "https://www.theaustralian.com.au/sport/cricket/umpire-cops-stray-after-wicket/video/85f77e901c7989d6635059f11aa6b7e2",
-     "source": "The Australian"
-    }
-   ]
-  },
-  {
-   "term": "john leguizamo",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "‘I sat there looking like an old testicle’: John Leguizamo on The Odyssey, the Oscars and boycotting You Can See Everything",
-     "url": "https://www.theguardian.com/film/2026/dec/18/john-leguizamo-the-odyssey-oscars-boycotting-you-can-see-everything",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Amid uproar, John Leguizamo swears he did not throw real puppies off cliff in ‘Odyssey’",
-     "url": "https://www.latimes.com/entertainment-arts/story/2026-12-14/john-leguizamo-swears-he-did-not-throw-real-puppies-off-cliff",
+     "title": "Big swings, a risky text and no AI: Anya Taylor-Joy, Denis Villeneuve on spicing up ‘Dune’",
+     "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-16/anya-taylor-joy-denis-villeneuve-making-dune-part-three",
      "source": "Los Angeles Times"
     },
     {
-     "title": "“They Burned The Hell Out Of Me”: John Leguizamo Revealed He Was Left With Scalp Burns And Scabbed Eyebrows After His “Demoralizing” Transformation For “The Odyssey”",
-     "url": "https://www.buzzfeed.com/leylamohammed/john-leguizamo-reveals-scalp-burns-the-odyssey-role",
-     "source": "BuzzFeed"
+     "title": "Robert Pattinson, Anya Taylor-Joy praise 'Dune 3' director Denis Villeneuve",
+     "url": "https://www.philstar.com/entertainment/2026/12/18/2577677/robert-pattinson-anya-taylor-joy-praise-dune-3-director-denis-villeneuve",
+     "source": "Philstar.com"
+    },
+    {
+     "title": "Video | Jason Momoa and Ana Taylor-Joy talk about the complicated characters in Dune 3 | RTÉ",
+     "url": "https://www.rte.ie/video/id/39357",
+     "source": "RTE.ie"
     }
    ]
   },
   {
-   "term": "ruth langford",
+   "term": "dune 2",
    "countries": [
     "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Indigenous anti-logging activist not punished for 'principled' protest",
-     "url": "https://www.abc.net.au/news/2026-12-18/tas-indigenous-activist-ruth-langford-sentenced-over-protest/107515806",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+     "title": "Big swings, a risky text and no AI: Anya Taylor-Joy, Denis Villeneuve on spicing up ‘Dune’",
+     "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-16/anya-taylor-joy-denis-villeneuve-making-dune-part-three",
+     "source": "Los Angeles Times"
     },
     {
-     "title": "‘Elated and relieved’: No penalty or conviction for forest defender Ruth Langford",
-     "url": "https://nit.com.au/18-12-2026/28118/elated-and-relieved-no-penalty-or-conviction-for-forest-defender-ruth-langford-tasmania",
-     "source": "National Indigenous Times"
+     "title": "Video | Jason Momoa and Ana Taylor-Joy talk about the complicated characters in Dune 3 | RTÉ",
+     "url": "https://www.rte.ie/video/id/39357",
+     "source": "RTE.ie"
     },
     {
-     "title": "Court Spares Tasmanian Activist Ruth Langford a Conviction",
-     "url": "https://www.suaralandak.co.id/en/ruth-langford-tasmania-protest-ruling",
-     "source": "www.suaralandak.co.id"
+     "title": "“Wasn’t She on the Press Tour?”: Fans Theorise Everyone Knew Anya Taylor-Joy Was in Dune Despite the Blood Oath Secret",
+     "url": "https://www.theunionstar.com/wasnt-she-on-the-press-tour-fans-theorise-everyone-knew-anya-taylor-joy-was-in-dune-despite-the-blood-oath-secret/",
+     "source": "The Union Star"
     }
    ]
   },
   {
-   "term": "perijove covid",
+   "term": "wadia",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "PBKS to take legal action against Marco Jansen, says Ness Wadia",
+     "url": "https://www.cricbuzz.com/cricket-news/141330/pbks-to-take-legal-action-against-marco-jansen-cricbuzzcom",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "Josh Inglis was unprofessional, PBKS respect him even if he doesn't: Ness Wadia",
+     "url": "https://www.indiatoday.in/sports/cricket/story/josh-inglis-unprofessional-pbks-late-availability-update-ness-wadia-ipl-2027-3063316-2026-12-17",
+     "source": "India Today"
+    },
+    {
+     "title": "PBKS purse rises to INR 24.60 crore after Marco Jansen withdrawal",
+     "url": "https://www.crictracker.com/cricket-news/pbks-purse-rises-to-inr-2460-crore-after-marco-jansen-withdrawal-1115/",
+     "source": "CricTracker"
+    }
+   ]
+  },
+  {
+   "term": "mark chapman",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Bairstow joins Islamabad United, two-year deal worth USD 600,000",
+     "url": "https://www.cricinfo.com/story/bairstow-joins-islamabad-united-in-multi-year-deal-worth-usd-600-000-1567334",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "Mark Chapman opts for PSL over IPL as Islamabad United confirm trio of signings",
+     "url": "https://www.dawn.com/news/2052122/mark-chapman-opts-for-psl-over-ipl-as-islamabad-united-confirm-trio-of-signings",
+     "source": "Dawn"
+    },
+    {
+     "title": "IPL vs PSL | Jonny Bairstow Joins Islamabad United in $600,000 PSL Deal | 9PM HEADLINES 17 DEC 2026",
+     "url": "https://english.aaj.tv/news/330485355/ipl-vs-psl-jonny-bairstow-joins-islamabad-united-in-600000-psl-deal-9pm-headlines-17-dec-2026",
+     "source": "Aaj English TV"
+    }
+   ]
+  },
+  {
+   "term": "chor nikal ke bhaga 2",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "‘Chor Nikal Ke Bhaga 2’ Movie Review: A Heist Thriller That Robs The Audience",
+     "url": "https://www.hollywoodreporterindia.com/reviews/streaming/chor-nikal-ke-bhaga-2-movie-review-a-heist-thriller-that-robs-the-audience",
+     "source": "The Hollywood Reporter India"
+    },
+    {
+     "title": "EXCLUSIVE: Sharad Kelkar discusses the challenge of making thrillers for an audience familiar with global content ahead of Chor Nikal Ke Bhaga 2 release",
+     "url": "https://www.bollywoodhungama.com/news/features/exclusive-sharad-kelkar-discusses-the-challenge-of-making-thrillers-for-an-audience-familiar-with-global-content-ahead-of-chor-nikal-ke-bhaga-2-release/",
+     "source": "Bollywood Hungama"
+    },
+    {
+     "title": "Video: \"Chor Nikal Ke Bhaga 2\" - Official Teaser - Netflix",
+     "url": "http://www.thefutoncritic.com/video/2026/12/14/video-chor-nikal-ke-bhaga-2-official-teaser-netflix-414413/20261214netflix03/",
+     "source": "The Futon Critic"
+    }
+   ]
+  },
+  {
+   "term": "pamela smart",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Convicted Murderer Pamela Smart Seduced a Teenager and Plotted to Kill Her Husband in 1990. Now She’s Running Out of Options to Go Free",
+     "url": "https://people.com/pamela-smart-convicted-murderer-sexual-relationship-student-plot-kill-husband-12382084",
+     "source": "People.com"
+    },
+    {
+     "title": "Where Is Billy Flynn Now? Inside the Lives of Pamela Smart’s Co-Conspirators",
+     "url": "https://www.oxygen.com/crime-news/pamela-smart-murder-case-where-are-billy-flynn-cecelia-pierce-now",
+     "source": "Oxygen Official Site"
+    },
+    {
+     "title": "What to watch tonight: 33 new shows and movies just added — including a shocking true crime documentary on Netflix and Beast Games on Prime Video (Dec. 16)",
+     "url": "https://www.tomsguide.com/entertainment/streaming/what-to-watch-tonight-33-new-shows-and-movies-just-added-to-netflix-prime-video-and-more-including-a-shocking-true-crime-documentary-dec-16",
+     "source": "Tom's Guide"
+    }
+   ]
+  },
+  {
+   "term": "this country",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Everything You Need to Know About the New Covid-19 Variant",
-     "url": "https://www.emjreviews.com/general-healthcare/news/everything-you-need-to-know-about-the-new-covid-19-variant/",
-     "source": "EMJ"
-    },
-    {
-     "title": "What is the PJ.2.1 Covid strain? Symptoms and what to know as the variant hits the UK",
-     "url": "https://www.telegraph.co.uk/global-health/science-and-disease/pj21-covid-strain-variant-symptoms-uk-outbreak-treatment/",
-     "source": "The Telegraph"
-    },
-    {
-     "title": "New Covid-19 in South Africa: Health authorities react ova new coronavirus variant PJ.2.1",
-     "url": "https://www.bbc.com/pidgin/articles/crx203yzenqko",
+     "title": "This Country's Paul Cooper makes stage debut as Scrooge",
+     "url": "https://www.bbc.co.uk/news/articles/c61k9y897kd2o",
      "source": "BBC"
+    },
+    {
+     "title": "This Country star's 'very different' new job in Gloucestershire is hilarious and heartfelt",
+     "url": "https://www.gloucestershirelive.co.uk/whats-on/country-stars-very-different-new-11278587",
+     "source": "Gloucestershire Live"
+    },
+    {
+     "title": "This Country star's stage debut a 'baptism of fire'",
+     "url": "https://www.aol.com/articles/country-stars-stage-debut-baptism-063614000.html",
+     "source": "AOL.com"
     }
    ]
   },
   {
-   "term": "rio ferdinand",
+   "term": "christian kofane",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "England legend's son named on Brighton bench for first time as Seagulls face Panathinaikos in Conference League",
-     "url": "https://www.thesun.co.uk/sport/41428296/rio-ferdinand-son-tate-bench-brighton-panathinaikos-conference-league/",
-     "source": "The Sun"
+     "title": "Fabrizio Romano: Everton Open Talks to Sign 6 ft 2 Striker, He Wants PL Move",
+     "url": "https://www.givemesport.com/breaking-everton-made-direct-contact-christian-kofane/",
+     "source": "GiveMeSport"
     },
     {
-     "title": "Rio Ferdinand's son Tate named on Brighton bench",
-     "url": "https://www.tntsports.co.uk/football/uefa-conference-league/2026-2027/rio-tate-ferdinand-brighton-hove-albion-panathinaikos-squad_sto23365660/story.shtml",
-     "source": "TNT Sports"
+     "title": "Everton make direct contact for Bayer Leverkusen striker Christian Kofane",
+     "url": "https://dave.sport/news/everton-direct-contact-bayer-leverkusen-christian-kofane/",
+     "source": "Dave.Sport"
     },
     {
-     "title": "Kate Ferdinand shows off rock hard abs as she strips off to a bikini top on Barbados holiday with Rio",
-     "url": "https://www.thesun.co.uk/tvandshowbiz/41407372/kate-ferdinand-shows-abs-bikini-barbados-rio/",
-     "source": "The Sun"
+     "title": "“Direct contact” made as club rival Arsenal for forward transfer",
+     "url": "https://www.caughtoffside.com/2026/12/18/everton-rival-arsenal-for-christian-kofane-transfer/",
+     "source": "CaughtOffside"
     }
    ]
   },
   {
-   "term": "clima",
+   "term": "nick cannon",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Frente frío número 13 avanza por México: Tijuana continuará con mañanas y noches frías",
-     "url": "https://es-us.noticias.yahoo.com/frente-fr%C3%ADo-n%C3%BAmero-13-avanza-150403861.html",
-     "source": "Yahoo"
+     "title": "Nick Cannon Responds After Son Moroccan Calls His Lifestyle ‘Not Sustainable’ (Exclusive)",
+     "url": "https://people.com/nick-cannon-responds-after-his-son-calls-his-lifestyle-not-sustainable-exclusive-12367309",
+     "source": "People.com"
     },
     {
-     "title": "Frente Frío y Masa de Aire Provocan Bajas Temperaturas en 21 Entidades del País | En Punto | VIDEO",
-     "url": "https://www.nmas.com.mx/ciudad-de-mexico/clima/frente-frio-y-masa-de-aire-provocan-bajas-temperaturas-en-21-entidades-del-pais-en-punto-video/",
-     "source": "N+"
+     "title": "Nick Cannon's Kids Moroccan and Monroe Reveal Mom Mariah Carey's Approach to His Other Kids' Moms",
+     "url": "https://www.eonline.com/news/1438763/mariah-carey-nick-cannons-kids-share-her-reaction-to-his-other-kids-moms",
+     "source": "E! News"
     },
     {
-     "title": "¿Cómo estará el clima en esta noche de jueves? SMN emite pronóstico",
-     "url": "https://lineadirectaportal.com/clima/como-estara-el-clima-en-esta-noche-de-jueves-smn-emite-pronostico-2026-12-17__1753140",
-     "source": "Línea Directa Portal"
+     "title": "Nick Cannon's Daughter Monroe Jokes That Her Texts Sit on 'Delivered' for 14 Hours",
+     "url": "https://www.complex.com/pop-culture/a/alex-ocho/nick-cannon-monroe-ignore-texts-raising-cannons",
+     "source": "Complex"
     }
    ]
   },
   {
-   "term": "weather today",
+   "term": "scuderia ferrari",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "New York weather today: Icy roads linger, more snow coming Friday",
-     "url": "https://www.democratandchronicle.com/story/weather/2026/12/17/ny-weather-today-icy-roads-snow-friday-weekend-forecast/93275167007/",
-     "source": "Democrat and Chronicle"
+     "title": "Ferrari want 'confident humility' from new team boss, says CEO Benedetto Vigna",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo",
+     "source": "BBC"
     },
     {
-     "title": "12/16/2026: Signs of Winter!",
-     "url": "https://www.news10.com/weather/12-16-2026-signs-of-winter/",
-     "source": "NEWS10 ABC"
+     "title": "Horner, Rivola, Stella – Ferrari must ask itself one question before choosing its new boss",
+     "url": "https://www.autosport.com/f1/news/horner-rivola-stella-ferrari-must-ask-itself-one-question-before-choosing-its-new-boss/10883543/",
+     "source": "Autosport"
     },
     {
-     "title": "PHOTOS: A snowy Wednesday morning",
-     "url": "https://www.daytondailynews.com/local/photos-a-snowy-wednesday-morning/collection_9bbce89d-7b56-5d33-b31b-8618c9065d99.html",
-     "source": "Dayton Daily News"
+     "title": "Ferrari receive 'lots of approaches' to succeed Frederic Vasseur as team boss as Benedetto Vigna details what they are looking for",
+     "url": "https://www.skysports.com/f1/news/13624554/ferrari-receive-lots-of-approaches-to-succeed-frederic-vasseur-as-team-boss-as-benedetto-vigna-details-what-they-are-looking-for",
+     "source": "Sky Sports"
     }
    ]
   },
   {
-   "term": "roblox replay",
+   "term": "trafikk",
    "countries": [
-    "UK"
+    "Norway"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "The 2026 Roblox Replay: What Players Searched, Wore, and Watched, and What Comes Next",
-     "url": "https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next",
-     "source": "Roblox"
+     "title": "Trafikk, Time | Dette slo Vegvesenet ned på",
+     "url": "https://www.jbl.no/dette-slo-vegvesenet-ned-pa/s/80-103-62145",
+     "source": "Jærbladet"
     },
     {
-     "title": "Gamefam Report: 64% of Roblox brand activations came from returning brands",
-     "url": "https://www.pocketgamer.biz/gamefam-report-64-of-roblox-brand-activations-came-from-returning-brands/",
-     "source": "Pocket Gamer.biz"
+     "title": "To bruksforbod i natt",
+     "url": "https://www.fjordabladet.no/nyhende/n/Oy3oj1/to-bruksforbod-i-natt",
+     "source": "fjordabladet.no"
     },
     {
-     "title": "Reports explore 2026’s big trends with Roblox and UGC gaming",
-     "url": "https://musically.com/2026/12/16/reports-explore-2026s-big-trends-with-roblox-and-ugc-gaming/",
-     "source": "Music Ally"
+     "title": "Kontroll, Trafikk | – Ved en påkjørsel bakfra er skadepotensialet stort",
+     "url": "https://www.aasanetidende.no/ved-en-pakjorsel-bakfra-er-skadepotensialet-stort/s/80-155-19140",
+     "source": "Åsane Tidende"
+    }
+   ]
+  },
+  {
+   "term": "disneyplus",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "‘Chad Powers’ Renewed for Third and Final Season by Hulu",
+     "url": "https://variety.com/2026/tv/news/chad-powers-renewed-third-final-season-hulu-1236977566/",
+     "source": "Variety"
+    },
+    {
+     "title": "Glen Powell to maintain Chad Powers ruse for one more season",
+     "url": "https://www.avclub.com/chad-powers-season-three-renewal-glen-powell-hulu",
+     "source": "A.V. Club"
+    },
+    {
+     "title": "Hulu Officially Renews Chad Powers For Third And Final Season",
+     "url": "https://www.tvline.com/2349121/chad-powers-renewed-final-season-3-ending-glen-powell/",
+     "source": "TVLine"
     }
    ]
   },
@@ -677,139 +609,163 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Wyjątkowe ciepło uderzy w piątek w Polskę. Temperatura sięgnie niemal 10 st. C",
-     "url": "https://wiadomosci.onet.pl/pogoda/wyjatkowe-cieplo-wtargnie-w-piatek-do-polski-wiemy-gdzie-bedzie-niemal-10-st-c/cq658qh",
+     "title": "Białe święta w Polsce? Jest nowa prognoza IMGW",
+     "url": "https://wiadomosci.wp.pl/biale-swieta-w-polsce-jest-nowa-prognoza-imgw-7362569499592928v",
+     "source": "WP Wiadomości"
+    },
+    {
+     "title": "Wiemy, kiedy może wrócić śnieżna i mroźna zima. Tak wyglądają prognozy na pięć tygodni",
+     "url": "https://wiadomosci.onet.pl/pogoda/tak-wygladaja-prognozy-na-piec-tygodni-wiemy-kiedy-moze-wrocic-mrozna-zima/40wf4fp",
      "source": "Wiadomości Onet"
     },
     {
-     "title": "Halny zbiera siły. W Tatrach porywy wiatru osiągną nawet do 110 km/h",
-     "url": "https://24tp.pl/pl/890_region/160670_halny-zbiera-sily-w-tatrach-porywy-wiatru-osiagna-nawet-do-110-kmh.html",
-     "source": "[24tp.pl] Tygodnik Podhalański"
-    },
-    {
-     "title": "„Prognoza pogody” na 18 grudnia 2026. Zapraszamy",
-     "url": "https://opole.tvp.pl/97093332/prognoza-pogody-na-18-grudnia-2026-zapraszamy",
-     "source": "TVP Opole"
+     "title": "Najpierw minus 20, później plus 10 stopni. Pogoda może zaskoczyć",
+     "url": "https://wbieszczady.pl/aktualnosci/najpierw-minus-20-pozniej-plus-10-stopni-pogoda-moze-zaskoczyc/MaITlzIW1K0PlT7rYH7w",
+     "source": "wBieszczady"
     }
    ]
   },
   {
-   "term": "emilie enger mehl",
+   "term": "weather",
    "countries": [
     "Norway"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Mehl betaler tilbake til Stortinget etter «Skal vi danse»-deltakelse",
-     "url": "https://www.tv2.no/nyheter/mehl-betaler-tilbake-til-stortinget-etter-skal-vi-danse-deltakelse/19537651/",
-     "source": "TV 2"
+     "title": "Seasonal Friday ahead of weekend warmup",
+     "url": "https://www.kshb.com/weather/kshb-41-weather-seasonal-friday-ahead-of-weekend-warmup",
+     "source": "KSHB 41 Kansas City"
     },
     {
-     "title": "Mehl svarer: – Har innbetalt hele ytelsen nå",
-     "url": "https://www.nationen.no/emilie-enger-mehl-har-tilbakebetalt-ytelsen-fra-stortinget/s/80-148-100292",
-     "source": "Nationen"
+     "title": "Cape Town weekend weather: Here’s what to expect",
+     "url": "https://www.citizen.co.za/news/south-africa/weather/cape-town-weekend-weather-heres-what-to-expect/",
+     "source": "The Citizen"
     },
     {
-     "title": "Ås-kjendisen betaler tilbake etter «Skal vi danse»",
-     "url": "https://www.aasavis.no/mehl-betaler-tilbake-etter-skal-vi-danse/s/80-2-21147",
-     "source": "Ås Avis"
+     "title": "A damp start to the weekend – Saturday weather forecast",
+     "url": "https://www.capetownetc.com/news/weather/damp-weekend-saturday-weather-forecast/",
+     "source": "Cape Town ETC"
     }
    ]
   },
   {
-   "term": "norovirus",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Kinder in Muttenz BL müssen wegen Norovirus vorzeitig in die Ferien",
-     "url": "https://www.swissinfo.ch/ger/kinder-in-muttenz-bl-m%C3%BCssen-wegen-norovirus-vorzeitig-in-die-ferien/92553306",
-     "source": "SWI swissinfo.ch"
-    },
-    {
-     "title": "«Schweren Herzens»: Norovirus-Ausbruch zwingt Muttenz zur Absage des Weihnachtsturniers",
-     "url": "https://www.bazonline.ch/norovirus-in-muttenz-blkb-weihnachtsturnier-abgesagt-201404184526",
-     "source": "Basler Zeitung"
-    },
-    {
-     "title": "Norovirus in Muttenz: Über 1200 Primarschulkinder starten früher in die Ferien",
-     "url": "https://www.bzbasel.ch/basel/baselland/norovirus-in-muttenz-ueber-1200-kinder-in-vorzeitigen-ferien-ld.4285987",
-     "source": "bz Basel"
-    }
-   ]
-  },
-  {
-   "term": "nyhet",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "E18 i Oslo: Buss har sklidd av veien, og bil har truffet lyktestolpe",
-     "url": "https://www.aftenposten.no/norge/i/1v7RoX/e18-i-oslo-buss-har-sklidd-av-veien-og-bil-har-truffet-lyktestolpe",
-     "source": "Aftenposten"
-    },
-    {
-     "title": "Buss kjørte av veien",
-     "url": "https://www.ao.no/buss-kjorte-av-veien/s/30-128-28181",
-     "source": "Avisa Oslo"
-    },
-    {
-     "title": "Buss har sklidd av Mosseveien",
-     "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b24d205abbe57b9f38f13e9/buss-har-sklidd-av-mosseveien",
-     "source": "TV 2"
-    }
-   ]
-  },
-  {
-   "term": "tyveri",
+   "term": "festival",
    "countries": [
     "Denmark"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "'Fulde og dumme': Barejer savner respekt efter bizart tyveri",
-     "url": "https://www.tv2ostjylland.dk/randers/barejer-savner-respekt-efter-bizart-tyveri-f7fa7",
-     "source": "TV2 Østjylland"
+     "title": "Festival klar med de første navne",
+     "url": "https://fyens.dk/sydfyn/festival-klar-med-de-foerste-navne",
+     "source": "Fyens.dk"
     },
     {
-     "title": "52-årig mand straffes med ét års fængsel for tyveri af jernbaneklokker",
-     "url": "https://www.dr.dk/nyheder/indland/52-aarig-mand-straffes-med-et-aars-faengsel-tyveri-af-jernbaneklokker",
-     "source": "dr.dk"
+     "title": "Grammy- og Juno-vindere i spidsen for syv nye navne til Tønder Festival",
+     "url": "https://via.ritzau.dk/pressemeddelelse/15350655/grammy-og-juno-vindere-i-spidsen-for-syv-nye-navne-til-tonder-festival?publisherId=13561362&lang=da",
+     "source": "Via Ritzau"
     },
     {
-     "title": "Hendes søn døde i togulykke: Trods frikendelse for uagtsomt manddrab er hun meget tilfreds med dom",
-     "url": "https://www.tvsyd.dk/soenderborg/hendes-son-dode-i-togulykke-trods-frikendelse-for-uagtsomt-manddrab-er-hun-meget-tilfreds-med-dom-f537c",
-     "source": "tvSyd"
+     "title": "Amerikanske Rodney Crowell genbesøger Tønder Festival 2027 | Danmark | Indland | Samfund",
+     "url": "https://www.berlingske.dk/danmark/amerikanske-rodney-crowell-genbesoeger-toender-festival-2027?gaa_at=eafs&gaa_n=AWgc1eNZT5b541cJi8Z_TO5y9Yqu9jsX3eNhSeevljB7bAQfdzVkd9fpA5gj&gaa_ts=6b250405&gaa_sig=sagzIfLPF7Zij016_ZHk9pvA-4djrVUocFtESnezUI88raXQE_XVa2F1Aoyb5z1l5SV6xjVB7DFv3I_af68Rbg%3D%3D",
+     "source": "Berlingske"
     }
    ]
   },
   {
-   "term": "europa conference league",
+   "term": "tth holstebro",
    "countries": [
     "Denmark"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Licensable picture: Band director Jarrod Koskoski (middle) discusses the excitement ahead as University High School students and their families",
-     "url": "https://www.reutersconnect.com/item/band-director-jarrod-koskoski-middle-discusses-the-excitement-ahead-as-university-high-school-students-and-their-families/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MTczMDU",
-     "source": "Reuters Connect"
+     "title": "Bjerringbro-Silkeborg Haandbold vs. Tth Holstebro",
+     "url": "https://decrypt.co/predict/bjerringbro-silkeborg-haandbold-vs-tth-holstebro--pxhed",
+     "source": "Decrypt"
     },
     {
-     "title": "Licensable picture: NHL: Dallas Stars at Edmonton Oilers",
-     "url": "https://www.reutersconnect.com/item/nhl-dallas-stars-at-edmonton-oilers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MTQ4MzA%3D?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead",
-     "source": "Reuters Connect"
+     "title": "Teis spiller sine sidste TTH-kampe: - Jeg er taknemmelig og glad for at have fået oplevelserne",
+     "url": "https://avisendanmark.dk/haandbold/d",
+     "source": "Avisen Danmark"
     },
     {
-     "title": "Licensable picture: NHL: Calgary Flames at Tampa Bay Lightning",
-     "url": "https://www.reutersconnect.com/item/nhl-calgary-flames-at-tampa-bay-lightning/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MTQxOTk",
-     "source": "Reuters Connect"
+     "title": "TTH-spiller er fortid i klubben snart",
+     "url": "https://hbold.dk/tth-spiller-er-fortid-i-klubben-snart/",
+     "source": "Hbold"
+    }
+   ]
+  },
+  {
+   "term": "warren buffett",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "CNBC's Becky Quick on Warren Buffett's will: 'I'm not getting any money'",
+     "url": "https://www.cnbc.com/video/2026/12/15/cnbcs-becky-quick-on-warren-buffetts-will.html",
+     "source": "CNBC"
+    },
+    {
+     "title": "Warren Buffett's will left each Berkshire HQ employee $100,000 and each of his kids $20 million, while giving nearly all the rest to charity",
+     "url": "https://fortune.com/2026/12/14/warren-buffett-will-billionaire-kids-charity-employees/",
+     "source": "Fortune"
+    },
+    {
+     "title": "Buffett’s Will, a legacy of goodwill",
+     "url": "https://www.metroindia.net/news/articlenews/buffett-will-a-legacy-of-goodwill-48014",
+     "source": "https://www.metroindia.net/"
+    }
+   ]
+  },
+  {
+   "term": "rente",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Rentenreform: Manuela Schwesig will an »Rente mit 63« festhalten",
+     "url": "https://www.zeit.de/politik/deutschland/2026-12/rente-mit-63-manuela-schwesig-spd-koalition",
+     "source": "DIE ZEIT"
+    },
+    {
+     "title": "ZDF-Talk Maybrit Illner: Manuela Schwesig teilt heftig aus: „AfD hat Wähler betrogen“",
+     "url": "https://www.lr-online.de/nachrichten/politik/zdf-talk-maybrit-illner-manuela-schwesig-teilt-heftig-aus-afd-hat-waehler-betrogen-79872006.html",
+     "source": "Lausitzer Rundschau"
+    },
+    {
+     "title": "Reformpolitik - Designierte SPD-Parteichefin Schwesig pocht auf Erhalt der Rente nach 45 Beitragsjahren",
+     "url": "https://www.deutschlandfunk.de/designierte-spd-parteichefin-schwesig-pocht-auf-erhalt-der-rente-nach-45-beitragsjahren-104.html",
+     "source": "Deutschlandfunk"
+    }
+   ]
+  },
+  {
+   "term": "elizabeth holmes",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Elizabeth Holmes says she should be released from prison, alleges prosecutors concealed evidence",
+     "url": "https://www.cnn.com/2026/12/17/us/elizabeth-holmes-prosecutors-evidence-motion",
+     "source": "CNN"
+    },
+    {
+     "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+     "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+     "source": "The New York Times"
     }
    ]
   },
@@ -826,14 +782,14 @@
      "source": "Yahoo新聞"
     },
     {
-     "title": "入冬首波大陸冷氣團，農漁牧養殖業應加強防寒措施",
-     "url": "https://www.cna.com.tw/postwrite/chi/453405",
-     "source": "中央社 CNA"
+     "title": "冰箱門要開了！冷空氣再增強專家警告超冷：非階梯式降溫- 生活",
+     "url": "https://www.chinatimes.com/realtimenews/20261218002759-260405",
+     "source": "中時新聞網"
     },
     {
-     "title": "冰箱門準備要開了！今年最強冷空氣殺到 「斷崖式急凍10度」",
-     "url": "https://life.tw/article/%E5%86%B0%E7%AE%B1%E9%96%80%E6%BA%96%E5%82%99%E8%A6%81%E9%96%8B%E4%BA%86-%E4%BB%8A%E5%B9%B4%E6%9C%80%E5%BC%B7%E5%86%B7%E7%A9%BA%E6%B0%A3%E6%AE%BA%E5%88%B0-%E6%96%B7%E5%B4%96%E5%BC%8F%E6%80%A5%E5%87%8D10%E5%BA%A6-3271065",
-     "source": "LIFE 生活網"
+     "title": "全台變天了！挑戰強烈大陸冷氣團 「斷崖式跌10℃」急凍時間曝",
+     "url": "https://www.teepr.com/1970778/mollylin/%E5%A4%A9%E6%B0%A3%E9%A0%90%E5%A0%B1-334/",
+     "source": "TEEPR 亮新聞"
     }
    ]
   },
@@ -850,14 +806,62 @@
      "source": "Business in Vancouver"
     },
     {
-     "title": "B.C. government reverses legal policy on First Nations lawsuits",
-     "url": "https://globalnews.ca/news/12193714/bc-government-legal-policy-first-nations-lawsuits/",
-     "source": "Global News"
-    },
-    {
      "title": "Rescinding of Civil Litigation Directives is Political Theatre that Signals a Return to Adversarial Approaches",
      "url": "https://www.newswire.ca/fr/news-releases/rescinding-of-civil-litigation-directives-is-political-theatre-that-signals-a-return-to-adversarial-approaches-895099567.html",
      "source": "PR Newswire Canada"
+    },
+    {
+     "title": "B.C. Conservatives to let government lawyers argue Indigenous title is ‘extinguished’",
+     "url": "https://vancouversun.com/news/bc-conservatives-move-to-allow-government-lawyers-to-argue-extinguishment-of-indigenous-title/",
+     "source": "Vancouver Sun"
+    }
+   ]
+  },
+  {
+   "term": "chargers standings",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "NFL postseason probabilities: How Week 15 can impact AFC, NFC playoff pictures",
+     "url": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures",
+     "source": "NFL.com"
+    },
+    {
+     "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+     "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
+     "source": "ESPN"
+    },
+    {
+     "title": "NFL Playoff Bracket Picture 2026-27, Standings, Scenarios After 49ers' Win vs. Chargers",
+     "url": "https://bleacherreport.com/articles/25546490-nfl-playoff-bracket-picture-2026-27-standings-scenarios-after-49ers-win-vs-chargers",
+     "source": "Bleacher Report"
+    }
+   ]
+  },
+  {
+   "term": "loki",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "‘Avengers: Doomsday’ Just Made This MCU Time-Travel Sci-Fi Series Required Viewing",
+     "url": "https://collider.com/avengers-doomsday-loki-disney-plus-time-travel-sci-fi-required-viewing/",
+     "source": "Collider"
+    },
+    {
+     "title": "Everything From Loki You Need To Know To Understand Avengers: Doomsday (TVA, World Heart, & More)",
+     "url": "https://screenrant.com/loki-avengers-doomsday-need-to-know-world-heart-multiverse-tree/",
+     "source": "ScreenRant"
+    },
+    {
+     "title": "'Imagine if it was variant of loki': Did Doom Kill Loki to Create Battleworld for Secret Wars — or Was It Only a Variant?",
+     "url": "https://www.mcgoo.com.au/imagine-if-it-was-variant-of-loki-did-doom-kill-loki-to-create-battleworld-for-secret-wars-or-was-it-only-a-variant/",
+     "source": "www.mcgoo.com.au"
     }
    ]
   },
@@ -886,74 +890,165 @@
    ]
   },
   {
-   "term": "sabotage",
+   "term": "udta teer",
    "countries": [
     "Australia"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
-     "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts",
-     "source": "Al Jazeera"
+     "title": "New OTT Releases Today (December 18, 2026) Aakasamlo Oka Tara, OM, Udta Teer and more movies and web...",
+     "url": "https://www.moneycontrol.com/entertainment/new-ott-releases-today-december-18-2026-aakasamlo-oka-tara-om-udta-teer-and-more-movies-and-web-series-to-watch-on-netflix-jiohotstar-and-zee-5-article-14106929.html",
+     "source": "Moneycontrol.com"
     },
     {
-     "title": "Romania uncovers alleged Russian plots targeting military and energy sites",
-     "url": "https://au.news.yahoo.com/romania-uncovers-alleged-russian-plots-212908820.html",
-     "source": "Yahoo News Australia"
+     "title": "OM starring Dhanush, Mammootty & Sai Pallavi now streaming in 5 languages",
+     "url": "https://flipit.money/flips/om-starring-dhanush-mammootty-sai-pallavi-now-streaming-in-5-languages",
+     "source": "FlipItMoney"
     },
     {
-     "title": "Romania Foils New Russian Plots Against Defense and Energy Sites",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-17/romania-foils-new-russian-plots-against-defense-and-energy-sites",
-     "source": "Bloomberg.com"
+     "title": "New OTT releases this weekend: 10 new movies and shows coming on Netflix, JioHotstar, Prime Video and more",
+     "url": "https://m.economictimes.com/news/india/new-ott-releases-this-weekend-10-new-movies-and-shows-coming-on-netflix-jiohotstar-prime-video-and-more/slideshow/136846564.cms",
+     "source": "The Economic Times"
     }
    ]
   },
   {
-   "term": "yotpo cyber attack",
+   "term": "jessica biel",
    "countries": [
     "Australia"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Plugin hack hits Rip Curl, Bonds and Kathmandu, sparking identity theft fears",
-     "url": "https://www.smh.com.au/business/companies/plugin-hack-hits-ripcurl-bonds-and-kathmandu-sparking-identity-theft-fears-20261218-p61nj1.html",
-     "source": "SMH.com.au"
+     "title": "Jessica Biel Reveals Her NSFW First Instinct When Dating Justin Timberlake",
+     "url": "https://www.tmz.com/2026/12/18/jessica-biel-immediately-wanted-to-sleep-with-justin-timberlake/",
+     "source": "TMZ"
     },
     {
-     "title": "Yotpo data breach hits Australian major retailers. Here's what you should know",
-     "url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+     "title": "Jessica Biel Gets Candid About ‘Mixture of Emotions’ Felt When Justin Timberlake Tours: ‘Sometimes I’m Still Pissed’",
+     "url": "https://people.com/jessica-biel-gets-candid-mixture-of-emotions-felt-when-justin-timberlake-tours-12364485",
+     "source": "People.com"
     },
     {
-     "title": "What is Yotpo? The platform hit by a cyberattack",
-     "url": "https://www.nine.com.au/australia-news/what-is-yotpo-the-company-in-midst-of-cyberattack-linked-to-some-of-australias-biggest-brands-20261218-p61ni9.html",
-     "source": "Nine.com.au"
+     "title": "Justin Timberlake & Jessica Biel Reveal Issues in Their Marriage Due to Work, Discuss Feelings of Resentment & Abandonment",
+     "url": "https://www.imdb.com/news/ni66159184/?ref_=nwc_art_perm",
+     "source": "IMDb"
     }
    ]
   },
   {
-   "term": "luigi mangione",
+   "term": "melissa mccarthy",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Melissa McCarthy and Brian Falcone’s Daughters Make Rare Red Carpet Appearance to Support Mom’s New Honor",
+     "url": "https://people.com/melissa-mccarthy-brian-falcone-daughters-make-rare-red-carpet-appearance-12391682",
+     "source": "People.com"
+    },
+    {
+     "title": "‘Golden Eve’ Red Carpet: Sylvester Stallone, Melissa McCarthy, Anthony Ippolito & More",
+     "url": "https://deadline.com/gallery/golden-eve-red-carpet-sylvester-stallone-melissa-mccarthy-kathryn-hahn-more/",
+     "source": "Deadline"
+    },
+    {
+     "title": "Golden Globes Red Carpet Style Gets An Early Start With Melissa McCarthy, Clive Owen, Sylvester Stallone and More",
+     "url": "https://wwd.com/fashion-news/fashion-scoops/gallery/golden-globes-2027-golden-eve-red-carpet-style-photos-1239504101/",
+     "source": "WWD"
+    }
+   ]
+  },
+  {
+   "term": "cbbc",
    "countries": [
     "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-     "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po",
+     "title": "Sports Direct to change children's football boots labels after Rob Beckett speaks out",
+     "url": "https://www.bbc.co.uk/newsround/articles/c6x29wdj84ezo",
      "source": "BBC"
     },
     {
-     "title": "New Federal Filing Releases Over a Dozen Photos Ahead of Luigi Mangione's 18 December Sentencing",
-     "url": "https://www.ibtimes.co.uk/luigi-mangione-movements-brian-thompson-killing-filing-1839415",
-     "source": "International Business Times UK"
+     "title": "Sports Direct makes boys’ football boots gender-neutral",
+     "url": "https://www.telegraph.co.uk/news/2026/12/13/sports-direct-makes-boys-football-boots-gender-neutral/",
+     "source": "The Telegraph"
     },
     {
-     "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealt… | ITV News",
-     "url": "https://www.itv.com/news/2026-12-17/luigi-mangione-to-be-sentenced-in-federal-case-over-the-killing-of-unitedhealthcares-ceo",
-     "source": "ITVX"
+     "title": "Sports Direct scraps 'junior boys' boot signs after Rob Beckett's daughter ask why girls are left out",
+     "url": "https://www.mirror.co.uk/sport/football/rob-beckett-sports-direct-boots-37976005",
+     "source": "The Mirror"
+    }
+   ]
+  },
+  {
+   "term": "electric vehicle",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "MnDOT begins first phase of greater Minnesota EV charging initiative",
+     "url": "https://kstp.com/kstp-news/local-news/mndot-begins-first-phase-of-greater-minnesota-ev-charging-initiative/",
+     "source": "5 EYEWITNESS NEWS"
+    },
+    {
+     "title": "MnDOT launches program to plan electric vehicle charging stations in 13 counties",
+     "url": "https://www.northernnewsnow.com/2026/12/17/mndot-launches-program-plan-electric-vehicle-charging-stations-13-counties/",
+     "source": "Northern News Now"
+    },
+    {
+     "title": "MnDOT moves forward with EV charging expansion in greater Minnesota",
+     "url": "https://www.fox9.com/news/mndot-moves-forward-ev-charging-expansion-greater-minnesota",
+     "source": "FOX 9 Minneapolis-St. Paul"
+    }
+   ]
+  },
+  {
+   "term": "elina svitolina",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Elina Svitolina withdraws from tournament and explains why after Gael Monfils fallout",
+     "url": "https://www.express.co.uk/sport/tennis/2275074/Elina-Svitolina-Gael-Monfils-tournament-withdrawal",
+     "source": "Daily Express"
+    },
+    {
+     "title": "Elina Svitolina withdraws from upcoming event for ‘health reasons’ after interview backlash",
+     "url": "https://www.tennis365.com/tennis-news/elina-svitolina-withdraws-upcoming-event-health-reasons",
+     "source": "Tennis365"
+    },
+    {
+     "title": "Elina Svitolina pulls out of World Tennis League just before start of the event",
+     "url": "https://www.tennisworldusa.org/tennis/news/WTA_Tennis/172424/elina-svitolina-pulls-out-of-world-tennis-league-just-before-start-of-the-event/",
+     "source": "Tennis World USA"
+    }
+   ]
+  },
+  {
+   "term": "eksos",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Ny patent: Elbilene kan få «eksos» og flammer",
+     "url": "https://www.tv2.no/broom/elbilene-kan-fa-eksos-og-flammer/19533808/",
+     "source": "TV 2"
+    },
+    {
+     "title": "Enorme mengder eksos stengde tunnel",
+     "url": "https://www.strilen.no/nyheiter/s/vkOw5j/enorme-mengder-eksos-stengde-tunnel",
+     "source": "strilen.no"
     }
    ]
   },
@@ -975,105 +1070,57 @@
      "source": "Dagens Næringsliv | DN"
     },
     {
-     "title": "Politikk, Senterpartiet | Trygve-uroen sprer seg: Dette mener lokale Sp-politikere",
-     "url": "https://www.retten.no/trygve-uroen-sprer-seg-dette-mener-lokale-sp-politikere/s/80-44-45106",
-     "source": "Arbeidets Rett"
+     "title": "Vil erstatte Vedum: – Har ikke lenger velgerappell",
+     "url": "https://www.nationen.no/ordforere-i-senterpartiet-sin-grasrot-peker-pa-mehl-og-gram-som-partiledere/s/80-148-103935",
+     "source": "Nationen"
     }
    ]
   },
   {
-   "term": "tth holstebro",
+   "term": "morten ankerdal",
    "countries": [
     "Denmark"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Bjerringbro-Silkeborg Haandbold vs. Tth Holstebro",
-     "url": "https://decrypt.co/predict/bjerringbro-silkeborg-haandbold-vs-tth-holstebro--pxhed",
-     "source": "Decrypt"
+     "title": "TV 2: Thomas Kristensen blev fyret – Overtrådte reglerne for opførsel | Øvrig sport | Sport",
+     "url": "https://www.bt.dk/oevrig-sport/tv-2-thomas-kristensen-blev-fyret--overtraadte-reglerne-for-opfoersel?gaa_at=eafs&gaa_n=AWgc1eOwaCmuWxur4Xaio3-5SgUl5wAC5ke60eRR9TiunCyDqhbwDLEjCR25&gaa_ts=6b2502ad&gaa_sig=tHzb8SjICUhKYFwWs6zY6x2tkO5hBAyAaNy-q3mM_WzbI1VAU7jzmui9ZOGCwA6IXnSmQ9M4CAhp6eG3qEfT6Q%3D%3D",
+     "source": "B.T."
     },
     {
-     "title": "Teis spiller sine sidste TTH-kampe: - Jeg er taknemmelig og glad for at have fået oplevelserne",
-     "url": "https://avisendanmark.dk/haandbold/d",
-     "source": "Avisen Danmark"
+     "title": "Thomas Kristensen droppet: Morten Ankerdal tager over",
+     "url": "https://ekstrabladet.dk/sport/haandbold/ingen-thomas-kristensen-morten-ankerdal-tager-over/11388265",
+     "source": "Ekstra Bladet"
     },
     {
-     "title": "TTH-spiller er fortid i klubben snart",
-     "url": "https://hbold.dk/tth-spiller-er-fortid-i-klubben-snart/",
-     "source": "Hbold"
+     "title": "Ny nedtur for Thomas Kristensen: Ringsted Bibliotek fjerner hans navn",
+     "url": "https://www.seoghoer.dk/sport/ny-nedtur-thomas-kristensen-ringsted-bibliotek-fjerner-hans-navn",
+     "source": "SE og HØR"
     }
    ]
   },
   {
-   "term": "warren buffett",
+   "term": "virus",
    "countries": [
     "Denmark"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "CNBC's Becky Quick on Warren Buffett's will: 'I'm not getting any money'",
-     "url": "https://www.cnbc.com/video/2026/12/15/cnbcs-becky-quick-on-warren-buffetts-will.html",
-     "source": "CNBC"
+     "title": "Winter virus report, typhus in LA, and protecting healthcare and food assistance",
+     "url": "https://yourlocalepidemiologistca.substack.com/p/winter-virus-report-typhus-in-la",
+     "source": "Substack"
     },
     {
-     "title": "Warren Buffett's will left each Berkshire HQ employee $100,000 and each of his kids $20 million, while giving nearly all the rest to charity",
-     "url": "https://fortune.com/2026/12/14/warren-buffett-will-billionaire-kids-charity-employees/",
-     "source": "Fortune"
+     "title": "Everyone in NYC is coughing. Here’s what to know and how to protect yourself",
+     "url": "https://epicenter-nyc.com/everyone-in-nyc-is-coughing-heres-what-to-know-and-how-to-protect-yourself/",
+     "source": "Epicenter NYC"
     },
     {
-     "title": "Buffett’s Will, a legacy of goodwill",
-     "url": "https://www.metroindia.net/news/articlenews/buffett-will-a-legacy-of-goodwill-48014",
-     "source": "https://www.metroindia.net/"
-    }
-   ]
-  },
-  {
-   "term": "rente",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "So zahlen Sie möglichst wenig Steuern auf die Rente",
-     "url": "https://www.capital.de/geld-versicherungen/steuern-im-ruhestand--so-sparen-rentnerinnen-und-rentner-geld-37227858.html",
-     "source": "Capital.de"
-    },
-    {
-     "title": "Rentenstart für Jahrgang 1960: Wer den Beginn wegen Steuern aufschiebt, verliert oft viel Geld",
-     "url": "https://www.merkur.de/verbraucher/rentenstart-jahrgang-1960-steueranteil-fristen-und-nachteile-zr-94643047.html",
-     "source": "Merkur.de"
-    },
-    {
-     "title": "1300 Euro Rente – und trotzdem Post vom Finanzamt? Das steckt dahinter",
-     "url": "https://www.stern.de/wirtschaft/geld/rente-versteuern-bei-1-300-euro--ab-wann-das-finanzamt-kassiert-38095482.html",
-     "source": "STERN.de"
-    }
-   ]
-  },
-  {
-   "term": "elizabeth holmes",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
-     "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Elizabeth Holmes says she should be released from prison, alleges prosecutors concealed evidence",
-     "url": "https://www.cnn.com/2026/12/17/us/elizabeth-holmes-prosecutors-evidence-motion",
-     "source": "CNN"
-    },
-    {
-     "title": "Theranos Founder Elizabeth Holmes Seeks to Overturn Fraud Conviction",
-     "url": "https://www.bluewin.ch/en/news/theranos-founder-elizabeth-holmes-seeks-to-overturn-fraud-conviction-li.3718607",
-     "source": "blue News"
+     "title": "COVID, flu and RSV are spreading before Christmas. Which is getting worse?",
+     "url": "https://www.newsbreak.com/mlive-513121/5075610220469-covid-flu-and-rsv-are-spreading-before-christmas-which-is-getting-worse",
+     "source": "NewsBreak: Local News & Alerts"
     }
    ]
   },
@@ -1102,74 +1149,50 @@
    ]
   },
   {
-   "term": "loki",
+   "term": "icloud",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "‘Avengers: Doomsday’ Just Made This MCU Time-Travel Sci-Fi Series Required Viewing",
-     "url": "https://collider.com/avengers-doomsday-loki-disney-plus-time-travel-sci-fi-required-viewing/",
+     "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+     "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+     "source": "The Hacker News"
+    },
+    {
+     "title": "iCloud Private Relay is leaky again in iOS 27.3",
+     "url": "https://appleinsider.com/articles/26/12/15/icloud-private-relay-is-leaky-again-in-ios-273",
+     "source": "AppleInsider"
+    },
+    {
+     "title": "iOS 27.3 Springs a Familiar Leak: iCloud Private Relay Not Private Again",
+     "url": "https://www.cnet.com/tech/mobile/ios-27-3-icloud-private-relay-leak/",
+     "source": "CNET"
+    }
+   ]
+  },
+  {
+   "term": "florence pugh",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "5 Years Later, Florence Pugh’s 133-Minute Spy Thriller Is Still an Action Masterclass",
+     "url": "https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/",
      "source": "Collider"
     },
     {
-     "title": "Everything From Loki You Need To Know To Understand Avengers: Doomsday (TVA, World Heart, & More)",
-     "url": "https://screenrant.com/loki-avengers-doomsday-need-to-know-world-heart-multiverse-tree/",
-     "source": "ScreenRant"
+     "title": "Black Widow Showcases Florence Pugh in Marvel Spy Action",
+     "url": "https://cwibc.co.id/en/black-widow-florence-pugh-marvel",
+     "source": "cwibc.co.id"
     },
     {
-     "title": "Anthony Russo says it's a spoiler to reveal why fans need to watch Loki before Avengers: Doomsday",
-     "url": "https://www.gamesradar.com/entertainment/marvel-movies/anthony-russo-says-its-a-spoiler-to-reveal-why-fans-need-to-watch-loki-before-avengers-doomsday-but-says-the-god-of-mischiefs-story-is-important-to-the-plot/",
-     "source": "GamesRadar+"
-    }
-   ]
-  },
-  {
-   "term": "quentin johnston",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Quentin Johnston on Win Over Raiders: \"Very Proud Of Us As a Team\"",
-     "url": "https://www.chargers.com/video/media-availability-quentin-johnston-raiders-week-14-2026",
-     "source": "Los Angeles Chargers"
-    },
-    {
-     "title": "Can't-Miss Play: 70-YARD TD! Herbert's scoring strike to Johnston burns Raiders' defense",
-     "url": "https://www.nfl.com/videos/can-t-miss-play-70-yard-td-herbert-s-scoring-strike-to-johnston-burns-raiders-defense",
-     "source": "NFL.com"
-    },
-    {
-     "title": "Quentin Johnston Paces pass catchers in loss",
-     "url": "https://www.thefantasyfootballers.com/news/653840/quentin-johnston-paces-pass-catchers-in-loss/",
-     "source": "Fantasy Footballers Podcast"
-    }
-   ]
-  },
-  {
-   "term": "trevon brazile",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Nikola Jokic Scores 29 Points In Loss To Hawks",
-     "url": "https://www.fanduel.com/research/nba/player-news/game-recaps/nikola-jokic-scores-29-points-in-loss-to-hawks-dec-18-2026",
-     "source": "FanDuel"
-    },
-    {
-     "title": "Grayson Allen Talks About Team Defensive Effort in Win vs. Clippers | 12/16/26",
-     "url": "https://bvmsports.com/2026/12/16/grayson-allen-talks-about-team-defensive-effort-in-win-vs-clippers-12-16-26/",
-     "source": "BVM Sports"
-    },
-    {
-     "title": "Hornets Postgame | Grayson Allen ‑ 12/16/26",
-     "url": "https://www.nba.com/hornets/videos/hornets-postgame-grayson-allen-12-16-26",
-     "source": "NBA.com"
+     "title": "Marvel's Black Widow: A Post-Avengers: Endgame Prequel?",
+     "url": "https://www.yahoo.com/entertainment/videos/marvels-black-widow-post-avengers-180000204.html",
+     "source": "Yahoo"
     }
    ]
   }
