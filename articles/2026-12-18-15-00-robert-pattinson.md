@@ -27,9 +27,10 @@ wp_id: 5672
 wp_link: "https://moduscarry.com/the-hidden-remake-robert-pattinson/"
 wp_synced: publish
 embed_checked: 1
-update_pending: 1
+update_pending: 0
 updates: 1
 updated_at: 2026-12-18T18:47:34Z
+seo_synced: 1
 ---
 
 **Quick summary**
