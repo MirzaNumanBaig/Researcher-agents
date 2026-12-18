@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T01:00:44+00:00",
-   "batch": "2026-11-25 10:00",
-   "celebrity": "Ryan Reynolds",
-   "article": "2026-11-25-10-00-ryan-reynolds.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 985,
-   "cache_read_tokens": 79234,
-   "cache_write_tokens": 20336,
-   "turns": 6,
-   "seconds": 8,
-   "cost_usd": 0.0993
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T01:02:57+00:00",
    "batch": "2026-11-25 10:00",
    "celebrity": "Scarlett Johansson",
@@ -23999,6 +23983,22 @@
    "turns": 4,
    "seconds": 28,
    "cost_usd": 0.162
+  },
+  {
+   "date": "2026-12-18",
+   "time": "2026-12-18T13:47:49+00:00",
+   "batch": "2026-12-19 00:00",
+   "celebrity": "Pamela Anderson",
+   "article": "2026-12-19-00-00-pamela-anderson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 2743,
+   "cache_read_tokens": 47787,
+   "cache_write_tokens": 22937,
+   "turns": 2,
+   "seconds": 20,
+   "cost_usd": 0.1255
   }
  ]
 }
