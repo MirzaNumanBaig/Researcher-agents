@@ -5,7 +5,7 @@ seo_title: "Pamela Anderson Bob: The Vampy Party Season Cut"
 seo_description: "The Pamela Anderson bob arrived at Pandora's Toronto holiday dinner: glossy, chin-grazing and vintage. See what Harper's Bazaar made of it."
 focus_keyword: "Pamela Anderson bob"
 permalink: "pamela-anderson-bob"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-19 00:00"
 celebrity: "Pamela Anderson"
@@ -15,6 +15,15 @@ image_prompt: "A glamorous holiday dinner table lit by candles and gold decorati
 sources:
   - "https://www.harpersbazaar.com/uk/beauty/hair/a74740912/pamela-anderson-party-season-bob/"
 outlets_n: 2
+image: "images/2026-12-19-00-00-pamela-anderson.webp"
+image_alt: "Pamela Anderson: Actress Pamela Anderson at the 2026 Berlin International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson-69699.jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson-69699.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5684
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-19-00-00-pamela-anderson-768x432.webp"
+wp_id: 5685
+wp_link: "https://moduscarry.com/pamela-anderson-bob/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

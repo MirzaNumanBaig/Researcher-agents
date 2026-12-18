@@ -5,7 +5,7 @@ seo_title: "Nathan Fielder Bond villain? Villeneuve's blunt verdict"
 seo_description: "Nathan Fielder Bond villain idea gets a striking reply from Denis Villeneuve, who is directing the next 007 film. Here is what he said."
 focus_keyword: "Nathan Fielder Bond villain"
 permalink: "nathan-fielder-bond-villain-villeneuve"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-19 00:00"
 celebrity: "Nathan Fielder"
@@ -16,6 +16,15 @@ sources:
   - "https://www.femalefirst.co.uk/celebrity/denis-villeneuve-says-star-dangerous-bond-villain-ever-1455414.html"
   - "https://en.wikipedia.org/wiki/You_Can_See_Everything"
 outlets_n: 3
+image: "images/2026-12-19-00-00-nathan-fielder.webp"
+image_alt: "Nathan Fielder: Nathan Fielder at a Summit Ice pop-up store in Vancouver, British Columbia on March 26, 2017"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Northwest</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5682
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-19-00-00-nathan-fielder-768x432.webp"
+wp_id: 5683
+wp_link: "https://moduscarry.com/nathan-fielder-bond-villain-villeneuve/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

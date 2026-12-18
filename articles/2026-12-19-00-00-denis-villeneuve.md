@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Bond 26: Fielder as Villain? What He Said"
 seo_description: "Denis Villeneuve Bond 26 update: he called Nathan Fielder a 'dangerous' possible villain and promised a magnetic, funnier Pattinson 007. Read more."
 focus_keyword: "Denis Villeneuve Bond 26"
 permalink: "denis-villeneuve-bond-26-darker-funnier"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-19 00:00"
 celebrity: "Denis Villeneuve"
@@ -16,6 +16,15 @@ sources:
   - "https://www.femalefirst.co.uk/celebrity/denis-villeneuve-says-star-dangerous-bond-villain-ever-1455414.html"
   - "https://www.mcgoo.com.au/denis-villeneuve-promises-a-magnetic-funny-and-darker-bond-why-robert-pattinsons-humour-won-him-the-007-role/"
 outlets_n: 3
+image: "images/2026-12-19-00-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: _MG_6742.jpg"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Tabercil from Canadian</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_(9714512308).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5678
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-19-00-00-denis-villeneuve-768x432.webp"
+wp_id: 5679
+wp_link: "https://moduscarry.com/denis-villeneuve-bond-26-darker-funnier/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
