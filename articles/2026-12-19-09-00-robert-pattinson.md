@@ -5,7 +5,7 @@ seo_title: "Villeneuve Oppenheim Pattinson: Directors Gush in Variety Chat"
 seo_description: "Villeneuve Oppenheim Pattinson: two directors spend a Variety chat praising Robert Pattinson, from a midnight FaceTime to the Bond role. Read more."
 focus_keyword: "Villeneuve Oppenheim Pattinson"
 permalink: "villeneuve-oppenheim-pattinson"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-19 09:00"
 celebrity: "Robert Pattinson"
@@ -15,6 +15,15 @@ image_prompt: "Two empty director's chairs facing each other on a dimly lit film
 sources:
   - "https://www.vulture.com/article/denis-villeneuve-lance-oppenheim-bond-over-pattinson.html"
 outlets_n: 2
+image: "images/2026-12-19-09-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson and director Lance Oppenheim attend the \u2018Primetime\u2019 premiere during the 83rd Venice International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Lance_Oppenheim_2026_portrait_(3x4_cropped).jpg\" rel=\"noopener\">Colleen Sturtevant</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Lance_Oppenheim_2026_portrait_(3x4_cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5733
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-19-09-00-robert-pattinson-768x432.webp"
+wp_id: 5734
+wp_link: "https://moduscarry.com/villeneuve-oppenheim-pattinson/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

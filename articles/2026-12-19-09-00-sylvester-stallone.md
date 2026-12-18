@@ -5,7 +5,7 @@ seo_title: "Stallone DeMille Award: 'I'll Blow It' Says Sly, 80"
 seo_description: "Sylvester Stallone joked he'd 'screw up' as he took the Stallone DeMille Award at Golden Eve with his wife and daughters. See what he said."
 focus_keyword: "Stallone DeMille Award"
 permalink: "stallone-demille-award"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-19 09:00"
 celebrity: "Sylvester Stallone"
@@ -16,6 +16,15 @@ sources:
   - "https://www.usatoday.com/story/entertainment/movies/2026/12/18/golden-globes-sylvester-stallone-melissa-mccarthy-golden-eve/93295638007/"
   - "https://pagesix.com/2026/12/18/parents/sylvester-stallone-hits-red-carpet-with-wife-and-daughters-at-golden-globes-event/"
 outlets_n: 8
+image: "images/2026-12-19-09-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/7588422376\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/7588422376\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5743
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-19-09-00-sylvester-stallone-768x432.webp"
+wp_id: 5744
+wp_link: "https://moduscarry.com/stallone-demille-award-2/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

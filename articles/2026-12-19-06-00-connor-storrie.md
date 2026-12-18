@@ -5,7 +5,7 @@ seo_title: "Connor Storrie Turpentine: McCarthy's Big Sundance Praise"
 seo_description: "Melissa McCarthy called her Connor Storrie Turpentine co-star a 'fantastic human' on the Golden Eve red carpet. Here's what she said and what's next."
 focus_keyword: "Connor Storrie Turpentine"
 permalink: "connor-storrie-turpentine-mccarthy"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-19 06:00"
 celebrity: "Connor Storrie"
@@ -15,6 +15,15 @@ image_prompt: "A snow-dusted mountain cinema marquee glowing at dusk, with an em
 sources:
   - "https://www.hollywoodreporter.com/tv/tv-news/melissa-mccarthy-working-in-tv-connor-storrie-new-movie-1236780115/"
 outlets_n: 2
+image: "images/2026-12-19-06-00-connor-storrie.webp"
+image_alt: "Connor Storrie: Connor Storrie at the Toronto premier of Heated Rivalry on November 24, 2025. Photo by Tara_taralynn"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn_(cropped).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5717
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-19-06-00-connor-storrie-768x432.webp"
+wp_id: 5718
+wp_link: "https://moduscarry.com/connor-storrie-turpentine-mccarthy/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

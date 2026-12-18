@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Rush: Hunt's Old Boss Calls It 'Uncanny'"
 seo_description: "Chris Hemsworth Rush praise from Lord Hesketh, who gave James Hunt his F1 start, lands as Avengers: Doomsday opens. Here is what he said."
 focus_keyword: "Chris Hemsworth Rush"
 permalink: "chris-hemsworth-rush-hesketh"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-19 09:00"
 celebrity: "Chris Hemsworth"
@@ -16,6 +16,15 @@ sources:
   - "https://www.formula1.com/pt-BR/latest/article/the-perfect-depiction-james-hunts-former-boss-says-hemsworths-portrayal-in.3hOagZrV3Hk74dwA2f7Eag"
   - "https://variety.com/2026/film/features/avengers-doomsday-interview-chris-evans-hemsworth-russos-x-men-patrick-stewart-1236973642/"
 outlets_n: 4
+image: "images/2026-12-19-09-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/7400745598\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/7400745598\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5721
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-19-09-00-chris-hemsworth-768x432.webp"
+wp_id: 5722
+wp_link: "https://moduscarry.com/chris-hemsworth-rush-hesketh/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

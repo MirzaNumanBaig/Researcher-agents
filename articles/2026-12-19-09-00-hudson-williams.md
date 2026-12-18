@@ -5,7 +5,7 @@ seo_title: "Hudson Williams Heated Rivalry Co-Star Gets Big Praise"
 seo_description: "Hudson Williams Heated Rivalry co-star Connor Storrie gets glowing praise from Melissa McCarthy ahead of his Sundance film Turpentine. Read the details."
 focus_keyword: "Hudson Williams Heated Rivalry"
 permalink: "hudson-williams-heated-rivalry"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-19 09:00"
 celebrity: "Hudson Williams"
@@ -16,6 +16,15 @@ sources:
   - "https://www.thepinknews.com/2026/12/18/melissa-mccarthy-turpentine-sundance/"
   - "https://www.thejournal.ie/april-x-connor-storrie-heated-rivalry-review-7261330-Dec2026/"
 outlets_n: 3
+image: "images/2026-12-19-09-00-hudson-williams.webp"
+image_alt: "Hudson Williams: Hudson Williams during Making Waves at TIFF2026"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(20).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(20).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5727
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-19-09-00-hudson-williams-768x432.webp"
+wp_id: 5728
+wp_link: "https://moduscarry.com/hudson-williams-heated-rivalry/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

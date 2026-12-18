@@ -5,7 +5,7 @@ seo_title: "Stallone DeMille Award: Golden Eve Honour Airs 5 Jan"
 seo_description: "Sylvester Stallone took the Stallone DeMille Award at Golden Eve with Pacino and Jackson in the room. Here is when the special airs and who else was honoured."
 focus_keyword: "Stallone DeMille Award"
 permalink: "stallone-demille-award"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-19 06:00"
 celebrity: "Sylvester Stallone"
@@ -15,6 +15,15 @@ image_prompt: "An empty gala ballroom at night with a gold trophy on a lit podiu
 sources:
   - "https://www.hollywoodreporter.com/tv/tv-news/melissa-mccarthy-working-in-tv-connor-storrie-new-movie-1236780115/"
 outlets_n: 2
+image: "images/2026-12-19-06-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/7588423560\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/7588423560\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5719
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-19-06-00-sylvester-stallone-768x432.webp"
+wp_id: 5720
+wp_link: "https://moduscarry.com/stallone-demille-award/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

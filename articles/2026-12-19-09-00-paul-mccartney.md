@@ -5,7 +5,7 @@ seo_title: "Paul McCartney Taylor Swift: Randy Newman's Big Claim"
 seo_description: "Randy Newman made a Paul McCartney Taylor Swift comparison in a new Rolling Stone interview. See what he said and why it matters."
 focus_keyword: "Paul McCartney Taylor Swift"
 permalink: "paul-mccartney-taylor-swift"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-19 09:00"
 celebrity: "Paul McCartney"
@@ -17,6 +17,15 @@ sources:
   - "https://www.vice.com/en/article/why-one-of-the-greatest-songwriters-of-all-time-compared-taylor-swift-to-paul-mccartney-and-bruce-springsteen/"
   - "https://faroutmagazine.co.uk/the-paul-mccartney-masterpiece-john-lennon-never-wished-hed-written/"
 outlets_n: 3
+image: "images/2026-12-19-09-00-paul-mccartney.webp"
+image_alt: "Paul McCartney: Paul_McCartney and Linda McCartney - Wings"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Paul_McCartney_with_Linda_McCartney_-_Wings_-_1976.jpg\" rel=\"noopener\">Jim Summaria</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Paul_McCartney_with_Linda_McCartney_-_Wings_-_1976.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5731
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-19-09-00-paul-mccartney-768x432.webp"
+wp_id: 5732
+wp_link: "https://moduscarry.com/paul-mccartney-taylor-swift/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**

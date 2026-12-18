@@ -5,7 +5,7 @@ seo_title: "Warren Buffett will: $20m per child, $100m for Astrid"
 seo_description: "Warren Buffett will details: $100m for his wife, $20m for each child and $3m for his assistant, with most of the fortune going to charity."
 focus_keyword: "Warren Buffett will"
 permalink: "warren-buffett-will-children-wife"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-19 09:00"
 celebrity: "Warren Buffett"
@@ -17,6 +17,15 @@ sources:
   - "https://fortune.com/2026/12/14/warren-buffett-will-billionaire-kids-charity-employees/"
   - "https://www.fa-mag.com/news/buffett-leaves-assistant--3-million--cfo--2-million--ap-says-89584.html"
 outlets_n: 1
+image: "images/2026-12-19-09-00-warren-buffett.webp"
+image_alt: "Warren Buffett: Warren Buffett at the 2015 SelectUSA Investment Summit"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg\" rel=\"noopener\">USA International Trade Administration</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg\" rel=\"noopener\">Public domain</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5745
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-19-09-00-warren-buffett-768x432.webp"
+wp_id: 5746
+wp_link: "https://moduscarry.com/warren-buffett-will-children-wife/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
