@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T07:14:43+00:00",
-   "batch": "2026-11-25 17:00",
-   "celebrity": "Hudson Williams",
-   "article": "2026-11-25-17-00-hudson-williams.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 1151,
-   "cache_read_tokens": 119005,
-   "cache_write_tokens": 22864,
-   "turns": 7,
-   "seconds": 11,
-   "cost_usd": 0.115
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T07:15:44+00:00",
    "batch": "2026-11-25 17:00",
    "celebrity": "Hugh Jackman",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 6,
    "cost_usd": 0.0872
+  },
+  {
+   "date": "2026-12-18",
+   "time": "2026-12-18T22:54:14+00:00",
+   "batch": "2026-12-19 09:00",
+   "celebrity": "Nicole Kidman",
+   "article": "2026-12-19-09-00-nicole-kidman.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 580,
+   "cache_read_tokens": 45023,
+   "cache_write_tokens": 18174,
+   "turns": 2,
+   "seconds": 6,
+   "cost_usd": 0.0843
   }
  ]
 }
