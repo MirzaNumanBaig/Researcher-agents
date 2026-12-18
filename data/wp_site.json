@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1797,
+      "count": 1798,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -51,13 +51,13 @@
     {
       "id": 30,
       "name": "Music",
-      "count": 162,
+      "count": 164,
       "link": "https://moduscarry.com/category/music/"
     },
     {
       "id": 1104,
       "name": "Musicians",
-      "count": 3,
+      "count": 4,
       "link": "https://moduscarry.com/category/celebrity-profiles/musicians/"
     },
     {
@@ -423,6 +423,12 @@
       "link": "https://moduscarry.com/tag/ti-west/"
     },
     {
+      "id": 112,
+      "name": "Kylie Minogue",
+      "count": 31,
+      "link": "https://moduscarry.com/tag/kylie-minogue/"
+    },
+    {
       "id": 377,
       "name": "Sydney",
       "count": 31,
@@ -433,12 +439,6 @@
       "name": "Alexander Skarsgård",
       "count": 31,
       "link": "https://moduscarry.com/tag/alexander-skarsgard/"
-    },
-    {
-      "id": 112,
-      "name": "Kylie Minogue",
-      "count": 29,
-      "link": "https://moduscarry.com/tag/kylie-minogue/"
     },
     {
       "id": 450,
@@ -694,6 +694,29 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Kylie Minogue open to a stadium tour and a West End show",
+      "link": "https://moduscarry.com/kylie-minogue-stadium-tour-west-end-2/",
+      "categories": [
+        31,
+        30
+      ],
+      "tags": [
+        112
+      ]
+    },
+    {
+      "title": "Kylie Minogue says a stadium tour ‘would be amazing’",
+      "link": "https://moduscarry.com/kylie-minogue-stadium-tour-west-end/",
+      "categories": [
+        30,
+        1104
+      ],
+      "tags": [
+        112,
+        865
+      ]
+    },
     {
       "title": "Rebel Wilson smiles at Cinderella press night in London",
       "link": "https://moduscarry.com/rebel-wilson-cinderella/",
@@ -1938,29 +1961,6 @@
         442,
         361,
         445
-      ]
-    },
-    {
-      "title": "13 Actors Residuals Highest Paid Stars Who Get Paid Every Time Their Old Show Airs in 2026",
-      "link": "https://moduscarry.com/actors-residuals-highest-paid/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": []
-    },
-    {
-      "title": "Mckenna Grace Named AP Breakthrough Entertainer for Hunger Games",
-      "link": "https://moduscarry.com/mckenna-grace-ap-breakthrough-entertainer/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        712,
-        591,
-        530,
-        603
       ]
     }
   ]
