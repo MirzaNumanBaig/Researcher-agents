@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T07:34:37+00:00",
-   "batch": "2026-11-25 17:00",
-   "celebrity": "Nicole Kidman",
-   "article": "2026-11-25-17-00-nicole-kidman.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 1097,
-   "cache_read_tokens": 122382,
-   "cache_write_tokens": 24339,
-   "turns": 7,
-   "seconds": 9,
-   "cost_usd": 0.1207
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T07:35:47+00:00",
    "batch": "2026-11-25 17:00",
    "celebrity": "Other Mommy",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 23,
    "cost_usd": 0.1525
+  },
+  {
+   "date": "2026-12-18",
+   "time": "2026-12-18T23:20:37+00:00",
+   "batch": "2026-12-18 15:00",
+   "celebrity": "Bug Hall",
+   "article": "2026-12-18-15-00-bug-hall.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 5038,
+   "cache_read_tokens": 120012,
+   "cache_write_tokens": 43896,
+   "turns": 3,
+   "seconds": 28,
+   "cost_usd": 0.2414
   }
  ]
 }
