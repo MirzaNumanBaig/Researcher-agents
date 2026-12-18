@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T01:06:44+00:00",
-   "batch": "2026-11-25 10:00",
-   "celebrity": "Street Fighter",
-   "article": "2026-11-25-10-00-street-fighter.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4139,
-   "cache_read_tokens": 120064,
-   "cache_write_tokens": 26852,
-   "turns": 7,
-   "seconds": 30,
-   "cost_usd": 0.161
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T01:09:58+00:00",
    "batch": "2026-11-25 10:00",
    "celebrity": "Sylvester Stallone",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 26,
    "cost_usd": 0.1597
+  },
+  {
+   "date": "2026-12-18",
+   "time": "2026-12-18T13:53:42+00:00",
+   "batch": "2026-12-18 09:00",
+   "celebrity": "Jacob Elordi",
+   "article": "2026-12-18-09-00-jacob-elordi.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 4202,
+   "cache_read_tokens": 107304,
+   "cache_write_tokens": 37086,
+   "turns": 3,
+   "seconds": 27,
+   "cost_usd": 0.2039
   }
  ]
 }
