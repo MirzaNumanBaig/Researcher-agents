@@ -1,5 +1,36 @@
 [
   {
+    "path": "articles/2026-12-19-03-00-kylie-minogue.md",
+    "title": "Kylie Minogue open to a stadium tour and a West End show",
+    "description": "Kylie Minogue says a stadium tour would be amazing and that a table read for a West End project has already happened, per Attitude interview comments.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-19 03:00",
+    "celebrity": "Kylie Minogue",
+    "wp_link": "https://moduscarry.com/kylie-minogue-stadium-tour-west-end-2/",
+    "wp_id": 5715,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-19-03-00-kylie-minogue-768x432.webp",
+    "categories": [
+      "Music",
+      "Celebrities"
+    ],
+    "slug": "kylie-minogue-stadium-tour-west-end"
+  },
+  {
+    "path": "articles/2026-12-19-03-00-scarlett-johansson.md",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-19 03:00",
+    "celebrity": "Scarlett Johansson",
+    "skip_reason": "no readable source text",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
     "path": "articles/2026-12-19-00-00-denis-villeneuve.md",
     "title": "Denis Villeneuve Floats Nathan Fielder as Bond 26 Villain",
     "status": "removed",
@@ -12,6 +43,37 @@
     "image": "",
     "description": "",
     "categories": []
+  },
+  {
+    "path": "articles/2026-12-19-00-00-joseph-zada.md",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-19 00:00",
+    "celebrity": "Joseph Zada",
+    "skip_reason": "no readable source text (both stories are photo galleries of a NYC premiere arrival; no article text to cross-check)",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-19-00-00-kylie-minogue.md",
+    "title": "Kylie Minogue says a stadium tour 'would be amazing'",
+    "description": "Kylie Minogue tells The Sun a first stadium tour would be amazing and a West End show is coming, as she releases a charity choir version of XMAS.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-19 00:00",
+    "celebrity": "Kylie Minogue",
+    "wp_link": "https://moduscarry.com/kylie-minogue-stadium-tour-west-end/",
+    "wp_id": 5713,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-19-00-00-kylie-minogue-768x432.webp",
+    "categories": [
+      "Music",
+      "Musicians"
+    ],
+    "slug": "kylie-minogue-stadium-tour-west-end"
   },
   {
     "path": "articles/2026-12-19-00-00-lacey-turner.md",
