@@ -1,0 +1,86 @@
+---
+title: "Robert Pattinson to produce The Hidden remake with Matt Reeves"
+description: "Robert Pattinson and Matt Reeves are producing a remake of the 1987 sci-fi horror film The Hidden at New Line, with no director or cast yet."
+seo_title: "The Hidden remake: Pattinson and Reeves team up again"
+seo_description: "The Hidden remake is Robert Pattinson's next producing project with Matt Reeves at New Line. See who is writing it and what is still unknown."
+focus_keyword: "The Hidden remake"
+permalink: "the-hidden-remake-robert-pattinson"
+status: pending
+wp_status: publish
+batch: "2026-12-18 15:00"
+celebrity: "Robert Pattinson"
+categories: ["Movies", "Actors"]
+tags: ["Robert Pattinson", "Breaking"]
+image_prompt: "An empty 1980s-style cinema at night, a flickering neon sign outside and a faint green glow spilling from the lobby doors onto wet pavement."
+sources:
+  - "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/"
+  - "https://deadline.com/2026/12/robert-pattinson-remaking-the-hidden-matt-reeves-1237253859/"
+  - "https://www.cinemablend.com/movies/robert-pattinson-reaction-timothee-chalamet-favorite-batman-film"
+outlets_n: 7
+---
+
+**Quick summary**
+
+- [Robert Pattinson](https://en.wikipedia.org/wiki/Robert_Pattinson) and [Matt Reeves](https://en.wikipedia.org/wiki/Matt_Reeves) are producing a remake of the 1987 sci-fi horror film The Hidden, Variety confirmed on 18 December.
+- The film is set up at New Line, with Pattinson producing through his Icki Eneo Arlo banner.
+- Deadline reports Tyler Falbo and Ajon Singh wrote the current script.
+- No director or cast is attached yet.
+- Reeves and Pattinson are also working on The Batman Part II, due on 18 February 2028.
+
+Robert Pattinson has picked a cult 1980s alien thriller for his next producing job. According to Variety, the actor and Matt Reeves are teaming up again on The Hidden remake at New Line, the pair behind The Batman. A director, writer and stars were not attached when Variety first reported it.
+
+That detail changed within hours. Deadline reported the same day that a script is already in place.
+
+## Who is making The Hidden remake?
+
+Pattinson is producing with his Icki Eneo Arlo partner Brighton McCloskey, per Variety and Deadline. Reeves is producing through 6th & Idaho with partner [Lynn Harris](https://en.wikipedia.org/wiki/Lynn_Harris). Rafi Crohn and Jake Silverman are overseeing the project for the company.
+
+The studio link matters. Variety notes 6th & Idaho recently signed a first-look deal with Warner Bros., the parent of [New Line](https://en.wikipedia.org/wiki/New_Line_Cinema). Deadline says that is a three-year film deal, set to begin in 2027.
+
+Deadline also describes Pattinson as newly Golden Globe-nominated and says Bond and Batman are both on his horizon after a busy year. So why this film, and who is writing it?
+
+## Who wrote the script?
+
+Deadline reports the screenplay is by Tyler Falbo and Ajon Singh. Singh's credits include Primetime, which Deadline lists alongside the Sony Marvel title Spider-Punk. Primetime, directed by [Lance Oppenheim](https://en.wikipedia.org/wiki/Lance_Oppenheim), starred Pattinson and opened on 5 September 2026.
+
+An earlier draft came from Jim Kouf, who wrote the original film under the pseudonym Bob Hunt, according to Deadline. That is a direct line back to 1987.
+
+## What was the original film about?
+
+The 1987 film was directed by [Jack Sholder](https://en.wikipedia.org/wiki/Jack_Sholder). It starred [Michael Nouri](https://en.wikipedia.org/wiki/Michael_Nouri) as LAPD detective Tom Beck, who investigates violent crimes committed by seemingly law-abiding people, per Variety.
+
+A parasitic alien turns out to be the cause. Beck teams up with an extraterrestrial lawman, Alhague, played by [Kyle MacLachlan](https://en.wikipedia.org/wiki/Kyle_MacLachlan), to hunt it. Deadline adds that the alien is passed on orally and jumps between human hosts.
+
+The remake's own story has not been described. Neither outlet says how closely it will follow the original.
+
+## The Batman Part II is still shooting
+
+The Hidden is the pair's next collaboration after The Batman Part II, which Deadline says premieres on 18 February 2028. Variety says that film is shooting in London and was long delayed. It reported that Reeves stepped away in October "to attend to an ongoing family matter", and that Steven Soderbergh would take the film over the finish line.
+
+CinemaBlend adds that Reeves is still set to oversee post-production. Pattinson, meanwhile, is promoting Dune: Part Three, which CinemaBlend says opens in theatres on 18 December. In a Vanity Fair cast game, he answered a question about Timothée Chalamet's favourite Batman film with "The Batman" over and over. Chalamet's pick was The Dark Knight. We covered that exchange in our [report on Chalamet's "ego" jab](https://moduscarry.com/robert-pattinson-batman-chalamet-ego/).
+
+## What happens next
+
+No release date, director or cast has been announced for The Hidden. The next step is likely a director, since the script and producers are set, though neither outlet gives a timeline. The Batman Part II remains the firm date on the calendar, at 18 February 2028.
+
+For more, see our [Robert Pattinson coverage](https://moduscarry.com/tag/robert-pattinson/) and the latest [movie news](https://moduscarry.com/category/movies/).
+
+## Frequently asked questions
+
+### Is Robert Pattinson starring in The Hidden remake?
+
+No star has been announced. Variety says a director, writer and stars were not attached at the time of its report, and Pattinson is named as a producer.
+
+### Who is producing The Hidden remake?
+
+Robert Pattinson and Brighton McCloskey produce through Icki Eneo Arlo. Matt Reeves and Lynn Harris produce through 6th & Idaho, for New Line.
+
+### When is The Hidden remake coming out?
+
+There is no release date. Deadline and Variety have not reported one.
+
+## Sources
+
+- [Variety](https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/)
+- [Deadline](https://deadline.com/2026/12/robert-pattinson-remaking-the-hidden-matt-reeves-1237253859/)
+- [CinemaBlend](https://www.cinemablend.com/movies/robert-pattinson-reaction-timothee-chalamet-favorite-batman-film)
