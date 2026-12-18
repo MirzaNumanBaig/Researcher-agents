@@ -25,6 +25,7 @@ wp_id: 5674
 wp_link: "https://moduscarry.com/stallone-tulsa-king-rewrite/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
