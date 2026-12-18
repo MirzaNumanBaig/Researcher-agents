@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T07:21:07+00:00",
-   "batch": "2026-11-25 17:00",
-   "celebrity": "James Blunt",
-   "article": "2026-11-25-17-00-james-blunt.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 16,
-   "output_tokens": 5186,
-   "cache_read_tokens": 312398,
-   "cache_write_tokens": 34228,
-   "turns": 11,
-   "seconds": 37,
-   "cost_usd": 0.2202
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T07:23:05+00:00",
    "batch": "2026-11-25 17:00",
    "celebrity": "Jason Sudeikis",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 26,
    "cost_usd": 0.1466
+  },
+  {
+   "date": "2026-12-18",
+   "time": "2026-12-18T23:03:18+00:00",
+   "batch": "2026-12-19 09:00",
+   "celebrity": "Ryan Gosling",
+   "article": "2026-12-19-09-00-ryan-gosling.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 3554,
+   "cache_read_tokens": 120283,
+   "cache_write_tokens": 26544,
+   "turns": 4,
+   "seconds": 30,
+   "cost_usd": 0.1672
   }
  ]
 }
