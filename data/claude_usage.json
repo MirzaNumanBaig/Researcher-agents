@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T00:44:21+00:00",
-   "batch": "2026-11-25 10:00",
-   "celebrity": "Mckenna Grace",
-   "article": "2026-11-25-10-00-mckenna-grace.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 14,
-   "output_tokens": 6332,
-   "cache_read_tokens": 298867,
-   "cache_write_tokens": 40259,
-   "turns": 10,
-   "seconds": 43,
-   "cost_usd": 0.2544
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T00:47:17+00:00",
    "batch": "2026-11-25 10:00",
    "celebrity": "Nicole Kidman",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 5,
    "cost_usd": 0.0912
+  },
+  {
+   "date": "2026-12-18",
+   "time": "2026-12-18T06:32:30+00:00",
+   "batch": "2026-12-18 15:00",
+   "celebrity": "Nathan Fielder",
+   "article": "2026-12-18-15-00-nathan-fielder.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3626,
+   "cache_read_tokens": 51072,
+   "cache_write_tokens": 27061,
+   "turns": 2,
+   "seconds": 24,
+   "cost_usd": 0.1515
   }
  ]
 }
