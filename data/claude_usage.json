@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T07:26:17+00:00",
-   "batch": "2026-11-25 17:00",
-   "celebrity": "Margot Robbie",
-   "article": "2026-11-25-17-00-margot-robbie.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4177,
-   "cache_read_tokens": 123793,
-   "cache_write_tokens": 28439,
-   "turns": 7,
-   "seconds": 29,
-   "cost_usd": 0.1681
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T07:27:21+00:00",
    "batch": "2026-11-25 17:00",
    "celebrity": "Martin McDonagh",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 31,
    "cost_usd": 0.2021
+  },
+  {
+   "date": "2026-12-18",
+   "time": "2026-12-18T23:11:16+00:00",
+   "batch": "2026-12-19 09:00",
+   "celebrity": "Sylvester Stallone",
+   "article": "2026-12-19-09-00-sylvester-stallone.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3719,
+   "cache_read_tokens": 54861,
+   "cache_write_tokens": 30883,
+   "turns": 2,
+   "seconds": 25,
+   "cost_usd": 0.1685
   }
  ]
 }
