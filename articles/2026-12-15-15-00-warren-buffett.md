@@ -5,7 +5,7 @@ seo_title: "Warren Buffett Will: Who Gets Millions, Who Gets Nothing"
 seo_description: "The Warren Buffett will names his assistant, a CNBC reporter and a bridge partner. See who gets millions and who was left out."
 focus_keyword: "Warren Buffett will"
 permalink: "warren-buffett-will"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-15 15:00"
 celebrity: "Warren Buffett"

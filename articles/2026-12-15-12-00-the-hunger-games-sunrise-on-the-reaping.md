@@ -5,7 +5,7 @@ seo_title: "Sunrise on the Reaping Streaming: When to Watch at Home"
 seo_description: "Sunrise on the Reaping streaming dates are not official yet, but reports point to a digital release by the end of December. Here is what we know."
 focus_keyword: "Sunrise on the Reaping streaming"
 permalink: "sunrise-on-the-reaping-streaming"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-15 12:00"
 celebrity: "The Hunger Games: Sunrise on the Reaping"

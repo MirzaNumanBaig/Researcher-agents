@@ -5,7 +5,7 @@ seo_title: "Nathan Fielder Bond villain: Villeneuve's one-word reply"
 seo_description: "A Nathan Fielder Bond villain? Lance Oppenheim pitched it to Denis Villeneuve, who said 'Pitch' and called the idea terrifying. Read what he said."
 focus_keyword: "Nathan Fielder Bond villain"
 permalink: "nathan-fielder-bond-villain"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-18 15:00"
 celebrity: "Denis Villeneuve"

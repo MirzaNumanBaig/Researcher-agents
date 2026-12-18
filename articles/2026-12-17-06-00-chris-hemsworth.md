@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Doomsday Premiere: Family Steals the Night"
 seo_description: "Chris Hemsworth brought wife Elsa Pataky, son Tristan and his parents to the Avengers: Doomsday premiere. See who was there and what he said."
 focus_keyword: "Chris Hemsworth Doomsday premiere"
 permalink: "chris-hemsworth-doomsday-premiere-family"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-17 06:00"
 celebrity: "Chris Hemsworth"

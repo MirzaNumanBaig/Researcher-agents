@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Bond 26: Fielder as Villain? What He Said"
 seo_description: "Denis Villeneuve Bond 26 update: he called Nathan Fielder a 'dangerous' possible villain and promised a magnetic, funnier Pattinson 007. Read more."
 focus_keyword: "Denis Villeneuve Bond 26"
 permalink: "denis-villeneuve-bond-26-darker-funnier"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-19 00:00"
 celebrity: "Denis Villeneuve"

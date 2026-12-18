@@ -5,7 +5,7 @@ seo_title: "Warren Buffett Will: Millions to Family, Billions to Charity"
 seo_description: "The Warren Buffett will gives $100 million to his widow and $20 million to each child, while billions go to charity. See who gets what."
 focus_keyword: "Warren Buffett will"
 permalink: "warren-buffett-will-charity-billions"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-17 09:00"
 celebrity: "Warren Buffett"

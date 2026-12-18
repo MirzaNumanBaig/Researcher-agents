@@ -24,6 +24,7 @@ wp_id: 5685
 wp_link: "https://moduscarry.com/pamela-anderson-bob/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

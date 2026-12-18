@@ -5,7 +5,7 @@ seo_title: "Nathan Fielder Bond villain: Villeneuve's 'terrifying' verdict"
 seo_description: "Would a Nathan Fielder Bond villain work? Denis Villeneuve called the idea 'terrifying' in a Variety chat, and Chipotle has joined the buzz."
 focus_keyword: "Nathan Fielder Bond villain"
 permalink: "nathan-fielder-bond-villain"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-18 06:00"
 celebrity: "Nathan Fielder"

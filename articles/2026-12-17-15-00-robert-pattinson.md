@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson James Bond: Villeneuve's 'Rock Star' Pitch"
 seo_description: "Robert Pattinson James Bond will be a 'rock star' 007, says director Denis Villeneuve. Here is the trait he says won Pattinson the role."
 focus_keyword: "Robert Pattinson James Bond"
 permalink: "robert-pattinson-james-bond"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-17 15:00"
 celebrity: "Robert Pattinson"

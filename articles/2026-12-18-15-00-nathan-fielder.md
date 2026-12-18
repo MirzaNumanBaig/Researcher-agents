@@ -5,7 +5,7 @@ seo_title: "Nathan Fielder Bond villain: the pitch Villeneuve heard"
 seo_description: "A Nathan Fielder Bond villain pitch reached Denis Villeneuve, who called it 'terrifying'. See what was said and what is confirmed so far."
 focus_keyword: "Nathan Fielder Bond villain"
 permalink: "nathan-fielder-bond-villain-pitch"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-18 15:00"
 celebrity: "Nathan Fielder"

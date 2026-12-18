@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson James Bond: Villeneuve's Bold Verdict"
 seo_description: "Robert Pattinson James Bond gets a first character sketch from Denis Villeneuve: a magnetic 'rock and roll star' with inner darkness. Read the details."
 focus_keyword: "Robert Pattinson James Bond"
 permalink: "robert-pattinson-james-bond-villeneuve"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-18 03:00"
 celebrity: "Robert Pattinson"

@@ -5,7 +5,7 @@ seo_title: "Bond 26 Director: Pattinson's 007 Is a Rock and Roll Star"
 seo_description: "The Bond 26 director Denis Villeneuve says Robert Pattinson's 007 will be a rock and roll star with inner darkness. See what else he revealed."
 focus_keyword: "Bond 26 director"
 permalink: "bond-26-director"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-18 03:00"
 celebrity: "Denis Villeneuve"

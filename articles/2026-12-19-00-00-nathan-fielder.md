@@ -5,7 +5,7 @@ seo_title: "Nathan Fielder Bond villain? Villeneuve's blunt verdict"
 seo_description: "Nathan Fielder Bond villain idea gets a striking reply from Denis Villeneuve, who is directing the next 007 film. Here is what he said."
 focus_keyword: "Nathan Fielder Bond villain"
 permalink: "nathan-fielder-bond-villain-villeneuve"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-19 00:00"
 celebrity: "Nathan Fielder"
