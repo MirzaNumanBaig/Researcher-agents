@@ -32,5 +32,31 @@
       "image": "",
       "image_source": ""
     }
-  ]
+  ],
+  "google_trends": {
+    "searches": [
+      "chris hemsworth"
+    ],
+    "countries": [
+      "UK"
+    ],
+    "approx_searches": 100,
+    "headlines": [
+      {
+        "title": "Robert Downey Jr. Gets Surprise ‘Sexiest Man Alive’ Push From Avengers Costars",
+        "url": "https://www.realitytea.com/2026/12/17/robert-downey-jr-sexiest-man-alive-avengers-costars/",
+        "source": "Reality Tea"
+      },
+      {
+        "title": "Chris Hemsworth jokes about Doomsday set 'sexy talk' with Paul Rudd",
+        "url": "https://www.film-news.co.uk/news/UK/131124/Chris-Hemsworth-jokes-about-Doomsday-set-sexy-talk-with-Paul-Rudd",
+        "source": "Film-News.co.uk"
+      },
+      {
+        "title": "Robert Downey Jr. gets surprising nod from Chris Hemsworth, Paul Rudd, Chris Evans",
+        "url": "https://www.thenews.com.pk/latest/1428059-robert-downey-jr-gets-surprising-nod-from-chris-hemsworth-paul-rudd-chris-evans",
+        "source": "The News International"
+      }
+    ]
+  }
 }

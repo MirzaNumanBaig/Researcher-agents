@@ -17,5 +17,33 @@
       "image": "",
       "image_source": ""
     }
+  ],
+  "film_facts": [
+    {
+      "title": "Brave New Love",
+      "release": "2026-12-10",
+      "director": [
+        "Maria Bäck"
+      ],
+      "cast": [
+        "Kathrine Thorborg Johansen",
+        "Anders Danielsen Lie",
+        "Angeliki Papoulia",
+        "Noemi Carbone Mannov"
+      ],
+      "budget_usd": null,
+      "box_office_usd": null,
+      "scope": "",
+      "verdict": "Upcoming",
+      "gross_vs_budget": null,
+      "rotten_tomatoes": null,
+      "metacritic": null,
+      "critics_consensus": null,
+      "critics_overview": null,
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q140694627",
+        "wikipedia": "https://en.wikipedia.org/wiki/Brave_New_Love"
+      }
+    }
   ]
 }
