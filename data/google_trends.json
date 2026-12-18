@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:09:58+00:00",
+ "updated": "2026-12-18T22:38:26+00:00",
  "terms": [
   {
    "term": "kmart yotpo data breach",
@@ -9,7 +9,7 @@
    "traffic": 5000,
    "news": [
     {
-     "title": "Kmart embroiled in growing hack crisis",
+     "title": "Microsoft’s ‘catastrophic’ warning amid hacks",
      "url": "https://www.news.com.au/finance/business/finance-live/live-coverage/122ee0ef8fe6c650efb03e395709f2db",
      "source": "News.com.au"
     },
@@ -19,57 +19,83 @@
      "source": "Nine.com.au"
     },
     {
-     "title": "Plug-in hacks hit AMP loan customers, Rip Curl, Bonds and Kathmandu, sparking identity theft fears",
-     "url": "https://www.theage.com.au/business/companies/plugin-hack-hits-ripcurl-bonds-and-kathmandu-sparking-identity-theft-fears-20261218-p61nj1.html",
-     "source": "The Age"
+     "title": "‘We are sorry’: Kmart’s late-night apology after customer data breach",
+     "url": "https://www.news24.com.au/news/australia/we-are-sorry-kmarts-latenight-apology-after-customer-details-exposed-in-cyberattack-on-thirdparty-provider-yotpo/news-story/de194595b8b64bc12bf7ea1755c385a7",
+     "source": "News24"
     }
    ]
   },
   {
-   "term": "tennis",
+   "term": "bayern munich vs sv werder bremen standings",
    "countries": [
-    "Australia"
+    "Australia",
+    "Canada"
    ],
-   "traffic": 5000,
+   "traffic": 1000,
    "news": [
     {
-     "title": "Wimbledon champion Marketa Vondrousova barred from Australian Open as a fan",
-     "url": "https://www.theguardian.com/sport/2026/dec/18/marketa-vondrousova-doping-ban-barred-from-attending-australian-open-2027",
-     "source": "The Guardian"
+     "title": "Live ticker: FC Bayern vs. Bremen - Bundesliga 26/27",
+     "url": "https://fcbayern.com/en/matches/profis/bundesliga/2026-2027/fc-bayern-muenchen-sv-werder-bremen-19-12-2026/liveticker",
+     "source": "FC Bayern"
     },
     {
-     "title": "Markéta Vondroušová compares tennis anti-doping rule to ‘restriction of personal freedom’",
-     "url": "https://www.nytimes.com/athletic/7869844/2026/12/17/tennis-marketa-vondrousova-doping-ban/",
-     "source": "The New York Times"
+     "title": "Zadrazil and Bayern's women break the men's unbeaten record",
+     "url": "https://www.tufutbolero.com/en/news/zadrazil-and-bayern-s-women-break-the-men-s-unbeaten-record-a30bc6",
+     "source": "Tu Futbolero"
     },
     {
-     "title": "Suspended Wimbledon champion wants rule change as star handed brutal boyfriend ban",
-     "url": "https://www.express.co.uk/sport/tennis/2274958/Wimbledon-Marketa-Vondrousova-suspended-ban",
-     "source": "Daily Express"
+     "title": "Bavaria's women's team tops the men's incredible record",
+     "url": "https://www.bluewin.ch/en/sport/football/womens-football/bavaria-s-women-s-team-tops-the-men-s-incredible-record-li.3708419",
+     "source": "blue News"
     }
    ]
   },
   {
-   "term": "susie fowler-watt",
+   "term": "jensen huang",
+   "countries": [
+    "Australia",
+    "Canada"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Is It Over for Nvidia? Plus. . .",
+     "url": "https://www.thefp.com/p/is-it-over-for-nvidia-plus-daylight-saving-alex-pretti-more",
+     "source": "The Free Press"
+    },
+    {
+     "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+     "url": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
+     "source": "CNBC"
+    },
+    {
+     "title": "Nvidia’s (NVDA) Board of Directors Says It Had No Choice But to Rehire Jensen Huang as CEO",
+     "url": "https://www.tipranks.com/news/nvidias-nvda-board-of-directors-tells-congress-it-had-no-choice-but-to-rehire-jensen-huang-as-ceo",
+     "source": "TipRanks"
+    }
+   ]
+  },
+  {
+   "term": "queen's park f.c. vs raith rovers standings",
    "countries": [
     "UK"
    ],
-   "traffic": 2000,
+   "traffic": 1000,
    "news": [
     {
-     "title": "Stephen Fry and Delia Smith pay tribute as BBC presenter leaves after 35 years",
-     "url": "https://www.edp24.co.uk/news/26831638.stephen-fry-delia-smith-bids-farewell-bbc-presenter/",
-     "source": "EDP24"
+     "title": "Watch: Queen's Park v Raith Rovers in Scottish Championship",
+     "url": "https://www.bbc.co.uk/sport/football/live/ckeq4872xdqgt",
+     "source": "BBC"
     },
     {
-     "title": "Ed Sheeran marks Susie Fowler-Watt’s BBC departure in heartfelt video",
-     "url": "https://uk.news.yahoo.com/ed-sheeran-marks-susie-fowler-190000343.html",
-     "source": "Yahoo News UK"
+     "title": "Rovers hit back for a draw",
+     "url": "https://spfl.co.uk/news/rovers-hit-back-for-a-draw",
+     "source": "SPFL"
     },
     {
-     "title": "Celebs pay tribute to departing BBC presenter after 35-year career",
-     "url": "https://www.independent.co.uk/bulletin/culture/susie-fowler-watt-bbc-look-east-leaving-b3105521.html",
-     "source": "The Independent"
+     "title": "Queen’s Park pegged back by Raith as winless run goes on",
+     "url": "https://www.irishnews.com/sport/soccer/queens-park-pegged-back-by-raith-as-winless-run-goes-on-QUC2WNZMXNJSFJRLTINTJCLMVQ/",
+     "source": "The Irish News"
     }
    ]
   },
@@ -86,14 +112,14 @@
      "source": "VG"
     },
     {
-     "title": "– Han kan bli ny RBK-trener",
-     "url": "https://www.adressa.no/sport/fotball/i/kM3dKv/bekrefter-noen-faa-kandidater-igjen",
-     "source": "adressa.no"
+     "title": "– På vei til norsk toppklubb",
+     "url": "https://www.united.no/nyheter/pa-vei-til-norsk-toppklubb/1479827",
+     "source": "United - forsiden"
     },
     {
-     "title": "Sport, Fotball | Britiske medier: Han nærmer seg RBK-jobben",
-     "url": "https://www.t-a.no/britiske-medier-han-narmer-seg-rbk-jobben/s/80-113-67941",
-     "source": "Trønder-Avisa"
+     "title": "Hevder Tom Cleverley kan bli Rosenborg-trener",
+     "url": "https://www.tv2.no/sport/hevder-tom-cleverley-kan-bli-rosenborg-trener/19550612/",
+     "source": "TV 2"
     }
    ]
   },
@@ -105,67 +131,43 @@
    "traffic": 1000,
    "news": [
     {
-     "title": "Nora Mørk tviler på nytt OL: –⁠ Jeg vet hva det krever",
-     "url": "https://www.vg.no/sport/i/z0r45w/nora-moerk-tviler-paa-nytt-ol-jeg-vet-hva-det-krever",
-     "source": "VG"
-    },
-    {
-     "title": "Starter ny karriere",
-     "url": "https://www.dagbladet.no/sport/starter-ny-karriere/85518502",
-     "source": "Dagbladet"
-    },
-    {
      "title": "Avslører egen graviditetsklausul: –⁠ Det er forferdelig",
      "url": "https://www.vg.no/sport/i/EbwJn3/tuva-hoeve-om-klausulen-i-kontrakten-forferdelig",
      "source": "VG"
+    },
+    {
+     "title": "Nora Mørks tordentale: – Alvorlig",
+     "url": "https://www.nettavisen.no/sport/nora-morks-tordentale-alvorlig/s/80-95-348253",
+     "source": "Nettavisen"
+    },
+    {
+     "title": "Blir Tuva (26) gravid, får hun sparken: – Sykt",
+     "url": "https://www.nettavisen.no/sport/tysk-gravid-beskjed-ryster-norge-stjerner-burde-ikke-vare-lov/s/80-95-345994",
+     "source": "Nettavisen"
     }
    ]
   },
   {
-   "term": "24-stjerners julekalender",
+   "term": "norge frankrig håndbold",
    "countries": [
-    "Norway"
+    "Denmark"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "Overveldende respons: Får 400 meldinger daglig",
-     "url": "https://www.dagbladet.no/kjendis/overveldende-respons-far-400-meldinger-daglig/85573189",
-     "source": "Dagbladet"
+     "title": "EM-finalisterne skal findes",
+     "url": "https://sport.tv2.dk/live/haandbold/2026-12-18-em-finalisterne-skal-findes",
+     "source": "tv2.dk"
     },
     {
-     "title": "Skatt, Kultur & underholdning | Så mye tjener deltakerne i «24-stjerners julekalender»",
-     "url": "https://www.f-b.no/sa-mye-tjener-deltakerne-i-24-stjerners-julekalender/f/80-59-148118",
-     "source": "Fredriksstad Blad"
+     "title": "18/12 20:20 | EM håndbold: Norge-Frankrig,semifinale",
+     "url": "https://www.tvguide.dk/programmer/tv2/2026-12-18/20:20/em-handbold-norge-frankrig-semifinale",
+     "source": "https://www.tvguide.dk"
     },
     {
-     "title": "- Synes det er litt oppskrytt",
-     "url": "https://www.seher.no/kjendis/synes-det-er-litt-oppskrytt/85493422",
-     "source": "Seoghør.no"
-    }
-   ]
-  },
-  {
-   "term": "jensen huang",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-     "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO",
-     "url": "https://ca.finance.yahoo.com/news/nvidia-shares-details-faces-more-213507520.html",
-     "source": "Yahoo! Finance Canada"
-    },
-    {
-     "title": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-18/bessent-spoke-to-nvidia-board-on-security-company-tells-senator",
-     "source": "Bloomberg.com"
+     "title": "En trup til guld, en trænergerning og kultur der spænder ben",
+     "url": "https://europamester.dk/en-trup-til-guld-en-traenergerning-og-kultur-der-spaender-ben/",
+     "source": "Europamester"
     }
    ]
   },
@@ -194,74 +196,50 @@
    ]
   },
   {
-   "term": "bath rugby",
+   "term": "is there an end credit scene in doomsday",
    "countries": [
     "UK"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Prem team news: Harlequins without England's George Furbank at Bristol",
-     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o",
-     "source": "BBC"
+     "title": "Disney Confirms Avengers: Doomsday Post-Credits Scene Limited Only to Infinity Vision Screenings",
+     "url": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only",
+     "source": "IGN"
     },
     {
-     "title": "Newcastle Red Bulls v Bath Rugby LIVE - PREM Rugby latest as Will Rigg scores and Bath lead the battle at Kingston Park",
-     "url": "https://www.tntsports.co.uk/rugby/prem/2026-2027/newcastle-red-bulls-bath-rugby_mtc21924056/live-commentary.shtml",
-     "source": "TNT Sports"
+     "title": "Avengers: Doomsday ending: well, Marvel just hit the “f*ck it” button",
+     "url": "https://www.gq-magazine.co.uk/article/avengers-doomsday-ending-explained-december-2026",
+     "source": "British GQ"
     },
     {
-     "title": "TEAM NEWS: 50 UP FOR ELLIOTT AGAINST BATH",
-     "url": "https://www.newcastleredbulls.com/en/articles/team-news-bath-dec-2026",
-     "source": "Newcastle Red Bulls"
+     "title": "Disney and Marvel face further 'Avengers: Doomsday' backlash over monetisation of post-credits scene",
+     "url": "https://www.euronews.com/2026/12/18/disney-and-marvel-face-further-avengers-doomsday-backlash-over-monetisation-of-post-credit",
+     "source": "Euronews"
     }
    ]
   },
   {
-   "term": "chris hemsworth",
+   "term": "william o connor",
    "countries": [
     "UK"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Chris Hemsworth Reveals He Had to ‘Bribe’ Daughter India, 14, to Reprise Her Role in Avengers",
-     "url": "https://people.com/chris-hemsworth-reveals-he-had-to-bribe-daughter-to-reprise-her-role-in-avengers-12379369",
-     "source": "People.com"
+     "title": "Four Irish players kick off campaigns at World Darts Championship on Friday",
+     "url": "https://www.irishtimes.com/sport/2026/12/18/four-irish-players-kick-off-campaigns-at-world-darts-championship-on-friday/",
+     "source": "The Irish Times"
     },
     {
-     "title": "AVENGERS: DOOMSDAY Is a Personal Reunion for These Stars",
-     "url": "https://www.movieguide.org/news-articles/avengers-doomsday-is-a-personal-reunion-for-these-stars.html",
-     "source": "Movieguide"
+     "title": "Limerick’s Willie O’Connor eyes World Darts Championship glory",
+     "url": "https://www.limerickleader.ie/sport/other-sport/limericks-willie-oconnor-eyes-world-darts-championship-glory-9508431",
+     "source": "Limerick Leader"
     },
     {
-     "title": "Chris Evans and Chris Hemsworth to Meet Yoo Jae-suk on \"You Quiz on the Block\"",
-     "url": "https://news.jkn.co.kr/editions/english/post/1175465",
-     "source": "재경일보"
-    }
-   ]
-  },
-  {
-   "term": "tulsa king season 4",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Tulsa King Season 4 Finale: Sylvester Stallone Interview About Dwight In New York",
-     "url": "https://www.tvline.com/2350033/tulsa-king-season-4-finale-sylvester-stallone-interview/",
-     "source": "TVLine"
-    },
-    {
-     "title": "‘Tulsa King’ Season 4 Ending Explained: Who Betrays Dwight? Is Dwight the New Mafia Boss?",
-     "url": "https://parade.com/entertainment/tulsa-king-season-4-ending-explained-who-betrays-dwight-is-dwight-the-new-mafia-boss",
-     "source": "Parade Magazine"
-    },
-    {
-     "title": "‘Tulsa King’ Showrunner Officially Confirms Why Season 5 Is a “Reboot” for Sylvester Stallone’s Dwight",
-     "url": "https://collider.com/tulsa-king-season-5-nyc-sylvester-stallone-terence-winter/",
-     "source": "Collider"
+     "title": "Limerick's William O'Connor begins World Darts Championship journey",
+     "url": "https://www.live95fm.ie/news/sport/limericks-william-oconnor-begins-world-darts-championship-journey/",
+     "source": "Limerick's Live 95"
     }
    ]
   },
@@ -311,11 +289,6 @@
    "traffic": 500,
    "news": [
     {
-     "title": "Lars Monsen med boligkjøp",
-     "url": "https://www.nettavisen.no/kjendis/lars-monsen-med-boligkjop/s/80-95-350995",
-     "source": "Nettavisen"
-    },
-    {
      "title": "Monsen i Nord-Trøndelag – så er det slutt",
      "url": "https://www.t-a.no/monsen-i-nord-trondelag-sa-er-det-slutt/s/80-116-71412",
      "source": "Trønder-Avisa"
@@ -324,54 +297,11 @@
      "title": "Klart for tredje og siste sesong av «Monsen og nasjonalparkene»",
      "url": "https://kommunikasjon.ntb.no/pressemelding/19180366/klart-for-tredje-og-siste-sesong-av-monsen-og-nasjonalparkene?publisherId=89389&lang=no",
      "source": "NTB Kommunikasjon"
-    }
-   ]
-  },
-  {
-   "term": "katrine lunde",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Breivang før semifinalen: – Norge er den største gullkandidaten",
-     "url": "https://www.norsk-tipping.no/artikler/semifinale-i-handball-em",
-     "source": "Norsk Tipping"
     },
     {
-     "title": "Håndballjentene er klare for semifinale i EM!",
-     "url": "https://www.handball.no/nyheter/2026/12/handballjentene-er-klare-for-semifinale-i-em/",
-     "source": "Norges Håndballforbund | handball.no"
-    },
-    {
-     "title": "Får kritikk etter semifinalebillett: – Må opp noen hakk",
-     "url": "https://www.nrk.no/artikkel/norge-er-klar-for-semifinale-far-likevel-kritikk-1535986",
-     "source": "NRK"
-    }
-   ]
-  },
-  {
-   "term": "norge frankrig håndbold",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Norge og Frankrig i forlænget spilletid",
-     "url": "https://sport.tv2.dk/live/haandbold/2026-12-18-norge-og-frankrig-i-forlaenget-spilletid",
-     "source": "tv2.dk"
-    },
-    {
-     "title": "19/12 09:20 | EM håndbold: Norge-Frankrig,semifinale",
-     "url": "https://www.tvguide.dk/programmer/tv2-sport/2026-12-19/09:20/em-handbold-norge-frankrig-semifinale",
-     "source": "https://www.tvguide.dk"
-    },
-    {
-     "title": "Det bliver en hård kamp, siger Sako",
-     "url": "https://sport.tv2.dk/live/haandbold/2026-12-17-em-i-haandbold-dag-15/det-bliver-en-haard-kamp-siger-sako?entry=b54322aa-37e2-430a-970c-69d0a4d36378",
-     "source": "tv2.dk"
+     "title": "Klart for tredje og siste Monsen-sesong",
+     "url": "https://www.kampanje.com/medier/klart-for-tredje-og-siste-monsen-sesong/1051195",
+     "source": "Kampanje"
     }
    ]
   },
@@ -436,14 +366,81 @@
      "source": "BILD"
     },
     {
-     "title": "Bremens Lynen: \"Qualität war nicht da, Mut war zu wenig\"",
-     "url": "https://www.ndr.de/sport/fussball/bremens-senne-lynen-qualitaet-war-nicht-da-mut-war-zu-wenig,audio-3665942.html",
-     "source": "NDR.de"
+     "title": "Nach Auswärtsniederlage: Bremens Lynen - \"Die Qualität war nicht da\"",
+     "url": "https://www.sportschau.de/fussball/bundesliga/spieltag/bremens-lynen-die-qualitaet-war-nicht-da,interview-bayern-bremen-106.html",
+     "source": "sportschau.de"
     },
     {
-     "title": "Werder-Einzelkritik: Njinmah gegen Bayern ungefährlich, Arthur schwach",
-     "url": "https://www.weser-kurier.de/werder/profis/werder-einzelkritik-njinmah-gegen-bayern-ungefaehrlich-arthur-schwach-doc88yjg493a1d1helx1fij",
-     "source": "Weser Kurier"
+     "title": "Keine Punkte zum Jahresabschluss: Werder verliert in München",
+     "url": "https://www.werder.de/news/maenner/2026-2027/spielbericht-bayern-18122026",
+     "source": "Werder Bremen"
+    }
+   ]
+  },
+  {
+   "term": "tiff macklem digital payment disruptions",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Bank of Canada Chief Urges Cash Holdings Amid Cyber Attack Risks",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/bank-of-canada-chief-urges-cash-holdings-amid-cyber-attack-risks",
+     "source": "Bloomberg"
+    },
+    {
+     "title": "Opinion: The AI crisis for Canada’s banking system is a matter of when, not if",
+     "url": "https://www.theglobeandmail.com/business/commentary/article-the-ai-crisis-for-canadas-banking-system-is-a-matter-of-when-not-if/",
+     "source": "The Globe and Mail"
+    },
+    {
+     "title": "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
+     "url": "https://www.reuters.com/world/americas/vulnerabilities-ai-financing-could-amplify-market-correction-says-bank-canada-2026-12-15/",
+     "source": "Reuters"
+    }
+   ]
+  },
+  {
+   "term": "coquihalla highway weather",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Snowfall warnings issued in parts of B.C., raising risks to highways, backcountry",
+     "url": "https://www.ctvnews.ca/vancouver/article/snowfall-warnings-issued-in-parts-of-bc-raising-risks-to-highways-backcountry/",
+     "source": "CTV News"
+    },
+    {
+     "title": "Heavy snow falling on high-elevation highways",
+     "url": "https://www.castanet.net/news/BC/641593/Heavy-snow-falling-on-high-elevation-highways",
+     "source": "Castanet"
+    },
+    {
+     "title": "Up to 30 cm of snow expected on Coquihalla Highway between Hope and Merritt",
+     "url": "https://www.cbc.ca/news/coquihalla-winter-driving-snow-weather-9.7466505",
+     "source": "CBC"
+    }
+   ]
+  },
+  {
+   "term": "venezuela",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "ICC Unseals Arrest Warrants for Venezuela Officials",
+     "url": "https://www.miragenews.com/icc-unseals-arrest-warrants-for-venezuela-1797640/",
+     "source": "Mirage News"
+    },
+    {
+     "title": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
+     "url": "https://au.news.yahoo.com/icc-unseals-arrest-warrants-venezuelan-184639768.html",
+     "source": "Yahoo News Australia"
     }
    ]
   },
@@ -479,91 +476,116 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Gun’s attempt to walk out on Dolphins takes exodus to crisis levels",
-     "url": "https://www.nine.com.au/sport/nrl/news-dolphins-mass-exodus-tom-gilbert-stand-off-kristian-woolf-analysis-20261219-p61njo.html",
-     "source": "Nine.com.au"
+     "title": "Luai image proof NRL farce is total joke",
+     "url": "https://www.news.com.au/sport/nrl/nrls-november-1-transfer-system-is-a-farce-and-needs-to-change/news-story/5f66b600b32354915edbb35976c58c1e",
+     "source": "News.com.au"
     },
     {
-     "title": "Grant poised for $5m blockbuster move to shake up NRL; Roosters star's huge new deal",
-     "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/knights-primary-target-revealed-as-chase-of-grant-cools-broncos-eye-dogs-youngster/eu2uzzurtpzj1aa7n28e63d3z",
-     "source": "Fox Sports"
+     "title": "NRL Free Agency: Calls to Scrap the November 1 Window",
+     "url": "https://lionsseries2025.rugby/nrl-free-agency-window-november-1-brent-read-january/",
+     "source": "https://lionsseries2025.rugby/"
     },
     {
-     "title": "Cowboys confirm Gilbert interest after shock release request",
-     "url": "https://www.couriermail.com.au/sport/nrl/dolphins-cocaptain-tom-gilbert-requests-immediate-release-from-contract-as-club-standoff-turns-ugly/news-story/0609a25b2c380aca1ed8ce2714b062bd",
-     "source": "The Courier Mail"
+     "title": "ARLC secures future of Wests Tigers and protects both foundation clubs",
+     "url": "https://www.nrl.com/news/2026/12/18/arlc-secures-future-of-wests-tigers-and-protects-both-foundation-clubs/",
+     "source": "NRL.com"
     }
    ]
   },
   {
-   "term": "james norton",
+   "term": "martin ødegaard",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Imelda Staunton Joins Tanya Reynolds, James Norton and Hugh Bonneville in ‘Dog Person’ (EXCLUSIVE)",
-     "url": "https://variety.com/2026/film/global/imelda-staunton-james-norton-hugh-bonneville-dog-person-1236978312/",
-     "source": "Variety"
+     "title": "Martin Odegaard contract: Arsenal in talks with captain over new deal with Kroenkes to decide on signing left winger in January",
+     "url": "https://www.skysports.com/football/news/13625325/martin-odegaard-contract-arsenal-in-talks-with-captain-over-new-deal-with-kroenkes-to-decide-on-signing-left-winger-in-january",
+     "source": "Sky Sports"
     },
     {
-     "title": "Imelda Staunton Joins Dog Person Film Directed by Tanya Reynolds",
-     "url": "https://www.imdb.com/news/ni66159479/?ref_=int_nwr_3",
-     "source": "IMDb"
+     "title": "Arsenal in contract talks with Martin Odegaard, says Mikel Arteta - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7872863/2026/12/18/martin-odegaard-arsenal-contract-arteta/",
+     "source": "The New York Times"
     },
     {
-     "title": "Imelda Staunton Joins DOG PERSON Film Directed by Tanya Reynolds",
-     "url": "https://www.broadwayworld.com/article/Imelda-Staunton-Joins-DOG-PERSON-Film-Directed-by-Tanya-Reynolds-20261218",
-     "source": "BroadwayWorld"
+     "title": "'There are talks going on' - Mikel Arteta confirms Arsenal contract negotiations with Martin Odegaard while insisting Man Utd are 'too good to go down'",
+     "url": "https://www.goal.com/en-gb/news/mikel-arteta-confirms-martin-odegaard-contract-talks-warns-man-utd-arsenal/blt95152b54fd439995",
+     "source": "Goal.com"
     }
    ]
   },
   {
-   "term": "gen z years",
+   "term": "tommy lee jones",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Ignore the brickbats: gen Z is the most maligned generation – yet it offers the most hope for all our futures",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/15/gen-z-maligned-generation-employers-britain",
+     "title": "21 Years Later, Tommy Lee Jones' Western Thriller On Netflix Is An Overlooked Masterpiece",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/21-years-later-tommy-lee-130018605.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "‘James Caan was truly frightening. Tommy Lee Jones sends me 18lb of pecans at Christmas’: James Gray and Adam Driver compare notes on brothers, Buñuel and combustible stars",
+     "url": "https://www.theguardian.com/film/2026/dec/11/james-caan-was-truly-frightening-tommy-lee-jones-sends-me-18lb-of-pecans-at-christmas-james-gray-and-adam-driver-compare-notes-on-brothers-bunuel-and-combustible-stars",
      "source": "The Guardian"
     },
     {
-     "title": "Gen Z's image problem at work driven by stereotyping, generations living apart more than ever and a 'delayed adulthood'",
-     "url": "https://www.kcl.ac.uk/news/gen-zs-image-problem",
-     "source": "King's College London"
-    },
-    {
-     "title": "‘I probably relate more to the millennials’: management is making Gen Z reevaluate things",
-     "url": "https://fortune.com/2026/12/12/gen-z-age-divide-older-gen-z-managers-millennials/",
-     "source": "Fortune"
+     "title": "‘Paper Tiger’: Read The Screenplay By James Gray That Unravels The American Dream",
+     "url": "https://deadline.com/2026/12/paper-tiger-script-james-gray-read-the-screenplay-1237247406/",
+     "source": "Deadline"
     }
    ]
   },
   {
-   "term": "kalvin phillips",
+   "term": "luigi mangione",
    "countries": [
-    "UK"
+    "Norway",
+    "Denmark"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "‘If I were him’ - Sheffield United’s on-loan Man City man sent message over future",
-     "url": "https://www.yorkshirepost.co.uk/sport/football/sheffield-united-kalvin-phillips-manchester-city-9515248",
-     "source": "Yorkshire Post"
+     "title": "Luigi Mangione dømt til over 35 år fengsel etter drapet på helseforsikringstopp",
+     "url": "https://www.vg.no/nyheter/i/53nrLm/drapet-rystet-usa-i-dag-faar-han-straffen",
+     "source": "VG"
     },
     {
-     "title": "West Bromwich Albion vs Sheffield United: Championship stats & head-to-head",
-     "url": "https://www.bbc.co.uk/sport/football/live/cm3vg4dzl163t",
+     "title": "Risset tre ord inn i drapskulene – i dag får han straffen",
+     "url": "https://www.tv2.no/nyheter/risset-tre-ord-inn-i-drapskulene-i-dag-far-han-straffen/19547850/",
+     "source": "TV 2"
+    },
+    {
+     "title": "Mangione får dommen i dag",
+     "url": "https://www.altaposten.no/norgeogverden/n/4EzWM9/mangione-faar-dommen-i-dag",
+     "source": "altaposten.no"
+    }
+   ]
+  },
+  {
+   "term": "bayern münchen mot werder bremen tabeller",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Bayern Munich 2-0 Werder Bremen: Luis Diaz among goalscorers as Bayern end 2026 with victory",
+     "url": "https://www.bbc.com/sport/football/live/c6vg2y8v72vyt",
      "source": "BBC"
     },
     {
-     "title": "West Brom vs Sheffield United LIVE! Championship match updates, score, stream and free highlights",
-     "url": "https://www.skysports.com/football/live-blog/13623716/west-brom-vs-sheffield-united-live-championship-match-updates-score-stream-and-free-highlights",
-     "source": "Sky Sports"
+     "title": "Bayern 2-0 Bremen (Dec 18, 2026) Game Analysis",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401884700",
+     "source": "ESPN"
+    },
+    {
+     "title": "Preview: FC Bayern vs. Werder Bremen, Bundesliga",
+     "url": "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-vs.-werder-bremen-bundesliga-md14",
+     "source": "FC Bayern"
     }
    ]
   },
@@ -578,30 +600,6 @@
      "title": "Måtte legge opp som 23-åring – er Noregs «ukjente» angrepsgeni",
      "url": "https://www.nrk.no/artikkel/matte-legge-opp-som-23-aring-er-noregs-ukjente-angrepsgeni-1535726",
      "source": "NRK"
-    }
-   ]
-  },
-  {
-   "term": "luigi mangione",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "È il giorno del giudizio per Luigi Mangione, i familiari di Thompson invocano l'ergastolo, la difesa chiede 25 anni. Fuori dall'aula i sostenitori - Il video",
-     "url": "https://www.open.online/2026/12/18/luigi-mangione-sentenza-omicidio-brian-thompson-video/",
-     "source": "Open"
-    },
-    {
-     "title": "Luigi Mangione, attesa la sentenza sull’omicidio del ceo di UnitedHealthcare. Le scuse in aula: “Non sono un eroe”",
-     "url": "https://www.quotidiano.net/esteri/luigi-mangione-attesa-la-sentenza-sullomicidio-del-ceo-di-unitedhealthcare-la-vedova-non-ha-mostrato-rimorso-te79003f",
-     "source": "Quotidiano Nazionale"
-    },
-    {
-     "title": "«Mangione dovrebbe parlare in aula davanti alla famiglia del CEO ucciso»",
-     "url": "https://www.cdt.ch/news/mangione-dovrebbe-parlare-in-aula-davanti-alla-famiglia-del-ceo-ucciso-447635",
-     "source": "Corriere del Ticino"
     }
    ]
   },
@@ -630,30 +628,6 @@
    ]
   },
   {
-   "term": "håndbold em",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Tyskland møder Frankrig i sin første EM-finale i 32 år | Håndbold | Sport",
-     "url": "https://www.bt.dk/haandbold/tyskland-moeder-frankrig-i-sin-foerste-em-finale-i-32-aar?gaa_at=eafs&gaa_n=AWgc1eMWM3j1whJcYwtRecB55Nn7yC7QZX3_lwaZxXS0t5IXYOsEgNJE-kvd&gaa_ts=6b25b2ba&gaa_sig=2S961lfOz5sxTADhRhbR6YQmKmuLkMgWYTVwHxPC7abAq_b5GVc6y2C5ZCG-cOouQ60uf5qtKTd-Lzq9jq0eig%3D%3D",
-     "source": "B.T."
-    },
-    {
-     "title": "Tysklands håndboldkvinder når første EM-finale i 32 år",
-     "url": "https://www.berlingske.dk/sport/tysklands-haandboldkvinder-naar-foerste-em-finale-i-32-aar?gaa_at=eafs&gaa_n=AWgc1eMknh3iXWj-QLZZ6MRrnX5Nt3QrDL-S2JbZCn8WymtBCPlaAmFiARDK&gaa_ts=6b25b2ba&gaa_sig=pwEZYL5sO7JxutQ4oOUGXICLThWhdL2QfrkUPhmOv5899ha039PWKKrBUutvYkgyj7VRJ6HuFIuWsiX5RP5Y_w%3D%3D",
-     "source": "Berlingske"
-    },
-    {
-     "title": "18/12 17:35 | EM håndbold: Ungarn-Tyskland,semifinale",
-     "url": "https://www.tvguide.dk/programmer/tv2/2026-12-18/17:35/em-handbold-ungarn-tyskland-semifinale",
-     "source": "https://www.tvguide.dk"
-    }
-   ]
-  },
-  {
    "term": "mission impossible",
    "countries": [
     "Denmark"
@@ -678,6 +652,54 @@
    ]
   },
   {
+   "term": "sofie bæk",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Heindahl brugte misset OL-kval som motivation",
+     "url": "https://www.dr.dk/sporten/haandbold/em/danmark-skal-rejse-sig-fra-kaempe-skuffelse",
+     "source": "dr.dk"
+    },
+    {
+     "title": "En helt anden kamp venter mod Holland, mener landstræner",
+     "url": "https://sport.tv2.dk/live/haandbold/2026-12-18-em-i-haandbold-dag-16/en-helt-anden-kamp-venter-mod-holland-mener-landstraener?entry=91adf1b2-270c-4c6f-b3cd-a36f55f78547",
+     "source": "tv2.dk"
+    },
+    {
+     "title": "B.T.s dom: Efter grim dansk sejr - fyringssnakken bør stadig buldre! | Håndbold | Sport",
+     "url": "https://www.bt.dk/haandbold/bts-dom-efter-grim-dansk-sejr-fyringssnakken-boer-stadig-buldre?gaa_at=eafs&gaa_n=AWgc1eM9akv1nMDjA8Q3Yuo4TmpPSD8iQvmGPoXVbK4koRWd0MGSqBqz5fcM&gaa_ts=6b25b714&gaa_sig=PYCUMB6cAluy1WR8uZGOrox7aSxb31ZRLEkcY7exi47VpDncbUNCAUMYr7vLIJUvZlkiZbCUbq3n5_BYg6-PyQ%3D%3D",
+     "source": "B.T."
+    }
+   ]
+  },
+  {
+   "term": "mls cup final",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "PREVIEW: 'Caps host MLS Cup at BC Place against New England Revolution | Watch on Apple TV, TSN",
+     "url": "https://www.whitecapsfc.com/news/preview-caps-host-mls-cup-at-bc-place-against-new-england-revolution",
+     "source": "www.whitecapsfc.com"
+    },
+    {
+     "title": "Whitecaps chase first MLS Cup title",
+     "url": "https://globalnews.ca/news/12198803/vancouver-whitecaps-first-mls-cup-title/",
+     "source": "Global News"
+    },
+    {
+     "title": "Sold-out stadium, fan march, ticket woes: World Cup déjà vu for Vancouver’s MLS final",
+     "url": "https://vancouver.citynews.ca/2026/12/18/mls-final-vancouver-whitecaps-sold-out-stadium-fan-march-ticket-woes-world-cup-deja-vu/",
+     "source": "CityNews Vancouver"
+    }
+   ]
+  },
+  {
    "term": "astartes ii",
    "countries": [
     "Canada"
@@ -690,110 +712,14 @@
      "source": "Warhammer Community"
     },
     {
-     "title": "Warhammer Releases Astartes II on Warhammer TV",
-     "url": "https://cwibc.co.id/en/warhammer-releases-astartes-two",
-     "source": "cwibc.co.id"
-    },
-    {
      "title": "Astartes 2 Is Out: Where to Watch Astartes II and What Warhammer+ Costs",
      "url": "https://adigitalboom.com/culture/astartes-2/",
      "source": "Digital Boom"
-    }
-   ]
-  },
-  {
-   "term": "coquihalla highway weather",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Snowfall warnings issued in parts of B.C., raising risks to highways, backcountry",
-     "url": "https://www.ctvnews.ca/vancouver/article/snowfall-warnings-issued-in-parts-of-bc-raising-risks-to-highways-backcountry/",
-     "source": "CTV News"
     },
     {
-     "title": "Heavy snow falling on high-elevation highways",
-     "url": "https://www.castanet.net/news/BC/641593/Heavy-snow-falling-on-high-elevation-highways",
-     "source": "Castanet"
-    },
-    {
-     "title": "Up to 30 cm of snow expected on Coquihalla Highway between Hope and Merritt",
-     "url": "https://www.cbc.ca/news/coquihalla-winter-driving-snow-weather-9.7466505",
-     "source": "CBC"
-    }
-   ]
-  },
-  {
-   "term": "world juniors 2027",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Doan delivers the ‘C’ and some advice to newest Team Canada captain Reschny",
-     "url": "https://www.tsn.ca/world-juniors/article/doan-delivers-the-c-and-some-advice-to-newest-team-canada-captain-reschny/",
-     "source": "TSN"
-    },
-    {
-     "title": "From the Christmas couch to the C: Cole Reschny leads Canada at the world juniors",
-     "url": "https://calgaryherald.com/sports/hockey/from-the-christmas-couch-to-the-c-cole-reschny-leads-canada-at-the-world-juniors/",
-     "source": "Calgary Herald"
-    },
-    {
-     "title": "Flames prospect Reschny named Canada captain for World Juniors",
-     "url": "https://www.nhl.com/news/calgary-flames-prospect-cole-reschny-named-canada-wjc-captain",
-     "source": "NHL.com"
-    }
-   ]
-  },
-  {
-   "term": "world juniors 2027 schedule",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "What are the biggest storylines going into the 2027 World Juniors?",
-     "url": "https://www.dailyfaceoff.com/news/biggest-storylines-2027-iihf-world-junior-championship-canada-gold-medal",
-     "source": "Daily Faceoff"
-    },
-    {
-     "title": "NHL power rankings: Every team's world juniors cohort",
-     "url": "https://www.sportsnet.ca/nhl/article/nhl-power-rankings-every-teams-world-juniors-cohort/",
-     "source": "Sportsnet.ca"
-    },
-    {
-     "title": "Prospect Report: World Juniors Edition",
-     "url": "https://www.nhl.com/jets/news/prospect-report-world-juniors-edition",
-     "source": "NHL.com"
-    }
-   ]
-  },
-  {
-   "term": "ant stock",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Anthropic Climbs 4% to a Record High as Index Funds Get Ready to Buy Ahead of Its Nasdaq-100 Debut. It’s Up 48% in a Month",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/ANT/pressreleases/9353737/anthropic-climbs-4-to-a-record-high-as-index-funds-get-ready-to-buy-ahead-of-its-nasdaq-100-debut-its-up-48-in-a-month/",
-     "source": "The Globe and Mail"
-    },
-    {
-     "title": "Why Anthropic Stock Is Up Again",
-     "url": "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/",
-     "source": "The Motley Fool"
-    },
-    {
-     "title": "Erste Group initiates Anthropic stock coverage with Buy rating By Investing.com",
-     "url": "https://ca.investing.com/news/stock-market-news/erste-group-initiates-anthropic-stock-coverage-with-buy-rating-93CH-5016949",
-     "source": "Investing.com Canada"
+     "title": "Warhammer Releases Astartes II on Warhammer TV",
+     "url": "https://cwibc.co.id/en/warhammer-releases-astartes-two",
+     "source": "cwibc.co.id"
     }
    ]
   },
@@ -834,14 +760,38 @@
      "source": "Bleacher Report"
     },
     {
-     "title": "Jumbo Package: Gasparilla Bowl previews and predictions",
-     "url": "https://www.rollbamaroll.com/jumbo-package/88140/alabama-football-gasparilla-bowl-previews-and-predictions",
-     "source": "Roll 'Bama Roll"
-    },
-    {
      "title": "Alabama freshman running back among those missing Gasparilla Bowl with injury",
      "url": "https://247sports.com/college/alabama/article/alabama-freshman-running-back-among-those-missing-gasparilla-bowl-with-injury-294476039/",
      "source": "247Sports"
+    },
+    {
+     "title": "Jumbo Package: Gasparilla Bowl previews and predictions",
+     "url": "https://www.rollbamaroll.com/jumbo-package/88140/alabama-football-gasparilla-bowl-previews-and-predictions",
+     "source": "Roll 'Bama Roll"
+    }
+   ]
+  },
+  {
+   "term": "matthew mcconaughey",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Matthew McConaughey & Rosamund Pike To Star In 'Affairs of State'",
+     "url": "https://deadline.com/2026/12/matthew-mcconaughey-rosamund-pike-affairs-of-state-1237252944/",
+     "source": "Deadline"
+    },
+    {
+     "title": "Matthew McConaughey Returns to Romantic Comedies as Star of Netflix’s ‘Affairs of State’",
+     "url": "https://variety.com/2026/film/news/matthew-mcconaughey-netflix-romcom-affairs-of-state-1236977522/",
+     "source": "Variety"
+    },
+    {
+     "title": "Matthew McConaughey Cast as the US President in New Netflix Comedy Movie, More Details Here",
+     "url": "https://www.comingsoon.net/movies/news/2248111-matthew-mcconaughey-cast-us-president-netflix-comedy-movie-details-here",
+     "source": "ComingSoon.net"
     }
    ]
   },
@@ -870,146 +820,122 @@
    ]
   },
   {
-   "term": "madeleine west",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Chef Shannon Bennett on haters, elitism and $10 coffees",
-     "url": "https://www.abc.net.au/news/2026-12-19/the-interview-shannon-bennett-pressure-cooker/107515304",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-    },
-    {
-     "title": "Aussie star details brutal split from actress",
-     "url": "https://www.news.com.au/entertainment/tv/streaming/celebrity-chef-shannon-bennett-reflects-on-brutal-split-from-actress-madeleine-west-in-new-tv-series/news-story/b00771633fcb9e93c686c1639ad16eff",
-     "source": "News.com.au"
-    },
-    {
-     "title": "Vance Joy, Powderfinger & Violent Soho to soundtrack new Shannon Bennett docuseries on BINGE",
-     "url": "https://happymag.tv/shannon-bennett-pressure-cooker-soundtrack/",
-     "source": "Happy Mag"
-    }
-   ]
-  },
-  {
-   "term": "melbourne storm",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "‘We’d be crazy not to’: Rugby Australia urged to snap up outgoing Storm supremo",
-     "url": "https://www.smh.com.au/sport/rugby-union/we-d-be-crazy-not-to-rugby-australia-urged-to-snap-up-outgoing-storm-supremo-20261219-p61m9t.html",
-     "source": "SMH.com.au"
-    },
-    {
-     "title": "Storm turns to Slater, legendary AFL coach to find Bellamy’s successor",
-     "url": "https://www.nine.com.au/sport/nrl/melbourne-storm-news-craig-bellamy-coach-billy-slater-chris-fagan-20261216-p61muw.html",
-     "source": "Nine.com.au"
-    },
-    {
-     "title": "Billy Slater all but out of running for Melbourne Storm coaching role",
-     "url": "https://www.espn.com.au/nrl/story/_/id/50787977/nrl-melbourne-storm-billy-slater-coach-selection-panel",
-     "source": "ESPN"
-    }
-   ]
-  },
-  {
-   "term": "jacob elordi",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Jacob Elordi shows off his new mullet with Kendall Jenner in Aspen",
-     "url": "https://pagesix.com/2026/12/18/photos/jacob-elordi-shows-off-new-mullet-haircut-as-he-shops-with-beaming-kendall-jenner-is-aspen/",
-     "source": "Page Six"
-    },
-    {
-     "title": "Kendall Jenner and Jacob Elordi take their relationship to the next level with his-and-hers Hermès bags",
-     "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kendall-jenner-jacob-elordi-relationship-214554781.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Kendall Jenner and Jacob Elordi Look Cozy and in Love on Romantic Winter Getaway",
-     "url": "https://parade.com/news/kendall-jenner-and-jacob-elordi-look-cozy-and-in-love-on-romantic-winter-getaway",
-     "source": "Parade Magazine"
-    }
-   ]
-  },
-  {
-   "term": "inbetweeners",
+   "term": "claudia schiffer",
    "countries": [
     "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Greg Davies confirms he will appear in new Inbetweeners film",
-     "url": "https://www.standard.co.uk/showbiz/celebrity-news/greg-davies-actors-simon-bird-gilbert-james-buckley-b1309604.html",
-     "source": "London Evening Standard"
+     "title": "Anya Taylor-Joy halb nackt in NYC: Warum hat ihr keiner gesagt, dass Winter ist?",
+     "url": "https://www.bild.de/unterhaltung/stars-und-leute/anya-taylor-joy-halb-nackt-in-nyc-warum-hat-ihr-keiner-gesagt-dass-winter-ist-6b24eb656c464769a4e83703",
+     "source": "BILD"
     },
     {
-     "title": "Greg Davies confirms he will be in new Inbetweeners film",
-     "url": "https://www.rte.ie/entertainment/2026/1218/1603458-greg-davies-confirms-he-will-be-in-new-inbetweeners-film/",
-     "source": "RTE.ie"
+     "title": "Zendaya zeigt noch einen futuristischen Look",
+     "url": "https://www.stern.de/kultur/zendaya-begeistert-beim--dune--photocall-mit-futuristischem-look-38699140.html",
+     "source": "STERN.de"
     },
     {
-     "title": "Greg Davies confirms he will appear in new Inbetweeners film",
-     "url": "https://www.belfasttelegraph.co.uk/entertainment/news/greg-davies-confirms-he-will-appear-in-new-inbetweeners-film/a/166504229.html",
-     "source": "Belfast Telegraph"
+     "title": "Zendayas ikonischste Looks: Mit diesen Outfits hat sie Modegeschichte geschrieben",
+     "url": "https://www.desired.de/fashion/zendayas-ikonischste-looks-mit-diesen-outfits-hat-sie-modegeschichte-geschrieben--01M9WPJR4P67ET6B9YTS0F2HAW",
+     "source": "desired.de"
     }
    ]
   },
   {
-   "term": "reese witherspoon",
+   "term": "gypsy rose",
    "countries": [
     "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Reese Witherspoon, 50, has followed this 3-step morning routine for decades: walking, weights, coffee",
-     "url": "https://www.womenshealthmag.com/uk/health/a74706119/reese-witherspoon-morning-routine-exercise/",
-     "source": "Women's Health"
+     "title": "Gypsy Rose Blanchard Shares Bikini Thirst Traps Months After Ken Urker Death",
+     "url": "https://www.tmz.com/2026/12/17/gypsy-rose-blanchard-shares-bikini-photos/",
+     "source": "TMZ"
     },
     {
-     "title": "Reese Witherspoon, 50, has followed this 3-step morning routine for decades: walking, weights, coffee",
-     "url": "https://uk.style.yahoo.com/reese-witherspoon-50-followed-3-120100793.html",
-     "source": "Yahoo Life UK"
+     "title": "Gyspy Rose Blanchard defends bikini pics showing off her post-prison makeover",
+     "url": "https://www.the-sun.com/news/17464625/gypsy-rose-blanchard-defends-bikini-photos/",
+     "source": "The Sun"
     },
     {
-     "title": "Jennifer Lopez and Reese Witherspoon Let Their Kids See Them Cry. Leaders Should Pay Attention to What Happened Next",
-     "url": "https://www.inc.com/alexis-franzese/jennifer-lopez-reese-witherspoon-crying-emotion-leadership/91457863",
-     "source": "Inc.com"
+     "title": "Gypsy Rose Blanchard defends bikini photos weeks after ex’s death",
+     "url": "https://www.thesun.co.uk/video/41441112/gypsy-rose-blanchard-defends-bikini-photos-weeks-after-exs-death/",
+     "source": "The Sun"
     }
    ]
   },
   {
-   "term": "lanisha cole",
+   "term": "deadpool",
    "countries": [
     "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Meet Raising the Cannons' LaNisha Cole, including her new relationship...",
-     "url": "https://graziadaily.co.uk/life/tv-and-film/lanisha-cole-age-career-relationship/",
-     "source": "Grazia Daily UK"
+     "title": "‘Avengers: Doomsday’ Cameos: 14 Surprise Heroes From ‘X-Men,’ the MCU and Beyond",
+     "url": "https://variety.com/lists/avengers-doomsday-cameos-wolverine-tobey-maguire/",
+     "source": "Variety"
     },
     {
-     "title": "Nick Cannon and LaNisha Cole’s Relationship Timeline: From Dating to Coparenting Daughter Onyx",
-     "url": "https://www.usmagazine.com/celebrity-news/news/nick-cannon-and-lanisha-coles-relationship-timeline/",
-     "source": "Us Weekly"
+     "title": "Every Surprise Marvel Cameo In Avengers: Doomsday, Ranked",
+     "url": "https://www.slashfilm.com/2348592/avengers-doomsday-marvel-cameos-ranked/",
+     "source": "SlashFilm"
     },
     {
-     "title": "LaNisha Cole Joins Nick Cannon in Netflix Family Series",
-     "url": "https://www.limapagi.id/en/lanisha-cole-nick-cannon-netflix",
-     "source": "Limapagi"
+     "title": "Doctor Doom Comes for These Marvel Heroes in ‘Avengers: Doomsday’ (and Who’s Missing)",
+     "url": "https://collider.com/avengers-doomsday-doctor-doom-dungeon-missing-characters-death/",
+     "source": "Collider"
+    }
+   ]
+  },
+  {
+   "term": "lee johnson",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "New York City FC Appoints Lee Johnson as Head Coach",
+     "url": "https://www.newyorkcityfc.com/news/new-york-city-fc-appoints-lee-johnson-as-head-coach",
+     "source": "New York City FC"
+    },
+    {
+     "title": "Robbie Keane beaten to New York City job by former EFL boss in surprise appointment",
+     "url": "https://talksport.com/football/4777194/lee-johnson-new-york-city-fc-manager-robbie-keane/",
+     "source": "talkSPORT"
+    },
+    {
+     "title": "NYCFC names Lee Johnson next coach after Robbie Keane talks fall through",
+     "url": "https://www.nytimes.com/athletic/7873365/2026/12/18/nycfc-coach-lee-johnson-mls-robbie-keane/",
+     "source": "The New York Times"
+    }
+   ]
+  },
+  {
+   "term": "queen camilla",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Queen Camilla dazzles in £20k Valentine’s Day gift from King Charles at palace lunch",
+     "url": "https://www.hellomagazine.com/royalty/941862/queen-camilla-20k-valentines-day-gift-king-charles/",
+     "source": "HELLO!"
+    },
+    {
+     "title": "A Valentine's Day gift from King Charles? Queen Camilla wears a romantic pair of Fabergé sapphires to Christmas lunch at Buckingham Palace",
+     "url": "https://www.tatler.com/article/queen-camilla-faberge-earrings-christmas-lunch",
+     "source": "Tatler"
+    },
+    {
+     "title": "Queen Camilla's ”Festive” $21,000 Sapphire Christmas Earrings Were a Romantic Surprise From King Charles",
+     "url": "https://www.marieclaire.com/celebrity/royals/queen-camilla-sapphire-tassel-earrings-king-charles-present/",
+     "source": "Marie Claire"
     }
    ]
   },
@@ -1082,9 +1008,9 @@
      "source": "La Gazzetta dello Sport"
     },
     {
-     "title": "L'Inter risponde alla Lazio e strapazza il Lecce a domicilio",
-     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/linter-risponde-alla-lazio-e-strapazza-il-lecce-a-domicilio_aaf9eb80-5076-4d3c-a534-0c82bfd92d36.html",
-     "source": "ANSA"
+     "title": "Gaspar: \"Momento difficile. Dispiace per i tifosi. Conta la testa\"",
+     "url": "https://trnews.it/2026/12/18/gaspar-momento-difficile-dispiace-per-i-tifosi-conta-la-testa",
+     "source": "Telerama News"
     },
     {
      "title": "Pio Esposito apre le danze, Bonny le chiude: l'Inter schiaffeggia il Lecce con una manita",
@@ -1125,19 +1051,19 @@
    "traffic": 100,
    "news": [
     {
+     "title": "Judge rules Trump broke US law by sending migrants to Guantánamo Bay",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/guantanamo-bay-migrants-judge-trump",
+     "source": "The Guardian"
+    },
+    {
      "title": "Judge strikes down Trump policy to hold ICE detainees in Guantanamo",
      "url": "https://www.cnn.com/2026/12/18/politics/judge-trump-cant-use-gitmo-detention-migrants-removal",
      "source": "CNN"
     },
     {
      "title": "Federal judge bars US from holding immigrants awaiting deportation at Guantanamo",
-     "url": "https://www.thestar.com/news/world/united-states/federal-judge-bars-us-from-holding-immigrants-awaiting-deportation-at-guantanamo/article_107de930-a175-5129-a716-b1f1c83639fd.html",
-     "source": "Toronto Star"
-    },
-    {
-     "title": "Judge rules Trump broke US law by sending migrants to Guantánamo Bay",
-     "url": "https://www.theguardian.com/us-news/2026/dec/18/guantanamo-bay-migrants-judge-trump",
-     "source": "The Guardian"
+     "url": "https://toronto.citynews.ca/2026/12/18/federal-judge-bars-us-from-holding-immigrants-awaiting-deportation-at-guantanamo/",
+     "source": "CityNews Toronto"
     }
    ]
   },
