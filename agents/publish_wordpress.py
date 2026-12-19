@@ -17,16 +17,20 @@ import json
 import os
 import re
 import sys
+import subprocess
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+
+import publish_gate as gate
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "config.json").read_text())
 DEFAULT_STATUS = CONFIG.get("wp_default_status", "pending")
 WP_STATUSES = {"draft", "pending", "publish", "private"}
 AUTO = "--auto-approve" in sys.argv
+DRY = "--dry-run" in sys.argv  # evaluate the gate for every article waiting to be sent; send and change nothing
 URL, USER, PW = (os.environ.get(k, "").rstrip("/") for k in ("WP_URL", "WP_USER", "WP_APP_PASSWORD"))
 
 
@@ -57,6 +61,14 @@ def items(front, key):
         return json.loads(m.group(1)) if m else []
     except ValueError:
         return []
+
+
+def source_urls(front):
+    """The article's `sources`, as a block list ("  - url") or an inline list."""
+    m = re.search(r"^sources:\s*\n((?:[ \t]+-.*\n?)+)", front + "\n", re.M)
+    if m:
+        return [u.strip().strip('"\'') for u in re.findall(r"^[ \t]+-\s*(.+)$", m.group(1), re.M)]
+    return items(front, "sources")
 
 
 def wp_get(path):
@@ -156,6 +168,19 @@ def error_body(e):
 
 
 def wp(path, payload):
+    if path.strip("/") == "posts":
+        raise RuntimeError("posts are created only through create_post(), which requires the pre-publish gate (agents/publish_gate.py)")
+    return _post(path, payload)
+
+
+def create_post(payload, decision):
+    """The ONLY function that creates a post. It needs the gate's accepted Decision, so no code path can skip the gate."""
+    if not (isinstance(decision, gate.Decision) and decision.ok):
+        raise RuntimeError("create_post called without an accepted gate decision")
+    return _post("posts", payload)
+
+
+def _post(path, payload):
     req = urllib.request.Request(
         f"{URL}/wp-json/wp/v2/{path}", data=json.dumps(payload).encode(), method="POST",
         headers={"Content-Type": "application/json", "User-Agent": "researcher-agents",
@@ -348,10 +373,75 @@ def site_totals():
     print("website totals: " + ", ".join(f"{k} {v}" for k, v in totals.items() if k != "checked"))
 
 
+def gate_post(f, front, body):
+    """The facts the gate judges: headline, slug, person, sources and body text of one article."""
+    slug = seo_fields(front)[3] or gate.clean_slug(field(front, "title"))[:75].strip("-")
+    return {"name": f.name, "title": field(front, "title"), "slug": slug, "celebrity": field(front, "celebrity"),
+            "focus": field(front, "focus_keyword"), "sources": source_urls(front), "body": body, "readable": field(front, "readable_sources")}
+
+
+the_gate = None
+sent_ids = {}
+
+
+def remember(post_info, wp_id):
+    entry = gate.log_entry(post_info, wp_id)
+    gate.add_to_log(entry)
+    the_gate.remember(entry)
+
+
+def commit_now(f):
+    """GATE_COMMIT=1 (set in the workflows): commit data/published.json and the article now, so a later run can never miss this post."""
+    if os.environ.get("GATE_COMMIT") != "1":
+        return
+    try:
+        subprocess.run(["git", "config", "user.name", "researcher-bot"], check=True, cwd=ROOT)
+        subprocess.run(["git", "config", "user.email", "researcher-bot@users.noreply.github.com"], check=True, cwd=ROOT)
+        subprocess.run(["git", "add", "data/published.json", str(f.relative_to(ROOT))], check=True, cwd=ROOT)
+        subprocess.run(["git", "commit", "-q", "-m", f"Published log: {f.stem}"], check=True, cwd=ROOT)
+        subprocess.run(["bash", "scripts/push_retry.sh"], check=True, cwd=ROOT)
+    except Exception as e:
+        print(f"  could not commit the published log: {e}", file=sys.stderr)
+
+
+def start_gate(anonymous=False):
+    global the_gate
+    cfg = json.loads((ROOT / "config.json").read_text())
+    try:
+        log = gate.load_log()
+    except Exception as e:  # fail closed: every decision will say the log is unreadable
+        print(f"published log unreadable: {e}", file=sys.stderr)
+        log = None
+    the_gate = gate.Gate(gate.site_from_env(anonymous), cfg, log if log is not None else [])
+    if log is None:
+        the_gate.log_error = True
+    return the_gate
+
+
+def dry_run():
+    """Show what would be sent and what the gate would reject, without sending, writing or committing anything."""
+    start_gate(anonymous=True)
+    since = sys.argv[sys.argv.index("--replay") + 1] if "--replay" in sys.argv else ""  # --replay 2026-12-18: judge the articles of those days as if they were new
+    if "--no-log" in sys.argv:  # judge them without the published log, to see what the site checks alone catch
+        the_gate.log, the_gate.log_sources, the_gate.log_stories = [], {}, []
+    for f in sorted((ROOT / "articles").glob("*.md")):
+        front, body = split(f.read_text())
+        status = field(front, "status")
+        if since:
+            if field(front, "batch")[:10] >= since and status in ("sent", "removed", "approved", "pending", "skipped"):
+                the_gate.can_publish(gate_post(f, front, body))
+        elif status == "approved" and not field(front, "wp_id") or (AUTO and status == "pending"):
+            the_gate.can_publish(gate_post(f, front, body))
+    gate.write_report(the_gate.report(dry_run=True), ROOT / "data" / "publish_report_dry_run.md")
+
+
 def main():
+    if DRY:
+        return dry_run()
     if not (URL and USER and PW):
         print("WP_URL / WP_USER / WP_APP_PASSWORD not set; nothing sent.")
         return
+    start_gate()
     failed = False
     files = sorted((ROOT / "articles").glob("*.md"))
     live = live_posts(files)
@@ -435,6 +525,14 @@ def main():
                 want = field(front, "wp_synced") or want
                 print(f"updated the live post of {f.name} (WordPress #{wid})")
             elif status == "approved" and not field(front, "wp_id"):
+                post_info = gate_post(f, front, body)
+                decision = the_gate.can_publish(post_info)
+                if not decision.ok:
+                    print(f"REJECTED {f.name}: rule {decision.rule}, {decision.reason}")
+                    if decision.permanent:  # a policy rejection is final; "could not read the site" and the daily cap stay approved and retry
+                        front = set_field(set_field(front, "status", "skipped"), "skip_reason", json.dumps(f"publish gate rule {decision.rule}: {decision.reason}"))
+                        f.write_text(f"---\n{front}\n---\n\n{body}")
+                    continue
                 content = to_html(body)
                 try:  # an official post from the person (or the studio) shown as the original picture; never blocks sending
                     import embeds
@@ -445,14 +543,12 @@ def main():
                         print(f"  embed for {f.name}: {emb['url']}")
                 except Exception as e:
                     print(f"  embed lookup failed for {f.name}: {e}", file=sys.stderr)
-                payload = {"title": field(front, "title"), "content": content, "status": want}
+                payload = {"title": field(front, "title"), "content": content, "status": want, "slug": post_info["slug"]}
                 if want in ("publish", "future") and not has_image(front):
                     payload["status"] = "pending"  # no picture yet: held for review, published automatically once the image is added
                     print(f"  {f.name}: no featured image yet, sent as pending instead of {want}")
                 if field(front, "description"):
                     payload["excerpt"] = field(front, "description")
-                if seo_fields(front)[3]:
-                    payload["slug"] = seo_fields(front)[3]  # the permalink
                 cats, tags = items(front, "categories"), items(front, "tags")
                 if cats:
                     payload["categories"] = term_ids("categories", cats, False)
@@ -467,15 +563,25 @@ def main():
                     except Exception as e:  # the article still goes out without its picture; it is retried on the next run
                         print(f"  image upload failed for {f.name}: {e}", file=sys.stderr)
                 try:
-                    post = wp("posts", payload)
-                except urllib.error.HTTPError as e:
-                    if e.code != 400 or not ({"categories", "tags", "featured_media"} & payload.keys()):
-                        raise
-                    # a rejected tag/category/image must never keep an article off the site: send it plain and report it
-                    print(f"  {f.name}: WordPress rejected the post ({error_body(e).get('message')}); retrying without categories, tags and image", file=sys.stderr)
-                    for k in ("categories", "tags", "featured_media"):
-                        payload.pop(k, None)
-                    post = wp("posts", payload)
+                    try:
+                        post = create_post(payload, decision)
+                    except urllib.error.HTTPError as e:
+                        if e.code != 400 or not ({"categories", "tags", "featured_media"} & payload.keys()):
+                            raise
+                        # a rejected tag/category/image must never keep an article off the site: send it plain and report it
+                        print(f"  {f.name}: WordPress rejected the post ({error_body(e).get('message')}); retrying without categories, tags and image", file=sys.stderr)
+                        for k in ("categories", "tags", "featured_media"):
+                            payload.pop(k, None)
+                        post = create_post(payload, decision)
+                except Exception:
+                    the_gate.undo(post_info["title"])  # not sent: it must not block its own retry
+                    raise
+                sent_ids[f.name] = post["id"]
+                remember(post_info, post["id"])  # in the published log at once, before anything else can go wrong
+                if post.get("slug") and post["slug"] != payload["slug"]:
+                    print(f"WARNING {f.name}: WordPress changed the slug '{payload['slug']}' to '{post['slug']}'; moved to draft", file=sys.stderr)
+                    post = {**post, **wp(f"posts/{post['id']}", {"status": "draft"})}
+                    payload["status"] = "draft"
                 front = set_field(front, "status", "sent")
                 want = payload["status"]
             elif status == "sent" and field(front, "wp_id") and featured_image(front):
@@ -499,6 +605,8 @@ def main():
                 print(f"  Rank Math fields not stored for {f.name}: {e}", file=sys.stderr)
             f.write_text(f"---\n{front}\n---\n\n{body}")
             print(f"ok {f.name} -> WordPress #{post['id']} ({want})")
+            if f.name in sent_ids:
+                commit_now(f)  # the log and this article are in git before the next post is checked
         except Exception as e:  # keep going; failed files stay approved and retry on the next run
             failed = True
             detail = ""
@@ -510,6 +618,8 @@ def main():
         site_totals()
     except Exception as e:
         print(f"could not read the website totals: {e}", file=sys.stderr)
+    if the_gate.decisions:
+        gate.write_report(the_gate.report(sent=sent_ids))
     if failed:
         sys.exit(1)
 

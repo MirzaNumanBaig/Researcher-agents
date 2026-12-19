@@ -1,0 +1,24 @@
+name: Weekly duplicate audit (read-only)
+# Reads the live site, finds repeated and thin posts with the same rules as the publish gate and uploads cleanup-report.csv. Changes nothing.
+# A rising count here means the gate is being bypassed or its rules need tuning.
+on:
+  schedule: [{cron: "41 3 * * 1"}]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python agents/cleanup_duplicates.py | tee audit.txt
+        env:
+          WP_URL: ${{ secrets.WP_URL }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+      - run: |
+          { echo "### Duplicate audit"; head -1 audit.txt; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with: {name: duplicate-audit, path: cleanup-report.csv}
