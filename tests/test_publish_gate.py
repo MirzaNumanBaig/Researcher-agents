@@ -232,6 +232,7 @@ class Mock(BaseHTTPRequestHandler):
     calls = []
     redirected = {}
     redirect_works = True
+    firewall = False
 
     def log_message(self, *a):
         pass
@@ -261,6 +262,8 @@ class Mock(BaseHTTPRequestHandler):
     def do_POST(self):
         body = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))) or b"{}")
         Mock.calls.append(("POST", self.path, body))
+        if self.path.endswith("updateRedirection") and body["redirectionUrl"].startswith("http") and Mock.firewall:
+            return self.respond(403, {"code": "access_denied"})  # the site's firewall refuses a full address in the body
         if self.path.endswith("updateRedirection"):
             old = next(p for p in POSTS if p["id"] == body["objectID"])
             Mock.redirected[old["slug"]] = body["redirectionUrl"]
@@ -311,6 +314,14 @@ class Cleanup(unittest.TestCase):
         self.assertTrue(all(r["redirectionUrl"].endswith("/kylie-stadium-tour/") and r["redirectionType"] == "301" for r in redirects))
         first_delete = next(i for i, c in enumerate(Mock.calls) if c[0] == "DELETE" and "/posts/" in c[1])
         self.assertTrue(any(c[0] == "POST" for c in Mock.calls[:first_delete]))  # redirect first
+
+    def test_firewall_that_refuses_full_addresses_gets_a_path(self):
+        Mock.firewall = True
+        try:
+            res, rows = run_cleanup("--apply", creds=True)
+        finally:
+            Mock.firewall = False
+        self.assertEqual(sorted(int(c[1].split("/posts/")[1]) for c in Mock.calls if c[0] == "DELETE" and "/posts/" in c[1]), [2, 3, 4])
 
     def test_a_post_is_not_trashed_when_its_301_does_not_answer(self):
         res, rows = run_cleanup("--apply", creds=True, redirect_works=False)
