@@ -25,6 +25,7 @@ wp_id: 5730
 wp_link: "https://moduscarry.com/inde-navarrette-obsession-freaky-nikki/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

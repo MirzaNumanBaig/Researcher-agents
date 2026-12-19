@@ -24,6 +24,7 @@ wp_id: 5734
 wp_link: "https://moduscarry.com/villeneuve-oppenheim-pattinson/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
