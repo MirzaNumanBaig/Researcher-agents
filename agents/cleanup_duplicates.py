@@ -177,7 +177,8 @@ def apply(site, dup_groups, groups_all, only_high=False):
                 problems.append(f"#{d['id']} is a kept post: not touched")
                 continue
             try:  # the 301 first, while the post still has its address; the post goes to Trash ONLY once the live URL really answers 301 to the kept post
-                set_redirect(site, d["id"], k["url"])
+                if "--redirects-done" not in sys.argv:  # --redirects-done: the 301s were created another way (the admin browser); they are still verified below
+                    set_redirect(site, d["id"], k["url"])
                 if not redirect_ok(d["url"], k["url"]):
                     problems.append(f"#{d['id']}: the 301 to #{k['id']} is not answering, so the post was NOT trashed (check Rank Math > Redirections)")
                     continue
