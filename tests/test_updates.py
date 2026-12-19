@@ -27,10 +27,12 @@ def live_article(batch, outlets_n, extra=""):
 def workspace(tmp, cfg, briefs, articles):
     root = Path(tmp)
     (root / "agents").mkdir()
-    for n in ("pending_briefs.py", "outlets.py", "stamp_article.py", "publish_wordpress.py", "embeds.py"):
+    for n in ("pending_briefs.py", "outlets.py", "stamp_article.py", "publish_wordpress.py", "embeds.py", "publish_gate.py", "cluster_stories.py"):
         if (REPO / "agents" / n).exists():
             shutil.copy(REPO / "agents" / n, root / "agents" / n)
     (root / "config.json").write_text(json.dumps(cfg))
+    (root / "data").mkdir()
+    (root / "data" / "published.json").write_text('{"posts": []}')  # the publish gate's log
     for rel, data in briefs.items():
         p = root / "briefs" / rel
         p.parent.mkdir(parents=True, exist_ok=True)

@@ -14,7 +14,9 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
+import cluster_stories
 import outlets
+import publish_gate as gate
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -63,15 +65,51 @@ def main():
                 if f.stem.startswith(batch_dir.name + "-") and brief.exists():
                     add(batch_dir, brief, f"articles/{f.name}")
                     break
+    try:
+        log = gate.load_log()  # fail closed: without the published log nothing is queued
+    except Exception as e:
+        print(f"data/published.json unreadable ({e}); nothing queued", file=sys.stderr)
+        print("[]")
+        return
+    names = gate.Names(cfg)
+    covered = [gate.story(e.get("title", ""), names, e.get("entity", ""), e.get("slug", ""), e.get("focus", ""), e.get("sources", [])) for e in log[-400:]]
+    candidates = []
     for batch_dir in batches:
         for brief in sorted(batch_dir.glob("*.json")):
             article = f"articles/{batch_dir.name}-{brief.stem}.md"
-            if article in seen or (ROOT / article).exists():
+            data = json.loads(brief.read_text())
+            if article in seen or (ROOT / article).exists():  # written before (any status): its stories count as covered
+                covered += [cluster_stories.keys(st, names, data.get("celebrity", "")) for st in data.get("stories", [])]
                 continue
-            if not outlets.worth_writing(json.loads(brief.read_text()), cfg):
-                waiting += 1  # one outlet only: it waits for a second one (a later run adds outlets to the brief) until it leaves the window
-                continue
-            add(batch_dir, brief, article)
+            candidates.append(((batch_dir, brief), data))
+    merged_dir = ROOT / "briefs-merged"
+    keep = set()
+    plans = cluster_stories.plan([(f"{b.name}/{p.name}", d) for (b, p), d in candidates], covered, names)
+    merged_out = 0
+    for (batch_dir, brief), data in candidates:
+        article = f"articles/{batch_dir.name}-{brief.stem}.md"
+        merged = plans[f"{batch_dir.name}/{brief.name}"]
+        if merged is None:
+            waiting += 1  # its stories are covered by an article or a post, or belong to an event another brief writes
+            continue
+        if not outlets.worth_writing(merged, cfg):
+            waiting += 1  # one outlet only: it waits for a second one (a later run adds outlets to the brief) until it leaves the window
+            continue
+        path = brief
+        if merged["stories"] != data["stories"]:  # events merged from several people: the writer gets the merged brief, with every outlet
+            path = merged_dir / batch_dir.name / brief.name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps(merged, indent=2, ensure_ascii=False))
+            merged_out += 1
+        keep.add(path)
+        it = item(batch_dir, path, article, merged)
+        queue.append(it)
+        seen.add(article)
+    for old in merged_dir.glob("*/*.json") if merged_dir.exists() else []:  # merged briefs of batches that left the window are removed
+        if old.parent.name not in {b.name for b in batches}:
+            old.unlink()
+    if merged_out:
+        print(f"{merged_out} brief(s) merged across people (one event, one article)", file=sys.stderr)
 
     up = cfg.get("updates", {})
     if up.get("enabled") and all_batches:

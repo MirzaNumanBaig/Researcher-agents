@@ -51,6 +51,7 @@ def run(extra_front="", featured=55, media_fails=False):
         (root / "articles").mkdir()
         (root / "config.json").write_text("{}")
         (root / "agents" / "publish_wordpress.py").write_text((REPO / "agents" / "publish_wordpress.py").read_text())
+        (root / "agents" / "publish_gate.py").write_text((REPO / "agents" / "publish_gate.py").read_text())
         (root / "articles" / "a.md").write_text(ARTICLE % extra_front)
         env = dict(os.environ, WP_URL=f"http://127.0.0.1:{server.server_port}", WP_USER="u", WP_APP_PASSWORD="p")
         subprocess.run([sys.executable, str(root / "agents" / "publish_wordpress.py")], env=env, capture_output=True, text=True)

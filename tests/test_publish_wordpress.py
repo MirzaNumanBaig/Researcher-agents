@@ -11,7 +11,8 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
 REPO = Path(__file__).resolve().parent.parent
-ARTICLE = '---\ntitle: "Test"\nstatus: approved\nwp_status: draft\ntags: ["Zz Late Tag", "Brand New"]\ncategories: ["News"]\n---\n\nHello **world**.\n'
+ARTICLE = ('---\ntitle: "Test"\nstatus: approved\nwp_status: draft\npermalink: "test-story"\ntags: ["Zz Late Tag", "Brand New"]\ncategories: ["News"]\n'
+           'sources:\n  - "https://one.test/news/a-long-story-path"\n  - "https://two.test/news/another-long-story-path"\n---\n\nHello **world**. ' + "More real content here. " * 160 + "\n")
 
 
 class Mock(BaseHTTPRequestHandler):
@@ -19,6 +20,7 @@ class Mock(BaseHTTPRequestHandler):
     tags["Zz Late Tag"] = 500
     posts = []
     reject_taxonomy = False
+    down = False  # every read fails: the gate must fail closed
 
     def log_message(self, *a):
         pass
@@ -32,6 +34,8 @@ class Mock(BaseHTTPRequestHandler):
         self.wfile.write(json.dumps(body).encode())
 
     def do_GET(self):
+        if self.down and "/posts" in self.path:
+            return self.send(500, {"code": "down"})
         u = urlparse(self.path)
         q = parse_qs(u.query)
         if u.path.endswith("/tags"):
@@ -56,8 +60,8 @@ class Mock(BaseHTTPRequestHandler):
         self.send(201, {"id": 77, "link": "https://example.test/?p=77"})
 
 
-def run_publisher(reject_taxonomy):
-    Mock.posts, Mock.reject_taxonomy = [], reject_taxonomy
+def run_publisher(reject_taxonomy, log=None, down=False):
+    Mock.posts, Mock.reject_taxonomy, Mock.down = [], reject_taxonomy, down
     server = HTTPServer(("127.0.0.1", 0), Mock)
     threading.Thread(target=server.serve_forever, daemon=True).start()
     with tempfile.TemporaryDirectory() as tmp:
@@ -66,10 +70,14 @@ def run_publisher(reject_taxonomy):
         (root / "articles").mkdir()
         (root / "config.json").write_text("{}")
         (root / "agents" / "publish_wordpress.py").write_text((REPO / "agents" / "publish_wordpress.py").read_text())
+        (root / "agents" / "publish_gate.py").write_text((REPO / "agents" / "publish_gate.py").read_text())
+        (root / "data").mkdir()
+        (root / "data" / "published.json").write_text(json.dumps({"posts": log or []}))
         (root / "articles" / "a.md").write_text(ARTICLE)
         env = dict(os.environ, WP_URL=f"http://127.0.0.1:{server.server_port}", WP_USER="u", WP_APP_PASSWORD="p")
         res = subprocess.run([sys.executable, str(root / "agents" / "publish_wordpress.py")], env=env, capture_output=True, text=True)
         out = (root / "articles" / "a.md").read_text()
+        Mock.log = json.loads((root / "data" / "published.json").read_text())["posts"]
     server.shutdown()
     return res, out
 
@@ -85,6 +93,24 @@ class PublishTests(unittest.TestCase):
         res, out = run_publisher(True)
         self.assertIn("status: sent", out)
         self.assertNotIn("tags", Mock.posts[0])
+
+
+    def test_published_post_is_added_to_the_log(self):
+        res, out = run_publisher(False)
+        self.assertEqual([(e["wp_id"], e["slug"]) for e in Mock.log], [(77, "test-story")])
+        self.assertIn("one.test/news/a-long-story-path", Mock.log[0]["sources"][0])
+
+    def test_story_already_in_the_log_is_not_sent_again(self):
+        seen = {"slug": "other", "title": "Other", "entity": "", "sources": ["https://www.one.test/news/a-long-story-path/?utm=1"], "wp_id": 5, "time": "2026-12-18T00:00:00Z"}
+        res, out = run_publisher(False, log=[seen])
+        self.assertEqual(Mock.posts, [])  # nothing created
+        self.assertIn("status: skipped", out)
+        self.assertIn("publish gate rule 4", out)
+
+    def test_nothing_is_sent_when_the_site_cannot_be_read(self):
+        res, out = run_publisher(False, down=True)
+        self.assertEqual(Mock.posts, [])
+        self.assertIn("status: approved", out)  # kept for the next run
 
 
 if __name__ == "__main__":
