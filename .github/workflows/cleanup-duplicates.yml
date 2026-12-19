@@ -16,6 +16,10 @@ on:
         description: "Apply to at most this many posts (try 3 first; empty = all)"
         type: string
         default: ""
+      redirects_done:
+        description: "The 301s already exist (made in the admin browser): only verify them, then trash"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: {group: wordpress, cancel-in-progress: false}
@@ -28,7 +32,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: python -m unittest tests.test_publish_gate
-      - run: python agents/cleanup_duplicates.py ${{ inputs.apply && '--apply' || '' }} ${{ inputs.only_high && '--only-high' || '' }} ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
+      - run: python agents/cleanup_duplicates.py ${{ inputs.apply && '--apply' || '' }} ${{ inputs.only_high && '--only-high' || '' }} ${{ inputs.redirects_done && '--redirects-done' || '' }} ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
         env:
           WP_URL: ${{ secrets.WP_URL }}
           WP_USER: ${{ secrets.WP_USER }}

@@ -323,6 +323,12 @@ class Cleanup(unittest.TestCase):
             Mock.firewall = False
         self.assertEqual(sorted(int(c[1].split("/posts/")[1]) for c in Mock.calls if c[0] == "DELETE" and "/posts/" in c[1]), [2, 3, 4])
 
+    def test_redirects_done_elsewhere_are_verified_not_assumed(self):
+        res, rows = run_cleanup("--apply", "--redirects-done", creds=True)  # no redirect exists in the mock: nothing may be trashed
+        self.assertEqual([c for c in Mock.calls if c[0] == "DELETE" and "/posts/" in c[1]], [])
+        self.assertFalse(any(c[0] == "POST" and c[1].endswith("updateRedirection") for c in Mock.calls))
+        self.assertNotEqual(res.returncode, 0)
+
     def test_a_post_is_not_trashed_when_its_301_does_not_answer(self):
         res, rows = run_cleanup("--apply", creds=True, redirect_works=False)
         self.assertEqual([c for c in Mock.calls if c[0] == "DELETE" and "/posts/" in c[1]], [])  # no confirmed redirect, nothing trashed
