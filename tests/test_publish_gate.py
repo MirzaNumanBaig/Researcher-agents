@@ -87,6 +87,15 @@ class GateRules(unittest.TestCase):
         site = FakeSite([wp_post(7, "Kylie Minogue announces new album in March", "kylie-new-album")])
         self.assertTrue(gate(site).can_publish(post("Kylie Minogue open to a stadium tour", "kylie-stadium")).ok)
 
+    def test_real_dec18_headlines_are_caught(self):  # titles of the repeats that were live on moduscarry.com
+        for first, second in [("Kylie Minogue: a first stadium tour would be ‘amazing’", "Kylie Minogue says a stadium tour ‘would be amazing’"),
+                              ("Stallone gets DeMille Award at Golden Eve, airing 5 January", "Stallone, 80, gets Golden Globes DeMille Award: ‘I’ll blow it’"),
+                              ("Denis Villeneuve calls Nathan Fielder a ‘terrifying’ Bond villain", "Nathan Fielder pitched as Bond villain to Denis Villeneuve"),
+                              ("Denis Villeneuve and Lance Oppenheim gush over Robert Pattinson", "Villeneuve and Oppenheim swap Robert Pattinson stories")]:
+            site = FakeSite([wp_post(1, first, "first-post")])
+            names = g.Names({"celebrities": ["Kylie Minogue", "Sylvester Stallone", "Robert Pattinson", "Denis Villeneuve"]})
+            self.assertTrue(g.same_story(g.story(first, names), g.story(second, names)), (first, second))
+
     def test_rule3_other_celebrity_same_event(self):  # Ray Gunn under Sam Rockwell and under Scarlett Johansson
         site = FakeSite([wp_post(5, "Sam Rockwell leads Ray Gunn on Netflix, Johansson calls songs daunting", "sam-rockwell-ray-gunn")])
         d = gate(site).can_publish(post("Scarlett Johansson Says Singing in Ray Gunn Was Daunting", "scarlett-ray-gunn", celebrity="Scarlett Johansson"))
@@ -221,6 +230,8 @@ POSTS = [
 
 class Mock(BaseHTTPRequestHandler):
     calls = []
+    redirected = {}
+    redirect_works = True
 
     def log_message(self, *a):
         pass
@@ -230,17 +241,29 @@ class Mock(BaseHTTPRequestHandler):
         self.send_header("Content-Type", "application/json")
         for k, v in (headers or {}).items():
             self.send_header(k, v)
-        self.end_headers()
-        self.wfile.write(json.dumps(body).encode())
+        self.end_headers()  # links name the mock itself, so the cleanup's redirect check fetches the mock
+        self.wfile.write(json.dumps(body).replace("http://site.test", f"http://127.0.0.1:{self.server.server_port}").encode())
 
     def do_GET(self):
         Mock.calls.append(("GET", self.path))
+        if not self.path.startswith("/wp-json"):  # a public page: 301 once Rank Math has the redirect (the mock remembers it)
+            slug = self.path.strip("/")
+            if slug in Mock.redirected and Mock.redirect_works:
+                self.send_response(301)
+                self.send_header("Location", Mock.redirected[slug])
+                self.end_headers()
+                return
+            return self.respond(200, {})
         q = parse_qs(urlparse(self.path).query)
         page = int(q.get("page", ["1"])[0])
         self.respond(200, POSTS[(page - 1) * 50:page * 50], {"X-WP-TotalPages": "1", "X-WP-Total": str(len(POSTS))})
 
     def do_POST(self):
-        Mock.calls.append(("POST", self.path, json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))) or b"{}")))
+        body = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))) or b"{}")
+        Mock.calls.append(("POST", self.path, body))
+        if self.path.endswith("updateRedirection"):
+            old = next(p for p in POSTS if p["id"] == body["objectID"])
+            Mock.redirected[old["slug"]] = body["redirectionUrl"]
         self.respond(200, {})
 
     def do_DELETE(self):
@@ -248,8 +271,8 @@ class Mock(BaseHTTPRequestHandler):
         self.respond(200, {})
 
 
-def run_cleanup(*args, creds=False):
-    Mock.calls = []
+def run_cleanup(*args, creds=False, redirect_works=True):
+    Mock.calls, Mock.redirected, Mock.redirect_works = [], {}, redirect_works
     server = HTTPServer(("127.0.0.1", 0), Mock)
     threading.Thread(target=server.serve_forever, daemon=True).start()
     with tempfile.TemporaryDirectory() as tmp:
@@ -285,9 +308,15 @@ class Cleanup(unittest.TestCase):
         self.assertFalse(any("force=true" in c[1] for c in Mock.calls if c[0] == "DELETE"))  # Trash, never a permanent delete
         redirects = [c[2] for c in Mock.calls if c[0] == "POST" and c[1].endswith("updateRedirection")]
         self.assertEqual({r["objectID"] for r in redirects}, {2, 3, 4})
-        self.assertTrue(all(r["redirectionUrl"] == "http://site.test/kylie-stadium-tour/" and r["redirectionType"] == "301" for r in redirects))
+        self.assertTrue(all(r["redirectionUrl"].endswith("/kylie-stadium-tour/") and r["redirectionType"] == "301" for r in redirects))
         first_delete = next(i for i, c in enumerate(Mock.calls) if c[0] == "DELETE" and "/posts/" in c[1])
         self.assertTrue(any(c[0] == "POST" for c in Mock.calls[:first_delete]))  # redirect first
+
+    def test_a_post_is_not_trashed_when_its_301_does_not_answer(self):
+        res, rows = run_cleanup("--apply", creds=True, redirect_works=False)
+        self.assertEqual([c for c in Mock.calls if c[0] == "DELETE" and "/posts/" in c[1]], [])  # no confirmed redirect, nothing trashed
+        self.assertNotEqual(res.returncode, 0)
+        self.assertIn("NOT trashed", res.stderr)
 
 
 if __name__ == "__main__":

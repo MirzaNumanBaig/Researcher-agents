@@ -157,12 +157,14 @@ def apply(site, dup_groups, groups_all, only_high=False):
             if d["id"] in kept_ids or d["id"] == k["id"]:
                 problems.append(f"#{d['id']} is a kept post: not touched")
                 continue
-            try:  # redirect first (while the post still has its address), then Trash
+            try:  # the 301 first, while the post still has its address; the post goes to Trash ONLY once the live URL really answers 301 to the kept post
                 api_post(site, "rankmath/v1/updateRedirection", {"objectID": d["id"], "objectType": "post", "hasRedirect": True, "redirectionUrl": k["url"], "redirectionType": "301"})
+                if not redirect_ok(d["url"], k["url"]):
+                    problems.append(f"#{d['id']}: the 301 to #{k['id']} is not answering, so the post was NOT trashed (check Rank Math > Redirections)")
+                    continue
                 api_post(site, f"wp/v2/posts/{d['id']}", None, method="DELETE")  # no force=true: moves to Trash, WordPress keeps it 30 days
-                ok = redirect_ok(d["url"], k["url"])
-                done.append((d["id"], k["id"], ok))
-                print(f"trashed #{d['id']} -> 301 to #{k['id']}" + ("" if ok else "  (301 NOT confirmed: check Rank Math > Redirections)"))
+                done.append((d["id"], k["id"], True))
+                print(f"trashed #{d['id']} -> 301 to #{k['id']} confirmed")
             except Exception as e:
                 problems.append(f"#{d['id']}: {e}")
     log = g.load_log()
