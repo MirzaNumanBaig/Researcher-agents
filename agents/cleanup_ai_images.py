@@ -62,10 +62,7 @@ def main():
         print("redirection routes:", json.dumps(route(), indent=1))
         return
     if a.mode == "redirects":
-        routes = route()
-        if not routes:
-            sys.exit("No Rank Math redirection route found: stop, do not delete anything")
-        base = next((r for r in routes if r.rstrip("/").endswith("/redirections")), routes[0]).strip("/")
+        base = "rankmath/v1/updateRedirection"  # found by probe mode
         for r in [r for r in dele if redirect_of(r["url"])[0] != 301][:a.limit]:
             path = "/" + r["url"].split("//", 1)[1].split("/", 1)[1]
             body = {"objectID": int(r["wp_id"]), "objectType": "post", "hasRedirect": True, "redirectionID": "",
