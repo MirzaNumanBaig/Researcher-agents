@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-19T01:10:30+00:00",
+ "updated": "2026-12-19T01:53:49+00:00",
  "terms": [
+  {
+   "term": "nz vs aus",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 10000,
+   "news": [
+    {
+     "title": "Live: Head eyeing another Adelaide Oval ton as Aussies resume on day three",
+     "url": "https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "Adelaide Test 2026 day three LIVE updates: Australia v NZ scores, time, teams, wickets, how to watch",
+     "url": "https://www.watoday.com.au/sport/cricket/adelaide-test-day-three-live-updates-travis-head-chases-a-century-steve-smith-just-chases-runs-for-australia-20261219-p61noq.html?post=p5bmqy",
+     "source": "WAtoday"
+    },
+    {
+     "title": "Head, Smith scrap to lay perfect foundation for Aussies",
+     "url": "https://www.cricket.com.au/news/4625563/match-report-australia-v-new-zealand-day-two-second-test-test-series-stats-highlights-latest-news-travis-head-steve-smith-classic-catch-latham-drop",
+     "source": "cricket.com.au"
+    }
+   ]
+  },
   {
    "term": "dune 3",
    "countries": [
@@ -26,50 +50,74 @@
    ]
   },
   {
-   "term": "cyber attacks australia",
+   "term": "new england vs vancouver",
    "countries": [
-    "Australia"
+    "Canada"
    ],
-   "traffic": 1000,
+   "traffic": 10000,
    "news": [
     {
-     "title": "Kmart and AMP hit by cyber attack as Aussies told to stock up",
-     "url": "https://www.couriermail.com.au/technology/online/woolworths-reveals-statebystate-grocery-shortages-as-cyber-attack-disrupts-nationwide-supply-chain/live-coverage/040d27f074873994a5e2ffa4fb4bb833",
-     "source": "The Courier Mail"
+     "title": "MLS Cup: Vancouver Whitecaps v New England Revolution – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score",
+     "source": "The Guardian"
     },
     {
-     "title": "Coles says 'shop early' for Christmas this year as US markets soar — as it happened",
-     "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+     "title": "MLS Cup final a big boost for local businesses",
+     "url": "https://www.ctvnews.ca/vancouver/video/2026/12/19/mls-cup-final-a-big-boost-for-local-businesses/",
+     "source": "CTV News"
     },
     {
-     "title": "18 December - Update on Woolworths Services in Australia",
-     "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/18-December-Update-on-Woolworths-Services-Australia.html",
-     "source": "Woolworths Group"
+     "title": "Sold-out stadium, fan march, ticket woes: World Cup déjà vu for Vancouver’s MLS final",
+     "url": "https://globalnews.ca/news/12198089/vancouver-whitecaps-mls-cup-final-preview/",
+     "source": "Global News"
     }
    ]
   },
   {
-   "term": "isobella perrie sullivan",
+   "term": "crimean peninsula",
    "countries": [
-    "UK"
+    "Australia"
    ],
-   "traffic": 1000,
+   "traffic": 2000,
    "news": [
     {
-     "title": "Isobella Perrie Sullivan: Law student charged with being member of IRA",
-     "url": "https://www.bbc.co.uk/news/articles/cq0747n8ypnpo",
+     "title": "Ukraine targets Crimean bridge one week before Christmas ceasefire",
+     "url": "https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "Ukraine hits key bridge, urges extended truce",
+     "url": "https://www.canberratimes.com.au/story/9412165/ukraine-hits-key-bridge-urges-extended-truce/",
+     "source": "The Canberra Times"
+    },
+    {
+     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+     "url": "https://www.bbc.com/news/articles/cvglrr7804rro",
      "source": "BBC"
+    }
+   ]
+  },
+  {
+   "term": "dronning mary af danmark",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Kunne lige anes på kongehusets billeder: Dronning Mary i \"hjemmesko\" med stor krystaldetalje og glimtende frynser",
+     "url": "https://www.billedbladet.dk/kongelige/danmark/kunne-lige-anes-paa-kongehusets-billeder-dronning-mary-i-hjemmesko-med-stor",
+     "source": "BILLED-BLADET"
     },
     {
-     "title": "Law student on explosives charge faces trial for IRA membership",
-     "url": "https://www.irishtimes.com/crime-law/courts/2026/12/18/law-student-on-explosives-charge-faces-trial-for-ira-membership/",
-     "source": "The Irish Times"
+     "title": "Ser tilbage på bemærkelsesværdigt år: Dronning Mary nævner to højdepunkter",
+     "url": "https://www.billedbladet.dk/kongelige/danmark/ser-tilbage-paa-bemaerkelsesvaerdigt-aar-dronning-mary-naevner-hoejdepunkter",
+     "source": "BILLED-BLADET"
     },
     {
-     "title": "Law student on explosive charge accused of IRA membership",
-     "url": "https://www.rte.ie/news/courts/2026/1218/1603444-isobel-perrie-sullivan/",
-     "source": "RTE.ie"
+     "title": "Mary: 'Jeg er dybt taknemmelig'",
+     "url": "https://www.kendte.dk/de-kongelige/mary-er-dybt-taknemmelig/2563605",
+     "source": "Kendte.dk"
     }
    ]
   },
@@ -100,67 +148,115 @@
      "source": "VG"
     },
     {
-     "title": "– På vei til norsk toppklubb",
-     "url": "https://www.united.no/nyheter/pa-vei-til-norsk-toppklubb/1479827",
-     "source": "United - forsiden"
-    },
-    {
      "title": "Hevder Tom Cleverley kan bli Rosenborg-trener",
      "url": "https://www.tv2.no/sport/hevder-tom-cleverley-kan-bli-rosenborg-trener/19550612/",
      "source": "TV 2"
+    },
+    {
+     "title": "– På vei til norsk toppklubb",
+     "url": "https://www.united.no/nyheter/pa-vei-til-norsk-toppklubb/1479827",
+     "source": "United - forsiden"
     }
    ]
   },
   {
-   "term": "stephen curry",
+   "term": "norge frankrig håndbold",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "18/12 20:20 | EM håndbold: Norge-Frankrig,semifinale",
+     "url": "https://www.tvguide.dk/programmer/tv2/2026-12-18/20:20/em-handbold-norge-frankrig-semifinale",
+     "source": "https://www.tvguide.dk"
+    },
+    {
+     "title": "En trup til guld, en trænergerning og kultur der spænder ben",
+     "url": "https://europamester.dk/en-trup-til-guld-en-traenergerning-og-kultur-der-spaender-ben/",
+     "source": "Europamester"
+    },
+    {
+     "title": "Vanvittigt semifinaledrama: Norge smed sejren væk i ekstrem gyser",
+     "url": "https://migogesbjerg.dk/vanvittigt-semifinaledrama-norge-smed-sejren-vaek-i-ekstrem-gyser/",
+     "source": "MigogEsbjerg"
+    }
+   ]
+  },
+  {
+   "term": "canada bank warning",
    "countries": [
     "Canada"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "Warriors' Curry, Green questionable vs. Raptors",
-     "url": "https://www.sportsnet.ca/nba/article/warriors-curry-green-questionable-vs-raptors/",
-     "source": "Sportsnet.ca"
+     "title": "Macklem says payment systems could go down for days: ‘Be prepared’",
+     "url": "https://globalnews.ca/news/12198880/tiff-macklem-canada-banking-system-cyberattack-risk/",
+     "source": "Global News"
     },
     {
-     "title": "Steph Curry Addresses Injury Absence After Warriors’ Loss to Pacers",
-     "url": "https://ca.sports.yahoo.com/news/steph-curry-addresses-injury-absence-140205499.html",
-     "source": "Yahoo"
+     "title": "Bank of Canada Chief Urges Cash Holdings Amid Cyber Attack Risks",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/bank-of-canada-chief-urges-cash-holdings-amid-cyber-attack-risks",
+     "source": "Bloomberg"
     },
     {
-     "title": "Warriors and Pacers await answers on injuries to star players Stephen Curry and Tyrese Haliburton",
-     "url": "https://www.thestar.com/sports/basketball/stephen-curry-to-miss-warriors-game-in-indiana-with-elbow-injury-but-tyrese-haliburton-will-play/article_bf20a35f-0101-5d21-b1e0-648598935bef.html",
-     "source": "Toronto Star"
+     "title": "Financial stability in the age of AI",
+     "url": "https://www.bankofcanada.ca/2026/12/financial-stability-in-the-age-of-ai/",
+     "source": "Bank of Canada"
     }
    ]
   },
   {
-   "term": "spurs vs bulls",
+   "term": "harry grant nrl future",
    "countries": [
     "Australia"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Keys to the Game | Spurs vs. Bulls | Friday, Dec. 18, 2026",
-     "url": "https://www.kens5.com/video/news/live_stream/keys-to-the-game-spurs-vs-bulls-friday-dec-18-2026/273-8fb4376a-b98e-457f-8544-9ec2aa164f96",
-     "source": "kens5.com"
+     "title": "Grant truth after young gun's early exit; twist as new team set to sign Knights star",
+     "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/herbie-farnworth-roosters-broncos-dolphins-jack-bostock-lehi-hopoate-dragons-bulldogs/14zxgm0k8hdbe1o1xdhtsyy76s",
+     "source": "Fox Sports"
     },
     {
-     "title": "Revisiting The Bulls' Heartbreaking Loss To The Spurs Ahead Of Friday's Rematch",
-     "url": "https://roundtable.io/sports/nba/bulls/game-day/revisiting-the-bulls-heartbreaking-loss-to-the-spurs-ahead-of-fridays-rematch",
-     "source": "roundtable.io"
+     "title": "Titans players buying into hype around Grant as $5m deal looms",
+     "url": "https://www.nine.com.au/sport/nrl/news-harry-grant-contract-gold-coast-titans-update-player-reaction-melbourne-storm-20261219-p61no4.html",
+     "source": "Nine.com.au"
     },
     {
-     "title": "Can Bulls Avoid DOOMSDAY Against The Spurs?",
-     "url": "https://www.kgw.com/video/sports/locked-on/lo-chicago/bulls-show/can-bulls-avoid-doomsday-against-the-spurs/535-d4839bb1-5eba-4c12-9062-3105ca56d5a2",
-     "source": "KGW"
+     "title": "Grant set to quit Storm as Titans close in on greatest signing coup",
+     "url": "https://www.theaustralian.com.au/sport/nrl/harry-grant-poised-to-reject-melbourne-storm-extension-sign-with-gold-coast-titans-from-2028/news-story/ffb34fd9fbf4d5003ebdc1c24d5d7afd",
+     "source": "The Australian"
     }
    ]
   },
   {
-   "term": "hornets vs thunder",
+   "term": "harry meghan miss king charles",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Harry, Meghan land in US after near miss with King during visit to late Queen’s tomb",
+     "url": "https://www.news24.com.au/lifestyle/celebrity-life/prince-harry-and-meghan-markle-land-in-us-after-missing-out-on-meeting-king-charles-during-visit-to-windsor-castle-to-pay-respects-to-late-queen-elizabeth/news-story/a19f3dd65e1b1eb33700465071fa9c76",
+     "source": "News24"
+    },
+    {
+     "title": "Prince Harry and Meghan Markle make secret visit to late Queen's tomb with Archie and Lilibet - but miss King Charles",
+     "url": "https://www.hellomagazine.com/royalty/941635/prince-harry-meghan-markle-visit-queen-tomb-archie-lilibet-exclusive/",
+     "source": "HELLO!"
+    },
+    {
+     "title": "Meghan Markle and Prince Harry Bring Kids to Wedding Venue, Queen’s Burial Site",
+     "url": "https://people.com/meghan-markle-prince-harry-bring-kids-wedding-venue-visit-queen-elizabeth-burial-site-do-not-see-king-charles-12389808",
+     "source": "People.com"
+    }
+   ]
+  },
+  {
+   "term": "timberwolves vs lakers",
    "countries": [
     "Australia",
     "UK"
@@ -168,19 +264,68 @@
    "traffic": 500,
    "news": [
     {
-     "title": "What channel is Thunder vs Hornets on TV tonight? Time, NBA schedule, injury report",
-     "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/18/thunder-hornets-channel-tonight-nba-games-live-time-tv-schedule-streaming/93291024007/",
-     "source": "The Oklahoman"
+     "title": "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
+     "url": "https://www.espn.com.au/fantasy/basketball/story/_/id/50817835/fantasy-basketball-tips-nba-betting-picks-today",
+     "source": "ESPN"
     },
     {
-     "title": "Thunder's Alex Caruso: Ruled out for Friday",
-     "url": "https://www.cbssports.com/fantasy/basketball/news/thunders-alex-caruso-ruled-out-for-friday-544206/",
-     "source": "CBS Sports"
+     "title": "Game Preview #29: Wolves vs Lakers Discussion Thread",
+     "url": "https://www.canishoopus.com/timberwolves-game-previews/73130/nba-discussion-los-angeles-lakers-luka-doncic-jaden-mcdaniels",
+     "source": "Canis Hoopus"
     },
     {
-     "title": "Hornets Have a Big Decision to Make With Coby White and Kon Knueppel Out",
-     "url": "https://www.si.com/nba/hornets/onsi/hornets-have-a-big-decision-to-make-with-coby-white-and-kon-knueppel-out",
-     "source": "Sports Illustrated"
+     "title": "Timberwolves ready for rematch with Luka Doncic, Lakers",
+     "url": "https://www.reuters.com/sports/basketball/timberwolves-ready-rematch-with-luka-doncic-lakers--flm-2026-12-18/",
+     "source": "Reuters"
+    }
+   ]
+  },
+  {
+   "term": "chi mcbride",
+   "countries": [
+    "Australia",
+    "UK"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "‘Hawaii Five-0’ Star Chi McBride’s Cause of Death Revealed (Exclusive)",
+     "url": "https://people.com/chi-mcbride-cause-of-death-revealed-12300392",
+     "source": "People.com"
+    },
+    {
+     "title": "‘Hawaii Five-O’ Star Chi McBride’s Cause Of Death Revealed",
+     "url": "https://deadline.com/2026/12/chi-mcbride-cause-of-death-hawaii-five-o-1237254744/",
+     "source": "Deadline"
+    },
+    {
+     "title": "'Hawaii Five-0' Star Chi McBride's Cause of Death Revealed",
+     "url": "https://www.tmz.com/2026/12/18/chi-mcbride-cause-of-death/",
+     "source": "TMZ"
+    }
+   ]
+  },
+  {
+   "term": "uber",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Southsea dad named among the best Uber drivers in the UK",
+     "url": "https://www.bbc.co.uk/news/articles/cr15eepz1qyqo",
+     "source": "BBC"
+    },
+    {
+     "title": "Edinburgh Uber driver named among UK’s best after completing 72,000 five-star trips",
+     "url": "https://www.edinburghnews.scotsman.com/news/edinburgh-uber-driver-aftab-khan-uk-driver-hall-of-fame-9504218",
+     "source": "Edinburgh News"
+    },
+    {
+     "title": "Local Uber driver who quit job to care for his sick daughter nominated for Driver Hall of Fame",
+     "url": "https://www.portsmouth.co.uk/news/people/southsea-uber-driver-nominated-for-driver-hall-of-fame-9504741",
+     "source": "Portsmouth News"
     }
    ]
   },
@@ -205,6 +350,30 @@
      "title": "EuroMillions results and numbers: National Lottery draw tonight, December 18",
      "url": "https://www.thesun.co.uk/news/41430226/euromillions-results-national-lottery-draw-december-18-2026/",
      "source": "The Sun"
+    }
+   ]
+  },
+  {
+   "term": "bayern münchen mot werder bremen tabeller",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Bundesliga highlights: Bayern Munich 2-0 Werder Bremen",
+     "url": "https://www.bbc.com/sport/football/videos/cr4gngwy0l24o",
+     "source": "BBC"
+    },
+    {
+     "title": "Match Awards from Bayern Munich’s 2-0 win against Werder Bremen",
+     "url": "https://www.bavarianfootballworks.com/bayern-munich-match-awards/296136/match-awards-player-ratings-bayern-munich-2-0-win-werder-bremen-bundesliga-tom-bischof",
+     "source": "Bavarian Football Works"
+    },
+    {
+     "title": "Preview: Bayern Munich vs Werder Bremen - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/bayern-munich/preview/bayern-vs-werder-bremen-prediction-team-news-lineups_611321.html",
+     "source": "Sports Mole"
     }
    ]
   },
@@ -293,38 +462,14 @@
      "source": "WELT"
     },
     {
-     "title": "Schwan­ge­re WM-​Heldin ent­las­sen: Eine kras­se Dis­kri­mi­nie­rung",
-     "url": "https://www.rheinpfalz.de/sport_artikel,-schwangere-wm-heldin-entlassen-eine-krasse-diskriminierung-_arid,5959523.html",
+     "title": "Schwan­ge­re Hand­bal­le­rin ent­las­sen: Eine kras­se Dis­kri­mi­nie­rung",
+     "url": "https://www.rheinpfalz.de/sport_artikel,-schwangere-handballerin-entlassen-eine-krasse-diskriminierung-_arid,5959523.html",
      "source": "Die Rheinpfalz"
     },
     {
      "title": "Gaugisch zu Fall Maidhof: Vereinbarkeit \"muss Standard sein\"",
      "url": "https://www.eurosport.de/handball/gaugisch-zu-fall-maidhof-vereinbarkeit-muss-standard-sein_sto23365653/story.shtml",
      "source": "Eurosport"
-    }
-   ]
-  },
-  {
-   "term": "norge frankrig håndbold",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Frankrig slår Norge i vildt drama og er i EM-finalen",
-     "url": "https://sport.tv2.dk/live/haandbold/2026-12-18-frankrig-slaar-norge-i-vildt-drama-og-er-i-em-finalen",
-     "source": "tv2.dk"
-    },
-    {
-     "title": "Norge og Frankrig i forlænget spilletid",
-     "url": "https://sport.tv2.dk/live/haandbold/2026-12-18-norge-og-frankrig-i-forlaenget-spilletid",
-     "source": "tv2.dk"
-    },
-    {
-     "title": "18/12 21:10 | EM håndbold: Norge-Frankrig,semifinale",
-     "url": "https://www.tvguide.dk/programmer/tv2/2026-12-18/21:10/em-handbold-norge-frankrig-semifinale",
-     "source": "https://www.tvguide.dk"
     }
    ]
   },
@@ -370,154 +515,105 @@
      "source": "Goal.com"
     },
     {
-     "title": "\"Viele Höhen und wenige Tiefen!\" Kompany korrigiert die Reporterfrage",
-     "url": "https://www.spox.com/fussball/news/viele-hoehen-und-wenige-tiefen-kompany-korrigiert-die-reporterfrage/bltca657d26a576e000",
-     "source": "SPOX"
+     "title": "Mit Offensivzauber aus der Krise! Bayern-Star macht den Gegner nass",
+     "url": "https://onefootball.com/de/news/mit-offensivzauber-aus-der-krise-bayern-star-macht-den-gegner-nass-43987528",
+     "source": "OneFootball"
     }
    ]
   },
   {
-   "term": "chi mcbride",
+   "term": "tsn",
    "countries": [
-    "Australia",
-    "UK"
+    "Canada"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
-     "title": "'Hawaii Five-0' Star Chi McBride's Cause of Death Revealed",
-     "url": "https://www.tmz.com/2026/12/18/chi-mcbride-cause-of-death/",
-     "source": "TMZ"
+     "title": "Lottery corporations sue gambling company bet365, saying it operates in some provinces illegally",
+     "url": "https://www.cbc.ca/news/canada/manitoba/provincial-lottery-corporations-sue-bet365-9.7464822",
+     "source": "CBC"
     },
     {
-     "title": "Chi McBride cause of death revealed, and it’s a warning",
-     "url": "https://rollingout.com/2026/12/18/chi-mcbride-cause-of-death-revealed/",
-     "source": "Rolling Out"
+     "title": "MLL, other provincial lottery corporations sue online gambling company, TSN",
+     "url": "https://www.winnipegfreepress.com/featured/2026/12/16/mll-other-provincial-lottery-corporations-sue-online-gambling-company-tsn",
+     "source": "Winnipeg Free Press"
     },
     {
-     "title": "‘Hawaii Five-O’ Star Chi McBride’s Cause Of Death Revealed",
-     "url": "https://deadline.com/2026/12/chi-mcbride-cause-of-death-hawaii-five-o-1237254744/",
-     "source": "Deadline"
+     "title": "Canadian Lotteries Sue Bet365, TSN Over 'Illegal' Gambling",
+     "url": "https://www.canadiangamingbusiness.com/2026/12/16/lotteries-sue-bet365-tsn/",
+     "source": "Canadian Gaming Business"
     }
    ]
   },
   {
-   "term": "pistons vs cavaliers",
+   "term": "stephen curry",
    "countries": [
     "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Cavs at Pistons: Preview, how to watch, odds, and injury report",
-     "url": "https://www.fearthesword.com/cavs-injury-report/55625/cavs-at-pistons-preview-how-to-watch-odds-and-injury-report",
-     "source": "Fear The Sword"
-    },
-    {
-     "title": "Detroit Pistons vs Cleveland Cavaliers Prediction on 12/18/2026 - NBA Betting Tips & Pick",
-     "url": "https://knup.com/sports/nba/predictions/detroit-pistons-vs-cleveland-cavaliers-prediction-betting-tips-12-18-2026/",
-     "source": "knup.com"
-    },
-    {
-     "title": "Detroit Pistons Injury Report: Paul Reed, Javonte Green OUT vs. Cavaliers",
-     "url": "https://sports.yahoo.com/nba/articles/detroit-pistons-injury-report-paul-194205069.html",
+     "title": "Injury updates: Draymond Green out, De’Anthony Melton & Steph Curry questionable",
+     "url": "https://sports.yahoo.com/nba/articles/injury-updates-draymond-green-anthony-185605249.html",
      "source": "Yahoo Sports"
+    },
+    {
+     "title": "Warriors Announce Steph Curry's Playing Status for Friday's Raptors Game",
+     "url": "https://www.si.com/nba/warriors/onsi/warriors-announce-steph-curry-s-playing-status-for-friday-s-raptors-game-01ma5rbz67m2",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "Western Notes: Draymond, Bassey, Doncic, Bailey, Pullin",
+     "url": "https://www.hoopsrumors.com/2026/12/western-notes-draymond-bassey-doncic-bailey-pullin.html",
+     "source": "Hoops Rumors"
     }
    ]
   },
   {
-   "term": "celtics vs jazz",
+   "term": "grizzlies vs rockets",
    "countries": [
     "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Jazz at Celtics preview: Can Boston add to its winning streak?",
-     "url": "https://www.bostonglobe.com/2026/12/18/sports/celtics-jazz-preview-december-18/",
-     "source": "The Boston Globe"
-    },
-    {
-     "title": "Utah Jazz (7-21) at Boston Celtics (19-8) Game #28 12/18/26",
-     "url": "https://www.celticsblog.com/boston-celtics-game-previews/152697/utah-jazz-7-21-at-boston-celtics-19-8-game-28-12-18-26",
-     "source": "CelticsBlog"
-    },
-    {
-     "title": "NBA Predictions for Celtics vs Jazz, Grizzlies vs Rockets, More (Friday, Dec. 18)",
-     "url": "https://www.actionnetwork.com/nba/nba-predictions-for-celtics-vs-jazz-grizzlies-vs-rockets-more-friday-dec-18",
-     "source": "Action Network"
-    }
-   ]
-  },
-  {
-   "term": "wizards vs knicks",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "New York Knicks vs Washington Wizards Prediction, Picks & Odds | NBA Friday",
-     "url": "https://www.sportsgambler.com/betting-tips/basketball/new-york-knicks-vs-washington-wizards-prediction-odds-6019978/",
+     "title": "Houston Rockets vs Memphis Grizzlies Prediction, Picks & Odds | NBA Friday",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/houston-rockets-vs-memphis-grizzlies-prediction-odds-6019946/",
      "source": "Sportsgambler"
     },
     {
-     "title": "NBA picks today: Best bets and predictions for every game | 18 December 2026",
-     "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--18-december-2026_611431.html",
-     "source": "Sports Mole"
+     "title": "Rockets vs. Grizzlies Injury Report: 5 Players Ruled Out",
+     "url": "https://sports.yahoo.com/nba/articles/rockets-vs-grizzlies-injury-report-231129194.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "Knicks vs Wizards Game Notes | December 18, 2026",
-     "url": "https://www.nba.com/knicks/news/knicks-vs-wizards-game-notes-december-18-2026",
-     "source": "NBA.com"
+     "title": "NBA Betting: Houston Rockets Season Long Handicapping 12/18/2026 vs Memphis Grizzlies",
+     "url": "https://www.docsports.com/2026/nba-betting-houston-rockets-season-long-handicapping-12-18-2026-vs-memphis-grizzlies.html",
+     "source": "Doc's Sports"
     }
    ]
   },
   {
-   "term": "violent night 2",
+   "term": "heat vs clippers",
    "countries": [
-    "UK"
+    "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "David Harbour’s Very R-Rated Christmas Sequel Officially Removed From 1,360 Theaters",
-     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/david-harbour-very-r-rated-084335875.html",
-     "source": "Yahoo"
+     "title": "Los Angeles Clippers @ Miami Heat Odds",
+     "url": "https://sportsbook.fanduel.com/basketball/nba/los-angeles-clippers-@-miami-heat-36443921",
+     "source": "FanDuel Sportsbook"
     },
     {
-     "title": "'Violent Night': Season's Beatings, by Kurt Loder",
-     "url": "https://www.creators.com/read/screener/12/26/violent-night-seasons-beatings-4fac3",
-     "source": "Creators Syndicate"
+     "title": "Davion Mitchell (hamstring) ruled out Friday",
+     "url": "https://www.fantasypros.com/nba/news/627731/davion-mitchell-hamstring-ruled-out-friday.php",
+     "source": "FantasyPros"
     },
     {
-     "title": "Atticus’ AMC Alert: December",
-     "url": "https://sbpress.com/2026/12/atticus-amc-alert-december/",
-     "source": "The Stony Brook Press"
-    }
-   ]
-  },
-  {
-   "term": "jason momoa",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Where Did Jason Momoa Get a Carhartt Birkin?",
-     "url": "https://www.gq.com/story/jason-momoa-carhartt-birkin-bag",
-     "source": "GQ"
-    },
-    {
-     "title": "Jason Momoa Carries Carhartt Birkin-Style Tote in NYC",
-     "url": "https://socialitelife.com/jason-momoa-carhartt-birkin-tote-nyc/",
-     "source": "Socialite Life"
-    },
-    {
-     "title": "Jason Momoa Carries Custom Carhartt Birkin Bags in New York",
-     "url": "https://demokratis.co.id/en/momoa-carhartt-birkin-bags",
-     "source": "Demokratis.co.id"
+     "title": "Mitchell, Larsson & Gordon' status ahead of Heat-Clippers: Injuries, Odds, Starters & How to Watch",
+     "url": "https://www.si.com/nba/heat/onsi/mitchell-larsson-gordon-status-ahead-of-heat-clippers-injuries-odds-starters-how-to-watch-01ma5pxpsk7k",
+     "source": "Sports Illustrated"
     }
    ]
   },
@@ -543,30 +639,6 @@
      "title": "Mangione får dommen i dag",
      "url": "https://www.altaposten.no/norgeogverden/n/4EzWM9/mangione-faar-dommen-i-dag",
      "source": "altaposten.no"
-    }
-   ]
-  },
-  {
-   "term": "bayern münchen mot werder bremen tabeller",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Bayern 2-0 Bremen (Dec 18, 2026) Game Analysis",
-     "url": "https://www.espn.com/soccer/report/_/gameId/401884700",
-     "source": "ESPN"
-    },
-    {
-     "title": "Match Awards from Bayern Munich’s 2-0 win against Werder Bremen",
-     "url": "https://www.bavarianfootballworks.com/bayern-munich-match-awards/296136/match-awards-player-ratings-bayern-munich-2-0-win-werder-bremen-bundesliga-tom-bischof",
-     "source": "Bavarian Football Works"
-    },
-    {
-     "title": "Bayern Munich 2-0 Werder Bremen: Luis Diaz among goalscorers as Bayern end 2026 with victory",
-     "url": "https://www.bbc.com/sport/football/live/c6vg2y8v72vyt",
-     "source": "BBC"
     }
    ]
   },
@@ -609,54 +681,6 @@
    ]
   },
   {
-   "term": "henny reistad",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "EM i håndbold – dag 14",
-     "url": "https://sport.tv2.dk/live/haandbold/2026-12-16-em-i-haandbold-dag-14",
-     "source": "tv2.dk"
-    },
-    {
-     "title": "Danmark i absurd situation: 'Kæmpe ydmygelse' | Håndbold | Sport",
-     "url": "https://www.bt.dk/haandbold/danmark-i-absurd-situation-kaempe-ydmygelse?gaa_at=eafs&gaa_n=AWgc1ePolEWa8XGmuvCmCx5ObyXwhYyMXDvoeJnMNHqLlW7sXcAok0PTbBqy&gaa_ts=6b25dad9&gaa_sig=zasRvwADAIV9m7dmJWeM2KGOGxRFkb2kq39eQp4hzfE88JdqDUQRaqIZNZnx4bQaRwkR-IpK3tbgD43NAW3cNw%3D%3D",
-     "source": "B.T."
-    },
-    {
-     "title": "Kristina Jørgensen peger på vigtig grund til at kæmpe videre ved EM",
-     "url": "https://europamester.dk/kristina-joergensen-peger-paa-vigtig-grund-til-at-kaempe-videre-ved-em/",
-     "source": "Europamester"
-    }
-   ]
-  },
-  {
-   "term": "håndbold em",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Begge hold i tårer efter voldsomt EM-drama | EM i håndbold",
-     "url": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Elver ønsker to spillere tillykke – Danmark sikrer fordel",
-     "url": "https://sport.tv2.dk/live/haandbold/2026-12-05-danmark-banker-vaertsnation-sikrer-stor-fordel?entry=53f53b80-f244-421e-97bd-06ed473308f2",
-     "source": "tv2.dk"
-    },
-    {
-     "title": "Landstræner bider mærke i dansk fokus fra start til slut",
-     "url": "https://midtjyllandsavis.dk/artikel/5bd4d077-6343-4c61-b7fa-bcd8b976964c",
-     "source": "Midtjyllands Avis"
-    }
-   ]
-  },
-  {
    "term": "mission impossible",
    "countries": [
     "Denmark"
@@ -681,141 +705,98 @@
    ]
   },
   {
-   "term": "vancouver canucks news",
+   "term": "sofie bæk",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "En helt anden kamp venter mod Holland, mener landstræner",
+     "url": "https://sport.tv2.dk/live/haandbold/2026-12-18-em-i-haandbold-dag-16/en-helt-anden-kamp-venter-mod-holland-mener-landstraener?entry=91adf1b2-270c-4c6f-b3cd-a36f55f78547",
+     "source": "tv2.dk"
+    },
+    {
+     "title": "Skuffelsen over misset semifinale overskygger sejr",
+     "url": "https://www.dr.dk/sporten/haandbold/em/reels/skuffelsen-over-misset-semifinale-overskygger-sejr",
+     "source": "dr.dk"
+    },
+    {
+     "title": "B.T.s dom: Efter grim dansk sejr - fyringssnakken bør stadig buldre! | Håndbold | Sport",
+     "url": "https://www.bt.dk/haandbold/bts-dom-efter-grim-dansk-sejr-fyringssnakken-boer-stadig-buldre?gaa_at=eafs&gaa_n=AWgc1eM8H40GYMQxILP7F0jlM_nL4LA8on6glJ5D1H-cuhwkRr2LXsE-EFse&gaa_ts=6b25e730&gaa_sig=xTsj6r2Ml26qREyZre15wYxVRzpi79cosJqEkMwBsapFflxlxZZ0uyiAgUY2EuLEqENYIw9UoAG1CW0puRUjmA%3D%3D",
+     "source": "B.T."
+    }
+   ]
+  },
+  {
+   "term": "hurricanes vs avalanche",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Canucks give injury updates on Pettersson, DeBrusk",
-     "url": "https://www.sportsnet.ca/nhl/article/canucks-give-injury-updates-on-pettersson-debrusk/",
-     "source": "Sportsnet.ca"
+     "title": "Hurricanes at Avalanche projected lineups",
+     "url": "https://www.nhl.com/news/carolina-hurricanes-colorado-avalanche-game-preview-december-18-2026",
+     "source": "NHL.com"
     },
     {
-     "title": "Canucks: Elias Pettersson’s injury delivers psychological, competitive blow",
-     "url": "https://vancouversun.com/sports/hockey/vancouver-canucks/canucks-elias-pettersson-injury-delivers-competitive-blow/",
-     "source": "Vancouver Sun"
-    },
-    {
-     "title": "Canucks F Pettersson leaves game after head-first collision",
-     "url": "https://www.tsn.ca/nhl/article/canucks-f-pettersson-leaves-game-after-head-first-collision/",
+     "title": "Strength in Numbers: Could Hurricanes-Avalanche be a Stanley Cup final preview?",
+     "url": "https://www.tsn.ca/betting/video/2026/12/19/strength-in-numbers-could-hurricanes-avalanche-be-a-stanley-cup-final-preview/",
      "source": "TSN"
+    },
+    {
+     "title": "Carolina Hurricanes vs Colorado Avalanche Prediction, Picks & Odds | 18 Dec 2026",
+     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/carolina-hurricanes-vs-colorado-avalanche-prediction-odds-2026-12-18/",
+     "source": "Sportsgambler"
     }
    ]
   },
   {
-   "term": "survivor",
+   "term": "sabres de buffalo",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "'Survivor 51' winner Sharonda Cox made history. How will she spend her $1 million",
-     "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/survivor-51-winner-sharonda-cox-interview/93283401007/",
-     "source": "USA Today"
+     "title": "Deuxième période | Canadien 2 – Sabres 0",
+     "url": "https://www.lapresse.ca/sports/hockey/2026-12-18/deuxieme-periode/canadien-2-sabres-0.php",
+     "source": "La Presse"
     },
     {
-     "title": "‘Survivor 51’ finale recap: A dominant performance for the ages",
-     "url": "https://ew.com/survivor-51-finale-recap-episode-13-dominant-performance-for-the-ages-12385704",
-     "source": "Entertainment Weekly"
+     "title": "Deuxième période | Canadien 0 – Sabres 0",
+     "url": "https://www.lapresse.ca/sports/hockey/2026-12-18/deuxieme-periode/canadien-0-sabres-0.php",
+     "source": "La Presse"
     },
     {
-     "title": "Survivor 51's Jelly Loblack Breaks Down Finale's 'Drawn-Out Humiliation Ritual' And 'Poetic' Ending",
-     "url": "https://www.tvline.com/2349981/survivor-51-episode-13-jelly-loblack-finale-exit-interview/",
-     "source": "TVLine"
+     "title": "Direct à RDS : excellente première de Dobes à Buffalo",
+     "url": "https://www.rds.ca/hockey/canadiens/article/avant-match-des-19-h-a-rds-le-ch-veut-enchainer-contre-les-sabres/",
+     "source": "RDS"
     }
    ]
   },
   {
-   "term": "new zealand vs australia",
+   "term": "rockets vs grizzlies",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Travis Head in rare air in Adelaide but little separates Australia and New Zealand",
-     "url": "https://www.theguardian.com/sport/2026/dec/18/australia-new-zealand-travis-head-second-test-day-two-report",
-     "source": "The Guardian"
+     "title": "Rockets vs. Grizzlies Injury Report: 5 Players Ruled Out",
+     "url": "https://sports.yahoo.com/nba/articles/rockets-vs-grizzlies-injury-report-231129194.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "Nathan Smith and Travis Head leave Adelaide Test evenly poised",
-     "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-report",
-     "source": "Cricinfo"
+     "title": "Houston Rockets at Memphis Grizzlies odds, picks and predictions",
+     "url": "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/18/rockets-at-grizzlies-odds-picks-and-predictions/93281896007/",
+     "source": "Sportsbook Wire"
     },
     {
-     "title": "Duffy and Smith lift New Zealand to 384 with a key eighth-wicket stand in 2nd cricket test",
-     "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/17/steve-smith-takes-a-diving-catch-as-starc-strikes-early-on-day-2-against-new-zealand",
-     "source": "Winnipeg Free Press"
-    }
-   ]
-  },
-  {
-   "term": "tage thompson",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Tage Thompson scores on a breakaway in OT and Sabres beat Flames 4-3 after blowing late lead",
-     "url": "https://www.thecanadianpressnews.ca/sports/tage-thompson-scores-on-a-breakaway-in-ot-and-sabres-beat-flames-4-3-after/article_392dd9e1-20f0-5e11-ab39-61d14c63825b.html",
-     "source": "thecanadianpressnews.ca"
-    },
-    {
-     "title": "Buffalo Sabres vs. Calgary Flames - Lineups, Injury Updates, And Game Notes",
-     "url": "https://ca.sports.yahoo.com/news/buffalo-sabres-vs-calgary-flames-163410300.html",
-     "source": "Yahoo"
-    }
-   ]
-  },
-  {
-   "term": "scott bessent",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony",
-     "url": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Trump economic adviser: Lutnick ‘spoke truthfully for himself’",
-     "url": "https://thehill.com/homenews/administration/6291849-hassett-defends-lutnick-testimony/",
-     "source": "The Hill"
-    },
-    {
-     "title": "Trump’s Nvidia problem grows as Senate seeks more Cabinet testimony",
-     "url": "https://www.washingtonpost.com/politics/2026/12/18/senate-seeks-more-cabinet-testimony-trump-nvidia-problem-grows/",
-     "source": "The Washington Post"
-    }
-   ]
-  },
-  {
-   "term": "multiple major lottery wins canada",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Calgary man wins second lottery in 2026, claiming $20M prize in Lotto 6-49 draw",
-     "url": "https://www.ctvnews.ca/calgary/article/calgary-man-wins-second-lottery-in-2026-claiming-20m-prize-in-lotto-6-49-draw/",
-     "source": "CTV News"
-    },
-    {
-     "title": "Canadian man scores a second massive lottery win in seven months",
-     "url": "https://dailyhive.com/canada/lottery-winner-jeff-m-alberta",
-     "source": "Daily Hive"
-    },
-    {
-     "title": "Repeat luck of the draw for $20-million Calgary lotto winner",
-     "url": "https://calgaryherald.com/news/calgary-man-20-million-lotto-649-winner/",
-     "source": "Calgary Herald"
+     "title": "Grizzlies look to continue surge behind Coward vs. Durant's Rockets: Preview, Starters, Injuries, How to Watch",
+     "url": "https://www.si.com/nba/grizzlies/onsi/grizzlies-look-to-continue-surge-behind-coward-vs-durant-s-rockets-preview-starters-injuries-how-to-watch-01ma5rby8sfv",
+     "source": "Sports Illustrated"
     }
    ]
   },
@@ -844,122 +825,122 @@
    ]
   },
   {
-   "term": "geneviève bujold",
+   "term": "state pension",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Iconic, Beloved Canadian Actress Geneviève Bujold Passes",
-     "url": "https://www.prnewswire.com/news-releases/iconic-beloved-canadian-actress-genevieve-bujold-passes-302971859.html",
-     "source": "PR Newswire"
+     "title": "Why the state pension increase in 2027 will be lower than it should be",
+     "url": "https://www.independent.co.uk/bulletin/news/2027-state-pension-increase-error-uk-b3104585.html",
+     "source": "The Independent"
     },
     {
-     "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-     "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-     "source": "The Guardian"
+     "title": "Why pensioners could be short-changed in 2027",
+     "url": "https://www.thetimes.com/money/pensions/article/pensioners-underpaid-next-year-2027-data-error-5b85nqwj8",
+     "source": "The Times"
     },
     {
-     "title": "Genevieve Bujold, Star of ‘Dead Ringers,’ ‘Coma,’ Dies at 84",
-     "url": "https://variety.com/2026/film/news/genevieve-bujold-dead-coma-dead-ringers-1236978982/",
-     "source": "Variety"
+     "title": "Joint ONS and HMRC statement on issue with data feed into IDBR",
+     "url": "https://blog.ons.gov.uk/2026/12/15/joint-ons-and-hmrc-statement-on-issue-with-data-feed-into-idbr/",
+     "source": "Office for National Statistics"
     }
    ]
   },
   {
-   "term": "jon jones",
+   "term": "spurs vs bulls",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Jon Jones reveals how he lost ‘beautiful gift of being a really awesome fighter’",
-     "url": "https://www.mmafighting.com/ufc/526945/jon-jones-laments-having-to-retire-god-gave-me-a-beautiful-gift-of-being-a-really-awesome-fighter-and-then-he-just-cut-it-off",
-     "source": "MMA Fighting"
+     "title": "Chicago Bulls vs San Antonio Spurs Prediction, Picks & Odds | NBA Friday",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/chicago-bulls-vs-san-antonio-spurs-prediction-odds-6019945/",
+     "source": "Sportsgambler"
     },
     {
-     "title": "Jon Jones reveals extent of arthritis issues keeping him from fighting: ‘I could barely stand up’",
-     "url": "https://www.mmamania.com/ufc-news/492944/jon-jones-reveals-extent-of-arthritis-issues-keeping-him-from-fighting-i-could-barely-stand-up",
-     "source": "MMA Mania"
+     "title": "San Antonio plays Chicago, looks for 7th straight home win",
+     "url": "https://www.foxsports.com/articles/nba/san-antonio-plays-chicago-looks-for-7th-straight-home-win",
+     "source": "FOX Sports"
     },
     {
-     "title": "UFC Legend Jon Jones Gives Cringeworthy Comeback Status Update",
-     "url": "https://www.si.com/fannation/mma/news/ufc-legend-jon-jones-gives-cringeworthy-comeback-status-update",
-     "source": "Sports Illustrated"
+     "title": "Spurs-Bulls injury report: Wemby and Harper are clear, Harris and Kornet return, and Wilson stays out",
+     "url": "https://airalamo.com/spurs-bulls-injury-report-wemby-and-harper-are-clear-harris-and-kornet-return-and-wilson-stays-out",
+     "source": "Air Alamo"
     }
    ]
   },
   {
-   "term": "celine dion",
+   "term": "loki",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Céline Dion Celebrates 32nd Wedding Anniversary with Late Husband René Angélil",
-     "url": "https://people.com/celine-dion-celebrates-32nd-wedding-anniversary-with-husband-rene-angelil-12392771",
-     "source": "People.com"
+     "title": "What Happens To Loki In Avengers: Doomsday?",
+     "url": "https://www.slashfilm.com/2349844/avengers-doomsday-loki-death-explained/",
+     "source": "SlashFilm"
     },
     {
-     "title": "Celine Dion shares rare photo with her three sons on bittersweet anniversary: 'A new chapter is unfolding'",
-     "url": "https://www.hellomagazine.com/us/941647/celine-dion-rare-photo-sons-bittersweet-anniversary/",
-     "source": "HELLO!"
+     "title": "‘Avengers: Doomsday’ Just Made This MCU Time-Travel Sci-Fi Series Required Viewing",
+     "url": "https://collider.com/avengers-doomsday-loki-disney-plus-time-travel-sci-fi-required-viewing/",
+     "source": "Collider"
     },
     {
-     "title": "The Sweetest Photos of Céline Dion and Her 3 Sons René-Charles, and Twins Nelson and Eddy",
-     "url": "https://www.yahoo.com/entertainment/celebrity/articles/sweetest-photos-c-line-dion-120200042.html",
+     "title": "Marvel Pulled an Infinity War Trick with the Most Important Death in Avengers: Doomsday",
+     "url": "https://comicbook.com/marvel/feature/marvel-pulled-an-infinity-war-trick-with-the-most-important-death-in-avengers-doomsday/",
+     "source": "ComicBook.com"
+    }
+   ]
+  },
+  {
+   "term": "celtics vs jazz",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Utah Jazz vs Boston Celtics Prediction, Picks & Odds | NBA Friday",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/utah-jazz-vs-boston-celtics-prediction-odds-6019942/",
+     "source": "Sportsgambler"
+    },
+    {
+     "title": "12/18 Game Preview: Jazz at Celtics",
+     "url": "https://celtics.com/news/gamepreview-20261218-utabos",
+     "source": "NBA.com"
+    },
+    {
+     "title": "Celtics Won't Face No. 2 Overall Draft Pick In Friday's Matchup Against Jazz",
+     "url": "https://ca.sports.yahoo.com/news/celtics-wont-face-no-2-201456712.html",
      "source": "Yahoo"
     }
    ]
   },
   {
-   "term": "madison brooks",
+   "term": "hornets vs thunder",
    "countries": [
     "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Man acquitted in late LSU student’s alleged rape, found guilty of video voyeurism",
-     "url": "https://www.foxnews.com/us/man-acquitted-late-lsu-student-alleged-rape-found-guilty-video-voyeurism",
-     "source": "Fox News"
+     "title": "Oklahoma City Thunder vs Charlotte Hornets Prediction, Picks & Odds | NBA Friday",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/oklahoma-city-thunder-vs-charlotte-hornets-prediction-odds-6019949/",
+     "source": "Sportsgambler"
     },
     {
-     "title": "‘She has her dignity back’: Madison Brooks’ mother speaks out after Casen Carver verdict",
-     "url": "https://www.wafb.com/video/2026/12/18/she-has-her-dignity-back-madison-brooks-mother-speaks-out-after-casen-carver-verdict/",
-     "source": "WAFB"
+     "title": "Coby White's injury opens the door Christian Anderson has been waiting for",
+     "url": "https://swarmandsting.com/coby-white-s-injury-opens-door-christian-anderson-waiting",
+     "source": "Swarm and Sting"
     },
     {
-     "title": "Defense rests as verdict nears after Day 9 of Casen Carver trial",
-     "url": "https://www.wbrz.com/news/defense-rests-as-casen-carver-trial-nears-verdict/",
-     "source": "WBRZ"
-    }
-   ]
-  },
-  {
-   "term": "andrew scott",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "A Master Class in Reckoning With Death",
-     "url": "https://www.theatlantic.com/culture/2026/12/elsinore-andrew-scott-hamlet-analysis/689816/",
-     "source": "The Atlantic"
-    },
-    {
-     "title": "‘Elsinore’ Script: Read The Screenplay By Stephen Beresford",
-     "url": "https://deadline.com/2026/12/elsinore-script-read-the-screenplay-stephen-beresford-1237252065/",
-     "source": "Deadline"
-    },
-    {
-     "title": "To Thine Own Sappy Self Be True",
-     "url": "https://www.34st.com/article/2026/12/elsinore-review-andrew-scott-hamlet-zoe-belknap",
-     "source": "34th Street Magazine"
+     "title": "Alex Caruso Out Dec. 18 Against Hornets Due To Ankle Injury",
+     "url": "https://www.fanduel.com/research/nba/player-news/injuries/alex-caruso-out-december-18-2026-against-hornets-ankle",
+     "source": "FanDuel"
     }
    ]
   },
@@ -1013,81 +994,105 @@
      "source": "Sky Sport"
     },
     {
-     "title": "Pavard a DAZN : \"Lecce squadra dura, dobbiamo imporre il gioco\"",
-     "url": "https://www.fcinternews.it/focus/pavard-i-dazn-i-lecce-squadra-dura-dobbiamo-imporre-gioco-1025810",
-     "source": "FC Inter News"
+     "title": "Lecce, Veiga: \"La vittoria in casa ci manca, vogliamo dare una gioia ai tifosi\"",
+     "url": "https://www.tuttomercatoweb.com/serie-a/lecce-vittoria-casa-manca-gioia-tifosi-2305126",
+     "source": "TUTTOmercatoWEB"
     }
    ]
   },
   {
-   "term": "tennis",
+   "term": "nocturne episodes",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Alcaraz wins 2026 Stefan Edberg Sportsmanship Award",
-     "url": "https://www.atptour.com/en/news/alcaraz-atp-awards-2026-stefan-edberg-sportsmanship",
-     "source": "ATP Tour"
+     "title": "Nocturne can’t even make twin killers and a mine escape fun",
+     "url": "https://www.avclub.com/nocturne-recap-season-1-episode-9-reunion",
+     "source": "A.V. Club"
     },
     {
-     "title": "Carlos Alcaraz joins Roger Federer and Rafael Nadal in exclusive club after receiving ATP award",
-     "url": "https://www.thetennisgazette.com/news/carlos-alcaraz-joins-roger-federer-and-rafael-nadal-in-exclusive-club-after-receiving-atp-award/",
-     "source": "The Tennis Gazette"
+     "title": "Nocturne season 1 episode 9 recap: Escaping the Walters",
+     "url": "https://showsnob.com/nocturne-season-1-episode-9-recap",
+     "source": "Show Snob"
     },
     {
-     "title": "Carlos Alcaraz honored again at ATP Awards as Rafa Jódar wins his first award",
-     "url": "https://www.mundodeportivo.com/en/20261218/1004264769/carlos-alcaraz-honored-again-at-atp-awards-as-rafa-jodar-wins-his-first-award.html",
-     "source": "Mundo Deportivo"
+     "title": "Walter Escaped Prison?! The Manhunt Just Went Full Survival Mode",
+     "url": "https://www.mcgoo.com.au/walter-escaped-prison-the-manhunt-just-went-full-survival-mode/",
+     "source": "www.mcgoo.com.au"
     }
    ]
   },
   {
-   "term": "ray gunn cast",
+   "term": "william, prince de galles",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "‘Ray Gunn’ Review: Welcome to the Future",
-     "url": "https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html",
-     "source": "The New York Times"
+     "title": "Sans Harry ni Kate, le prince William dit secrètement adieu à son ancienne nounou adorée en l’église Saint-Paul de Knightsbridge",
+     "url": "https://www.gala.fr/royautes/sans-harry-ni-kate-le-prince-william-dit-secretement-adieu-a-son-ancienne-nounou-adoree-en-l-eglise-saint-paul-de-knightsbridge-20261218",
+     "source": "Gala"
     },
     {
-     "title": "Scarlett Johansson's New Netflix Sci-Fi Action Movie Is Near-Perfect on Rotten Tomatoes",
-     "url": "https://movieweb.com/ray-gunn-scarlett-johansson-rotten-tomatoes-audience-score/",
-     "source": "MovieWeb"
+     "title": "Le prince William assiste discrètement à une cérémonie commémorative en l'honneur de son ancienne nounou : y a-t-il croisé son frère, le prince Harry",
+     "url": "https://www.voici.fr/royaute/le-prince-william-assiste-discretement-a-une-ceremonie-commemorative-en-l-honneur-de-son-ancienne-nounou-y-a-t-il-croise-son-frere-le-prince-harry-832842",
+     "source": "Voici"
     },
     {
-     "title": "Vancouver animation studio helps bring Brad Bird’s Ray Gunn to life",
-     "url": "https://vancouversun.com/arts-life/vancouver-animation-studio-brad-bird-ray-gunn/",
-     "source": "Vancouver Sun"
+     "title": "Prince William en deuil : cet adieu secret à une figure marquante de son enfance loin de Kate et du prince Harry",
+     "url": "https://www.closermag.fr/royautes/prince-william-en-deuil-cet-adieu-secret-a-une-figure-marquante-de-son-enfance-loin-de-kate-et-du-prince-harry-3675606",
+     "source": "Closer"
     }
    ]
   },
   {
-   "term": "road rage",
+   "term": "rds hockey",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Victim of road rage shooting ‘struggled’ with ‘psychological challenges,’ family says",
-     "url": "https://www.nbcnews.com/news/us-news/victim-road-rage-shooting-struggled-psychological-challenges-rcna614977",
-     "source": "NBC News"
+     "title": "Sous écoute : Caufield",
+     "url": "https://www.nhl.com/fr/canadiens/video/sous-ecoute-caufield-6409811186112",
+     "source": "NHL.com"
     },
     {
-     "title": "‘I’m Going to Kill You’: Dashcam Video Captures Slain Driver’s Rage",
-     "url": "https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html",
-     "source": "The New York Times"
+     "title": "Canadien 5 – Blue Jackets 2 | Convaincant dans la simplicité",
+     "url": "https://www.lapresse.ca/sports/hockey/2026-12-12/canadien-5-blue-jackets-2/convaincant-dans-la-simplicite.php",
+     "source": "La Presse"
     },
     {
-     "title": "Family of Olivia Kim Quinn call for charges against off-duty CBP officer who shot her",
-     "url": "https://www.theguardian.com/us-news/2026/dec/18/olivia-kim-quinn-family-cbp",
-     "source": "The Guardian"
+     "title": "Le premier trio | «On a joué le match le plus solide à domicile depuis plus d’un an» -Waite",
+     "url": "https://www.985fm.ca/audio/822471/on-a-joue-le-match-le-plus-solide-a-domicile-depuis-plus-d-un-an-waite",
+     "source": "98.5 Montréal"
+    }
+   ]
+  },
+  {
+   "term": "suns vs bucks",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Phoenix Suns vs Milwaukee Bucks Prediction, Picks & Odds | NBA Friday",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/phoenix-suns-vs-milwaukee-bucks-prediction-odds-6019944/",
+     "source": "Sportsgambler"
+    },
+    {
+     "title": "Full show: Arizona Cardinals general manager Monti Ossenfort joins the show and can Devin Booker keep up his great stretch for the Phoenix Suns against the Milwaukee Bucks",
+     "url": "https://arizonasports.com/watch/full-show-arizona-cardinals-general-manager-monti-ossenfort-joins-the-show-and-can-devin-booker-keep-up-his-great-stretch-for-the-phoenix-suns-against-the-milwaukee-bucks/01a28b29-08e0-800a-d6f9-92d08d6be88b",
+     "source": "Arizona Sports"
+    },
+    {
+     "title": "Suns vs Bucks LIVE, Score Updates, Stats and NBA Play-by-Play (37-32)",
+     "url": "https://www.vavel.com/en-us/nba/2026/12/18/1284333-suns-vs-bucks-live-score-updates-stats-and-nba-play-by-play.html",
+     "source": "VAVEL.com"
     }
    ]
   }
