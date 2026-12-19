@@ -149,11 +149,14 @@ def redirect_ok(old_url, kept_url):
 def apply(site, dup_groups, groups_all, only_high=False):
     kept_ids = {grp["kept"]["id"] for grp in groups_all}
     done, problems = [], []
+    stop = False
     for grp in dup_groups:
+        if stop:
+            break
         k = grp["kept"]
         for d, _, conf in grp["dups"]:
-            if only_high and conf != "high":
-                continue
+            if only_high and not all(c == "high" for _, _, c in grp["dups"]):
+                continue  # --only-high = the groups the report marks high, as a whole
             if d["id"] in kept_ids or d["id"] == k["id"]:
                 problems.append(f"#{d['id']} is a kept post: not touched")
                 continue
@@ -165,6 +168,12 @@ def apply(site, dup_groups, groups_all, only_high=False):
                 api_post(site, f"wp/v2/posts/{d['id']}", None, method="DELETE")  # no force=true: moves to Trash, WordPress keeps it 30 days
                 done.append((d["id"], k["id"], True))
                 print(f"trashed #{d['id']} -> 301 to #{k['id']} confirmed")
+            except urllib.error.HTTPError as e:
+                problems.append(f"#{d['id']}: HTTP {e.code} {e.read()[:300].decode('utf-8', 'replace')}")
+                if e.code in (401, 403):  # the same refusal would repeat for every post: stop after the first
+                    problems.append("stopped: the site refuses the redirect call. In Rank Math > Dashboard, switch the Redirections module on; the user needs the rank_math_redirections capability")
+                    stop = True
+                    break
             except Exception as e:
                 problems.append(f"#{d['id']}: {e}")
     log = g.load_log()
