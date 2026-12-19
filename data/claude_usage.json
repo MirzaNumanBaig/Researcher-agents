@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T07:37:36+00:00",
-   "batch": "2026-11-25 17:00",
-   "celebrity": "Rachel McAdams",
-   "article": "2026-11-25-17-00-rachel-mcadams.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3897,
-   "cache_read_tokens": 120296,
-   "cache_write_tokens": 26680,
-   "turns": 7,
-   "seconds": 27,
-   "cost_usd": 0.1579
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T07:39:29+00:00",
    "batch": "2026-11-25 17:00",
    "celebrity": "Renate Reinsve",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 4,
    "cost_usd": 0.0904
+  },
+  {
+   "date": "2026-12-19",
+   "time": "2026-12-19T07:29:02+00:00",
+   "batch": "2026-12-19 15:00",
+   "celebrity": "Jacob Elordi",
+   "article": "2026-12-19-15-00-jacob-elordi.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 3397,
+   "cache_read_tokens": 114358,
+   "cache_write_tokens": 26609,
+   "turns": 4,
+   "seconds": 29,
+   "cost_usd": 0.1652
   }
  ]
 }
