@@ -1,0 +1,50 @@
+{
+  "batch": "2026-12-20 00:00",
+  "celebrity": "Johnny Flynn",
+  "stories": [
+    {
+      "title": "johnny flynn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qZnloakIyMEJVMjVYekJiMFYxQmFYUThwNm50VnpoZHVQTmFzQ01fVXJITGhXV2tzZ2N3UEduZG5wUG41aU1RTHZ3TzFPLWVNa3QxUXdnRjR5U2xnYkM4Sg?oc=5",
+      "published": "2026-12-19T07:00:43+00:00",
+      "outlets": [
+        {
+          "source": "HuffPost UK",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qZnloakIyMEJVMjVYekJiMFYxQmFYUThwNm50VnpoZHVQTmFzQ01fVXJITGhXV2tzZ2N3UEduZG5wUG41aU1RTHZ3TzFPLWVNa3QxUXdnRjR5U2xnYkM4Sg?oc=5",
+          "article_url": "https://www.huffingtonpost.co.uk/news/johnny-flynn/",
+          "image": ""
+        }
+      ],
+      "image": "",
+      "image_source": ""
+    }
+  ],
+  "film_facts": [
+    {
+      "title": "Elsinore",
+      "release": "2026-09-04",
+      "director": [
+        "Simon Stone"
+      ],
+      "cast": [
+        "Andrew Scott",
+        "Olivia Colman",
+        "Billie Piper",
+        "Johnny Flynn",
+        "Luke Thompson"
+      ],
+      "budget_usd": 263660,
+      "box_office_usd": 263660,
+      "scope": "Indie / low budget",
+      "verdict": "Grossed $264k",
+      "gross_vs_budget": 1.0,
+      "rotten_tomatoes": "87%",
+      "metacritic": "73/100 from 32 critics",
+      "critics_consensus": null,
+      "critics_overview": "Initial reviews following the film's Telluride and TIFF premieres broadly and unanimously praised Scott's \"role of a lifetime\" performance as Charleson. The film itself was also praised as affecting and moving.",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q137722359",
+        "wikipedia": "https://en.wikipedia.org/wiki/Elsinore_(film)"
+      }
+    }
+  ]
+}
