@@ -68,7 +68,9 @@ def main():
         base = next((r for r in routes if r.rstrip("/").endswith("/redirections")), routes[0]).strip("/")
         for r in [r for r in dele if redirect_of(r["url"])[0] != 301][:a.limit]:
             path = "/" + r["url"].split("//", 1)[1].split("/", 1)[1]
-            body = {"id": 0, "sources": [{"ignore": "", "pattern": path.strip("/"), "comparison": "exact"}], "url_to": r["redirect_to"], "header_code": 301, "status": "active"}
+            body = {"objectID": int(r["wp_id"]), "objectType": "post", "hasRedirect": True, "redirectionID": "",
+                    "redirectionUrl": r["redirect_to"], "redirectionType": "301",
+                    "url_to": r["redirect_to"], "header_code": 301}
             print(r["wp_id"], path, "->", r["redirect_to"])
             if a.apply:
                 print("  ", call("POST", base, body))
