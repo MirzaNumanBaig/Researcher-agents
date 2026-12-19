@@ -185,9 +185,11 @@ def apply(site, dup_groups, groups_all, only_high=False):
                 done.append((d["id"], k["id"], True))
                 print(f"trashed #{d['id']} -> 301 to #{k['id']} confirmed")
             except urllib.error.HTTPError as e:
-                problems.append(f"#{d['id']}: HTTP {e.code} {re.sub(r"<[^>]+>", " ", e.read().decode('utf-8', 'replace'))[:200]}")
+                body = e.read().decode("utf-8", "replace")
+                title = re.search(r"<title>(.*?)</title>", body, re.S)
+                problems.append(f"#{d['id']}: HTTP {e.code} server={e.headers.get('server')} {title.group(1) if title else re.sub(r'<[^>]+>', ' ', body)[:150]}")
                 if e.code in (401, 403):  # the same refusal would repeat for every post: stop after the first
-                    problems.append("stopped: the site refuses the redirect call. In Rank Math > Dashboard, switch the Redirections module on; the user needs the rank_math_redirections capability")
+                    problems.append("stopped: the redirect call was refused (401/403). If the answer is an HTML 'Access Denied' page it is the hosting firewall, not WordPress: run the 'Probe the site firewall' workflow")
                     stop = True
                     break
             except Exception as e:
