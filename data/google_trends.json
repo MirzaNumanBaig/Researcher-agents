@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-19T07:13:24+00:00",
+ "updated": "2026-12-19T07:26:01+00:00",
  "terms": [
   {
-   "term": "a-league",
+   "term": "weather",
    "countries": [
-    "Australia"
+    "UK"
    ],
-   "traffic": 5000,
+   "traffic": 20000,
    "news": [
     {
-     "title": "Sydney vs Perth Glory: A-League Men stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cjzx9zw0vg10t",
+     "title": "With one week to go will there be snow this Christmas?",
+     "url": "https://www.bbc.co.uk/weather/articles/cq4gnne4p849o",
      "source": "BBC"
     },
     {
-     "title": "Sky Blues super sub stars again to break Glory hearts",
-     "url": "https://www.canberratimes.com.au/story/9412143/sky-blues-super-sub-stars-again-to-break-glory-hearts/",
-     "source": "The Canberra Times"
+     "title": "Why the UK gets a 'dangerous icy mix' instead of snow over Christmas",
+     "url": "https://news.sky.com/video/will-the-uk-have-a-white-christmas-this-year-13624977",
+     "source": "Sky News"
     },
     {
-     "title": "Super sub Popovic breaks Glory hearts as Sydney snatch dramatic win",
-     "url": "https://aleagues.com.au/news/news-popovic-stars-sydney-beat-glory/",
-     "source": "A-Leagues"
+     "title": "UK weather maps show we could see 14cm of snow as parts of country face -5C freeze",
+     "url": "https://www.dailystar.co.uk/news/latest-news/new-years-day-2027-maps-37993987",
+     "source": "Daily Star"
     }
    ]
   },
@@ -43,9 +43,9 @@
      "source": "1News"
     },
     {
-     "title": "From red-hot strikers to watertight defence: Five reasons why the Wellington Phoenix will win their first A-League derby",
-     "url": "https://www.thepost.co.nz/sport/361136701/red-hot-strikers-watertight-defence-five-reasons-why-wellington-phoenix-will-win-their-first-league",
-     "source": "The Post NZ"
+     "title": "A-League Football: Could Moreira's sacking improve Auckland FC's odds in tonight's Phoenix clash?",
+     "url": "https://www.newstalkzb.co.nz/on-air/weekend-sport-with-jason-pine/audio/daniel-mcbreen-a-league-commentator-on-the-sacking-of-pedro-moreira-as-auckland-fc-coach-wellington-phoenix-clash/",
+     "source": "Newstalk ZB"
     }
    ]
   },
@@ -74,6 +74,30 @@
    ]
   },
   {
+   "term": "data breach",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "How one AI tool is fuelling the 'chaos phase of cyber-security'",
+     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+     "source": "BBC"
+    },
+    {
+     "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+     "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Cyber attacks 'escalating' as record number targeting personal data",
+     "url": "https://news.sky.com/story/cyber-attacks-escalating-as-record-number-targeting-personal-data-13624509",
+     "source": "Sky News"
+    }
+   ]
+  },
+  {
    "term": "været",
    "countries": [
     "Norway"
@@ -98,6 +122,20 @@
    ]
   },
   {
+   "term": "aleksandr lukasjenko",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Truer Nato: – Jeg skal trykke på knappen",
+     "url": "https://www.nettavisen.no/nyheter/lukasjenko-med-nato-trussel-jeg-skal-trykke-pa-knappen/s/80-95-349333",
+     "source": "Nettavisen"
+    }
+   ]
+  },
+  {
    "term": "tom cleverley",
    "countries": [
     "Norway"
@@ -110,62 +148,14 @@
      "source": "VG"
     },
     {
-     "title": "Han kan bli ny RBK-trener",
-     "url": "https://www.adressa.no/sport/fotball/i/kM3dKv/bekrefter-noen-faa-kandidater-igjen",
-     "source": "adressa.no"
+     "title": "– På vei til norsk toppklubb",
+     "url": "https://www.united.no/nyheter/pa-vei-til-norsk-toppklubb/1479827",
+     "source": "United - forsiden"
     },
     {
      "title": "Hevder Tom Cleverley kan bli Rosenborg-trener",
      "url": "https://www.tv2.no/sport/hevder-tom-cleverley-kan-bli-rosenborg-trener/19550612/",
      "source": "TV 2"
-    }
-   ]
-  },
-  {
-   "term": "norge frankrig håndbold",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "EM-finalisterne skal findes",
-     "url": "https://sport.tv2.dk/live/haandbold/2026-12-18-em-finalisterne-skal-findes",
-     "source": "tv2.dk"
-    },
-    {
-     "title": "18/12 20:20 | EM håndbold: Norge-Frankrig,semifinale",
-     "url": "https://www.tvguide.dk/programmer/tv2/2026-12-18/20:20/em-handbold-norge-frankrig-semifinale",
-     "source": "https://www.tvguide.dk"
-    },
-    {
-     "title": "Vanvittigt semifinaledrama: Norge smed sejren væk i ekstrem gyser",
-     "url": "https://migogesbjerg.dk/vanvittigt-semifinaledrama-norge-smed-sejren-vaek-i-ekstrem-gyser/",
-     "source": "MigogEsbjerg"
-    }
-   ]
-  },
-  {
-   "term": "36ers vs bullets",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Match Preview: Solid Sixers set for Saturday shootout",
-     "url": "https://www.adelaide36ers.com/news/match-preview-solid-sixers-set-for-saturday-shootout",
-     "source": "Adelaide 36ers"
-    },
-    {
-     "title": "Preview | R13 Double v Adelaide, NZ",
-     "url": "https://www.brisbanebullets.com.au/news/preview-r13-double-v-adelaide-nz",
-     "source": "Brisbane Bullets"
-    },
-    {
-     "title": "Adelaide 36ers Face Brisbane Test After Gleeson Exit",
-     "url": "https://www.suaralandak.co.id/en/adelaide-brisbane-coaching-change",
-     "source": "www.suaralandak.co.id"
     }
    ]
   },
@@ -194,44 +184,6 @@
    ]
   },
   {
-   "term": "man city appeal",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Man City: Enzo Maresca says players will be 'very happy' to join in January",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo",
-     "source": "BBC"
-    },
-    {
-     "title": "Man City transfer news: Enzo Maresca says appeal over Premier League charges will not impact players wanting to join in January window",
-     "url": "https://www.skysports.com/football/news/13625253/man-city-transfer-news-enzo-maresca-says-appeal-over-premier-league-charges-will-not-impact-players-wanting-to-join-in-january-window",
-     "source": "Sky Sports"
-    },
-    {
-     "title": "City should get help from the Premier League - if they win appeal",
-     "url": "https://talksport.com/football/4775814/man-city-charges-appeal-adrian-durham/",
-     "source": "talkSPORT"
-    }
-   ]
-  },
-  {
-   "term": "aleksandr lukasjenko",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Truer Nato: – Jeg skal trykke på knappen",
-     "url": "https://www.nettavisen.no/nyheter/lukasjenko-med-nato-trussel-jeg-skal-trykke-pa-knappen/s/80-95-349333",
-     "source": "Nettavisen"
-    }
-   ]
-  },
-  {
    "term": "kristin venn",
    "countries": [
     "Norway"
@@ -256,7 +208,31 @@
    ]
   },
   {
-   "term": "chase demoor",
+   "term": "julia maidhof",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Handball: Vertragsende wegen Schwangerschaft – Bundestrainer mit deutlichen Worten",
+     "url": "https://www.welt.de/sport/handball/article6b23d5ba551c32674851f333/handball-vertragsende-wegen-schwangerschaft-bundestrainer-mit-deutlichen-worten.html",
+     "source": "WELT"
+    },
+    {
+     "title": "Schwan­ge­re Hand­bal­le­rin ent­las­sen: Eine kras­se Dis­kri­mi­nie­rung",
+     "url": "https://www.rheinpfalz.de/sport_artikel,-schwangere-handballerin-entlassen-eine-krasse-diskriminierung-_arid,5959523.html",
+     "source": "Die Rheinpfalz"
+    },
+    {
+     "title": "Gaugisch zu Fall Maidhof: Vereinbarkeit \"muss Standard sein\"",
+     "url": "https://www.eurosport.de/handball/gaugisch-zu-fall-maidhof-vereinbarkeit-muss-standard-sein_sto23365653/story.shtml",
+     "source": "Eurosport"
+    }
+   ]
+  },
+  {
+   "term": "misfits boxing results",
    "countries": [
     "UK"
    ],
@@ -304,26 +280,26 @@
    ]
   },
   {
-   "term": "nz vs aus",
+   "term": "chris smith",
    "countries": [
     "UK"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Australia v New Zealand: second men’s Test, day three – live",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/19/australia-v-new-zealand-second-test-day-three-cricket-adelaide-oval-live-updates",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Australia vs New Zealand LIVE: Second Test, day three, Adelaide - cricket score & radio commentary",
-     "url": "https://www.bbc.co.uk/sport/cricket/live/ckregwp2wjwdt",
+     "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+     "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro",
      "source": "BBC"
     },
     {
-     "title": "Travis Head adds fresh chapter to his love story with Adelaide Oval",
-     "url": "https://www.cricinfo.com/story/aus-vs-nz-2nd-test-wtc-new-chapter-added-to-travis-head-s-adelaide-oval-love-story-1567639",
-     "source": "Cricinfo"
+     "title": "Cambridge chancellor investigated for kiss with student",
+     "url": "https://www.thetimes.com/uk/education/article/lord-smith-finsbury-cambridge-chancellor-investigated-student-kiss-q0sk6kk28",
+     "source": "The Times"
+    },
+    {
+     "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
+     "url": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1",
+     "source": "Financial Times"
     }
    ]
   },
@@ -425,26 +401,50 @@
    ]
   },
   {
-   "term": "julia maidhof",
+   "term": "wow forever news",
    "countries": [
-    "Denmark"
+    "Australia"
    ],
-   "traffic": 500,
+   "traffic": 200,
    "news": [
     {
-     "title": "Handball: Vertragsende wegen Schwangerschaft – Bundestrainer mit deutlichen Worten",
-     "url": "https://www.welt.de/sport/handball/article6b23d5ba551c32674851f333/handball-vertragsende-wegen-schwangerschaft-bundestrainer-mit-deutlichen-worten.html",
-     "source": "WELT"
+     "title": "WoW: Forever Hotfixes - December 18, 2026 — World of Warcraft",
+     "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026",
+     "source": "Blizzard News"
     },
     {
-     "title": "Schwan­ge­re Hand­bal­le­rin ent­las­sen: Eine kras­se Dis­kri­mi­nie­rung",
-     "url": "https://www.rheinpfalz.de/sport_artikel,-schwangere-handballerin-entlassen-eine-krasse-diskriminierung-_arid,5959523.html",
-     "source": "Die Rheinpfalz"
+     "title": "WoW Forever Raids Nerfed, Blizzard Will Discuss Consumable Stacking In the New Year",
+     "url": "https://www.ign.com/articles/blizzard-nerfs-wow-forever-raids-and-acknowledges-skyrocketing-consumable-costs",
+     "source": "IGN"
     },
     {
-     "title": "Gaugisch zu Fall Maidhof: Vereinbarkeit \"muss Standard sein\"",
-     "url": "https://www.eurosport.de/handball/gaugisch-zu-fall-maidhof-vereinbarkeit-muss-standard-sein_sto23365653/story.shtml",
-     "source": "Eurosport"
+     "title": "World of Warcraft: Forever – All Class and Dungeon Changes in December 17 Hotfix",
+     "url": "https://www.vice.com/en/article/world-of-warcraft-forever-all-class-and-dungeon-changes-in-december-17-hotfix/",
+     "source": "VICE"
+    }
+   ]
+  },
+  {
+   "term": "mitchell swepson",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "'Only up from here': Swepson eyes more after patchy return",
+     "url": "https://www.cricket.com.au/news/4625251/mitchell-swepson-twin-spin-options-for-melbourne-sydney-india-leg-spin-australia-v-new-zealand-day-one-adelaide-second-test",
+     "source": "cricket.com.au"
+    },
+    {
+     "title": "'Worst in a while': Spinner's brutal Test admission... and near Baggy Green disaster",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-2026-mitch-swepson-press-conference-return-to-australia-test-team-baggy-green-story/p738em4te47y1fhhnl1q0zivr",
+     "source": "Fox Sports"
+    },
+    {
+     "title": "Swepson's bringing legspin back to Australian pitches",
+     "url": "https://www.canberratimes.com.au/story/9411150/swepsons-bringing-legspin-back-to-australian-pitches/",
+     "source": "The Canberra Times"
     }
    ]
   },
@@ -504,11 +504,6 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Aussie the 'main target' of second PSL mega deal, owner's shock reveal over $13m Marsh payments",
-     "url": "https://www.foxsports.com.au/en-AU/news/cricket/pakistan-super-league-mitchell-marsh-owner-confirms-monster-payment/9sr9x11g7elw1bq83bditiubq",
-     "source": "Fox Sports"
-    },
-    {
      "title": "CA chief offers support to Marsh amid IPL vs PSL power struggle",
      "url": "https://www.cricinfo.com/story/cricket-australia-chief-offers-support-to-mitchell-marsh-amid-ipl-vs-psl-power-struggle-1567596",
      "source": "Cricinfo"
@@ -517,6 +512,11 @@
      "title": "Cricket rocked by millionaire’s Marsh reveal",
      "url": "https://www.news.com.au/sport/cricket/mitch-marsh-already-paid-millions-in-full-in-wild-psl-contract-reveal/news-story/8eb6277c9c2a1e38bdb389d41a7c1412",
      "source": "News.com.au"
+    },
+    {
+     "title": "Aussie the 'main target' of second PSL mega deal, owner's shock reveal over $13m Marsh payments",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/pakistan-super-league-mitchell-marsh-owner-confirms-monster-payment/9sr9x11g7elw1bq83bditiubq",
+     "source": "Fox Sports"
     }
    ]
   },
@@ -528,43 +528,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "ABC Is Changing The Rookie’s Original Format for Good",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/abc-changing-rookie-original-format-110012939.html",
-     "source": "Yahoo"
+     "title": "The Rookie Season 9 Trailer: #Chenford Torture, Pretty Little Liars Alum As New Rookie And More — Watch",
+     "url": "https://www.imdb.com/news/ni66157112/?ref_=nwc_art_perm",
+     "source": "IMDb"
     },
     {
-     "title": "Behind the Scenes with 'The Rookie North'",
-     "url": "https://abc.com/video/1ea3935a-97e7-47c3-b932-19b0b690064e",
-     "source": "ABC Network"
+     "title": "‘The Rookie’ showrunner previews season 9’s new faces and Chenford’s road to the altar (exclusive)",
+     "url": "https://ew.com/the-rookie-showrunner-previews-season-9-chenford-wedding-new-faces-exclusive-12378615",
+     "source": "Entertainment Weekly"
     },
     {
-     "title": "The Rookie: North Gets Official Cast Image & Character Portraits",
-     "url": "https://bleedingcool.com/tv/the-rookie-north-gets-official-cast-image-character-portraits/",
-     "source": "Bleeding Cool News"
-    }
-   ]
-  },
-  {
-   "term": "lord chris smith",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-     "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro",
-     "source": "BBC"
-    },
-    {
-     "title": "Cambridge chancellor investigated for kiss with student",
-     "url": "https://www.thetimes.com/uk/education/article/lord-smith-finsbury-cambridge-chancellor-investigated-student-kiss-q0sk6kk28",
-     "source": "The Times"
-    },
-    {
-     "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
-     "url": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1",
-     "source": "Financial Times"
+     "title": "The Rookie Season 9's New Tim Replacement Clarified By Alexi Hawley",
+     "url": "https://screenrant.com/the-rookie-season-9-dule-hill-tim-watch-commander-replacement-alexi-hawley/",
+     "source": "ScreenRant"
     }
    ]
   },
@@ -589,30 +565,6 @@
      "title": "День Николая Чудотворца 19 декабря: что можно и нельзя делать в праздник, о чем просить святого и какие приметы знать",
      "url": "https://oskol.city/views/den-nikolaya-chudotvortsa-19-dekabrya-chto-mozhno-i-nelzya-delat-v-prazdnik-o-chem-prosit-svyatogo-i-kakie-primety-znat/",
      "source": "Оскол Сити"
-    }
-   ]
-  },
-  {
-   "term": "college football",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "ParlayPlay Promo Code FOXNEWS: $100 Deposit Bonus + a Free Entry Ahead of Indiana vs BYU",
-     "url": "https://www.foxnews.com/outkick-betting/parlayplay-promo-code-foxnews-100-deposit-bonus-free-entry-ahead-indiana-vs-byu",
-     "source": "Fox News"
-    },
-    {
-     "title": "‘Not a Good Choice’ — Ex-NFL Referee Says Official Made The Wrong Move in Josh Hoover Collision During Indiana-BYU Showdown",
-     "url": "https://sports.yahoo.com/college-football/articles/not-good-choice-ex-nfl-050242102.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "BYU muzzles Indiana, secures berth in CFP quarterfinals, date with Georgia",
-     "url": "https://africa.espn.com/college-football/story/_/id/50824248/byu-muzzles-indiana-secures-berth-cfp-quarterfinals",
-     "source": "ESPN"
     }
    ]
   },
@@ -679,6 +631,30 @@
    ]
   },
   {
+   "term": "tv 2 fyn",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Zenia Stampes politiske svendestykke landede på maven",
+     "url": "https://politiken.dk/debat/ledere/art11103721/Zenia-Stampes-politiske-svendestykke-landede-p%C3%A5-maven",
+     "source": "Politiken"
+    },
+    {
+     "title": "Ny DR-kanal var vigtig for DF",
+     "url": "https://nyheder.tv2.dk/live/politik/2025-08-11-dansk-politik/ny-dr-kanal-var-vigtig-for-df?entry=3e085b38-f6f9-4ab0-a80d-67131e344627",
+     "source": "tv2.dk"
+    },
+    {
+     "title": "Kampen mod techgiganterne og deres indflydelse på børn fylder i bredt medieforlig",
+     "url": "https://www.information.dk/indland/2026/12/kampen-techgiganterne-indflydelse-paa-boern-fylder-bredt-medieforlig",
+     "source": "Information"
+    }
+   ]
+  },
+  {
    "term": "mauricio pochettino",
    "countries": [
     "Denmark"
@@ -699,6 +675,54 @@
      "title": "Qatar 'Here we go' hijacked! How Roberto Martinez turned down a verbal deal to beat Julian Nagelsmann and Thierry Henry to the USMNT job",
      "url": "https://www.goal.com/en-us/news/roberto-martinez-usmnt-head-coach-qatar-nagelsmann-henry/bltc064d4bd6a1c175a",
      "source": "Goal.com"
+    }
+   ]
+  },
+  {
+   "term": "avengers",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
+     "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
+     "source": "IndieWire"
+    },
+    {
+     "title": "Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers",
+     "url": "https://www.theguardian.com/film/2026/dec/19/avengers-doomsday-discuss-with-spoilers",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse",
+     "url": "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
+     "source": "Rotten Tomatoes"
+    }
+   ]
+  },
+  {
+   "term": "bts",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "'We loved you back’: Large crowd turns out for slain Chinese chef who family says loved NYC",
+     "url": "https://gothamist.com/news/nyc-mourns-funeral-services-begin-for-chinese-chef-beaten-on-brooklyn-subway-platform",
+     "source": "Gothamist"
+    },
+    {
+     "title": "Jacky Liang live updates: Family, friends say final farewell to chef in Brooklyn",
+     "url": "https://abc7ny.com/live-updates/jacky-liang-case-teen-suspect-due-court-thursday-ahead-funeral/20169442/",
+     "source": "ABC7 New York"
+    },
+    {
+     "title": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
+     "url": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
+     "source": "The New York Times"
     }
    ]
   },
@@ -831,18 +855,18 @@
    "news": [
     {
      "title": "Former landscaper chisels Brisbane Roar into form",
-     "url": "https://www.canberratimes.com.au/story/9412072/former-landscaper-chisels-brisbane-roar-into-form/",
-     "source": "The Canberra Times"
+     "url": "https://www.standard.net.au/story/9412072/former-landscaper-chisels-brisbane-roar-into-form/",
+     "source": "The Standard | Warrnambool, VIC"
     },
     {
-     "title": "Former landscaper chisels Brisbane Roar into form",
-     "url": "https://www.southcoastregister.com.au/story/9412072/former-landscaper-chisels-brisbane-roar-into-form/",
-     "source": "South Coast Register"
+     "title": "Brisbane Roar vs Western Sydney Wanderers Prediction, Betting Tips, Lineups & Odds | 18 Dec 2026",
+     "url": "https://www.sportsgambler.com/betting-tips/football/brisbane-roar-vs-western-sydney-wanderers-prediction-lineups-odds-2026-12-19/",
+     "source": "Sportsgambler"
     },
     {
-     "title": "Wellington Phoenix defender Mackenzie Barry to make A-League Women history against Brisbane Roar",
-     "url": "https://www.thepost.co.nz/sport/361137062/wellington-phoenix-defender-mackenzie-barry-make-league-women-history-against-brisbane-roar",
-     "source": "The Post NZ"
+     "title": "By the Numbers: Brisbane v Wanderers",
+     "url": "https://wswanderersfc.com.au/news/by-the-numbers-brisbane-v-wanderers/",
+     "source": "Western Sydney Wanderers"
     }
    ]
   },
@@ -877,6 +901,30 @@
    ],
    "traffic": 100,
    "news": []
+  },
+  {
+   "term": "the daily mail",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "The Books Times Readers Were Most Excited About This Year",
+     "url": "https://www.nytimes.com/2026/12/17/books/times-readers-books-saves.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "The best books of 2026",
+     "url": "https://www.dazeddigital.com/life-culture/article/71454/1/best-books-2026-novels-fiction-memoir-famesick-london-falling-fruit-fly",
+     "source": "Dazed"
+    },
+    {
+     "title": "The 34 Best (Old) Books We Read in 2026",
+     "url": "https://lithub.com/the-34-best-old-books-we-read-in-2026/",
+     "source": "Literary Hub"
+    }
+   ]
   },
   {
    "term": "pilot",
@@ -976,9 +1024,9 @@
      "source": "Sky Sport"
     },
     {
-     "title": "Chivu: \"Lazio favorita, per noi era importante ritrovare la vittoria\"",
-     "url": "https://www.mattinopadova.it/italia/chivu-lazio-favorita-per-noi-era-importante-ritrovare-la-vittoria-eqntuuv1",
-     "source": "Il Mattino di Padova"
+     "title": "Chivu: “Ora è la Lazio la favorita per lo scudetto…”",
+     "url": "https://www.radiosportiva.com/calcio/chivu-ora-e-la-lazio-la-favorita-per-lo-scudetto/",
+     "source": "Radio Sportiva"
     }
    ]
   },
@@ -1075,54 +1123,6 @@
      "title": "Marvel Actor Salaries Revealed, Including 2 Stars With Reported Nine-Figure Paydays!",
      "url": "https://www.justjared.com/2026/12/18/marvel-actor-salaries-revealed-including-2-stars-with-reported-nine-figure-paydays/",
      "source": "Just Jared"
-    }
-   ]
-  },
-  {
-   "term": "내일 날씨",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "하루 새 기온 7~9도 ‘뚝’…전국 영하권 추위",
-     "url": "https://www.hani.co.kr/arti/society/environment/1292721.html",
-     "source": "한겨레"
-    },
-    {
-     "title": "강추위, 혹한 지역 예보, 강한 찬 공기로 인한 폭우",
-     "url": "https://ko.laodong.vn/video/du-bao-khu-vuc-ret-dam-ret-hai-co-mua-lon-do-khong-khi-lanh-manh-1819377.ldo",
-     "source": "Laodong.vn"
-    },
-    {
-     "title": "내일 강원 최대 30cm 눈…대구·경남 서부에도 눈 소식",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743274",
-     "source": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "term": "spiderman",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Is Spider-Man in Avengers: Doomsday? Marvel Superhero's Future in the MCU Just Got Interesting",
-     "url": "https://comicbook.com/movies/feature/is-spider-man-in-avengers-doomsday-marvel-superheros-future-in-the-mcu-just-got-interesting/",
-     "source": "ComicBook.com"
-    },
-    {
-     "title": "Avengers Doomsday Reveals Major Cameos and Spider Man Variants",
-     "url": "https://cwibc.co.id/en/avengers-doomsday-spider-man-cameos",
-     "source": "cwibc.co.id"
-    },
-    {
-     "title": "Avengers: Doomsday Leaves Behind A Huge Spider-Man Question (& We Think We Know The Answer)",
-     "url": "https://screenrant.com/which-spider-man-doctor-doom-captured-avengers-doomsday-holland-maguire/",
-     "source": "ScreenRant"
     }
    ]
   }
