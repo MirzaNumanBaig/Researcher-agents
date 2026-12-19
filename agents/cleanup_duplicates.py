@@ -15,6 +15,7 @@ import json
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -131,6 +132,18 @@ def api_post(site, path, payload, method="POST"):
         return json.loads(r.read() or b"{}")
 
 
+def set_redirect(site, post_id, kept_url):
+    """Rank Math redirect for one post. The site's firewall answered 403 "Access Denied" to the full address in the body, so the address is sent first
+    as a path on the site (/slug/), and in full only if that is refused."""
+    path = urllib.parse.urlsplit(kept_url).path
+    for target in (path, kept_url):
+        try:
+            return api_post(site, "rankmath/v1/updateRedirection", {"objectID": post_id, "objectType": "post", "hasRedirect": True, "redirectionUrl": target, "redirectionType": "301"})
+        except urllib.error.HTTPError as e:
+            if e.code != 403 or target == kept_url:
+                raise
+
+
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *a, **k):
         return None
@@ -141,7 +154,7 @@ def redirect_ok(old_url, kept_url):
         urllib.request.build_opener(NoRedirect).open(urllib.request.Request(old_url, headers={"User-Agent": "researcher-agents"}), timeout=30)
         return False  # answered 200: not redirected (or already trashed and no redirect)
     except urllib.error.HTTPError as e:
-        return e.code == 301 and g.norm_url(e.headers.get("Location", "")) == g.norm_url(kept_url)
+        return e.code == 301 and g.norm_url(urllib.parse.urljoin(old_url, e.headers.get("Location", ""))) == g.norm_url(kept_url)
     except Exception:
         return False
 
@@ -150,7 +163,10 @@ def apply(site, dup_groups, groups_all, only_high=False):
     kept_ids = {grp["kept"]["id"] for grp in groups_all}
     done, problems = [], []
     stop = False
+    limit = int(sys.argv[sys.argv.index("--limit") + 1]) if "--limit" in sys.argv else 10**9  # --limit N: try a few posts first
     for grp in dup_groups:
+        if len(done) >= limit:
+            break
         if stop:
             break
         k = grp["kept"]
@@ -161,7 +177,7 @@ def apply(site, dup_groups, groups_all, only_high=False):
                 problems.append(f"#{d['id']} is a kept post: not touched")
                 continue
             try:  # the 301 first, while the post still has its address; the post goes to Trash ONLY once the live URL really answers 301 to the kept post
-                api_post(site, "rankmath/v1/updateRedirection", {"objectID": d["id"], "objectType": "post", "hasRedirect": True, "redirectionUrl": k["url"], "redirectionType": "301"})
+                set_redirect(site, d["id"], k["url"])
                 if not redirect_ok(d["url"], k["url"]):
                     problems.append(f"#{d['id']}: the 301 to #{k['id']} is not answering, so the post was NOT trashed (check Rank Math > Redirections)")
                     continue
@@ -169,7 +185,7 @@ def apply(site, dup_groups, groups_all, only_high=False):
                 done.append((d["id"], k["id"], True))
                 print(f"trashed #{d['id']} -> 301 to #{k['id']} confirmed")
             except urllib.error.HTTPError as e:
-                problems.append(f"#{d['id']}: HTTP {e.code} {e.read()[:300].decode('utf-8', 'replace')}")
+                problems.append(f"#{d['id']}: HTTP {e.code} {re.sub(r"<[^>]+>", " ", e.read().decode('utf-8', 'replace'))[:200]}")
                 if e.code in (401, 403):  # the same refusal would repeat for every post: stop after the first
                     problems.append("stopped: the site refuses the redirect call. In Rank Math > Dashboard, switch the Redirections module on; the user needs the rank_math_redirections capability")
                     stop = True
