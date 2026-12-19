@@ -25,6 +25,7 @@ wp_id: 5744
 wp_link: "https://moduscarry.com/stallone-demille-award-2/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
