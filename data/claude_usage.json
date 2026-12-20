@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T07:46:30+00:00",
-   "batch": "2026-11-25 17:00",
-   "celebrity": "Sam Rockwell",
-   "article": "2026-11-25-17-00-sam-rockwell.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 4029,
-   "cache_read_tokens": 160340,
-   "cache_write_tokens": 27924,
-   "turns": 10,
-   "seconds": 34,
-   "cost_usd": 0.1693
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T07:48:43+00:00",
    "batch": "2026-11-25 17:00",
    "celebrity": "Sylvester Stallone",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 5,
    "cost_usd": 0.0795
+  },
+  {
+   "date": "2026-12-20",
+   "time": "2026-12-20T11:27:02+00:00",
+   "batch": "2026-12-20 15:00",
+   "celebrity": "Michelle Yeoh",
+   "article": "2026-12-20-15-00-michelle-yeoh.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 746,
+   "cache_read_tokens": 109143,
+   "cache_write_tokens": 18800,
+   "turns": 4,
+   "seconds": 19,
+   "cost_usd": 0.0955
   }
  ]
 }
