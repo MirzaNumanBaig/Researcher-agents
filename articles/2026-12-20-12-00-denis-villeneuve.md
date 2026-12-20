@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Dune 3 AI: 'No AI' and a Cancelled Premiere"
 seo_description: "Denis Villeneuve Dune 3 AI stance: he says the film used none, and China has cancelled his Beijing premiere. Here is what we know so far."
 focus_keyword: "Denis Villeneuve Dune 3 AI"
 permalink: "denis-villeneuve-dune-3-ai"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-20 12:00"
 celebrity: "Denis Villeneuve"
@@ -16,6 +16,15 @@ sources:
   - "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/"
   - "https://www.avclub.com/dune-3-denis-villeneuve-stay-home-china-cancels-beijing-premiere"
 outlets_n: 3
+image: "images/2026-12-20-12-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5777
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-20-12-00-denis-villeneuve-768x432.webp"
+wp_id: 5778
+wp_link: "https://moduscarry.com/denis-villeneuve-dune-3-ai/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
