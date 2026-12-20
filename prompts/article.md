@@ -30,6 +30,26 @@ stories about them, each with the outlets and links that covered it).
    If one story is thin, you may use your web tools to find and read further reputable outlets on the same news (trade press, broadcaster,
    the studio or brand's own release) to add verified detail. Only facts you actually read may go in; add those pages to `sources`.
 
+## Gap check (required; owner 2026-12-20, after Google's December update cut the site)
+Google rewards pages that add something the other results do not. Before writing, list every fact each source reports (with its URL),
+then find what the outlets leave out or get from only one place. Gap items count only from this list:
+- background the reader needs (earlier statements, past projects, dates)
+- a timeline of the story so far (from the site's earlier posts in the link menu and dated sources)
+- verified numbers (box office, ratings, release dates) from a primary page (studio, official site, Box Office Mojo, Rotten Tomatoes)
+- what happens next (premiere, air or release date from an official source)
+- where outlets disagree, and which version the primary source supports
+- the person's own words from their official post
+Write at least 2 gap items into the front matter `gap_items`, one per line as `"<what it adds> | <source URL>"`; every URL must also be in `sources`.
+If you cannot find 2, do not write the article: use `status: skipped` with `skip_reason: "fewer than 2 gap items"`.
+Build the sections around the gap items (lead with the news, then the added sections). The FAQ is optional: only real reader questions.
+Every paragraph or bullet that has a number of two or more digits, a money amount, a percentage or a quotation must contain a markdown link
+to the source of that figure or quote (the publisher checks this and refuses the post otherwise).
+
+## Pictures in the body
+Under 1 or 2 `##` headings, put a line `<!-- photo: Full Name -->` on its own (blank line before and after) for a TRACKED person the section is
+about (exact name from the brief or `config.json` celebrities). The publisher puts a credited Wikimedia Commons photo there, or leaves nothing.
+Never add other images, agency photos (Getty, Shutterstock, AP, Reuters) or pictures copied from news sites.
+
 ## If the article file already exists with `status: rewrite`
 Someone asked for a new version from the dashboard. Read its `rewrite_note` (if any) and follow it, then replace the whole file with a
 fresh article in the format below (`status: pending`, no `rewrite_note`). Skipping is still allowed if the sources truly have no news.
@@ -39,7 +59,7 @@ Write the file with front matter `status: skipped` and a one-line `skip_reason:`
 
 ## Article rules (Google News / Discover friendly, and legally careful)
 - 600-800 words of body text (aim for 650-750). If the sources honestly cannot support 600 words, write less (never under 450); never pad. Original wording and structure; never copy sentences from sources. Facts only from the sources you read.
-- Structure: the body MUST open with a **Quick summary** (the very first thing under the headline, before the lead paragraph): the bold label `**Quick summary**` on its own line, then 3-5 `-` bullets, each one short, complete and verifiable (what happened, when, who confirmed it, what is next). Then the hook lead (who, what, when in the first 40-60 words), 3-4 sections under descriptive `##` headings, a `## What happens next`, a `## Frequently asked questions` (2-4 questions, each a `###` heading followed by a 1-3 sentence answer), then `## Sources`.
+- Structure: the body MUST open with a **Quick summary** (the very first thing under the headline, before the lead paragraph): the bold label `**Quick summary**` on its own line, then 3-5 `-` bullets, each one short, complete and verifiable (what happened, when, who confirmed it, what is next). Then the hook lead (who, what, when in the first 40-60 words), 3-4 sections under descriptive `##` headings built from the gap items, a `## What happens next` when an official date exists, an optional `## Frequently asked questions` (only real reader questions, each a `###` heading followed by a 1-3 sentence answer), then `## Sources`.
 - Use the statistics and figures that appear in your sources (dates, box office, ratings, counts) and put each next to a comparison or context. Never invent a number, quote, person or study.
 - Headline: clear, specific, no clickbait, under 70 characters, names the celebrity. Add a one-sentence `description` (meta description, under 155 characters).
 - Google Discover (the site's biggest free traffic source; Google shows it to people who follow the topic, so it rewards a trustworthy, fresh, human story):
@@ -76,6 +96,9 @@ celebrity: "<celebrity name exactly as in the brief>"
 categories: ["Celebrity News"]
 tags: ["Nicole Kidman", "Practical Magic 2"]
 image_prompt: "<one scene for the featured image, see below>"
+gap_items:
+  - "Timeline: first announced in March 2026 | https://..."
+  - "What happens next: premieres 5 June on Netflix | https://..."
 sources:
   - "https://..."
 ---

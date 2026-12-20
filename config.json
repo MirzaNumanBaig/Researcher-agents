@@ -445,8 +445,8 @@
     "max_per_article": 3
   },
   "max_articles_per_run": 50,
-  "max_new_per_run": 3,
-  "gate": {"daily_cap": 8},
+  "max_new_per_run": 1,
+  "gate": {"daily_cap": 5, "slots_utc": [11, 13, 15, 17, 19], "min_gap_items": 2, "fact_links": true},
   "site": {
     "name": "Modus Carry",
     "url": "https://moduscarry.com/"
@@ -481,7 +481,7 @@
     "enabled": true,
     "real_photos": true,
     "reuse_real_photos": true,
-    "credited_news_images": true,
+    "credited_news_images": false,
     "licensed_images": true,
     "preset": "candid_news_photo",
     "caption": "",

@@ -338,3 +338,31 @@ class Cleanup(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Stage1Rules(unittest.TestCase):
+    """Owner 2026-12-20: posting slots, gap items, a source link next to every figure or quote."""
+
+    def test_slots_one_post_per_slot(self):
+        gt = gate(gate={"slots_utc": [11, 13]})  # NOW is 10:00 UTC
+        d = gt.can_publish(post("Kylie Minogue open to a stadium tour", "kylie-minogue-stadium-tour"))
+        self.assertEqual((d.ok, d.rule, d.permanent), (False, 8, False))
+        gt.now = NOW.replace(hour=12)
+        self.assertTrue(gt.can_publish(post("Kylie Minogue open to a stadium tour", "kylie-minogue-stadium-tour")).ok)
+        d = gt.can_publish(post("Sylvester Stallone wins DeMille award", "stallone-demille-award", celebrity="Sylvester Stallone", sources=["https://variety.com/a", "https://deadline.com/b"]))
+        self.assertEqual((d.rule, d.permanent), (8, False))  # the 11:00 slot already has its post
+
+    def test_gap_items_need_two_with_cited_urls(self):
+        gt = gate(gate={"min_gap_items": 2})
+        one = [f"Timeline | {SRC[0]}", "Next date | https://elsewhere.test/x"]
+        d = gt.can_publish(post("Kylie Minogue open to a stadium tour", "kylie-minogue-stadium-tour", gap_items=one))
+        self.assertEqual((d.rule, d.permanent), (6, True))
+        two = [f"Timeline | {SRC[0]}", f"Next date | {SRC[1]}"]
+        self.assertTrue(gt.can_publish(post("Kylie Minogue open to a stadium tour", "kylie-minogue-stadium-tour", gap_items=two)).ok)
+
+    def test_figure_without_link_blocks(self):
+        bad = BODY + "\n\nThe tour sold 120,000 tickets.\n\n## Sources\n- x\n"
+        d = gate(gate={"fact_links": True}).can_publish(post("Kylie Minogue open to a stadium tour", "kylie-minogue-stadium-tour", body=bad))
+        self.assertEqual(d.rule, 6)
+        good = BODY + f"\n\nThe tour sold 120,000 tickets, [the Guardian]({SRC[0]}) reported.\n\n## Sources\n- 2026 list\n"
+        self.assertTrue(gate(gate={"fact_links": True}).can_publish(post("Kylie Minogue open to a stadium tour", "kylie-minogue-stadium-tour", body=good)).ok)

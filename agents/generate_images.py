@@ -469,7 +469,9 @@ def real_photo(front):
             ban = set(json.loads((ROOT / "data" / "photo_blocklist.json").read_text()).get("files", []))  # photos the owner banned
         except (OSError, ValueError):
             ban = set()
-        photo = pick_photo([p for p in entry.get("photos") or [] if p.get("file") not in ban], used_photo_pages(), field(front, "title"), reuse)
+        pool = [p for p in entry.get("photos") or [] if p.get("file") not in ban]
+        big = [p for p in pool if (p.get("width") or 0) >= 1200]  # owner 2026-12-20: featured source at least 1200 px wide when the person has one
+        photo = pick_photo(big, used_photo_pages(), field(front, "title"), reuse) or pick_photo(pool, used_photo_pages(), field(front, "title"), reuse)
         if not photo:
             return None  # this person has no free photo at all (or reuse is off and every one is used)
         req = urllib.request.Request(photo.get("thumb") or photo["url"], headers={"User-Agent": "Researcher-agents/1.0 (news site photo credits; https://github.com/MirzaNumanBaig/Researcher-agents)"})
