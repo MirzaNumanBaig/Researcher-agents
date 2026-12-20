@@ -5,7 +5,7 @@ seo_title: "Sylvester Stallone Mother Claim: What He Said About Rocky"
 seo_description: "The Sylvester Stallone mother revelation: the 80-year-old star opens up about Jackie, Rocky's Oscar and a childhood scar in a new podcast interview."
 focus_keyword: "Sylvester Stallone mother"
 permalink: "sylvester-stallone-mother"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-20 12:00"
 celebrity: "Sylvester Stallone"
@@ -16,6 +16,15 @@ sources:
   - "https://www.boredpanda.com/sylvester-stallone-mother-jackie-wished-his-passing-after-rocky-win/"
   - "https://ca.style.yahoo.com/sylvester-stallone-believes-mother-hoped-214647061.html"
 outlets_n: 2
+image: "images/2026-12-20-12-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/4840620570\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/4840620570\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5781
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-20-12-00-sylvester-stallone-768x432.webp"
+wp_id: 5782
+wp_link: "https://moduscarry.com/sylvester-stallone-mother/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
