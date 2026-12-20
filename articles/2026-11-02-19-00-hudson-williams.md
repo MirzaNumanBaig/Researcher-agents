@@ -19,14 +19,14 @@ sources:
   - "https://news.ssbcrack.com/hudson-williams-stars-in-thrilling-new-series-yaga-on-sky-atlantic/"
 image_alt: "Hudson Williams: Hudson Williams during Making Waves at TIFF2026"
 image: "images/2026-11-02-19-00-hudson-williams.webp"
-wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-02-19-00-hudson-williams-768x432.webp"
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/1920px-HudsonWilliamsduringMakingWavesatTIFF2026281829-768x512.jpg"
 wp_id: 1440
 wp_link: "https://moduscarry.com/hudson-williams-platonic-soulmates/"
 wp_synced: publish
 seo_synced: 1
 embed_checked: 1
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(7).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:HudsonWilliamsduringMakingWavesatTIFF2026(7).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
-wp_media_id: 1439
+wp_media_id: 5772
 ---
 
 **Quick summary**

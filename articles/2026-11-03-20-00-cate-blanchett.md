@@ -17,14 +17,14 @@ sources:
   - "https://www.fashionsnap.com/article/2026-10-29/stories-she-tells/"
 image_alt: "Cate Blanchett: Bernadette Fox, protagonist of the film version of Where'd You Go, Bernadette , played by Cate Blanchett"
 image: "images/2026-11-03-20-00-cate-blanchett.webp"
-wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-03-20-00-cate-blanchett-768x432.webp"
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/1920px-Cate_Blanchett_at_Cannes_Film_Festival_2026-4-768x512.jpg"
 wp_id: 1490
 wp_link: "https://moduscarry.com/cate-blanchett-stories-she-tells/"
 wp_synced: publish
 seo_synced: 1
 embed_checked: 1
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Bernadette_Fox.jpg\" rel=\"noopener\">DV.Pranu</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Bernadette_Fox.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
-wp_media_id: 1489
+wp_media_id: 5760
 ---
 
 **Quick summary**

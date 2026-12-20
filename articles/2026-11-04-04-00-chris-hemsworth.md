@@ -16,14 +16,14 @@ sources:
   - "https://screenrant.com/chris-hemsworth-extraction-movies-franchise-spinoffs-future-bigger/"
 image_alt: "Chris Hemsworth: Chris Hemsworth at a Q&A for Crime 101 in Los Angeles, California"
 image: "images/2026-11-04-04-00-chris-hemsworth.webp"
-wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-04-04-00-chris-hemsworth-768x432.webp"
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/14615968870_2eaf424f2a_b-768x512.jpg"
 wp_id: 1504
 wp_link: "https://moduscarry.com/extraction-3-spin-offs/"
 wp_synced: publish
 seo_synced: 1
 embed_checked: 1
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Kevin Paul</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
-wp_media_id: 1503
+wp_media_id: 5774
 ---
 
 **Quick summary**

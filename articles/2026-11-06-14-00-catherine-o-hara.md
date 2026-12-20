@@ -16,14 +16,14 @@ sources:
   - "https://bloody-disgusting.com/movie/3974906/beetlejuice-3-plans-chances-catherine-o-hara-writers/"
 image_alt: "Catherine O'Hara: Actress Catherine O'Hara at the 81st Venice International Film Festival"
 image: "images/2026-11-06-14-00-catherine-o-hara.webp"
-wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-06-14-00-catherine-o-hara-768x432.webp"
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/11/Catherine_O27Hara_at_the_2024_Toronto_International_Film_Festival_28cropped29-768x1028.jpg"
 wp_id: 1640
 wp_link: "https://moduscarry.com/beetlejuice-3-chances/"
 wp_synced: publish
 seo_synced: 1
 embed_checked: 1
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara-63919_(cropped).jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara-63919_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
-wp_media_id: 1639
+wp_media_id: 5761
 ---
 
 **Quick summary**
