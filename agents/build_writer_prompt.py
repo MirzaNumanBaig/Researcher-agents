@@ -62,7 +62,9 @@ CHECKLIST = """# FINAL CHECKLIST (check before you save; each item failed in rec
 1. `focus_keyword` (2-4 words) appears word for word in: `seo_title`, `seo_description`, the FIRST paragraph of the body (the lead right after the Quick summary), one `##` heading and `permalink`.
 2. Body is 600-800 words (never above 850).
 3. Internal links: 2 to 4 from the link menu. When the menu lists earlier posts about this person that fit the story, link 1 or 2 of them where they help the reader (descriptive anchor text, never "click here"); skip any that do not fit.
-4. Every named person linked once at first mention, only with URLs from the link menu. No em dashes. `status: pending`. One Write call."""
+4. Every named person linked once at first mention, only with URLs from the link menu. No em dashes. `status: pending`. One Write call.
+5. At least 2 `gap_items` (what the article adds beyond the outlets), each with a source URL that is also in `sources`; otherwise `status: skipped`.
+6. Every paragraph or bullet with a 2+ digit number, money, a percentage or a quotation has a markdown link to its source in that same paragraph."""
 
 
 def build(a):

@@ -15,7 +15,7 @@ Update: a live post (status sent, published) written from a brief with N outlets
 import json
 import re
 import sys
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 import cluster_stories
@@ -52,8 +52,18 @@ def strength(brief):
     return (outlets.best(brief), len(outlets.all_names(brief)), bool(brief.get("google_trends")))
 
 
+def waiting_to_send():
+    """Articles written in the last day that are not on the site yet (pending/approved, no WordPress id)."""
+    n = 0
+    for f in sorted((ROOT / "articles").glob("*.md"), reverse=True)[:200]:
+        front = front_of(f.read_text())
+        if fm(front, "status") in ("pending", "approved") and not fm(front, "wp_id") and hours_between(fm(front, "batch"), datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")) <= 36:
+            n += 1
+    return n
+
+
 def published_today(log):
-    day = datetime.utcnow().strftime("%Y-%m-%d")
+    day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     return sum(1 for e in log if str(e.get("time", "")).startswith(day))
 
 
@@ -156,8 +166,13 @@ def main():
         seen.add(article)
     # owner 2026-12-20: at most gate.daily_cap (8) new posts a day, the biggest stories first; minor ones wait or fold into a live post
     fresh.sort(key=lambda x: x[0], reverse=True)
-    room = max(0, {**gate.DEFAULTS, **cfg.get("gate", {})}["daily_cap"] - published_today(log))
+    g = {**gate.DEFAULTS, **cfg.get("gate", {})}
+    room = max(0, g["daily_cap"] - published_today(log))
     take = min(room, cfg.get("max_new_per_run", 3))
+    slots, hour, waiting_new = g["slots_utc"], datetime.now(timezone.utc).hour, waiting_to_send()
+    if slots and (waiting_new or not min(slots) - 1 <= hour <= max(slots) + 1):
+        take = 0  # fixed posting slots: write the next post only when none waits and a slot is near, so nothing goes stale overnight
+        print(f"no new article this run ({'%d written article(s) wait for a slot' % waiting_new if waiting_new else 'outside the posting hours'})", file=sys.stderr)
     queue += [it for _, it in fresh[:take]]
     if len(fresh) > take:
         print(f"{len(fresh) - take} weaker new brief(s) not written (daily room {room}, per run {take})", file=sys.stderr)

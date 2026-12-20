@@ -1,4 +1,5 @@
-"""Put a credited open-licence photo under every `<!-- photo: Name -->` marker in keyword guides (articles/*-kw-*.md).
+"""Put a credited Wikimedia Commons photo under every `<!-- photo: Name -->` marker in keyword guides (articles/*-kw-*.md) and in news articles
+(the writer puts 1-2 markers under `##` headings; write-articles.yml runs this on articles not sent yet).
 
 Photos come from data/character-sheet.json (character_sheet.py adds the `people:` of keyword guides to its search), so every picture has
 already passed the licence rules (CC0, public domain, CC BY, CC BY-SA) and the one-clear-face check. data/photo_blocklist.json is honoured.
@@ -39,7 +40,7 @@ def figure(name, p):
 
 
 def pick(name, sheet, ban, featured_name):
-    photos = [p for p in (sheet.get(name) or {}).get("photos") or [] if p.get("file") not in ban]
+    photos = [p for p in (sheet.get(name) or {}).get("photos") or [] if p.get("file") not in ban and p.get("source") != "openverse"]  # body: Commons only (owner 2026-12-20)
     if name == featured_name and len(photos) > 1:
         photos = photos[1:]  # the best one is usually the featured image: show a different picture in the body
     photos.sort(key=lambda p: not fits(p))  # a photo whose face fits the 3:2 frame comes first (stable: pool order otherwise)

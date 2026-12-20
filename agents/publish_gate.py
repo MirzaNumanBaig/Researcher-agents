@@ -35,7 +35,8 @@ ROOT = Path(__file__).resolve().parent.parent
 LOG = ROOT / "data" / "published.json"
 REPORT = ROOT / "data" / "publish_report.md"
 ALL_STATUSES = "publish,draft,pending,future,private,trash"
-DEFAULTS = {"min_words": 500, "min_sources": 2, "daily_cap": 15, "days": 7}
+DEFAULTS = {"min_words": 500, "min_sources": 2, "daily_cap": 15, "days": 7, "min_gap_items": 0, "fact_links": False, "slots_utc": []}
+FACT = re.compile(r"[\u201c\"][^\u201d\"\n]{12,}[\u201d\"]|\$\s?\d|\d+(?:\.\d+)?\s?(?:%|per ?cent|million|billion)|\b\d{2,}\b", re.I)  # a quote or a figure that needs a source link
 
 Decision = namedtuple("Decision", "ok rule reason permanent", defaults=(True, 0, "", False))
 
@@ -86,6 +87,20 @@ def body_text(body):
     m = SOURCES_HEAD.search(body)
     text = body[:m.start()] if m else body
     return re.sub(r"\(https?://[^)\s]+\)", "", re.sub(r"<[^>]+>", " ", text))
+
+
+def unlinked_facts(body):
+    """Paragraphs and list items (headings and the Sources section left out) that hold a quote or a figure but no markdown link."""
+    m = SOURCES_HEAD.search(body)
+    text = body[:m.start()] if m else body
+    out = []
+    for para in re.split(r"\n\s*\n|\n(?=\s*[-*] )", text):
+        para = para.strip()
+        if not para or para.startswith(("#", "<")):
+            continue
+        if FACT.search(re.sub(r"\]\([^)]*\)", "]", para)) and not re.search(r"\]\(https?://", para):
+            out.append(para)
+    return out
 
 
 def word_count(body):
@@ -229,6 +244,13 @@ class Gate:
             return f"the text admits the sources say too little ('{m.group(0) if m else 'does not say' }')"
         if post.get("readable") not in (None, "") and int(post["readable"]) < 1:
             return "no readable source page"
+        srcs = {norm_url(s) for s in post["sources"]}
+        gaps = [g for g in post.get("gap_items") or [] if any(norm_url(u) in srcs for u in re.findall(r"https?://[^\s|\"]+", g))]
+        if len(gaps) < self.g["min_gap_items"]:
+            return f"{len(gaps)} sourced gap item(s): the post adds too little to what the outlets say (minimum {self.g['min_gap_items']})"
+        if self.g["fact_links"]:
+            for para in unlinked_facts(post["body"]):
+                return f"a figure or quote has no source link in its paragraph: '{para[:70]}'"
         return ""
 
     def check_slug_form(self, post):
@@ -259,6 +281,20 @@ class Gate:
                 raise ValueError("unexpected search answer")
             found.update({p["id"]: p for p in res})
         return list(found.values())
+
+    def outside_slot(self):
+        """gate.slots_utc (owner 2026-12-20): new posts only at fixed hours, one per slot; a slot stays open for 2 hours (late cron runs)."""
+        slots = sorted(self.g["slots_utc"])
+        if not slots:
+            return ""
+        h = self.now.hour
+        win = next((s for s in reversed(slots) if s <= h < s + 2), None)
+        if win is None:
+            return f"outside the posting slots {slots} UTC (now {h}:00 UTC); retried in the next slot"
+        start = self.now.strftime(f"%Y-%m-%dT{win:02d}:00:00Z")
+        if self.run or any(str(e.get("time", "")) >= start for e in self.log):
+            return f"the {win}:00 UTC slot already has its post; retried in the next slot"
+        return ""
 
     def count_today(self):
         day = self.now.strftime("%Y-%m-%dT00:00:00")
@@ -315,6 +351,9 @@ class Gate:
             r = same_story(st, sc)
             if r:
                 return Decision(False, 3, f"the site already has '{sc['title']}' (#{p['id']}, {p.get('status')}): {r}", True)
+        why = self.outside_slot()
+        if why:
+            return Decision(False, 8, why, False)
         if self.created_today is None:
             self.created_today = self.count_today()
         if self.created_today >= self.g["daily_cap"]:
