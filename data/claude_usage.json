@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T18:11:08+00:00",
-   "batch": "2026-11-26 04:00",
-   "celebrity": "Jacob Elordi",
-   "article": "2026-11-26-04-00-jacob-elordi.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 860,
-   "cache_read_tokens": 80596,
-   "cache_write_tokens": 21612,
-   "turns": 6,
-   "seconds": 7,
-   "cost_usd": 0.1033
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T18:12:18+00:00",
    "batch": "2026-11-26 04:00",
    "celebrity": "James Blunt",
@@ -23999,6 +23983,22 @@
    "turns": 3,
    "seconds": 28,
    "cost_usd": 0.2205
+  },
+  {
+   "date": "2026-12-20",
+   "time": "2026-12-20T16:56:01+00:00",
+   "batch": "2026-12-21 00:00",
+   "celebrity": "Chris Hemsworth",
+   "article": "2026-12-21-00-00-chris-hemsworth.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 505,
+   "cache_read_tokens": 46739,
+   "cache_write_tokens": 19842,
+   "turns": 2,
+   "seconds": 5,
+   "cost_usd": 0.0906
   }
  ]
 }
