@@ -5,7 +5,7 @@ seo_title: "Scarlett Johansson Ray Gunn Is Already a Netflix Hit"
 seo_description: "Scarlett Johansson Ray Gunn debuted on Netflix on 18 December and is already in the US top five. See the scores, and her Batman II tease."
 focus_keyword: "Scarlett Johansson Ray Gunn"
 permalink: "scarlett-johansson-ray-gunn-netflix"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-21 06:00"
 celebrity: "Scarlett Johansson"
@@ -20,6 +20,10 @@ sources:
   - "https://screenrant.com/ray-gunn-netflix-streaming-success-december-2026/"
   - "https://screenrant.com/the-batman-part-ii-scarlett-johansson-mystery-role/"
 outlets_n: 2
+image: "images/2026-12-21-06-00-scarlett-johansson.webp"
+image_alt: "Scarlett Johansson: Scarlett Johansson at the 64th annual New York Film Festival at Film at Lincoln Center"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-071.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_2026_New_York_Film_Festival-071.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+skip_reason: "publish gate rule 6: 1 independent source(s) (minimum 2)"
 ---
 
 **Quick summary**
