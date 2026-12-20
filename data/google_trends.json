@@ -1,84 +1,12 @@
 {
- "updated": "2026-12-20T12:31:49+00:00",
+ "updated": "2026-12-20T13:15:31+00:00",
  "terms": [
-  {
-   "term": "uk news",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 5000,
-   "news": [
-    {
-     "title": "Briefings against King over Lords plan must stop, says No 10",
-     "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o",
-     "source": "BBC"
-    },
-    {
-     "title": "No 10 tries to find source of briefing against king in House of Lords row",
-     "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Burnham condemns briefing against Palace",
-     "url": "https://www.telegraph.co.uk/politics/2026/12/19/andy-burnham-condemns-briefing-against-buckingham-palace/",
-     "source": "The Telegraph"
-    }
-   ]
-  },
-  {
-   "term": "bent stuckert",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 5000,
-   "news": [
-    {
-     "title": "Tidligere DR-journalist Bent Stuckert er død",
-     "url": "https://nyheder.tv2.dk/samfund/2026-12-20-tidligere-dr-journalist-bent-stuckert-er-doed",
-     "source": "tv2.dk"
-    },
-    {
-     "title": "Tidligere DR-journalist Bent Stuckert er død - 83 år",
-     "url": "https://ni.dk/ni-news/id/763edcee-c828-48c5-8beb-8dde95080867/Tidligere-DR-journalist-Bent-Stuckert-er-d%C3%B8d---83-%C3%A5r",
-     "source": "Ni.dk"
-    },
-    {
-     "title": "Tidligere DR-journalist Bent Stuckert er død",
-     "url": "https://www.dr.dk/nyheder/indland/tidligere-dr-journalist-bent-stuckert-er-doed",
-     "source": "dr.dk"
-    }
-   ]
-  },
-  {
-   "term": "rosenborg fc",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Arsenal v Manchester United buildup; Rosenborg appoint Cleverley – matchday live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Tom Cleverley: Plymouth Argyle head coach leaves for Rosenborg role",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cw8dvd0yj970o",
-     "source": "BBC"
-    },
-    {
-     "title": "Tom Cleverley leaves Argyle to join Rosenborg BK",
-     "url": "https://www.pafc.co.uk/news/tom-cleverley-leaves-argyle-join-rosenborg-bk",
-     "source": "Plymouth Argyle - PAFC"
-    }
-   ]
-  },
   {
    "term": "kronprins",
    "countries": [
     "Denmark"
    ],
-   "traffic": 2000,
+   "traffic": 5000,
    "news": [
     {
      "title": "Tyrer and i hovedet på kronprisen",
@@ -98,26 +26,74 @@
    ]
   },
   {
-   "term": "man city vs everton",
+   "term": "bent stuckert",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 5000,
+   "news": [
+    {
+     "title": "Tidligere DR-profil er død",
+     "url": "https://politiken.dk/navne/art11107369/Tidligere-DR-profil-er-d%C3%B8d",
+     "source": "Politiken"
+    },
+    {
+     "title": "Tidligere DR-journalist Bent Stuckert er død - 83 år",
+     "url": "https://ni.dk/ni-news/id/763edcee-c828-48c5-8beb-8dde95080867/Tidligere-DR-journalist-Bent-Stuckert-er-d%C3%B8d---83-%C3%A5r",
+     "source": "Ni.dk"
+    },
+    {
+     "title": "Tidligere DR-journalist Bent Stuckert er død",
+     "url": "https://www.dr.dk/nyheder/indland/tidligere-dr-journalist-bent-stuckert-er-doed",
+     "source": "dr.dk"
+    }
+   ]
+  },
+  {
+   "term": "ian white darts",
    "countries": [
     "UK"
    ],
-   "traffic": 1000,
+   "traffic": 2000,
    "news": [
     {
-     "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o",
+     "title": "World Darts Championship: Beau Greaves, Luke Littler and Ricky Evans all in second-round action at Alexandra Palace",
+     "url": "https://www.skysports.com/darts/live-blog/13625576/world-darts-championship-beau-greaves-luke-littler-and-ricky-evans-all-in-second-round-action-at-alexandra-palace",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "PDC World Darts Championship 2027: Predictions, betting tips, acca, order of play and TV time for Sunday December 20",
+     "url": "https://www.sportinglife.com/darts/news/pdc-world-darts-championship-2027-predictions-betting-tips-acca-order-of-play-and-tv-time-for-sunday-december-20/236148",
+     "source": "Sporting Life"
+    },
+    {
+     "title": "World Darts Championship results: Henry Coates beats two-time winner Peter Wright",
+     "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo",
      "source": "BBC"
+    }
+   ]
+  },
+  {
+   "term": "langrenn",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Slind brøt med akillessmerter: –⁠ Det er for tidlig",
+     "url": "https://www.vg.no/sport/i/Br3mpG/astrid-oeyre-slind-maatte-bryte-20-kilometeren-i-granaasen",
+     "source": "VG"
     },
     {
-     "title": "Everton v Manchester City Cup Semi-Final Ticket News",
-     "url": "https://www.evertonfc.com/news/2026/december/18/everton-v-manchester-city-cup-semi-final-ticket-news/",
-     "source": "Everton FC"
+     "title": "Nå har hun bestemt seg for sesongstart",
+     "url": "https://www.opp.no/sport/n/M516yB/naa-har-hun-bestemt-seg-for-sesongstart",
+     "source": "opp.no"
     },
     {
-     "title": "Liverpool to play Crystal Palace in Carabao Cup semi-finals",
-     "url": "https://www.liverpoolfc.com/news/liverpool-to-play-crystal-palace-in-carabao-cup-semi-finals",
-     "source": "Liverpool FC"
+     "title": "Norsk OL-helt har mistet hele sesongstarten, nå kommer gladnyheten",
+     "url": "https://sportsbibelen.net/ski/norsk-ol-helt-har-mistet-hele-sesongstarten-na-kommer-gladnyheten/",
+     "source": "Sportsbibelen"
     }
    ]
   },
@@ -126,7 +102,7 @@
    "countries": [
     "Norway"
    ],
-   "traffic": 1000,
+   "traffic": 2000,
    "news": [
     {
      "title": "Fikk trøbbel da det skulle lande på Værnes. Dette var problemet",
@@ -146,75 +122,290 @@
    ]
   },
   {
-   "term": "angreb",
+   "term": "temba bavuma",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "South Africa v England: first men’s cricket Test, day four – live",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live?page=with:block-6b27ba268f086fb3baa6db89",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Joe Root surpasses Ricky Ponting with another Test century in South Africa",
+     "url": "https://www.abc.net.au/news/2026-12-20/joe-root-century-south-africa-england-test-series/107520942",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "'Waited so long for a player like this': Six fours, one over as Poms stunned by star's ridiculous ton",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/waited-so-long-for-a-player-like-this/zl3eiarjky9b1e5tze2q9luym",
+     "source": "Fox Sports"
+    }
+   ]
+  },
+  {
+   "term": "chelsea fc",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Alonso on adapting to face unique Villa challenge | News | Official Site",
+     "url": "https://www.chelseafc.com/en/news/article/alonso-on-adapting-to-face-unique-villa-challenge",
+     "source": "Chelsea Football Club"
+    },
+    {
+     "title": "Chelsea v Aston Villa: Go for goals and 16/1 Bet Builder in manic Monday showdown",
+     "url": "https://betting.betfair.com/football/premier-league/chelsea-v-aston-villa-tips-best-bets-goals-fancied-16-1-bet-builder-191226-719.html",
+     "source": "Betfair"
+    },
+    {
+     "title": "Unai Emery looks ahead to Blues battle",
+     "url": "https://www.avfc.co.uk/news/2026/december/18/prematch-emery-looks-ahead-to-blues-battle/",
+     "source": "Aston Villa"
+    }
+   ]
+  },
+  {
+   "term": "oljefondet",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Ny skatt kan ramme Oljefondet",
+     "url": "https://www.finansavisen.no/finans/2026/12/20/8405047/ny-skatt-ramme-oljefondet",
+     "source": "Finansavisen"
+    },
+    {
+     "title": "Etikkrådet sabler ned nye forslag for Oljefondet: – Skaper nye problemer (+)",
+     "url": "https://www.dn.no/politikk/etikkradet/oljefondet/norges-bank/etikkradet-sabler-ned-nye-forslag-for-oljefondet-skaper-nye-problemer/2-1-2091152",
+     "source": "Dagens Næringsliv | DN"
+    },
+    {
+     "title": "Etikkrådet med krass kritikk: Frykter økt politisk press",
+     "url": "https://e24.no/boers-og-finans/i/JnE6J4/etikkraadet-med-krass-kritikk-frykter-oekt-politisk-press",
+     "source": "E24"
+    }
+   ]
+  },
+  {
+   "term": "brøndby if",
    "countries": [
     "Denmark"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "Løkke fordømmer formodet russisk angreb i rumænsk farvand",
-     "url": "https://www.dr.dk/nyheder/udland/loekke-fordoemmer-formodet-russisk-angreb-i-rumaensk-farvand",
-     "source": "dr.dk"
+     "title": "Her er Brøndby Superligaens bedste",
+     "url": "https://campo.dk/2026/12/20/her-er-broendby-superligaens-bedste/",
+     "source": "Campo.dk"
     },
     {
-     "title": "Ting jeg gjorde 20/12",
-     "url": "https://politiken.dk/underholdning/tingjeggjorde/art11099579/Ting-jeg-gjorde-2012",
-     "source": "Politiken"
+     "title": "Skamroser Viborg: 'De har en bedre trup end Brøndby'",
+     "url": "https://www.viaplaysportnews.dk/sport/fodbold/skamroser-viborg-de-har-en-bedre-trup-end-brondby",
+     "source": "Viaplay Sport News"
     },
     {
-     "title": "Putin kommer med advarsel til dem, der udfordrer Rusland",
-     "url": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7/putin-kommer-med-advarsel-til-dem-der-udfordrer-rusland?entry=0f56ddc1-fcba-4f78-9393-ac56bf9394ca",
+     "title": "I chokskifte til Brøndby?",
+     "url": "https://www.plbold.dk/nyhed/i-chokskifte-til-broendby/",
+     "source": "PLBOLD"
+    }
+   ]
+  },
+  {
+   "term": "marc dal hende",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Dal Hende forklarer fravær – åbner op om svær tid",
+     "url": "https://sport.tv2.dk/live/fodbold/2024-12-19-brentford-henter-liverpool-keeper/dal-hende-forklarer-fravaer---aabner-op-om-svaer-tid?entry=b282e59e-3201-4a5b-b733-fc18b0b0013f",
      "source": "tv2.dk"
+    },
+    {
+     "title": "Tidligere Sønderjyske-profil deler hjerteskærende besked: Familien har brug for hjælp",
+     "url": "https://www.tvsyd.dk/haderslev/tidligere-sonderjyske-profil-deler-hjerteskaerende-besked-familien-har-brug-for-hjaelp-55c76",
+     "source": "tvSyd"
+    },
+    {
+     "title": "Marc Del Hendes kone ramt af aggressiv kræft: Må søge hjælp i udlandet",
+     "url": "https://www.seoghoer.dk/sport/marc-del-hendes-kone-ramt-af-aggressiv-kraeft-maa-soege-hjaelp-i-udlandet",
+     "source": "SE og HØR"
     }
    ]
   },
   {
-   "term": "lhuan-dre pretorius",
+   "term": "brandvæsen",
    "countries": [
-    "Australia",
-    "UK"
+    "Denmark"
    ],
-   "traffic": 500,
+   "traffic": 1000,
    "news": [
     {
-     "title": "Pretorius ruled out of series as SA back struggling Markram",
-     "url": "https://www.cricinfo.com/story/lhuan-dre-pretorius-out-of-series-with-broken-thumb-but-sa-back-aiden-markram-1567670",
-     "source": "Cricinfo"
+     "title": "Stuehus i brand: Politi og brandvæsen tilkaldt",
+     "url": "https://www.tv2nord.dk/vesthimmerland/stuehus-i-brand-politi-og-brandvaesen-tilkaldt-40cb4",
+     "source": "TV2 Nord"
     },
     {
-     "title": "SA vs ENG 2026-27: Lhuan-dre Pretorius fractures right thumb but will bat",
-     "url": "https://www.crictracker.com/cricket-news/sa-vs-eng-2026-27-lhuan-dre-pretorius-fractures-right-thumb-but-will-bat-6567/",
-     "source": "CricTracker"
+     "title": "Svensk konkurrent beskylder dansk producent for at kopiere babyprodukt",
+     "url": "https://nyheder.tv2.dk/live/kort-nyt/svensk-konkurrent-beskylder-dansk-producent-for-at-kopiere-babyprodukt?entry=06debb4c-cc44-4070-b9a4-9eb874c7dd92",
+     "source": "tv2.dk"
     },
     {
-     "title": "Conrad Backs Markram as Pretorius Injury Forces SA Changes",
-     "url": "https://cwibc.co.id/en/conrad-backs-markram-pretorius-injury",
-     "source": "cwibc.co.id"
+     "title": "Gård nedbrændt på Røsnæsvej i nat",
+     "url": "https://tv-kalundborg.dk/nyheder/gard-nedbraendt-pa-rosnaesvej-i-nat/",
+     "source": "TV-Kalundborg"
     }
    ]
   },
   {
-   "term": "astrid øyre slind",
+   "term": "israel protests netanyahu",
    "countries": [
-    "Norway"
+    "Canada"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+     "url": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o",
+     "source": "BBC"
+    },
+    {
+     "title": "Israel’s prime minister condemns Tel Aviv protest that turned violent",
+     "url": "https://www.thestar.com/news/world/middle-east/israel-s-prime-minister-condemns-tel-aviv-protest-that-turned-violent/article_29bec682-3d5c-5f6c-a2f8-a532c81f9536.html",
+     "source": "Toronto Star"
+    },
+    {
+     "title": "World in Brief: Netanyahu tries to topple Israel’s government; Romania accuses Russia of drone attacks",
+     "url": "https://www.economist.com/the-world-in-brief/2026/12/20/3c9cdc98-40af-42d1-b742-ea73c8f3e656",
+     "source": "The Economist"
+    }
+   ]
+  },
+  {
+   "term": "senators vs blackhawks",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Senators at Blackhawks projected lineups",
+     "url": "https://www.nhl.com/news/ottawa-senators-chicago-blackhawks-game-preview-december-20-2026",
+     "source": "NHL.com"
+    },
+    {
+     "title": "‘A trip of a lifetime’: Ottawa Senators fans travel to Germany to cheer on their team",
+     "url": "https://www.ctvnews.ca/ottawa/article/a-trip-of-a-lifetime-ottawa-senators-fans-travel-to-germany-to-cheer-on-their-team/",
+     "source": "CTV News"
+    },
+    {
+     "title": "Must See: Larkin reels off filthy solo effort for overtime winner vs. Wild",
+     "url": "https://www.tsn.ca/video/2026/12/20/must-see-larkin-reels-off-filthy-solo-effort-for-overtime-winner-vs-wild/",
+     "source": "TSN"
+    }
+   ]
+  },
+  {
+   "term": "gardien de but",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "L’ex-gardien du Canadien Antti Niemi meurt à 43 ans",
+     "url": "https://www.lapresse.ca/sports/hockey/2026-12-20/l-ex-gardien-du-canadien-antti-niemi-meurt-a-43-ans.php",
+     "source": "La Presse"
+    },
+    {
+     "title": "L’ancien gardien du Canadien Antti Niemi meurt à 43 ans",
+     "url": "https://www.tvanouvelles.ca/2026/12/20/lancien-gardien-du-canadien-antti-niemi-meurt-a-43-ans",
+     "source": "TVA Nouvelles"
+    },
+    {
+     "title": "L’ancien du CH Antti Niemi décède à l’âge de 43 ans",
+     "url": "https://www.danslescoulisses.com/lancien-du-ch-antti-niemi-decede-a-lage-de-43-ans/",
+     "source": "DansLesCoulisses.com"
+    }
+   ]
+  },
+  {
+   "term": "la presse",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Dossier | Cybermenaces | Serez-vous prêt si tout s’arrête ? (3 articles)",
+     "url": "https://www.lapresse.ca/actualites/cybermenaces/serez-vous-pret-si-tout-s-arrete/2026-12-19/les-gens-pensent-toujours-que-ca-n-arrive-qu-aux-autres.php",
+     "source": "La Presse"
+    },
+    {
+     "title": "Les échos du monde",
+     "url": "https://www.lapresse.ca/international/2026-12-20/les-echos-du-monde.php",
+     "source": "La Presse"
+    },
+    {
+     "title": "Corleone : 500 euros pour un selfie - 28 minutes (15/12/26) - Regarder l’émission complète",
+     "url": "https://www.arte.tv/fr/videos/136910-005-A/corleone-500-euros-pour-un-selfie/",
+     "source": "ARTE.tv"
+    }
+   ]
+  },
+  {
+   "term": "aberdeen vs celtic",
+   "countries": [
+    "Australia"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Her bryter hun: – Livredd for at det skal bli dårlig igjen",
-     "url": "https://www.adressa.no/sport/i/yz7Gor/slind-broet-burde-ikke-gaatt",
-     "source": "adressa.no"
+     "title": "Aberdeen vs Celtic - Prediction, where to watch, kick-off time and line-ups 20-12-2026",
+     "url": "https://onefootball.com/en/betting/predictions/aberdeen-vs-celtic-20-12-2026",
+     "source": "OneFootball"
     },
     {
-     "title": "Slind brøt med akillessmerter: –⁠ Det er for tidlig",
-     "url": "https://www.vg.no/sport/i/Br3mpG/astrid-oeyre-slind-maatte-bryte-20-kilometeren-i-granaasen",
-     "source": "VG"
+     "title": "Team’s Up – No McGregor for Celtic’s trip to Pittodrie",
+     "url": "https://sports.yahoo.com/soccer/articles/team-no-mcgregor-celtic-trip-104800118.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "Ledet med 15 sekunder – så forsvant Slind ut av løypa",
-     "url": "https://www.langrenn.com/langrenn-allround/drama-for-astrid-oyre-slind-i-trondheim/",
-     "source": "Langrenn.com"
+     "title": "Frick seeks statement Celtic win to transform Dons season",
+     "url": "https://www.bbc.com/sport/articles/ck9d7d1d79v3o",
+     "source": "BBC"
+    }
+   ]
+  },
+  {
+   "term": "princess eugenie",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Princess Eugenie and Her Family Are Leaving the U.K. for Dubai amid Scandals Surrounding Former Prince Andrew",
+     "url": "https://people.com/princess-eugenie-family-leaving-uk-for-dubai-amid-former-prince-andrew-scandals-reports-12396096",
+     "source": "People.com"
+    },
+    {
+     "title": "Princess Eugenie and Jack Brooksbank very excited as move to Dubai confirmed - 'It makes sense'",
+     "url": "https://www.hellomagazine.com/royalty/942004/princess-eugenie-jack-brooksbank-shock-dubai-move/",
+     "source": "HELLO!"
+    },
+    {
+     "title": "Princess Eugenie and Her Family Are Leaving the U.K. for “Fresh Start” After Ex-Prince Andrew’s Scandal",
+     "url": "https://www.instyle.com/princess-eugenie-family-moving-dubai-ex-prince-andrew-scandal-12396697",
+     "source": "InStyle"
     }
    ]
   },
@@ -243,98 +434,26 @@
    ]
   },
   {
-   "term": "oljefondet",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Etikkrådet sabler ned nye forslag for Oljefondet: – Skaper nye problemer (+)",
-     "url": "https://www.dn.no/politikk/etikkradet/oljefondet/norges-bank/etikkradet-sabler-ned-nye-forslag-for-oljefondet-skaper-nye-problemer/2-1-2091152",
-     "source": "Dagens Næringsliv | DN"
-    },
-    {
-     "title": "Etikkrådet med krass kritikk: Frykter økt politisk press",
-     "url": "https://e24.no/boers-og-finans/i/JnE6J4/etikkraadet-med-krass-kritikk-frykter-oekt-politisk-press",
-     "source": "E24"
-    },
-    {
-     "title": "Etikkrådet: Slår alarm om Oljefondets nye spilleregler",
-     "url": "https://www.finansavisen.no/finans/2026/12/18/8404939/etikkradet-slar-alarm-om-oljefondets-nye-spilleregler",
-     "source": "Finansavisen"
-    }
-   ]
-  },
-  {
-   "term": "brøndby if",
+   "term": "sygehus",
    "countries": [
     "Denmark"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Nye toner: Ét krav går igen i Brøndbys transferarbejde",
-     "url": "https://bold.dk/fodbold/nyheder/nye-toner-et-krav-gar-igen-i-brondbys-transferarbejde/",
-     "source": "Bold"
+     "title": "Lægeklinik flytter ud af sygehus",
+     "url": "https://www.tv2east.dk/guldborgsund/laegeklinik-flytter-ud-af-sygehus-12d18",
+     "source": "TV2 ØST"
     },
     {
-     "title": "– Der er Brøndby blevet savet midt over!",
-     "url": "https://www.tipsbladet.dk/nyhed/superliga/der-er-broendby-blevet-savet-midt-over",
-     "source": "Tipsbladet.dk"
+     "title": "Feber, snot og hoste: Flere ramt af influenza og ny coronavariant",
+     "url": "https://www.dr.dk/nyheder/indland/feber-snot-og-hoste-flere-ramt-af-influenza-og-ny-coronavariant",
+     "source": "dr.dk"
     },
     {
-     "title": "'Hvornår kan Brøndby have ambitioner igen?'",
-     "url": "https://www.viaplaysportnews.dk/sport/fodbold/hvornar-kan-brondby-have-ambitioner-igen",
-     "source": "Viaplay Sport News"
-    }
-   ]
-  },
-  {
-   "term": "marc dal hende",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Tidligere Sønderjyske-profil deler hjerteskærende besked: Familien har brug for hjælp",
-     "url": "https://www.tvsyd.dk/haderslev/tidligere-sonderjyske-profil-deler-hjerteskaerende-besked-familien-har-brug-for-hjaelp-55c76",
-     "source": "tvSyd"
-    },
-    {
-     "title": "Dal Hende forklarer fravær – åbner op om svær tid",
-     "url": "https://sport.tv2.dk/live/fodbold/2024-12-19-brentford-henter-liverpool-keeper/dal-hende-forklarer-fravaer---aabner-op-om-svaer-tid?entry=b282e59e-3201-4a5b-b733-fc18b0b0013f",
-     "source": "tv2.dk"
-    },
-    {
-     "title": "Marc Del Hendes kone ramt af aggressiv kræft: Må søge hjælp i udlandet",
-     "url": "https://www.seoghoer.dk/sport/marc-del-hendes-kone-ramt-af-aggressiv-kraeft-maa-soege-hjaelp-i-udlandet",
-     "source": "SE og HØR"
-    }
-   ]
-  },
-  {
-   "term": "brandvæsen",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Politi og brandvæsen på metrostation efter brandalarm",
-     "url": "https://www.tv2kosmopol.dk/koebenhavn/politi-og-brandvaesen-pa-metrostation-efter-brandalarm-5640d",
-     "source": "TV 2 Kosmopol"
-    },
-    {
-     "title": "Metrostation evakueret: Politi og brandvæsen til stede",
-     "url": "https://ekstrabladet.dk/nyheder/samfund/metrostation-evakueret-politi-og-brandvaesen-til-stede/11388741",
-     "source": "Ekstra Bladet"
-    },
-    {
-     "title": "Massiv udrykning i København: Travl metrostation evakueret",
-     "url": "https://kobenhavnliv.dk/kobenhavn/massiv-udrykning-i-koebenhavn-travl-metro-station-evakueret",
-     "source": "KøbenhavnLIV"
+     "title": "Ny coronavariant breder sig: Den er ikke særlig alvorlig, men den har alligevel en lumsk egenskab",
+     "url": "https://jyllands-posten.dk/indland/ECE19941959/smitten-stiger-op-mod-jul-ny-muteret-coronavariant-breder-sig-i-danmark/",
+     "source": "Jyllandsposten"
     }
    ]
   },
@@ -346,67 +465,43 @@
    "traffic": 500,
    "news": [
     {
-     "title": "\"For me, Jonas Vingegaard is the best climber ever in cycling\" - Tadej Pogacar pays ultimate tribute as he weighs threats to historic sixth Tour de France title",
-     "url": "https://cyclinguptodate.com/cycling/for-me-jonas-vingegaard-is-the-best-climber-ever-in-cycling-tadej-pogacar-pays-ultimate-tribute-as-he-weighs-threats-to-historic-sixth-tour-de-france-title",
-     "source": "CyclingUpToDate.com"
+     "title": "Lokale har fået nok af cykelryttere. Nu skrives der om, at Pogacar er blevet stoppet af politiet",
+     "url": "https://www.dr.dk/sporten/cykling/lokale-har-faaet-nok-af-cykelryttere-nu-skrives-der-om-pogacar-er-blevet-stoppet-af-politiet",
+     "source": "dr.dk"
     },
     {
-     "title": "Smoke, mirrors, and how to be a 'good boy' – Reading the room at a perplexing UAE Team Emirates-XRG media day",
-     "url": "https://www.cyclingnews.com/pro-cycling/training-camps/smoke-mirrors-and-how-to-be-a-good-boy-reading-the-room-at-a-bewildering-uae-team-emirates-xrg-media-day/",
-     "source": "Cyclingnews"
+     "title": "Vild Pogacar vækker opsigt – politiet brød ind",
+     "url": "https://sport.tv2.dk/cykling/2026-12-20-vild-pogacar-vaekker-opsigt-politiet-broed-ind",
+     "source": "tv2.dk"
     },
     {
-     "title": "Pogacar To Target Tour, Paris-Roubaix And Worlds In 2027",
-     "url": "https://menafn.com/1112139040/Pogacar-To-Target-Tour-Paris-Roubaix-And-Worlds-In-2027",
-     "source": "Mena FN"
+     "title": "Olympisk mester langer ud efter Pogacar og Del Toro",
+     "url": "https://www.feltet.dk/incoming/olympisk-mester-langer-ud-efter-pogacar-og-del-toro/11390219",
+     "source": "Feltet.dk"
     }
    ]
   },
   {
-   "term": "gardien de but",
+   "term": "내일 날씨",
    "countries": [
-    "Canada"
+    "Australia"
    ],
-   "traffic": 500,
+   "traffic": 200,
    "news": [
     {
-     "title": "L’ancien gardien du Canadien Antti Niemi meurt à 43 ans",
-     "url": "https://www.tvanouvelles.ca/2026/12/20/lancien-gardien-du-canadien-antti-niemi-meurt-a-43-ans",
-     "source": "TVA Nouvelles"
+     "title": "지붕마다 눈 1m ...잦은 폭설에 산간마을 주민들 '한숨'",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0115_202612201608072154_005.html",
+     "source": "YTN"
     },
     {
-     "title": "L’ancien du CH Antti Niemi décède à l’âge de 43 ans",
-     "url": "https://www.danslescoulisses.com/lancien-du-ch-antti-niemi-decede-a-lage-de-43-ans/",
-     "source": "DansLesCoulisses.com"
+     "title": "전국 올겨울 최강 추위…동해안 곳곳 눈비",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261220181432xu5",
+     "source": "연합뉴스TV"
     },
     {
-     "title": "Décès d'Antti Niemi, vainqueur de la Coupe Stanley à 43 ans",
-     "url": "https://karlobag.eu/fr/sport/deces-d-antti-niemi-premier-gardien-finlandais-vainqueur-de-la-coupe-stanley-et-dpjcq/",
-     "source": "KarloBag.eu"
-    }
-   ]
-  },
-  {
-   "term": "antti niemi died",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Former Stars Goalie Passes Away in Native Finland",
-     "url": "https://ca.sports.yahoo.com/news/former-stars-goalie-passes-away-112101595.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Antti Niemi, first Finnish goaltender to win the Stanley Cup, has died at 43",
-     "url": "https://www.markerzone.com/news/index.php?no=630041",
-     "source": "Markerzone.com"
-    },
-    {
-     "title": "Antti Niemi on kuollut",
-     "url": "https://www.iltalehti.fi/jaakiekko/a/0e217482-8e89-4254-aec7-f7465afd9cb6",
-     "source": "Iltalehti"
+     "title": "눈 위에 또 눈…강원 산지에 내일까지 최대 30㎝ 더",
+     "url": "https://www.hani.co.kr/arti/science/science_general/1292759.html",
+     "source": "한겨레"
     }
    ]
   },
@@ -423,61 +518,62 @@
      "source": "A.V. Club"
     },
     {
+     "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
+     "url": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581",
+     "source": "NBC News"
+    },
+    {
      "title": "Timothée Chalamet Addresses Opera, Ballet on SNL: Michael B. Jordan, Tina Fey",
      "url": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-snl-ballet-opera-michael-b-jordan-tina-fey-1236780797/",
      "source": "The Hollywood Reporter"
-    },
-    {
-     "title": "‘SNL’ recap: Timothée Chalamet’s monologue gets crashed by 3 stars",
-     "url": "https://ew.com/snl-recap-season-52-timothee-chalamet-charli-xcx-12388923",
-     "source": "Entertainment Weekly"
     }
    ]
   },
   {
-   "term": "aberdeen vs celtic",
+   "term": "lhuan-dre pretorius",
    "countries": [
     "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Aberdeen vs Celtic - Prediction, where to watch, kick-off time and line-ups 20-12-2026",
-     "url": "https://onefootball.com/en/betting/predictions/aberdeen-vs-celtic-20-12-2026",
-     "source": "OneFootball"
+     "title": "Pretorius ruled out of series as SA back struggling Markram",
+     "url": "https://www.cricinfo.com/story/lhuan-dre-pretorius-out-of-series-with-broken-thumb-but-sa-back-aiden-markram-1567670",
+     "source": "Cricinfo"
     },
     {
-     "title": "Team’s Up – No McGregor for Celtic’s trip to Pittodrie",
-     "url": "https://sports.yahoo.com/soccer/articles/team-no-mcgregor-celtic-trip-104800118.html",
-     "source": "Yahoo Sports"
+     "title": "South Africa's Lhuan-dre Pretorius fractures thumb during 1st Test against England",
+     "url": "https://www.bignewsnetwork.com/news/279513219/south-africa-lhuan-dre-pretorius-fractures-thumb-during-1st-test-against-england",
+     "source": "Big News Network.com"
     },
     {
-     "title": "Frick seeks statement Celtic win to transform Dons season",
-     "url": "https://www.bbc.com/sport/articles/ck9d7d1d79v3o",
-     "source": "BBC"
+     "title": "Pretorius To Miss Fielding Duties Due To Right Thumb Fracture, But Will Bat In 1St Test Against England",
+     "url": "https://menafn.com/1112141452/Pretorius-To-Miss-Fielding-Duties-Due-To-Right-Thumb-Fracture-But-Will-Bat-In-1St-Test-Against-England",
+     "source": "Mena FN"
     }
    ]
   },
   {
    "term": "fiorentina vs bologna",
    "countries": [
-    "Australia"
+    "Australia",
+    "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Fiorentina vs Bologna: Italian Serie A stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cwvg2d1qvq2mt",
-     "source": "BBC"
+     "title": "Watch Fiorentina vs Bologna live today: TV channel and live stream",
+     "url": "https://www.goal.com/en-au/news/watch-fiorentina-vs-bologna-live-today-tv-channel-and-live-stream/bltcacf8381915cf865",
+     "source": "Goal.com"
     },
     {
-     "title": "Preview: Fiorentina vs Bologna - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-bologna-prediction-team-news-lineups_611461.html",
-     "source": "Sports Mole"
+     "title": "Football Live Scores: Fiorentina vs Bologna, Serie A, 2026/27 | Nine Wide World of Sports",
+     "url": "https://www.nine.com.au/sport/football/live-scores/fiorentina-v-bologna/seriea/191053",
+     "source": "Nine.com.au"
     },
     {
-     "title": "Palladino (DAZN): I left fond memories in Florence, I left…\"",
-     "url": "https://onefootball.com/en/news/palladino-dazn-i-left-fond-memories-in-florence-i-left-43996070",
+     "title": "Palladino (DAZN): I left fond memories in Florence, I moved on…\"",
+     "url": "https://onefootball.com/en/news/palladino-dazn-i-left-fond-memories-in-florence-i-moved-on-43996070",
      "source": "OneFootball"
     }
    ]
@@ -490,14 +586,14 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Match Predictions: ICC Cricket World Cup Qualifier Playoff 2026 - Namibia vs UAE - Italy vs Jersey - 20th December 2026",
-     "url": "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-namibia-vs-uae-italy-vs-jersey-20th-december-2026/114893.htm",
-     "source": "Cricket World"
+     "title": "UAE reach final phase of Cricket World Cup qualifying after clinching ODI status",
+     "url": "https://www.thenationalnews.com/sport/cricket/2026/12/20/uae-retain-odi-status/",
+     "source": "www.thenationalnews.com"
     },
     {
-     "title": "ICC Cricket World Cup Qualifier Play-off - 2026-27",
-     "url": "https://www.cricketnmore.com/cricket-livescore/scorecard/13072011521/icc-cricket-world-cup-qualifier-play-off-1",
-     "source": "Cricketnmore"
+     "title": "United Arab Emirates",
+     "url": "https://bangla.aajtak.in/live-score/cricket/namibia-united-arab-emirates-live-cricket-scorecard-276111",
+     "source": "AajTak Bangla"
     },
     {
      "title": "Namibia vs UAE Preview & Prediction | ICC Men's Cricket World Cup Qualifier Play-Off | Round Robin",
@@ -507,122 +603,189 @@
    ]
   },
   {
-   "term": "princess eugenie",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Princess Eugenie and Jack Brooksbank very excited as move to Dubai confirmed - 'It makes sense'",
-     "url": "https://www.hellomagazine.com/royalty/942004/princess-eugenie-jack-brooksbank-shock-dubai-move/",
-     "source": "HELLO!"
-    },
-    {
-     "title": "Princess Eugenie and Her Family Are Leaving the U.K. for Dubai amid Scandals Surrounding Former Prince Andrew",
-     "url": "https://people.com/princess-eugenie-family-leaving-uk-for-dubai-amid-former-prince-andrew-scandals-reports-12396096",
-     "source": "People.com"
-    },
-    {
-     "title": "Princess Eugenie and Her Family Are Leaving the U.K. for “Fresh Start” After Ex-Prince Andrew’s Scandal",
-     "url": "https://www.instyle.com/princess-eugenie-family-moving-dubai-ex-prince-andrew-scandal-12396697",
-     "source": "InStyle"
-    }
-   ]
-  },
-  {
-   "term": "arsenal vs man utd",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Arsenal v Manchester United buildup; Palace bid to avoid being bottom at Christmas – matchday live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Matheus Cunha: Relegation 'a worry' - we 'forgot what Man United is'",
-     "url": "https://www.espn.com.au/football/story/_/id/50827274/man-united-matheus-cunha-premier-league-relegation",
-     "source": "ESPN"
-    },
-    {
-     "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
-     "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups",
-     "source": "Al Jazeera"
-    }
-   ]
-  },
-  {
-   "term": "regis aged care pty ltd",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Nursing home giant Regis facing $6m Federal Court fine over three resident deaths",
-     "url": "https://www.theaustralian.com.au/nation/nursing-home-giant-regis-facing-6m-federal-court-fine-over-three-resident-deaths/news-story/4c92839ed0e9de66b6d10e17b8b59b93",
-     "source": "The Australian"
-    },
-    {
-     "title": "Three Aussie deaths as aged care giant faces up to $6m fine",
-     "url": "https://www.couriermail.com.au/health/health-services/aged-care/regis-healthcare-faces-multimilliondollar-fine-over-three-aged-care-resident-deaths/news-story/2bb1e5f860d9a02300a1da42141dfc5b",
-     "source": "The Courier Mail"
-    },
-    {
-     "title": "Regis Healthcare (ASX:REG) Agrees Facts With the Aged Care Regulator, Check the Outcome",
-     "url": "https://kalkinemedia.com/au/stocks/healthcare/regis-healthcare-asxreg-agrees-facts-with-the-aged-care-regulator-check-the-outcome",
-     "source": "Kalkine Media"
-    }
-   ]
-  },
-  {
-   "term": "liverpool january transfer targets",
+   "term": "sunderland vs palace",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Andoni Iraola confirms Liverpool are planning on midfield incomings",
-     "url": "https://www.skysports.com/football/video/13625336/andoni-iraola-confirms-liverpool-are-planning-on-midfield-incomings",
-     "source": "Sky Sports"
+     "title": "Premier League: Three matches as Palace bid to climb off bottom of table at Sunderland",
+     "url": "https://www.bbc.co.uk/sport/football/live/cvy0exr9wpj7t",
+     "source": "BBC"
     },
     {
-     "title": "Liverpool preparing for January – but Iraola says injured trio would be “best signings”",
-     "url": "https://www.thisisanfield.com/2026/12/iraola-ekitike-leoni-bradley-liverpool-january-signings/",
-     "source": "This Is Anfield"
+     "title": "Starting XI: Big-Money Signing To Get A Start For Vital Palace Game?",
+     "url": "https://rokerreport.sbnation.com/match-previews/162971/starting-xi-big-money-signing-to-get-a-start-for-vital-palace-game",
+     "source": "Roker Report"
     },
     {
-     "title": "February will reveal the truth about Iraola’s Liverpool",
-     "url": "https://inews.co.uk/sport/football/liverpool-february-fixtures-4989370",
-     "source": "The i Paper"
+     "title": "Preview: Sunderland vs Crystal Palace - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/sunderland/preview/sunderland-vs-crystal-palace-prediction-team-news-lineups_611492.html",
+     "source": "Sports Mole"
     }
    ]
   },
   {
-   "term": "death notice",
+   "term": "nottm forest vs everton",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "In memoriam: The south Essex death notices published in the Echo this week",
-     "url": "https://www.echo-news.co.uk/news/26821999.memoriam-south-essex-death-notices-echo/",
-     "source": "Southend Echo"
+     "title": "Nottingham Forest vs Everton: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.co.uk/sport/football/live/cmkg5k9r31grt",
+     "source": "BBC"
     },
     {
-     "title": "In memoriam: The south Essex death notices published in the Echo this week",
-     "url": "https://www.echo-news.co.uk/news/26793396.memoriam-south-essex-death-notices-echo/",
-     "source": "Southend Echo"
+     "title": "Everton Team News For Nottingham Forest Trip",
+     "url": "https://www.evertonfc.com/news/2026/december/18/everton-team-news-for-nottingham-forest-trip/",
+     "source": "Everton FC"
     },
     {
-     "title": "Death notices and funeral announcements from the Clacton and Frinton Gazette",
-     "url": "https://www.clactonandfrintongazette.co.uk/news/obituaries/26828585.death-notices-clacton-frinton-gazette/",
-     "source": "Clacton Gazette"
+     "title": "EARLY TEAM NEWS: UPDATE FROM THE BOSS",
+     "url": "https://www.nottinghamforest.co.uk/news/2026/december/18/early-team-news--update-from-the-boss/",
+     "source": "Nottingham Forest FC"
+    }
+   ]
+  },
+  {
+   "term": "antonio nusa arsenal rumors",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Arsenal's five Antonio Nusa alternatives after eye-watering transfer demand",
+     "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-transfer-news-antonio-nusa-37987406",
+     "source": "The Mirror"
+    },
+    {
+     "title": "‘He is the one’: Arsenal tipped for £100m signing after ‘terrifying’ display",
+     "url": "https://www.standard.co.uk/sport/football/arsenal-fc-transfer-news-antonio-nusa-b1309681.html",
+     "source": "London Evening Standard"
+    },
+    {
+     "title": "Arsenal tipped to sign Newcastle winger after RB Leipzig reach brutal Antonio Nusa decision",
+     "url": "https://www.teamtalk.com/arsenal/harvey-barnes-newcastle-united-arsenal-january-transfer-antonio-nusa-alternative",
+     "source": "TEAMtalk"
+    }
+   ]
+  },
+  {
+   "term": "joel van den berg",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Aberdeen-Coach nennt Startelf samt System, um Celtic zu bremsen",
+     "url": "https://onefootball.com/de/news/aberdeen-coach-nennt-startelf-samt-system-um-celtic-zu-bremsen-43996039",
+     "source": "OneFootball"
+    },
+    {
+     "title": "Aberdeen – Celtic: Teamnews, Schiri, Anstoß, Geldsegen & Übertragung",
+     "url": "https://onefootball.com/de/news/aberdeen-celtic-teamnews-schiri-anstoss-geldsegen-uebertragung-43995724",
+     "source": "OneFootball"
+    },
+    {
+     "title": "Warum Aberdeens Offensivfußball Celtic in die Karten spielen könnte",
+     "url": "https://onefootball.com/de/news/warum-aberdeens-offensivfussball-celtic-in-die-karten-spielen-koennte-43989809",
+     "source": "OneFootball"
+    }
+   ]
+  },
+  {
+   "term": "rayo vs málaga",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Rayo y Málaga, dos aficiones sacudidas por el desencanto institucional",
+     "url": "https://as.com/futbol/rayo-y-malaga-dos-aficiones-sacudidas-por-el-desencanto-institucional-f202612-n/",
+     "source": "Diario AS"
+    },
+    {
+     "title": "El Málaga quiere que se vean en Vallecas los primeros brotes verdes de la 'era Paco López'",
+     "url": "https://www.diariosur.es/malagacf/malaga-quiere-vallecas-primeros-brotes-verdes-20261219221455-nt.html",
+     "source": "Diario Sur"
+    },
+    {
+     "title": "Fútbol: Sigue las noticias de última hora en directo",
+     "url": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-futbol-en-directo-l-onces-confirmados-en-el-rayo-malaga/GzDSvkAT/",
+     "source": "Flashscore.es"
+    }
+   ]
+  },
+  {
+   "term": "don gilet",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Death in Paradise stars respond to romantic tension between Mervin and Naomi",
+     "url": "https://www.digitalspy.com/tv/a74529789/death-in-paradise-mervin-and-naomi/",
+     "source": "Digital Spy"
+    },
+    {
+     "title": "Death in Paradise star reacts to possible DI Mervin Wilson romance: \"That is so silly\"",
+     "url": "https://www.radiotimes.com/tv/drama/death-in-paradise-di-mervin-wilson-romance-newsupdate/",
+     "source": "Radio Times"
+    }
+   ]
+  },
+  {
+   "term": "cor dekker",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Cor Dekker spiller om 12 millioner kroner – dro hjem for å jobbe nattskift mellom VM-kampene",
+     "url": "https://www.nrk.no/artikkel/spiller-om-12-millioner-kroner-dro-hjem-for-a-jobbe-nattskift-mellom-vm-kampene-1536410",
+     "source": "NRK"
+    },
+    {
+     "title": "Fikk fri etter VM-sensasjonen",
+     "url": "https://www.dagbladet.no/sport/fikk-fri-etter-vm-sensasjonen/85572483",
+     "source": "Dagbladet"
+    },
+    {
+     "title": "Fra Asko-lageret i Vestby til historisk VM-bragd i London: – Tidenes første nordmann",
+     "url": "https://www.vestbyavis.no/fra-asko-lageret-i-vestby-til-historisk-vm-bragd-i-london-tidenes-forste-nordmann/s/80-53-43458",
+     "source": "Vestby Avis"
+    }
+   ]
+  },
+  {
+   "term": "gjengangeren",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Krim, Trafikk | Suste forbi UP-patrulje: – Jeg hadde på cruisekontroll",
+     "url": "https://www.gjengangeren.no/suste-forbi-up-patrulje-jeg-hadde-pa-cruisekontroll/s/80-60-38678",
+     "source": "Gjengangeren"
+    },
+    {
+     "title": "Horten, Sport | Etter to år i Ørn - nå venter nye utfordringer i Flint",
+     "url": "https://www.gjengangeren.no/har-fatt-sparken-i-orn/s/80-60-39173",
+     "source": "Gjengangeren"
+    },
+    {
+     "title": "Politikk, Trafikk | Milliardavtalen avslører: Risikerer saftig regning",
+     "url": "https://www.gjengangeren.no/milliardavtalen-avslorer-risikerer-saftig-regning/s/80-60-38852",
+     "source": "Gjengangeren"
     }
    ]
   },
@@ -651,74 +814,50 @@
    ]
   },
   {
-   "term": "gård",
+   "term": "innbrudd",
    "countries": [
     "Norway"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Eiendomsoverdragelser, Landbruk | Betalte 16,25 millioner for gard til en av døtrene",
-     "url": "https://www.oa.no/betalte-16-25-millioner-for-gard-til-en-av-dotrene/s/80-35-81983",
-     "source": "Oppland Arbeiderblad"
+     "title": "Innbrudd hos bedrift: – Alt ligger strødd utover",
+     "url": "https://www.adressa.no/nyheter/trondelag/i/vkO8oV/rykker-ut-til-melding-om-innbrudd",
+     "source": "adressa.no"
     },
     {
-     "title": "(+) Driv gard og butikk side om side: – Mykje jobb, men verdt det",
-     "url": "https://www.setesdolen.no/nytt/i/1v7jkQ/driv-gard-og-butikk-side-om-side-mykje-jobb-men-verdt-det",
-     "source": "setesdolen.no"
+     "title": "Slik så det ut da Line kom på jobb",
+     "url": "https://www.avisa-st.no/nyheter/n/1v7yaX/innbrudd-paa-orkanger",
+     "source": "avisa-st.no"
     },
     {
-     "title": "Eiendom, Gård | Erik svarte ja på flekken da han fikk tilbud om drømmegården",
-     "url": "https://www.nationen.no/erik-svarte-ja-pa-flekken-da-han-fikk-tilbud-om-drommegarden/f/80-148-101372",
-     "source": "Nationen"
+     "title": "Rykker ut til innbrudd: – Safe brutt opp",
+     "url": "https://www.adressa.no/nyhetsstudio/i/vkO8oV/rykker-ut-til-melding-om-innbrudd",
+     "source": "adressa.no"
     }
    ]
   },
   {
-   "term": "kommune",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "I 2032 kan dette bli Norges første kommune der flertallet har innvandrer­bakgrunn",
-     "url": "https://www.vg.no/nyheter/i/z0g9gK/i-2032-kan-dette-bli-norges-foerste-kommune-der-flertallet-har-innvandrerbakgrunn",
-     "source": "VG"
-    },
-    {
-     "title": "Nok en gang ber politikerne kommunen om å håndheve boplikten",
-     "url": "https://www.retten.no/nok-en-gang-ber-politikerne-kommunen-om-a-handheve-boplikten/s/80-44-45823",
-     "source": "Arbeidets Rett"
-    },
-    {
-     "title": "Badstuene ble stengt av kommunen. Så oppdaget han hvem som hadde klaget.",
-     "url": "https://www.ba.no/badstuene-ble-stengt-av-kommunen-sa-oppdaget-han-hvem-som-hadde-klaget/s/80-8-145255",
-     "source": "Bergensavisen"
-    }
-   ]
-  },
-  {
-   "term": "sygehus",
+   "term": "anders holch povlsen",
    "countries": [
     "Denmark"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Lægeklinik flytter ud af sygehus",
-     "url": "https://www.tv2east.dk/guldborgsund/laegeklinik-flytter-ud-af-sygehus-12d18",
-     "source": "TV2 ØST"
+     "title": "Anders Holch øger investering i børsplaget betalingsgigant",
+     "url": "https://finans.dk/investor/Beretninger/Aktier/ECE19944102/anders-holch-oeger-investering-i-boersplaget-betalingsgigant/",
+     "source": "Finans"
     },
     {
-     "title": "Feber, snot og hoste: Flere ramt af influenza og ny coronavariant",
-     "url": "https://www.dr.dk/nyheder/indland/feber-snot-og-hoste-flere-ramt-af-influenza-og-ny-coronavariant",
-     "source": "dr.dk"
+     "title": "Anders Holch Povlsen øger sin andel i Klarna",
+     "url": "https://detailwatch.dk/nyheder/mode_velvaere/article19944731.ece",
+     "source": "DetailWatch"
     },
     {
-     "title": "Ny coronavariant breder sig: Den er ikke særlig alvorlig, men den har alligevel en lumsk egenskab",
-     "url": "https://jyllands-posten.dk/indland/ECE19941959/smitten-stiger-op-mod-jul-ny-muteret-coronavariant-breder-sig-i-danmark/",
-     "source": "Jyllandsposten"
+     "title": "Danmarks rigeste mand investerer i svensk betalingsgigant",
+     "url": "https://www.tv2ostjylland.dk/aarhus/danmarks-rigeste-mand-investerer-i-svensk-betalingsgigant-1465e",
+     "source": "TV2 Østjylland"
     }
    ]
   },
@@ -730,6 +869,11 @@
    "traffic": 200,
    "news": [
     {
+     "title": "Spotter to FCK-top-topspillere: ‘Godt gået af Bo Svensson’",
+     "url": "https://www.tipsbladet.dk/nyhed/superliga/spotter-to-fck-top-topspillere-godt-gaaet-af-bo-svensson",
+     "source": "Tipsbladet.dk"
+    },
+    {
      "title": "Afsløring: Deadline for at byde ind på FC København er udløbet",
      "url": "https://www.tipsbladet.dk/nyhed/superliga/afsloering-deadline-for-at-byde-ind-paa-fc-koebenhavn-er-udloebet",
      "source": "Tipsbladet.dk"
@@ -738,61 +882,40 @@
      "title": "Medie: Deadline for bud på FC København er ovre",
      "url": "https://bold.dk/fodbold/klubber/fc-koebenhavn/nyheder/medie-deadline-for-bud-pa-fc-kobenhavn-er-ovre",
      "source": "Bold"
-    },
-    {
-     "title": "'Åndssvagt at snakke om tronskifte'",
-     "url": "https://www.viaplaysportnews.dk/sport/fodbold/andsvagt-at-snakke-om-tronskifte",
-     "source": "Viaplay Sport News"
     }
    ]
   },
   {
-   "term": "krise",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Wie gut wärst du vorbereitet? Arbeiter-Samariter-Bund bietet Kurse zur Krisenvorbereitung an",
-     "url": "https://www1.wdr.de/nrw/bergisches-land/rheinisch-bergischer-kreis/bergisch-gladbach-krise-vorbereitungskurs-senioren-asb-100.html",
-     "source": "WDR"
-    },
-    {
-     "title": "Mit Vorrat in die Krise: Was jeder Haushalt im Notfall griffbereit haben sollte",
-     "url": "https://www.nordisch.info/sicherheit-krisen/mit-vorrat-in-die-krise-was-jeder-haushalt-im-notfall-griffbereit-haben-sollte/",
-     "source": "Nordisch.info"
-    },
-    {
-     "title": "Wuppertaler Seniorenbeirat: Mit EHSH-Kursen krisenfest werden",
-     "url": "https://www.wuppertaler-rundschau.de/evergreen/mit-ehsh-kursen-auch-in-wuppertal-krisenfest-werden_aid-160330163",
-     "source": "Wuppertaler Rundschau"
-    }
-   ]
-  },
-  {
-   "term": "senators vs blackhawks",
+   "term": "nvidia",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Senators at Blackhawks projected lineups",
-     "url": "https://www.nhl.com/news/ottawa-senators-chicago-blackhawks-game-preview-december-20-2026",
-     "source": "NHL.com"
+     "title": "Here's the Nvidia Stock Price I Expect When 2031 Ends",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/9369852/heres-the-nvidia-stock-price-i-expect-when-2031-ends/",
+     "source": "The Globe and Mail"
     },
     {
-     "title": "‘Really special moment for me’: Stutzle on playing in Germany despite loss",
-     "url": "https://www.sportsnet.ca/nhl/video/really-special-moment-for-me-stutzle-on-playing-in-germany-despite-loss/",
-     "source": "Sportsnet.ca"
+     "title": "TheArchitectIN claims Nvidia lost $2.9 trillion in market value",
+     "url": "https://digg.com/tech/ibg2zfxd",
+     "source": "Digg"
     },
     {
-     "title": "Sens fans head to Germany",
-     "url": "https://www.ctvnews.ca/ottawa/video/2026/12/19/sens-fans-head-to-germany/",
-     "source": "CTV News"
+     "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+     "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34",
+     "source": "MarketWatch"
     }
    ]
+  },
+  {
+   "term": "sénateurs – blackhawks",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": []
   },
   {
    "term": "adoption",
@@ -843,105 +966,34 @@
    ]
   },
   {
-   "term": "la presse",
+   "term": "charlton vs arsenal",
    "countries": [
-    "Canada"
+    "Australia"
    ],
-   "traffic": 200,
+   "traffic": 100,
    "news": [
     {
-     "title": "Dossier | Cybermenaces | Serez-vous prêt si tout s’arrête ? (3 articles)",
-     "url": "https://www.lapresse.ca/actualites/cybermenaces/serez-vous-pret-si-tout-s-arrete/2026-12-19/les-gens-pensent-toujours-que-ca-n-arrive-qu-aux-autres.php",
-     "source": "La Presse"
+     "title": "Charlton v Arsenal, Manchester City v Everton: Women’s Super League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
+     "source": "The Guardian"
     },
     {
-     "title": "L’homme incapable de haïr",
-     "url": "https://www.lapresse.ca/international/chroniques/2026-12-20/l-homme-incapable-de-hair.php",
-     "source": "La Presse"
-    },
-    {
-     "title": "Le sens de la fête | Sommes-nous devenus trop sages ?",
-     "url": "https://www.lapresse.ca/societe/2026-12-20/le-sens-de-la-fete/sommes-nous-devenus-trop-sages.php",
-     "source": "La Presse"
-    }
-   ]
-  },
-  {
-   "term": "england vs south africa",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "South Africa vs England LIVE: First Test, day four, Johannesburg - cricket score & updates",
-     "url": "https://www.bbc.com/sport/cricket/live/cn07n527gn8t",
+     "title": "Charlton Athletic vs Arsenal: Women's Super League stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cj20qvgxlz34t",
      "source": "BBC"
     },
     {
-     "title": "Joe Root channels Sachin Tendulkar and memories of grandad in emotional century",
-     "url": "https://www.cricinfo.com/story/joe-root-channels-sachin-tendulkar-and-memories-of-grandad-in-century-1567727",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "Joe Root has injury scare after hitting another century for England against South Africa",
-     "url": "https://ca.sports.yahoo.com/news/joe-root-injury-scare-hitting-144613163.html",
-     "source": "Yahoo"
-    }
-   ]
-  },
-  {
-   "term": "ottawa weather",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Snowfall in Canada's capital",
-     "url": "https://www.cbc.ca/player/play/video/9.7467659",
-     "source": "CBC"
-    },
-    {
-     "title": "More snow expected this weekend in Ottawa, but warmer temperatures on the way",
-     "url": "https://www.ctvnews.ca/ottawa/article/more-snow-expected-this-weekend-in-ottawa-but-warmer-temperatures-on-the-way/",
-     "source": "CTV News"
-    },
-    {
-     "title": "Rain changes to snow Tuesday night as colder air moves into Pittsburgh area",
-     "url": "https://www.wpxi.com/weather/extended/rain-changes-snow-tuesday-night-colder-air-moves-into-pittsburgh-area/f80b02dc-0933-45bf-8b84-155db70c67de/",
-     "source": "WPXI"
-    }
-   ]
-  },
-  {
-   "term": "날씨",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "[5시 날씨] 내일 아침까지 강원·영남에 눈이나 비…겨울 추위 계속",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8743552",
-     "source": "KBS 뉴스"
-    },
-    {
-     "title": "서울은 맑은데 강원엔 함박눈…남쪽 저기압이 몰고 온 추위",
-     "url": "https://news.jtbc.co.kr/article/NB12333910",
-     "source": "JTBC"
-    },
-    {
-     "title": "대설주의보로 포항 장기 길등재 차량 통제…비상 근무",
-     "url": "https://www.newsis.com/view/NISX20261220_0003916564",
-     "source": "뉴시스"
+     "title": "Melissa's pre-Charlton Athletic press conference",
+     "url": "https://www.arsenal.com/video/melissas-pre-charlton-athletic-press-conference-awlfL4n4QOzT",
+     "source": "Arsenal.com"
     }
    ]
   },
   {
    "term": "lewis hamilton",
    "countries": [
-    "Australia"
+    "Australia",
+    "Canada"
    ],
    "traffic": 100,
    "news": [
@@ -963,57 +1015,80 @@
    ]
   },
   {
-   "term": "temba bavuma",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Licensable picture: Hezbollah supporters rally under the slogan \"In Defence of Existence\" in Beirut",
-     "url": "https://www.reutersconnect.com/item/hezbollah-supporters-rally-under-the-slogan-in-defence-of-existence-in-beirut/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMk5CUEFXOFNZUw",
-     "source": "Reuters Connect"
-    },
-    {
-     "title": "Licensable picture: Christmas market in Beijing",
-     "url": "https://www.reutersconnect.com/item/christmas-market-in-beijing/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkxCUEFNWjZSUQ",
-     "source": "Reuters Connect"
-    },
-    {
-     "title": "Licensable picture: Hezbollah supporters rally under the slogan \"In Defence of Existence\" in Beirut",
-     "url": "https://www.reutersconnect.com/item/hezbollah-supporters-rally-under-the-slogan-in-defence-of-existence-in-beirut/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMktCUEFQODNBUg",
-     "source": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "term": "man utd january transfer targets",
+   "term": "m1",
    "countries": [
     "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Tony Pulis column: 'The mentality for a relegation battle' - what Man Utd need from January signings to keep them up?",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do",
+     "title": "Man in 80s arrested after woman dies in M1 crash",
+     "url": "https://www.bbc.co.uk/news/articles/ck9q82r43v9jo",
      "source": "BBC"
     },
     {
-     "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
-     "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
-     "source": "The Guardian"
+     "title": "Dashcam appeal after fatal collision on the M1",
+     "url": "https://www.derbyshire.police.uk/news/derbyshire/news/appeals/north/2026/december/dashcam-appeal-after-fatal-collision-on-the-m1/",
+     "source": "Derbyshire Constabulary"
     },
     {
-     "title": "Mauricio Pochettino says Manchester United still more attractive for new players than 90 per cent of clubs in the world",
-     "url": "https://www.skysports.com/football/news/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
-     "source": "Sky Sports"
+     "title": "Woman killed & child injured after horror crash as man, in his 80s, arrested",
+     "url": "https://www.thesun.co.uk/news/41359483/woman-killed-hospital-crash-arrest/",
+     "source": "The Sun"
+    }
+   ]
+  },
+  {
+   "term": "m1 traffic",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "M1 reopens after earlier incident closed all lanes - latest updates",
+     "url": "https://www.thestar.co.uk/news/traffic-and-travel/m1-reopens-after-earlier-incident-closed-all-lanes-latest-updates-9517040",
+     "source": "The Star"
+    },
+    {
+     "title": "M1 near Rotherham closed due to ongoing accident - latest updates",
+     "url": "https://www.rotherhamadvertiser.co.uk/news/traffic-and-travel/m1-near-rotherham-closed-due-to-ongoing-accident-latest-updates-9517069",
+     "source": "Rotherham Advertiser"
+    },
+    {
+     "title": "Serious M1 crash near London airport sparks four miles of queues",
+     "url": "https://www.london-now.co.uk/news/26832289.m1-traffic--two-vehicle-crash-near-luton-causes-major-delays/",
+     "source": "London Now"
+    }
+   ]
+  },
+  {
+   "term": "plymouth argyle",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Tom Cleverley leaves Argyle to join Rosenborg BK",
+     "url": "https://www.pafc.co.uk/news/tom-cleverley-leaves-argyle-join-rosenborg-bk",
+     "source": "Plymouth Argyle - PAFC"
+    },
+    {
+     "title": "Ex-Man Utd star set for shock management switch from League One to 26-time title winners",
+     "url": "https://www.mirror.co.uk/sport/football/news/tom-cleverley-plymouth-future-rosenborg-37994658",
+     "source": "The Mirror"
+    },
+    {
+     "title": "EFL club left managerless over festive period for third time in four years",
+     "url": "https://talksport.com/football/4777234/tom-cleverley-leave-plymouth-argyle-rosenborg-manager/",
+     "source": "talkSPORT"
     }
    ]
   },
   {
    "term": "antti niemi",
    "countries": [
-    "UK",
     "Norway"
    ],
    "traffic": 100,
@@ -1029,129 +1104,33 @@
      "source": "Kiekko-Vantaa"
     },
     {
-     "title": "Influenssa A-virus jyllää Suomessa – THL: ”Korkean epidemiakynnyksen raja on nyt ylitetty”",
-     "url": "https://yle.fi/a/74-20263311",
+     "title": "Antti Niemi nousi jääkoneen kuljettajasta harvinaiseksi NHL-mestariksi – nämä videot kuvastavat hienoa tarinaa",
+     "url": "https://yle.fi/a/74-20263347",
      "source": "Yle"
     }
    ]
   },
   {
-   "term": "starship",
+   "term": "koldinghus",
    "countries": [
-    "UK"
+    "Denmark"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
-     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
-     "source": "Space"
+     "title": "Person fundet død ved Koldinghus: Politiet er på stedet",
+     "url": "https://jv.dk/kolding/person-fundet-doed-ved-koldinghus-politiet-er-paa-stedet",
+     "source": "JydskeVestkysten"
     },
     {
-     "title": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast",
-     "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-     "source": "Ars Technica"
+     "title": "Person fundet død på dansk slot: Efterforskes af politiet",
+     "url": "https://www.seoghoer.dk/krimi/person-fundet-doed-paa-dansk-slot-efterforskes-af-politiet",
+     "source": "SE og HØR"
     },
     {
-     "title": "Dear SpaceX Stock Fans, Mark Your Calendars for December 20",
-     "url": "https://www.barchart.com/story/news/9339557/dear-spacex-stock-fans-mark-your-calendars-for-december-20",
-     "source": "Barchart.com"
-    }
-   ]
-  },
-  {
-   "term": "m25 closures",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Major motorway near UK airport closed after ‘serious’ crash",
-     "url": "https://www.thesun.co.uk/news/41459213/m25-heathrow-closed-crash-diversions/",
-     "source": "The Sun"
-    },
-    {
-     "title": "M25 traffic live as fatal crash closes motorway near Heathrow Airport for 8 hours",
-     "url": "https://www.mylondon.news/news/local-news/m25-traffic-live-crash-uxbridge-35080567",
-     "source": "My London"
-    },
-    {
-     "title": "Man dies in serious M25 crash in Buckinghamshire as police close motorway for hours",
-     "url": "https://www.bucksfreepress.co.uk/news/26833049.man-dies-serious-m25-crash-police-close-motorway/",
-     "source": "Bucks Free Press"
-    }
-   ]
-  },
-  {
-   "term": "plymouth argyle",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Arsenal v Manchester United buildup; Rosenborg appoint Cleverley – matchday live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Club Statement | Tom Cleverley",
-     "url": "https://www.pafc.co.uk/news/club-statement-tom-cleverley",
-     "source": "Plymouth Argyle - PAFC"
-    },
-    {
-     "title": "Ex-Man Utd star set for shock management switch from League One to 26-time title winners",
-     "url": "https://www.mirror.co.uk/sport/football/news/tom-cleverley-plymouth-future-rosenborg-37994658",
-     "source": "The Mirror"
-    }
-   ]
-  },
-  {
-   "term": "innbrudd",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Innbrudd hos bedrift: – Alt ligger strødd utover",
-     "url": "https://www.adressa.no/nyheter/trondelag/i/vkO8oV/rykker-ut-til-melding-om-innbrudd",
-     "source": "adressa.no"
-    },
-    {
-     "title": "Slik så det ut da Line kom på jobb",
-     "url": "https://www.avisa-st.no/nyheter/n/1v7yaX/innbrudd-paa-orkanger",
-     "source": "avisa-st.no"
-    },
-    {
-     "title": "Rykker ut til innbrudd: – Safe brutt opp",
-     "url": "https://www.adressa.no/nyhetsstudio/i/vkO8oV/rykker-ut-til-melding-om-innbrudd",
-     "source": "adressa.no"
-    }
-   ]
-  },
-  {
-   "term": "final fantasy vii remake",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Final Fantasy VII Remake Joins Fortnite in January",
-     "url": "https://www.animenewsnetwork.com/interest/2026-12-11/final-fantasy-vii-remake-joins-fortnite-in-january/.244693",
-     "source": "Anime News Network"
-    },
-    {
-     "title": "Sephiroth from Final Fantasy VII is coming to Fortnite",
-     "url": "https://esports.gg/news/fortnite/fortnite-final-fantasy-vii/",
-     "source": "Esports.gg"
-    },
-    {
-     "title": "Fortnite - Final Fantasy VII Remake Series Crossover Trailer | The Game Awards 2026",
-     "url": "https://nordic.ign.com/final-fantasy-vii-remake/116736/fortnite-final-fantasy-vii-remake-series-crossover-trailer-the-game-awards-2026",
-     "source": "IGN Nordic"
+     "title": "Person fundet død ved Koldinghus",
+     "url": "https://www.kolding-netavis.dk/person-fundet-doed-ved-koldinghus-i-kolding/",
+     "source": "Kolding Netavis"
     }
    ]
   }
