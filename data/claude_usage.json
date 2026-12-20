@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T17:51:10+00:00",
-   "batch": "2026-11-26 04:00",
-   "celebrity": "Amanda Seyfried",
-   "article": "2026-11-26-04-00-amanda-seyfried.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 10,
-   "output_tokens": 4499,
-   "cache_read_tokens": 171126,
-   "cache_write_tokens": 34479,
-   "turns": 7,
-   "seconds": 31,
-   "cost_usd": 0.2003
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T17:53:43+00:00",
    "batch": "2026-11-26 04:00",
    "celebrity": "Bob Dylan",
@@ -23999,6 +23983,22 @@
    "turns": 4,
    "seconds": 28,
    "cost_usd": 0.1542
+  },
+  {
+   "date": "2026-12-20",
+   "time": "2026-12-20T11:34:17+00:00",
+   "batch": "2026-12-20 12:00",
+   "celebrity": "Sylvester Stallone",
+   "article": "2026-12-20-12-00-sylvester-stallone.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3714,
+   "cache_read_tokens": 48648,
+   "cache_write_tokens": 24713,
+   "turns": 2,
+   "seconds": 26,
+   "cost_usd": 0.1425
   }
  ]
 }
