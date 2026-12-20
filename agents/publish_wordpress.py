@@ -524,6 +524,12 @@ def main():
                 front = set_field(front, "update_pending", "0")
                 want = field(front, "wp_synced") or want
                 print(f"updated the live post of {f.name} (WordPress #{wid})")
+                try:  # the log learns the new sources, so the gate and later follow-ups know them
+                    e = next((x for x in gate.load_log() if str(x.get("wp_id")) == wid), None)
+                    if e:
+                        gate.add_to_log({**e, "sources": sorted(set(e.get("sources", [])) | set(source_urls(front)))})
+                except Exception as ex:
+                    print(f"  published log not updated for {f.name}: {ex}", file=sys.stderr)
             elif status == "approved" and not field(front, "wp_id"):
                 post_info = gate_post(f, front, body)
                 decision = the_gate.can_publish(post_info)
