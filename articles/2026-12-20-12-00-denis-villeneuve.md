@@ -32,8 +32,9 @@ image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Co
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 embed_checked: 1
 updates: 3
-update_pending: 1
+update_pending: 0
 updated_at: 2026-12-20T16:51:21Z
+seo_synced: 1
 ---
 
 **Quick summary**
