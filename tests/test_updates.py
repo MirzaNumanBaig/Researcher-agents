@@ -94,6 +94,49 @@ class UpdateQueueTests(unittest.TestCase):
         self.assertEqual(self.run_case(live_article("2026-12-06 07:00", 1).replace("outlets_n: 1\n", ""), ["A", "B", "C"]), [])
 
 
+class FollowupTests(unittest.TestCase):
+    """A later story on the same topic as a post that went live in the last 24 hours updates that post; a different project gets its own post."""
+    CFG = {"article_batches_back": 2, "celebrities": ["Zed Star"],
+           "updates": {"enabled": True, "max_age_hours": 24, "min_new_outlets": 2, "max_per_run": 3, "max_per_article": 3}}
+    TITLE = "Zed Star signs on for Moon Heist sequel"
+
+    def st(self, title, url, *more):
+        return {"title": title, "url": url, "outlets": [{"source": u.split("/")[2], "url": u, "article_url": u} for u in (url,) + more]}
+
+    def run_case(self, new_batch="2026-12-06 10:00", extra_front=""):
+        live = live_article("2026-12-06 07:00", 2, extra_front).replace('title: "Live"', f'title: "{self.TITLE}"')
+        nb = new_batch.replace(" ", "-").replace(":", "-")
+        with tempfile.TemporaryDirectory() as tmp:
+            root = workspace(tmp, self.CFG, {
+                "2026-12-06-07-00/zed-star.json": {"batch": "2026-12-06 07:00", "celebrity": "Zed Star", "stories": [self.st(self.TITLE, "https://a.test/1", "https://f.test/9")]},
+                f"{nb}/zed-star.json": {"batch": new_batch, "celebrity": "Zed Star", "stories": [
+                    self.st("Zed Star's Moon Heist sequel gets a director", "https://b.test/2", "https://c.test/3"),
+                    self.st("Zed Star cast in new Netflix comedy series", "https://d.test/4", "https://e.test/5")]}},
+                {"2026-12-06-07-00-zed-star.md": live})
+            (root / "data" / "published.json").write_text(json.dumps({"posts": [{"slug": "zed-star-moon-heist-sequel", "title": self.TITLE, "entity": "Zed Star",
+                "focus": "zed star moon heist", "sources": ["https://a.test/1", "https://f.test/9"], "wp_id": 77, "time": "2026-12-06T07:00:00Z"}]}))
+            q = queue(root)
+            briefs = {x["article"]: json.loads((root / x["brief"]).read_text()) for x in q}
+            return q, briefs
+
+    def test_same_topic_updates_the_live_post_and_new_topic_is_a_new_post(self):
+        q, briefs = self.run_case()
+        self.assertEqual([(x["article"], x["update"]) for x in q],
+                         [("articles/2026-12-06-07-00-zed-star.md", "1"), ("articles/2026-12-06-10-00-zed-star.md", "")])
+        upd = briefs["articles/2026-12-06-07-00-zed-star.md"]
+        self.assertEqual([s["url"] for s in upd["stories"]], ["https://a.test/1", "https://b.test/2"])  # old story + the new outlet's story
+        self.assertEqual(upd["batch"], "2026-12-06 07:00")
+        self.assertEqual([s["url"] for s in briefs["articles/2026-12-06-10-00-zed-star.md"]["stories"]], ["https://d.test/4"])
+
+    def test_after_24_hours_it_is_not_an_update(self):
+        q, _ = self.run_case(new_batch="2026-12-07 10:00")
+        self.assertEqual([x["update"] for x in q], [""])  # the sequel story is covered by the post: dropped, the Netflix story is new
+
+    def test_post_updated_three_times_is_left_alone(self):
+        q, _ = self.run_case(extra_front="updates: 3\n")
+        self.assertEqual([x["update"] for x in q], [""])
+
+
 class StampTests(unittest.TestCase):
     def stamp(self, tmp, new_text, previous):
         d = Path(tmp)
