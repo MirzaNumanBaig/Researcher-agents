@@ -16,21 +16,34 @@
       ],
       "image": "",
       "image_source": ""
-    },
+    }
+  ],
+  "film_facts": [
     {
-      "title": "Meet Joseph Zada, the New ‘Hunger Games’ Actor Bringing Young Haymitch to ‘Sunrise on the Reaping’",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3WXc2VFN6Q2c1aXo0MTk3blNEaG0xOWdzYzFXSmlHeW0yMGloak55TW5NaUg3Y2JhTTJ5ZDZBTDd3VjBQVW56X3NaU1A3WUtKYjNDN3pnQU5YUTFZUVQ0X3dYUElPSkFEZWxHSw?oc=5",
-      "published": "2026-11-19T21:24:00+00:00",
-      "outlets": [
-        {
-          "source": "Biography: Historical and Celebrity Profiles",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3WXc2VFN6Q2c1aXo0MTk3blNEaG0xOWdzYzFXSmlHeW0yMGloak55TW5NaUg3Y2JhTTJ5ZDZBTDd3VjBQVW56X3NaU1A3WUtKYjNDN3pnQU5YUTFZUVQ0X3dYUElPSkFEZWxHSw?oc=5",
-          "article_url": "https://www.biography.com/actors/a74481307/joseph-zada-facts",
-          "image": "https://hips.hearstapps.com/hmg-prod/images/43f02300-ead0-474b-95b6-9c4722d99d17.jpeg?crop=0.612xw:0.459xh;0.202xw,0.133xh&resize=1200:*"
-        }
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "release": "2026-10-28",
+      "director": [
+        "Francis Lawrence"
       ],
-      "image": "https://hips.hearstapps.com/hmg-prod/images/43f02300-ead0-474b-95b6-9c4722d99d17.jpeg?crop=0.612xw:0.459xh;0.202xw,0.133xh&resize=1200:*",
-      "image_source": "https://www.biography.com/actors/a74481307/joseph-zada-facts"
+      "cast": [
+        "Joseph Zada",
+        "Whitney Peak",
+        "Mckenna Grace",
+        "Ben Wang"
+      ],
+      "budget_usd": 150000000,
+      "box_office_usd": 237200000,
+      "scope": "Blockbuster",
+      "verdict": "Modest",
+      "gross_vs_budget": 1.58,
+      "rotten_tomatoes": "68%",
+      "metacritic": "55/100 from 43 critics",
+      "critics_consensus": "A prequel that benefits greatly from spotlighting some of The Hunger Games' most beloved characters, Sunrise on the Reaping retreads familiar territory but sturdily enough for the odds to remain in this franchise's favor.",
+      "critics_overview": "They’ll appreciate this movie for not lying to them.\" In a negative review, Brandon Yu of The New York Times wrote, \"[It] manages to be both bloated and limited. There is a cloistered feeling to its vision of both the games and the wider dystopian world.",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q126390739",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+      }
     }
   ]
 }

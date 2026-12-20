@@ -61,6 +61,27 @@
       ],
       "image": "",
       "image_source": ""
+    },
+    {
+      "title": "Ryan Reynolds Gives ‘GTA 6’ a Hilarious Christmas Makeover",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kbklhM25zalp6TXFEZGh1MDR0T2laQWVvTUpiaVBLamR6SkstaDdpeC1hVDdFOHFaRWVQc252WUZRM0U3WVMzTzVuY0VKMWNuVWN2RXpYOHBBaUtrT1FnODdFZEdvbzQ?oc=5",
+      "published": "2026-12-19T22:51:22+00:00",
+      "outlets": [
+        {
+          "source": "IMDb",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kbklhM25zalp6TXFEZGh1MDR0T2laQWVvTUpiaVBLamR6SkstaDdpeC1hVDdFOHFaRWVQc252WUZRM0U3WVMzTzVuY0VKMWNuVWN2RXpYOHBBaUtrT1FnODdFZEdvbzQ?oc=5",
+          "article_url": "https://www.imdb.com/news/ni66161229/?ref_=nmnw_art_perm",
+          "image": ""
+        },
+        {
+          "source": "Collider",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNm5yc0pDel9fcmpHYWVGZ2JrZ24xWTRGMjE0c0ZIYzl5YVZacDNVSXRvQ2xzOVhHWV9yLTNkbXdVM09RZ1g1Y2VaazZkNFlzSEVUZ2phOUp4ZndSRTRla1c2Z29xREtvQVhTSVVScVpVLThLUGJmdU0xWlJQc2VwVGNwem5WM202Wmc?oc=5",
+          "article_url": "https://collider.com/ryan-reynolds-gta-6-christmas-video-sickkids-foundation-2026/",
+          "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/sickkids-main-mission.jpg?w=1600&h=900&fit=crop"
+        }
+      ],
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/sickkids-main-mission.jpg?w=1600&h=900&fit=crop",
+      "image_source": "https://collider.com/ryan-reynolds-gta-6-christmas-video-sickkids-foundation-2026/"
     }
   ],
   "film_facts": [
@@ -92,5 +113,31 @@
         "wikipedia": "https://en.wikipedia.org/wiki/Mayday_(2026_film)"
       }
     }
-  ]
+  ],
+  "google_trends": {
+    "searches": [
+      "ryan reynolds"
+    ],
+    "countries": [
+      "UK"
+    ],
+    "approx_searches": 100,
+    "headlines": [
+      {
+        "title": "Phil Parkinson makes Wrexham promise and retirement decision after key figure’s departure",
+        "url": "https://talksport.com/football/4772423/phil-parkinson-wrexham-retirement-shaun-harvey-steve-parkin-championship/",
+        "source": "talkSPORT"
+      },
+      {
+        "title": "Phil Parkinson interview: ‘There’s so much more to come in the Wrexham story’ - The Athletic",
+        "url": "https://www.nytimes.com/athletic/7838769/2026/12/16/phil-parkinson-wrexham-story/",
+        "source": "The New York Times"
+      },
+      {
+        "title": "Seven Wildcard Strikers Wrexham Could Look to Sign in January",
+        "url": "https://www.si.com/soccer/seven-wildcard-strikers-wrexham-could-sign-january",
+        "source": "Sports Illustrated"
+      }
+    ]
+  }
 }
