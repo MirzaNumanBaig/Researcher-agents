@@ -1,6 +1,7 @@
 """Print the article queue as JSON (for the GitHub Actions matrix): briefs in the latest batches with no article yet, then updates for live posts.
 
-config.json: article_batches_back (default 2), max_articles_per_run (default 8), wp_default_status (default "pending"),
+config.json: article_batches_back (default 2), max_articles_per_run (default 8), max_new_per_run (default 3: new articles per run, strongest
+stories first, never more than gate.daily_cap minus posts already made today), wp_default_status (default "pending"),
 min_outlets (default 2: a story needs this many different outlets before it is written; `single_source_ok` lists outlets allowed alone),
 updates {enabled, max_age_hours 24, min_new_outlets 2, max_per_run 3, max_per_article 3}.
 Follow-up (owner 2026-12-20, a story lives 24 hours): a story of a later batch on the SAME topic as a post that went live in the last max_age_hours
@@ -44,6 +45,16 @@ def hours_between(a, b):
         return (datetime.strptime(b, f) - datetime.strptime(a, f)).total_seconds() / 3600
     except ValueError:
         return 10**6
+
+
+def strength(brief):
+    """How big a story is: outlets on its biggest story, then all outlets of the brief, then a Google trend for the person."""
+    return (outlets.best(brief), len(outlets.all_names(brief)), bool(brief.get("google_trends")))
+
+
+def published_today(log):
+    day = datetime.utcnow().strftime("%Y-%m-%d")
+    return sum(1 for e in log if str(e.get("time", "")).startswith(day))
 
 
 def live_posts(cfg, all_batches, log, names):
@@ -124,7 +135,7 @@ def main():
     merged_dir = ROOT / "briefs-merged"
     keep = set()
     plans = cluster_stories.plan([(f"{b.name}/{p.name}", d) for (b, p), d in candidates], covered, names)
-    merged_out = 0
+    merged_out, fresh = 0, []
     for (batch_dir, brief), data in candidates:
         article = f"articles/{batch_dir.name}-{brief.stem}.md"
         merged = plans[f"{batch_dir.name}/{brief.name}"]
@@ -141,9 +152,15 @@ def main():
             path.write_text(json.dumps(merged, indent=2, ensure_ascii=False))
             merged_out += 1
         keep.add(path)
-        it = item(batch_dir, path, article, merged)
-        queue.append(it)
+        fresh.append((strength(merged), item(batch_dir, path, article, merged)))
         seen.add(article)
+    # owner 2026-12-20: at most gate.daily_cap (8) new posts a day, the biggest stories first; minor ones wait or fold into a live post
+    fresh.sort(key=lambda x: x[0], reverse=True)
+    room = max(0, {**gate.DEFAULTS, **cfg.get("gate", {})}["daily_cap"] - published_today(log))
+    take = min(room, cfg.get("max_new_per_run", 3))
+    queue += [it for _, it in fresh[:take]]
+    if len(fresh) > take:
+        print(f"{len(fresh) - take} weaker new brief(s) not written (daily room {room}, per run {take})", file=sys.stderr)
     for old in merged_dir.glob("*/*.json") if merged_dir.exists() else []:  # merged briefs of batches that left the window are removed
         if old.parent.name not in {b.name for b in batches}:
             old.unlink()
