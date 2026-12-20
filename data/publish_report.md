@@ -1,11 +1,9 @@
-# Publish report 2026-12-20 11:34 UTC
+# Publish report 2026-12-20 14:24 UTC
 
-Published 3, rejected 1.
+Published 0, rejected 2.
 
 ## Published
-- Denis Villeneuve says Dune 3 used no AI as China cancels premiere (WordPress #5778)
-- Kylie Minogue XMAS: Choir Version, 'No Number One' Hope (WordPress #5780)
-- Stallone says his mother may have wished him dead after Rocky (WordPress #5782)
 
 ## Rejected
-- Nicole Kidman Shares Christmas Decorations: 'My Favourite Colour Is Christmas Lights': rule 6, 1 independent source(s) (minimum 2)
+- Connor Storrie's April X Lands on HBO Max in the US: rule 6, 1 independent source(s) (minimum 2)
+- Johnny Flynn's MobLand Villain Frankie Cooper Gets Top Praise: rule 4, already published as 'Johnny Flynn on His MobLand Scenes With Tom Hardy' (WordPress #3299): same focus keyword 'johnny flynn mobland'

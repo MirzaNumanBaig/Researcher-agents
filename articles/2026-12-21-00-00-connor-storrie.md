@@ -5,7 +5,7 @@ seo_title: "April X Streaming: Where to Watch Connor Storrie's Thriller"
 seo_description: "April X streaming has begun on HBO Max in the US. Here's where to watch Connor Storrie's sci-fi thriller and what else he has coming."
 focus_keyword: "April X streaming"
 permalink: "april-x-streaming-connor-storrie"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-21 00:00"
 celebrity: "Connor Storrie"
@@ -16,6 +16,10 @@ sources:
   - "https://www.justjared.com/2026/12/20/is-april-x-streaming-where-to-watch-connor-storries-sci-fi-thriller/"
   - "https://www.imdb.com/news/ni66161534/?ref_=nwc_art_perm"
 outlets_n: 2
+image: "images/2026-12-21-00-00-connor-storrie.webp"
+image_alt: "Connor Storrie: Connor Storrie at the Toronto premier of Heated Rivalry on November 24, 2025. Photo by Tara_taralynn"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn_(cropped).jpg\" rel=\"noopener\">TKA201</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+skip_reason: "publish gate rule 6: 1 independent source(s) (minimum 2)"
 ---
 
 **Quick summary**

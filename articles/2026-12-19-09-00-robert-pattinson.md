@@ -5,7 +5,7 @@ seo_title: "Villeneuve Oppenheim Pattinson: Directors Gush in Variety Chat"
 seo_description: "Villeneuve Oppenheim Pattinson: two directors spend a Variety chat praising Robert Pattinson, from a midnight FaceTime to the Bond role. Read more."
 focus_keyword: "Villeneuve Oppenheim Pattinson"
 permalink: "villeneuve-oppenheim-pattinson"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-19 09:00"
 celebrity: "Robert Pattinson"

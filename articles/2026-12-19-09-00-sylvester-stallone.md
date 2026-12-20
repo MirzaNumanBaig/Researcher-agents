@@ -5,7 +5,7 @@ seo_title: "Stallone DeMille Award: 'I'll Blow It' Says Sly, 80"
 seo_description: "Sylvester Stallone joked he'd 'screw up' as he took the Stallone DeMille Award at Golden Eve with his wife and daughters. See what he said."
 focus_keyword: "Stallone DeMille Award"
 permalink: "stallone-demille-award"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-19 09:00"
 celebrity: "Sylvester Stallone"
