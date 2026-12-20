@@ -137,6 +137,19 @@ class FollowupTests(unittest.TestCase):
         self.assertEqual([x["update"] for x in q], [""])
 
 
+class DailyCapTests(unittest.TestCase):
+    def test_strongest_new_briefs_first_and_room_left_today(self):
+        from datetime import datetime
+        cfg = {"article_batches_back": 2, "max_new_per_run": 2, "gate": {"daily_cap": 8}}
+        b = {f"2026-12-06-07-00/p{i}.json": brief("2026-12-06 07:00", [chr(65 + k) for k in range(i)], f"P{i}") for i in (2, 5, 3)}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = workspace(tmp, cfg, b, {})
+            self.assertEqual([x["celebrity"] for x in queue(root)], ["P5", "P3"])
+            today = datetime.utcnow().strftime("%Y-%m-%dT01:00:00Z")
+            (root / "data" / "published.json").write_text(json.dumps({"posts": [{"slug": f"s{i}", "title": f"t{i}", "time": today} for i in range(7)]}))
+            self.assertEqual([x["celebrity"] for x in queue(root)], ["P5"])  # 7 made today: room for one more
+
+
 class StampTests(unittest.TestCase):
     def stamp(self, tmp, new_text, previous):
         d = Path(tmp)

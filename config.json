@@ -445,6 +445,8 @@
     "max_per_article": 3
   },
   "max_articles_per_run": 50,
+  "max_new_per_run": 3,
+  "gate": {"daily_cap": 8},
   "site": {
     "name": "Modus Carry",
     "url": "https://moduscarry.com/"
