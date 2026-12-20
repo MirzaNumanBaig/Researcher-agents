@@ -27,10 +27,11 @@ image: "images/2026-12-20-12-00-denis-villeneuve.webp"
 image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 embed_checked: 1
-update_pending: 1
+update_pending: 0
 updates: 2
 updated_at: 2026-12-20T14:37:13Z
 
+seo_synced: 1
 ---
 
 **Quick summary**
