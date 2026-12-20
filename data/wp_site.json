@@ -3,7 +3,7 @@
     {
       "id": 1103,
       "name": "Actors",
-      "count": 32,
+      "count": 34,
       "link": "https://moduscarry.com/category/celebrity-profiles/actors/"
     },
     {
@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1804,
+      "count": 1807,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -33,25 +33,25 @@
     {
       "id": 1105,
       "name": "Directors",
-      "count": 5,
+      "count": 6,
       "link": "https://moduscarry.com/category/celebrity-profiles/directors/"
     },
     {
       "id": 32,
       "name": "Fashion",
-      "count": 148,
+      "count": 149,
       "link": "https://moduscarry.com/category/fashion/"
     },
     {
       "id": 29,
       "name": "Movies",
-      "count": 1077,
+      "count": 1081,
       "link": "https://moduscarry.com/category/movies/"
     },
     {
       "id": 30,
       "name": "Music",
-      "count": 165,
+      "count": 166,
       "link": "https://moduscarry.com/category/music/"
     },
     {
@@ -107,7 +107,7 @@
     {
       "id": 383,
       "name": "Robert Pattinson",
-      "count": 155,
+      "count": 156,
       "link": "https://moduscarry.com/tag/robert-pattinson/"
     },
     {
@@ -119,7 +119,7 @@
     {
       "id": 111,
       "name": "Denis Villeneuve",
-      "count": 122,
+      "count": 124,
       "link": "https://moduscarry.com/tag/denis-villeneuve/"
     },
     {
@@ -131,13 +131,13 @@
     {
       "id": 73,
       "name": "Marvel",
-      "count": 112,
+      "count": 113,
       "link": "https://moduscarry.com/tag/marvel/"
     },
     {
       "id": 196,
       "name": "Marvel Studios",
-      "count": 112,
+      "count": 113,
       "link": "https://moduscarry.com/tag/marvel-studios/"
     },
     {
@@ -173,7 +173,7 @@
     {
       "id": 331,
       "name": "Box Office",
-      "count": 80,
+      "count": 81,
       "link": "https://moduscarry.com/tag/box-office/"
     },
     {
@@ -255,6 +255,12 @@
       "link": "https://moduscarry.com/tag/you-can-see-everything/"
     },
     {
+      "id": 505,
+      "name": "Sylvester Stallone",
+      "count": 57,
+      "link": "https://moduscarry.com/tag/sylvester-stallone/"
+    },
+    {
       "id": 170,
       "name": "Connor Storrie",
       "count": 56,
@@ -265,12 +271,6 @@
       "name": "Katy Perry",
       "count": 56,
       "link": "https://moduscarry.com/tag/katy-perry/"
-    },
-    {
-      "id": 505,
-      "name": "Sylvester Stallone",
-      "count": 56,
-      "link": "https://moduscarry.com/tag/sylvester-stallone/"
     },
     {
       "id": 500,
@@ -287,7 +287,7 @@
     {
       "id": 416,
       "name": "Rocky",
-      "count": 51,
+      "count": 52,
       "link": "https://moduscarry.com/tag/rocky/"
     },
     {
@@ -387,16 +387,16 @@
       "link": "https://moduscarry.com/tag/bob-dylan/"
     },
     {
+      "id": 107,
+      "name": "Jacob Elordi",
+      "count": 39,
+      "link": "https://moduscarry.com/tag/jacob-elordi/"
+    },
+    {
       "id": 452,
       "name": "Keira Knightley",
       "count": 39,
       "link": "https://moduscarry.com/tag/keira-knightley/"
-    },
-    {
-      "id": 107,
-      "name": "Jacob Elordi",
-      "count": 38,
-      "link": "https://moduscarry.com/tag/jacob-elordi/"
     },
     {
       "id": 297,
@@ -411,6 +411,12 @@
       "link": "https://moduscarry.com/tag/michael-j-fox/"
     },
     {
+      "id": 112,
+      "name": "Kylie Minogue",
+      "count": 32,
+      "link": "https://moduscarry.com/tag/kylie-minogue/"
+    },
+    {
       "id": 140,
       "name": "Chanel",
       "count": 32,
@@ -421,12 +427,6 @@
       "name": "Ti West",
       "count": 32,
       "link": "https://moduscarry.com/tag/ti-west/"
-    },
-    {
-      "id": 112,
-      "name": "Kylie Minogue",
-      "count": 31,
-      "link": "https://moduscarry.com/tag/kylie-minogue/"
     },
     {
       "id": 377,
@@ -465,6 +465,12 @@
       "link": "https://moduscarry.com/tag/james-blunt/"
     },
     {
+      "id": 415,
+      "name": "I Play Rocky",
+      "count": 26,
+      "link": "https://moduscarry.com/tag/i-play-rocky/"
+    },
+    {
       "id": 466,
       "name": "Druski",
       "count": 26,
@@ -475,12 +481,6 @@
       "name": "Elizabeth Debicki",
       "count": 26,
       "link": "https://moduscarry.com/tag/elizabeth-debicki/"
-    },
-    {
-      "id": 415,
-      "name": "I Play Rocky",
-      "count": 25,
-      "link": "https://moduscarry.com/tag/i-play-rocky/"
     },
     {
       "id": 445,
@@ -694,6 +694,78 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Stallone says his mother may have wished him dead after Rocky",
+      "link": "https://moduscarry.com/sylvester-stallone-mother/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        415,
+        416,
+        505
+      ]
+    },
+    {
+      "title": "Kylie Minogue XMAS: Choir Version, ‘No Number One’ Hope",
+      "link": "https://moduscarry.com/kylie-minogue-xmas-choir/",
+      "categories": [
+        31,
+        30
+      ],
+      "tags": [
+        112
+      ]
+    },
+    {
+      "title": "Denis Villeneuve says Dune 3 used no AI as China cancels premiere",
+      "link": "https://moduscarry.com/denis-villeneuve-dune-3-ai/",
+      "categories": [
+        1105,
+        29
+      ],
+      "tags": [
+        331,
+        111
+      ]
+    },
+    {
+      "title": "Robert Pattinson FaceTimed Primetime director during his son’s birth",
+      "link": "https://moduscarry.com/robert-pattinson-primetime/",
+      "categories": [
+        1103,
+        29
+      ],
+      "tags": [
+        111,
+        383
+      ]
+    },
+    {
+      "title": "Pedro Pascal’s Reed Richards scene in Doomsday splits fans",
+      "link": "https://moduscarry.com/pedro-pascal-reed-richards/",
+      "categories": [
+        1103,
+        29
+      ],
+      "tags": [
+        73,
+        196,
+        552
+      ]
+    },
+    {
+      "title": "Jacob Elordi and Kendall Jenner ski Aspen in matching gear",
+      "link": "https://moduscarry.com/jacob-elordi-aspen-ski-trip/",
+      "categories": [
+        31,
+        32
+      ],
+      "tags": [
+        107
+      ]
+    },
     {
       "title": "Warren Buffett’s will: $100m for Astrid, $20m for each child",
       "link": "https://moduscarry.com/warren-buffett-will-children-wife/",
@@ -1897,80 +1969,6 @@
         104,
         106,
         105
-      ]
-    },
-    {
-      "title": "Hulu Drops Jim Carrey Cable Guy Pilot With Jake Johnson",
-      "link": "https://moduscarry.com/jim-carrey-cable-guy/",
-      "categories": [
-        29,
-        28
-      ],
-      "tags": [
-        176,
-        70
-      ]
-    },
-    {
-      "title": "Isla Fisher: Fame Only Changes People Around You, Tribeca Lisboa",
-      "link": "https://moduscarry.com/isla-fisher-tribeca-lisboa-fame/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        331
-      ]
-    },
-    {
-      "title": "Delta Goodrem lands Strictly’s first 40 with 79 out of 80",
-      "link": "https://moduscarry.com/delta-goodrem-first-40/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        104,
-        106,
-        105
-      ]
-    },
-    {
-      "title": "Chris Hemsworth’s Korea clip goes viral ahead of Doomsday",
-      "link": "https://moduscarry.com/chris-hemsworth-avengers-doomsday-korea/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        720,
-        43,
-        73,
-        196
-      ]
-    },
-    {
-      "title": "Warren Buffett’s Berkshire: Abel Holds 61% in Five Stocks",
-      "link": "https://moduscarry.com/warren-buffett-greg-abel-portfolio/",
-      "categories": [
-        31,
-        27
-      ],
-      "tags": []
-    },
-    {
-      "title": "15 Highest Paid Male Actors in 2026 and the Deals That Made Them Millions, Plus the Star Whose Pay Nearly Doubled in a Year",
-      "link": "https://moduscarry.com/highest-paid-male-actors/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        658,
-        362,
-        280,
-        299,
-        810
       ]
     }
   ]
