@@ -12,6 +12,12 @@
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRm9EV1ltZ2lmcmxheHg0V2hfQ1lFNmVuUjRSZHpiand2c1hHQVp2TDZDTXo3a0R2ajRwTGNjM3A5ektYRzJueHJHcklrekwtZWlZREpQZXRYeGJYb0dYeXAwNkRkZU9aekV0QVA0aHo5dzZVWHpIQTBZS1FZNGo5SWtjY2FMUXRKRVl6SXU2bVB1elhIV2M1MUhMSHYtVF81T2xTTXJSSVVQS2tvNXotaXFNeGMxVzUzamdweGdHT0pQcXJIR2Y1ZFBheDh6ODE3MHpnTTBmVWlUZ1U?oc=5",
           "article_url": "https://www.cairnspost.com.au/nocookies?a=A.flavipes",
           "image": "https://www.cairnspost.com.au/wp-content/themes/newscorpau-news-dna/dist/images/fallback/fallback-cairnspost-169.svg"
+        },
+        {
+          "source": "News.com.au",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOUJSNGppX0t1S0t2bjkzcGo5SkJvYXFkQ1FkeHpSQkEtYW1iYldyNThTZUlOVHJaUzNfcW1nNHlCRWpYX0VGRy1vNWVEYzNZN0JEdnFlbG1CdXhtcDNSRVE5clRJcEdzZ1FwZ1VPODBmWDNEUll6cDhNS1VRQTZEekdvZ0h3dWdjSGRnam1uMnRzQ09ycTRtU04teU1iUVZhOERpdUN5UDdGU2xHZkI3ZERrUXhsWTllN1ZTY0VLTG5FUmh2NEJva2ZRSVJjbWJjNmF30gHYAUFVX3lxTE1TUEhMMkI0SW5abmZCTEFJcVB3eUh4WTBaT3FCNFV2OEtHUnFWRGZPNEI4di1rbVg5SHpmal9GRk5HaDJmUnZQN3VhUFJuVzlnc25NLUFxQVJHSktTOW5EbkhDbFkxd2VRSTZvMC1vWWo2LWpTa2ZxcDVFU1lZc3lRZUh4TVB0RGJZSnFYSlRfNnpQYVdrSjJOTThQQlI2TlY2TkFPdEFNV2JSVC1xODktTDBwd0V0aHUzcnZaLThaM1JENjNhVGNBS01lS2lJTTFkdkR5OW5LSw?oc=5",
+          "article_url": "",
+          "image": ""
         }
       ],
       "image": "https://www.cairnspost.com.au/wp-content/themes/newscorpau-news-dna/dist/images/fallback/fallback-cairnspost-169.svg",
@@ -62,5 +68,31 @@
       "image": "https://brobible.com/wp-content/uploads/2026/12/ben-affleck-jennifer-lopez.jpg?resize=1200,675",
       "image_source": "https://brobible.com/culture/article/ben-affleck-jennifer-lopez-hook-up-in-secret/"
     }
-  ]
+  ],
+  "google_trends": {
+    "searches": [
+      "ben affleck"
+    ],
+    "countries": [
+      "Canada"
+    ],
+    "approx_searches": 100,
+    "headlines": [
+      {
+        "title": "Exclusive | Inside Ben Affleck and Jennifer Garner’s private reunion as child Fin follows in their footsteps",
+        "url": "https://pagesix.com/2026/12/14/celebrity-news/inside-ben-affleck-and-jennifer-garners-private-reunion-as-child-fin-follows-in-their-footsteps/",
+        "source": "Page Six"
+      },
+      {
+        "title": "Exes Ben Affleck and Jennifer Garner Christmas shop at the same store after holiday party reunion",
+        "url": "https://www.yahoo.com/entertainment/celebrity/articles/exes-ben-affleck-jennifer-garner-195418503.html",
+        "source": "Yahoo"
+      },
+      {
+        "title": "Garner and Miller Considered Therapy Over Affleck's Presence",
+        "url": "https://peradaban.id/en/garner-miller-couples-therapy-affleck",
+        "source": "Peradaban.id"
+      }
+    ]
+  }
 }
