@@ -1,0 +1,160 @@
+{
+ "name": "Evangeline Lilly",
+ "qid": "Q160392",
+ "description": "Canadian actress (born 1979)",
+ "wikipedia_editions": 80,
+ "born": "1979-08-03",
+ "birthplace": "Fort Saskatchewan",
+ "occupations": [
+  "actor",
+  "model",
+  "film actor",
+  "flight attendant"
+ ],
+ "relationships": [
+  {
+   "name": "Dominic Monaghan",
+   "qid": "Q152165",
+   "kind": "partner",
+   "start": "2004-01-01",
+   "end": "2009-01-01",
+   "ended_by": "",
+   "fame": 58
+  }
+ ],
+ "family": {
+  "children_recorded": 0,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [
+  {
+   "title": "Avengers: Endgame",
+   "qid": "Q23781155",
+   "date": "2026-09-24",
+   "type": "film",
+   "directors": [
+    "Anthony Russo",
+    "Joe Russo"
+   ]
+  },
+  {
+   "title": "Ant-Man and the Wasp: Quantumania",
+   "qid": "Q105359456",
+   "date": "2023-02-17",
+   "type": "film",
+   "directors": [
+    "Peyton Reed"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Anthony Russo",
+   "projects": 1
+  },
+  {
+   "name": "Joe Russo",
+   "projects": 1
+  },
+  {
+   "name": "Peyton Reed",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Luke Evans",
+   "qid": "Q722001",
+   "projects": 4,
+   "fame": 51
+  },
+  {
+   "name": "Q511554",
+   "qid": "Q511554",
+   "projects": 4,
+   "fame": 56
+  },
+  {
+   "name": "Benedict Cumberbatch",
+   "qid": "Q244674",
+   "projects": 4,
+   "fame": 92
+  },
+  {
+   "name": "Michael Douglas",
+   "qid": "Q119798",
+   "projects": 4,
+   "fame": 99
+  },
+  {
+   "name": "Paul Rudd",
+   "qid": "Q276525",
+   "projects": 4,
+   "fame": 78
+  },
+  {
+   "name": "Cate Blanchett",
+   "qid": "Q80966",
+   "projects": 3,
+   "fame": 134
+  },
+  {
+   "name": "Ian McKellen",
+   "qid": "Q170510",
+   "projects": 3,
+   "fame": 92
+  },
+  {
+   "name": "Richard Armitage",
+   "qid": "Q181806",
+   "projects": 3,
+   "fame": 44
+  },
+  {
+   "name": "William Kircher",
+   "qid": "Q691354",
+   "projects": 3,
+   "fame": 15
+  },
+  {
+   "name": "Ken Stott",
+   "qid": "Q722927",
+   "projects": 3,
+   "fame": 25
+  },
+  {
+   "name": "Jed Brophy",
+   "qid": "Q925680",
+   "projects": 3,
+   "fame": 22
+  },
+  {
+   "name": "John Callen",
+   "qid": "Q1108011",
+   "projects": 3,
+   "fame": 16
+  },
+  {
+   "name": "Mark Hadlow",
+   "qid": "Q1900087",
+   "projects": 3,
+   "fame": 15
+  },
+  {
+   "name": "Peter Hambleton",
+   "qid": "Q2075434",
+   "projects": 3,
+   "fame": 17
+  },
+  {
+   "name": "Terry Notary",
+   "qid": "Q7704857",
+   "projects": 3,
+   "fame": 18
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-21"
+}

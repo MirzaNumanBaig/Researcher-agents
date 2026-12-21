@@ -1,0 +1,141 @@
+{
+ "name": "Ron Howard",
+ "qid": "Q103646",
+ "description": "American film director, producer, and actor",
+ "wikipedia_editions": 70,
+ "born": "1954-03-01",
+ "birthplace": "Duncan",
+ "occupations": [
+  "film producer",
+  "film director",
+  "voice actor",
+  "television director",
+  "television actor",
+  "film actor",
+  "television producer",
+  "director",
+  "actor"
+ ],
+ "relationships": [
+  {
+   "name": "Cheryl Howard",
+   "qid": "Q113706746",
+   "kind": "spouse",
+   "start": "",
+   "end": "",
+   "ended_by": "",
+   "fame": 0
+  }
+ ],
+ "family": {
+  "children_recorded": 4,
+  "adult_children_public": [
+   {
+    "name": "Bryce Dallas Howard",
+    "qid": "Q229775"
+   },
+   {
+    "name": "Paige Howard",
+    "qid": "Q11836555"
+   }
+  ],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [],
+ "directors": [],
+ "costars": [
+  {
+   "name": "Martin Scorsese",
+   "qid": "Q41148",
+   "projects": 2,
+   "fame": 114
+  },
+  {
+   "name": "Jonathan Demme",
+   "qid": "Q48987",
+   "projects": 2,
+   "fame": 66
+  },
+  {
+   "name": "David Carradine",
+   "qid": "Q187038",
+   "projects": 2,
+   "fame": 58
+  },
+  {
+   "name": "Peter Fonda",
+   "qid": "Q210148",
+   "projects": 2,
+   "fame": 72
+  },
+  {
+   "name": "Roger Corman",
+   "qid": "Q318292",
+   "projects": 2,
+   "fame": 50
+  },
+  {
+   "name": "Joe Dante",
+   "qid": "Q455279",
+   "projects": 2,
+   "fame": 35
+  },
+  {
+   "name": "Dick Miller",
+   "qid": "Q1209753",
+   "projects": 2,
+   "fame": 26
+  },
+  {
+   "name": "Quentin Tarantino",
+   "qid": "Q3772",
+   "projects": 1,
+   "fame": 124
+  },
+  {
+   "name": "Martin Luther King Jr.",
+   "qid": "Q8027",
+   "projects": 1,
+   "fame": 254
+  },
+  {
+   "name": "William Shatner",
+   "qid": "Q16297",
+   "projects": 1,
+   "fame": 80
+  },
+  {
+   "name": "Robert De Niro",
+   "qid": "Q36949",
+   "projects": 1,
+   "fame": 141
+  },
+  {
+   "name": "Jack Nicholson",
+   "qid": "Q39792",
+   "projects": 1,
+   "fame": 130
+  },
+  {
+   "name": "Sylvester Stallone",
+   "qid": "Q40026",
+   "projects": 1,
+   "fame": 126
+  },
+  {
+   "name": "Irvin Kershner",
+   "qid": "Q119348",
+   "projects": 1,
+   "fame": 39
+  },
+  {
+   "name": "Jim Wynorski",
+   "qid": "Q145422",
+   "projects": 1,
+   "fame": 17
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-21"
+}

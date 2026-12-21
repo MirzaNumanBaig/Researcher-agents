@@ -1,0 +1,212 @@
+{
+ "name": "Paul McCartney",
+ "qid": "Q2599",
+ "description": "English musician and member of the Beatles (born 1942)",
+ "wikipedia_editions": 149,
+ "born": "1942-06-18",
+ "birthplace": "Walton Hospital",
+ "occupations": [
+  "guitarist",
+  "singer-songwriter",
+  "painter",
+  "pianist",
+  "film score composer",
+  "bass guitarist",
+  "lyricist",
+  "recording artist",
+  "screenwriter",
+  "film producer",
+  "drummer",
+  "singer",
+  "composer",
+  "film actor",
+  "television actor",
+  "film director",
+  "television director",
+  "pop musician",
+  "children's writer"
+ ],
+ "relationships": [
+  {
+   "name": "Linda McCartney",
+   "qid": "Q228899",
+   "kind": "spouse",
+   "start": "1969-03-12",
+   "end": "1998-04-17",
+   "ended_by": "annulment",
+   "fame": 47
+  },
+  {
+   "name": "Heather Mills",
+   "qid": "Q266568",
+   "kind": "spouse",
+   "start": "2002-06-11",
+   "end": "2008-05-19",
+   "ended_by": "Q93190",
+   "fame": 28
+  },
+  {
+   "name": "Nancy Shevell",
+   "qid": "Q131432613",
+   "kind": "spouse",
+   "start": "2011-10-09",
+   "end": "",
+   "ended_by": "",
+   "fame": 0
+  }
+ ],
+ "family": {
+  "children_recorded": 5,
+  "adult_children_public": [
+   {
+    "name": "Heather McCartney",
+    "qid": "Q3129093"
+   },
+   {
+    "name": "Mary McCartney",
+    "qid": "Q201739"
+   },
+   {
+    "name": "Stella McCartney",
+    "qid": "Q232812"
+   },
+   {
+    "name": "James McCartney",
+    "qid": "Q498390"
+   }
+  ],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [
+  {
+   "title": "TWST / Things We Said Today",
+   "qid": "Q134398288",
+   "date": "2024-09-04",
+   "type": "film",
+   "directors": [
+    "Andrei Ujică"
+   ]
+  },
+  {
+   "title": "Beatles '64",
+   "qid": "Q131226671",
+   "date": "2024-01-01",
+   "type": "film",
+   "directors": []
+  },
+  {
+   "title": "Concert for George",
+   "qid": "Q5158515",
+   "date": "2022-12-21",
+   "type": "film",
+   "directors": [
+    "David Leland"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Andrei Ujică",
+   "projects": 1
+  },
+  {
+   "name": "David Leland",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Ringo Starr",
+   "qid": "Q2632",
+   "projects": 8,
+   "fame": 116
+  },
+  {
+   "name": "John Lennon",
+   "qid": "Q1203",
+   "projects": 7,
+   "fame": 186
+  },
+  {
+   "name": "George Harrison",
+   "qid": "Q2643",
+   "projects": 7,
+   "fame": 125
+  },
+  {
+   "name": "Eric Clapton",
+   "qid": "Q48187",
+   "projects": 2,
+   "fame": 100
+  },
+  {
+   "name": "Olivia Harrison",
+   "qid": "Q442991",
+   "projects": 2,
+   "fame": 19
+  },
+  {
+   "name": "Bob Dylan",
+   "qid": "Q392",
+   "projects": 1,
+   "fame": 186
+  },
+  {
+   "name": "Terry Gilliam",
+   "qid": "Q25078",
+   "projects": 1,
+   "fame": 82
+  },
+  {
+   "name": "Ravi Shankar",
+   "qid": "Q103774",
+   "projects": 1,
+   "fame": 96
+  },
+  {
+   "name": "Yoko Ono",
+   "qid": "Q117012",
+   "projects": 1,
+   "fame": 99
+  },
+  {
+   "name": "Mick Jagger",
+   "qid": "Q128121",
+   "projects": 1,
+   "fame": 99
+  },
+  {
+   "name": "Joe Cocker",
+   "qid": "Q190076",
+   "projects": 1,
+   "fame": 87
+  },
+  {
+   "name": "George Martin",
+   "qid": "Q191819",
+   "projects": 1,
+   "fame": 53
+  },
+  {
+   "name": "Jane Asher",
+   "qid": "Q204426",
+   "projects": 1,
+   "fame": 28
+  },
+  {
+   "name": "Eric Idle",
+   "qid": "Q210741",
+   "projects": 1,
+   "fame": 59
+  },
+  {
+   "name": "Jane Birkin",
+   "qid": "Q212873",
+   "projects": 1,
+   "fame": 64
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-21"
+}

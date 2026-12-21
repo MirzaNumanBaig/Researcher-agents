@@ -1,0 +1,56 @@
+{
+ "name": "Ann Hjort",
+ "qid": "Q12301729",
+ "description": "Danish actress",
+ "wikipedia_editions": 8,
+ "born": "1956-10-11",
+ "birthplace": "",
+ "occupations": [
+  "actor",
+  "voice actor"
+ ],
+ "relationships": [
+  {
+   "name": "",
+   "qid": "Q6007606",
+   "kind": "spouse",
+   "start": "1989-00-00",
+   "end": "2010-00-00",
+   "ended_by": "",
+   "fame": 4
+  },
+  {
+   "name": "",
+   "qid": "Q12332921",
+   "kind": "partner",
+   "start": "2017-00-00",
+   "end": "",
+   "ended_by": "",
+   "fame": 1
+  }
+ ],
+ "family": {
+  "children_recorded": 0,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [],
+ "directors": [],
+ "costars": [
+  {
+   "name": "Q468499",
+   "qid": "Q468499",
+   "projects": 1,
+   "fame": 24
+  },
+  {
+   "name": "Françoise Lebrun",
+   "qid": "Q3086542",
+   "projects": 1,
+   "fame": 15
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-21"
+}

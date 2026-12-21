@@ -1,0 +1,214 @@
+{
+ "name": "Brendan Fraser",
+ "qid": "Q193555",
+ "description": "Canadian-American actor (born 1968)",
+ "wikipedia_editions": 84,
+ "born": "1968-12-03",
+ "birthplace": "Indianapolis",
+ "occupations": [
+  "film actor",
+  "voice actor",
+  "television actor",
+  "actor",
+  "film producer"
+ ],
+ "relationships": [
+  {
+   "name": "Afton Smith",
+   "qid": "Q2150802",
+   "kind": "spouse",
+   "start": "1998-00-00",
+   "end": "2007-00-00",
+   "ended_by": "",
+   "fame": 3
+  }
+ ],
+ "family": {
+  "children_recorded": 3,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [
+  {
+   "title": "The Mummy: Book of the Dead",
+   "qid": "Q139710483",
+   "date": "2027-10-15",
+   "type": "film project",
+   "directors": [
+    "Matt Bettinelli-Olpin",
+    "Tyler Gillett"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "title": "Pressure",
+   "qid": "Q127698549",
+   "date": "2026-09-17",
+   "type": "film",
+   "directors": [
+    "Anthony Maras"
+   ]
+  },
+  {
+   "title": "Diamond",
+   "qid": "Q136856939",
+   "date": "2026-05-19",
+   "type": "film",
+   "directors": [
+    "Andy Garcia"
+   ]
+  },
+  {
+   "title": "Rental Family",
+   "qid": "Q124947229",
+   "date": "2026-02-05",
+   "type": "film",
+   "directors": [
+    "Hikari"
+   ]
+  },
+  {
+   "title": "Brothers",
+   "qid": "Q108266237",
+   "date": "2024-10-10",
+   "type": "film",
+   "directors": [
+    "Max Barbakow"
+   ]
+  },
+  {
+   "title": "The Whale",
+   "qid": "Q105883400",
+   "date": "2023-02-16",
+   "type": "film",
+   "directors": [
+    "Darren Aronofsky"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Matt Bettinelli-Olpin",
+   "projects": 1
+  },
+  {
+   "name": "Tyler Gillett",
+   "projects": 1
+  },
+  {
+   "name": "Anthony Maras",
+   "projects": 1
+  },
+  {
+   "name": "Andy Garcia",
+   "projects": 1
+  },
+  {
+   "name": "Hikari",
+   "projects": 1
+  },
+  {
+   "name": "Max Barbakow",
+   "projects": 1
+  },
+  {
+   "name": "Darren Aronofsky",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Toby Huss",
+   "qid": "Q946117",
+   "projects": 2,
+   "fame": 23
+  },
+  {
+   "name": "Thomas Jane",
+   "qid": "Q18938",
+   "projects": 2,
+   "fame": 43
+  },
+  {
+   "name": "Ray Liotta",
+   "qid": "Q211280",
+   "projects": 2,
+   "fame": 62
+  },
+  {
+   "name": "Robert Patrick",
+   "qid": "Q272977",
+   "projects": 2,
+   "fame": 53
+  },
+  {
+   "name": "Peter Dinklage",
+   "qid": "Q310937",
+   "projects": 2,
+   "fame": 90
+  },
+  {
+   "name": "Andy Garcia",
+   "qid": "Q189415",
+   "projects": 2,
+   "fame": 65
+  },
+  {
+   "name": "Patrice O'Neal",
+   "qid": "Q4145",
+   "projects": 1,
+   "fame": 24
+  },
+  {
+   "name": "Alice Drummond",
+   "qid": "Q143369",
+   "projects": 1,
+   "fame": 19
+  },
+  {
+   "name": "Brooke Shields",
+   "qid": "Q189400",
+   "projects": 1,
+   "fame": 77
+  },
+  {
+   "name": "Skyler Samuels",
+   "qid": "Q269671",
+   "projects": 1,
+   "fame": 29
+  },
+  {
+   "name": "Wallace Shawn",
+   "qid": "Q311068",
+   "projects": 1,
+   "fame": 54
+  },
+  {
+   "name": "Ken Jeong",
+   "qid": "Q440910",
+   "projects": 1,
+   "fame": 43
+  },
+  {
+   "name": "Matt Prokop",
+   "qid": "Q704002",
+   "projects": 1,
+   "fame": 20
+  },
+  {
+   "name": "Dee Bradley Baker",
+   "qid": "Q837676",
+   "projects": 1,
+   "fame": 44
+  },
+  {
+   "name": "Rob Riggle",
+   "qid": "Q1616538",
+   "projects": 1,
+   "fame": 37
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-21"
+}
