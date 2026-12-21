@@ -1,8 +1,8 @@
-# Publish report 2026-12-20 20:30 UTC
+# Publish report 2026-12-21 16:52 UTC
 
 Published 0, rejected 1.
 
 ## Published
 
 ## Rejected
-- Scarlett Johansson's Ray Gunn Hits Netflix Top 10 in Days: rule 6, 1 independent source(s) (minimum 2)
+- Russell Brand's daughter fears a 'joyless' Christmas after prison visit: rule 6, a figure or quote has no source link in its paragraph: '- Brand is serving a 10-and-a-half-year sentence and was not yet eligi'
