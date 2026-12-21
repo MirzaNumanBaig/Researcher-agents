@@ -1,6 +1,6 @@
 {
-  "batch": "2026-11-21 18:00",
-  "celebrity": "Tom Hardy",
+  "batch": "2026-11-22 12:00",
+  "celebrity": "Johnny Flynn",
   "stories": [
     {
       "title": "Tom Hardy, GTA 6 and MobLand Season 3 Filming Claims",
@@ -52,6 +52,35 @@
       ],
       "image": "https://th-i.thgim.com/public/entertainment/movies/7sm2xr/article71749511.ece/alternates/LANDSCAPE_1200/MobLand_210_lv_260318_00317_RT3-1640x920.jpg",
       "image_source": "https://www.thehindu.com/entertainment/movies/mobland-season-2-review-tom-hardy-pierce-brosnan-and-helen-mirren-return-to-play-in-strong-second-season/article71742012.ece"
+    }
+  ],
+  "film_facts": [
+    {
+      "title": "Elsinore",
+      "release": "2026-09-04",
+      "director": [
+        "Simon Stone"
+      ],
+      "cast": [
+        "Andrew Scott",
+        "Olivia Colman",
+        "Billie Piper",
+        "Johnny Flynn",
+        "Luke Thompson"
+      ],
+      "budget_usd": 263660,
+      "box_office_usd": 263660,
+      "scope": "Indie / low budget",
+      "verdict": "Grossed $264k",
+      "gross_vs_budget": 1.0,
+      "rotten_tomatoes": "87%",
+      "metacritic": "73/100 from 32 critics",
+      "critics_consensus": null,
+      "critics_overview": "Initial reviews following the film's Telluride and TIFF premieres broadly and unanimously praised Scott's \"role of a lifetime\" performance as Charleson. The film itself was also praised as affecting and moving.",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q137722359",
+        "wikipedia": "https://en.wikipedia.org/wiki/Elsinore_(film)"
+      }
     }
   ]
 }
