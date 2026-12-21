@@ -61,8 +61,8 @@
         {
           "source": "Yahoo Lifestyle Canada",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOFgtSzdHVENiS193LWZQc185MDQtQWFFSVFieE9fdjZKMWpHQXMxcDRuZ2VXTXp6djRDejFROVprWjVDWXNIV3dnWDZFOHAxT0p5ZERYZXpqd2gtNVVHT3RCdjhaTU05NkhoeUdOVkR1VHYyb0RZdGRxWmZYVE56UHRhbw?oc=5",
-          "article_url": "",
-          "image": ""
+          "article_url": "https://ca.style.yahoo.com/zendaya-prompted-change-dune-script-170000749.html",
+          "image": "https://s.yimg.com/lo/mysterio/api/656fa7390928b4e8cd95d45ab303abc8c9915abb685ee9bfc5c1cfc3641b0a92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbang_showbiz_ca_591%2F251a32492ed93d005aea68958e7d2790.jpg_up.jpg"
         },
         {
           "source": "News.com.au",
@@ -95,8 +95,8 @@
           "image": ""
         }
       ],
-      "image": "",
-      "image_source": ""
+      "image": "https://s.yimg.com/lo/mysterio/api/656fa7390928b4e8cd95d45ab303abc8c9915abb685ee9bfc5c1cfc3641b0a92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbang_showbiz_ca_591%2F251a32492ed93d005aea68958e7d2790.jpg_up.jpg",
+      "image_source": "https://ca.style.yahoo.com/zendaya-prompted-change-dune-script-170000749.html"
     },
     {
       "title": "Denis Villeneuve Breaks Down ‘Dune: Part Three’ Opening Battle",
@@ -233,5 +233,31 @@
       "image": "https://dwgyu36up6iuz.cloudfront.net/heru80fdn/image/upload/c_fill,d_placeholder_architecturaldigest.png,fl_progressive,g_face,h_1080,q_80,w_1920/v1797585685/architecturaldigest_behind-the-frame-denis-villeneuve-breaks-down-the-sets-of-dune-part-three.jpg?_a=BACCg GT",
       "image_source": "https://www.architecturaldigest.com/video/watch/behind-the-frame-denis-villeneuve-breaks-down-the-sets-of-dune-part-three"
     }
-  ]
+  ],
+  "google_trends": {
+    "searches": [
+      "denis villeneuve"
+    ],
+    "countries": [
+      "UK"
+    ],
+    "approx_searches": 100,
+    "headlines": [
+      {
+        "title": "China pulls 'Dune' screenings in reported Dalai Lama furore",
+        "url": "https://uk.news.yahoo.com/china-pulls-dune-screenings-reported-073349534.html",
+        "source": "Yahoo News UK"
+      },
+      {
+        "title": "Dune: Part Three China premiere cancelled",
+        "url": "https://www.femalefirst.co.uk/movies/movie-news/dune-part-three-china-premiere-cancelled-1455452.html",
+        "source": "Female First"
+      },
+      {
+        "title": "‘Dune 3’ China Controversy: Denis Villeneuve No Longer Traveling As Beijing Premiere & Press Are Canceled",
+        "url": "https://uk.news.yahoo.com/dune-3-screenings-canceled-china-180931165.html",
+        "source": "Yahoo News UK"
+      }
+    ]
+  }
 }

@@ -46,12 +46,38 @@
         {
           "source": "CBS News",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nVGwzTk42bG1NUFM1ekJ2amZJT1lIejFxSFVHZ0NTV2M5QmhMVkpUcGtfU1U3aVBuV3U0LUlicXhuZUJNQzVGR2RBYml3Qk80eUJ1OGJ4MDVLUTdGcF90YV9tM01FUHp6YnNMdjJ5dmxuRjhaTDNsQWNicw?oc=5",
-          "article_url": "",
-          "image": ""
+          "article_url": "https://www.cbsnews.com/news/dune-part-three-director-denis-villeneuve/",
+          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/19/ceefbd36-5011-49c3-8066-45ed9815e93d/thumbnail/1200x630/3189ac237129b286e41039fe4ba615e3/dune-part-three-denis-villeneuve-on-location-1280.jpg"
         }
       ],
-      "image": "",
-      "image_source": ""
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/19/ceefbd36-5011-49c3-8066-45ed9815e93d/thumbnail/1200x630/3189ac237129b286e41039fe4ba615e3/dune-part-three-denis-villeneuve-on-location-1280.jpg",
+      "image_source": "https://www.cbsnews.com/news/dune-part-three-director-denis-villeneuve/"
     }
-  ]
+  ],
+  "google_trends": {
+    "searches": [
+      "denis villeneuve"
+    ],
+    "countries": [
+      "UK"
+    ],
+    "approx_searches": 100,
+    "headlines": [
+      {
+        "title": "China pulls 'Dune' screenings in reported Dalai Lama furore",
+        "url": "https://uk.news.yahoo.com/china-pulls-dune-screenings-reported-073349534.html",
+        "source": "Yahoo News UK"
+      },
+      {
+        "title": "Dune: Part Three China premiere cancelled",
+        "url": "https://www.femalefirst.co.uk/movies/movie-news/dune-part-three-china-premiere-cancelled-1455452.html",
+        "source": "Female First"
+      },
+      {
+        "title": "‘Dune 3’ China Controversy: Denis Villeneuve No Longer Traveling As Beijing Premiere & Press Are Canceled",
+        "url": "https://uk.news.yahoo.com/dune-3-screenings-canceled-china-180931165.html",
+        "source": "Yahoo News UK"
+      }
+    ]
+  }
 }
