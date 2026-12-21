@@ -40,8 +40,19 @@ jobs:
           gh workflow run google-trends.yml --ref main || true
           gh workflow run publish-wordpress.yml --ref main || true
           if [ "$COLLECT" = yes ]; then gh workflow run collect.yml --ref main; else echo "collection not due or paused"; fi
-      - name: Wait one interval
-        run: sleep "$WAIT"
+      - name: Wait one interval (and start the writer at each posting slot)
+        run: |
+          # GitHub's timer skipped 3 of the 5 posting slots on 2026-12-20, so this chain also starts write-articles.yml at each hour in
+          # config.json gate.slots_utc (from minute 5). A double start is harmless: publish_gate rule 8 allows one new post per slot.
+          SLOTS=" $(python3 -c "import json;print(' '.join(str(h) for h in json.load(open('config.json')).get('gate',{}).get('slots_utc',[])))") "
+          end=$(( $(date +%s) + WAIT )); done=""
+          while [ "$(date +%s)" -lt "$end" ]; do
+            h=$(date -u +%-H); m=$(date -u +%-M); key="$(date -u +%F)-$h"
+            if [ "$m" -ge 5 ] && [[ "$SLOTS" == *" $h "* ]] && [[ "$done " != *" $key "* ]]; then
+              echo "slot $h:00 UTC: starting the writer"; gh workflow run write-articles.yml --ref main || true; done="$done $key"
+            fi
+            sleep 60
+          done
       - name: Start the next copy
         if: always()
         run: gh workflow run tick.yml --ref main
