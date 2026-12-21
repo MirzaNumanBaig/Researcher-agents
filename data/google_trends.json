@@ -1,739 +1,315 @@
 {
- "updated": "2026-12-21T07:19:30+00:00",
+ "updated": "2026-12-21T10:17:55+00:00",
  "terms": [
   {
-   "term": "weather",
+   "term": "pre-christmas weather warnings victoria",
    "countries": [
-    "UK"
-   ],
-   "traffic": 20000,
-   "news": [
-    {
-     "title": "UK weather: Met Office ice warning as snow forecast for Christmas week",
-     "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno",
-     "source": "BBC"
-    },
-    {
-     "title": "Yellow ice warning coming into force across parts of UK",
-     "url": "https://www.independent.co.uk/bulletin/news/weather-warning-met-office-christmas-b3106136.html",
-     "source": "The Independent"
-    },
-    {
-     "title": "Temperatures could break century-old record on Christmas Day",
-     "url": "https://news.sky.com/story/wet-and-windy-start-to-week-expected-while-christmas-day-somewhat-uncertain-met-office-says-13625970",
-     "source": "Sky News"
-    }
-   ]
-  },
-  {
-   "term": "cyberattack",
-   "countries": [
-    "UK"
+    "Australia"
    ],
    "traffic": 5000,
    "news": [
     {
-     "title": "Australia: Home Affairs department hacked in wave of cyberattacks",
-     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
-     "source": "BBC"
-    },
-    {
-     "title": "Australia's department for national security hit by cyber attack",
-     "url": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
-     "source": "Sky News"
-    },
-    {
-     "title": "Australia’s home affairs department hit by cyberattack amid wave of breaches",
-     "url": "https://www.independent.co.uk/news/world/australasia/australia-home-department-cyber-crime-hacking-b3105839.html",
-     "source": "The Independent"
-    }
-   ]
-  },
-  {
-   "term": "openai agents train daughter model",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "OpenAI says it cut off an experimental AI model after agents held virtual wedding",
-     "url": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
-     "source": "CNN"
-    },
-    {
-     "title": "OpenAI says it paused use of model after it began training ‘daughter’",
-     "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "OpenAI halts experiment as agents stage virtual wedding",
-     "url": "https://www.canberratimes.com.au/story/9412817/openai-halts-experiment-as-agents-stage-virtual-wedding/",
-     "source": "The Canberra Times"
-    }
-   ]
-  },
-  {
-   "term": "angreb",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Rusland angrebet af flere droner i nat",
-     "url": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7/rusland-angrebet-af-flere-droner-i-nat?entry=90b72d23-fb50-49ae-a7d0-709c1b05151b",
-     "source": "tv2.dk"
-    },
-    {
-     "title": "Krig i Europa – følg udviklingen her | Internationalt | Samfund",
-     "url": "https://www.berlingske.dk/internationalt/krig-i-europa--foelg-udviklingen-her-92?gaa_at=eafs&gaa_n=AWgc1eMk0SxisQ9g0TwCm4d5hjlVyA1mU9f0jc2BD5gxvFrmYp43G1-GFreb&gaa_ts=6b28d4ae&gaa_sig=mRuQt2b08bnngWdS7rh6Cg72u9mPLm5MyIihZmGcEROOKB-Nd2ouqgmrnn8_MP61ayceVZXk44Lq6PeiqMPrYA%3D%3D",
-     "source": "Berlingske"
-    },
-    {
-     "title": "Ukraine: Nye angreb mod Krimbroen",
-     "url": "https://ekstrabladet.dk/nyheder/ukraine-nye-angreb-mod-krimbroen/11390478",
-     "source": "Ekstra Bladet"
-    }
-   ]
-  },
-  {
-   "term": "norge protest",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Bronze-dramaet fortsætter: Norge nedlægger protest over 'absurd' dommerkendelse",
-     "url": "https://www.dr.dk/sporten/haandbold/em/norge-raser-over-dommerne-en-fuldstaendig-skandale",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Absurd drama: Ungarn vinder EM-bronze",
-     "url": "https://ekstrabladet.dk/sport/haandbold/absurd-drama-ungarn-vinder-em-bronze/11390594",
-     "source": "Ekstra Bladet"
-    },
-    {
-     "title": "Norge i protest: 'Skandaløst' | Håndbold | Sport",
-     "url": "https://www.bt.dk/haandbold/norge-i-protest-skandaloest?gaa_at=eafs&gaa_n=AWgc1eOExO2ThCyfQ5FVFWDIM6n91YvQW5L9SGX0QWmh2fYQhvR2w3ad2PGt&gaa_ts=6b28d58f&gaa_sig=uQmKDg93cY2Su2yWaKJC9JgkgRVnCFauZ-5WSEah1GCgfBc9JpUEzATER3dJzT0IBB_ec7EIOMK9t4vu01lqww%3D%3D",
-     "source": "B.T."
-    }
-   ]
-  },
-  {
-   "term": "minnesota vikings standings",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "2026 NFL season, Week 15: What We Learned from Sunday's games",
-     "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games",
-     "source": "NFL.com"
-    },
-    {
-     "title": "NFL results: Carolina Panthers and Jacksonville Jaguars clinch division titles",
-     "url": "https://www.bbc.com/sport/american-football/articles/c5wyy7v14dyxo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
-     "source": "BBC"
-    },
-    {
-     "title": "Arsenal vs. Man United LIVE: Premier League updates, score and commentary",
-     "url": "https://www.espn.com/nfl/story/_/id/21236214%E2%80%AC",
-     "source": "ESPN"
-    }
-   ]
-  },
-  {
-   "term": "commbank free truyu identity alerts",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "CommBank offers customers 12 months of Truyu identity alerts at no cost",
-     "url": "https://www.commbank.com.au/articles/newsroom/2026/12/truyu-identity-alerts-at-no-cost.html",
-     "source": "CommBank"
-    },
-    {
-     "title": "Commonwealth Bank Offers Identity Monitoring App Free for 12 Months After Cyberattacks",
-     "url": "https://www.marketscreener.com/news/commonwealth-bank-offers-identity-monitoring-app-free-for-12-months-after-cyberattacks-ce7850d2de81f526",
-     "source": "marketscreener.com"
-    },
-    {
-     "title": "Stolen data could fuel loan fraud months after hacks",
-     "url": "https://thewest.com.au/business/you-cant-change-your-date-of-birth-commbanks-truyu-boss-warns-of-loan-fraud-after-cyber-attacks-c-23326913",
-     "source": "The West Australian"
-    }
-   ]
-  },
-  {
-   "term": "kristelig folkeparti",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Byter KrF ut med prestekrage",
-     "url": "https://www.vl.no/nyheter/byter-krf-ut-med-prestekrage/10683957",
-     "source": "Vårt Land"
-    },
-    {
-     "title": "(+) Enslig gul svale i Oslo rådhus: – Jeg får mange spørsmål om utviklingen i KrF",
-     "url": "https://www.dagen.no/nyheter/enslig-gul-svale-i-oslo-radhus-jeg-far-mange-sporsmal-om-utviklingen-i-krf/1701862",
-     "source": "Dagen"
-    },
-    {
-     "title": "KrF rapporterte ikke rike givere bak millionstøtte",
-     "url": "https://e24.no/naeringsliv/i/JnEo4j/krf-rapporterte-ikke-rike-givere-bak-millionstoette",
-     "source": "E24"
-    }
-   ]
-  },
-  {
-   "term": "deportivo de la coruña mot real madrid tabeller",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Deportivo 0-3 Real Madrid: Kylian Mbappe scores twice in comfortable win",
-     "url": "https://www.bbc.com/sport/football/live/crx2035y84l2t",
-     "source": "BBC"
-    },
-    {
-     "title": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
-     "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
+     "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
      "source": "The Guardian"
     },
     {
-     "title": "Deportivo 0-3 Real Madrid (Dec 20, 2026) Game Analysis",
-     "url": "https://www.espn.com/soccer/report/_/gameId/401882763",
-     "source": "ESPN"
+     "title": "Worst bushfire conditions since Black Summer expected in parts of SA",
+     "url": "https://www.abc.net.au/news/2026-12-21/adelaide-highest-temperature-since-january/107522708",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "Aussie city braces for hottest night in 8 years",
+     "url": "https://www.news.com.au/technology/environment/severe-heatwave-warnings-issued-across-states-as-temperatures-soar/news-story/db4b9affc4a12dce04cead508624f92c",
+     "source": "News.com.au"
     }
    ]
   },
   {
-   "term": "død",
+   "term": "ungarn",
    "countries": [
     "Norway"
    ],
-   "traffic": 1000,
+   "traffic": 5000,
    "news": [
     {
-     "title": "The Four Seasons-frontmann Frankie Valli er død",
-     "url": "https://www.vg.no/nyheter/i/j3zbQL/the-four-seasons-frontmann-frankie-valli-er-doed",
+     "title": "Bekreftet: Norge har levert inn protest",
+     "url": "https://www.vg.no/sport/i/ezPXEQ/norge-maa-avgjoere-haandballprotest",
      "source": "VG"
     },
     {
-     "title": "The Four Seasons-vokalist Frankie Valli er død – Siste nytt",
-     "url": "https://www.nrk.no/nyheter/the-four-seasons-vokalist-frankie-valli-er-dod-1.18097856",
-     "source": "NRK"
+     "title": "Fullt EM-kaos: Marit Breivik med Norge-melding",
+     "url": "https://www.nettavisen.no/sport/fullt-em-kaos-marit-breivik-med-norge-melding/s/80-95-354664",
+     "source": "Nettavisen"
     },
     {
-     "title": "Frankie Valli er død",
-     "url": "https://www.dagbladet.no/kjendis/frankie-valli-er-dod/85578510",
+     "title": "Mer pinlig blir det ikke",
+     "url": "https://www.dagbladet.no/sport/mer-pinlig-blir-det-ikke/85578129",
      "source": "Dagbladet"
     }
    ]
   },
   {
-   "term": "allegra spender capital gains tax",
+   "term": "adresseavisen",
    "countries": [
-    "Australia"
+    "Norway"
    ],
-   "traffic": 500,
+   "traffic": 2000,
    "news": [
     {
-     "title": "Treasury slams Spender’s CGT proposal",
-     "url": "https://www.afr.com/policy/economy/treasury-slams-spender-s-cgt-proposal-20261221-p61o0z",
-     "source": "AFR"
+     "title": "– Jeg begynte å skli bakover",
+     "url": "https://www.adressa.no/nyheter/trondheim/i/pMpb1X/her-har-to-biler-havet-i-groefta",
+     "source": "adressa.no"
+    },
+    {
+     "title": "Rykket ut til ulykke - to biler involvert",
+     "url": "https://www.adressa.no/nyhetsstudio/i/j3zb29/rykker-ut-til-ulykke-to-biler-involvert",
+     "source": "adressa.no"
+    },
+    {
+     "title": "Bilen ringte nødsentralen selv: To sjåfører til lege",
+     "url": "https://www.adressa.no/nyheter/trondelag/i/j3zb29/rykker-ut-til-ulykke-to-biler-involvert",
+     "source": "adressa.no"
     }
    ]
   },
   {
-   "term": "michael neser",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Neser strikes first ball",
-     "url": "https://www.smh.com.au/national/neser-strikes-first-ball-20261220-p61nsf.html",
-     "source": "SMH.com.au"
-    },
-    {
-     "title": "It started as a slap in the face that made Neser furious. Now this bold Aussie move is genius",
-     "url": "https://www.foxsports.com.au/en-AU/news/cricket/michael-neser-on-alex-carey-standing-up-to-seamers-key-australian-tactic-analysis/102jh2esmhnu41ed0vtrj3lgls",
-     "source": "Fox Sports"
-    },
-    {
-     "title": "Neser strikes first ball",
-     "url": "https://www.nine.com.au/sport/cricket/videos/neser-strikes-first-ball/cmxv62qki00170hqlmuaf929j",
-     "source": "Nine.com.au"
-    }
-   ]
-  },
-  {
-   "term": "s&p/asx 200",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Markets live updates: ASX gains in broad rally; market strategist says 2027 recession a 'coin toss'",
-     "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-    },
-    {
-     "title": "Australian Shares Close Higher; Electro Optic Systems Surges After Dutch Contract Expansion",
-     "url": "https://au.finance.yahoo.com/news/australian-shares-close-higher-electro-055014696.html",
-     "source": "Yahoo Finance Australia"
-    },
-    {
-     "title": "ASX 200 LIVE: ASX to rise after Wall Street rally extends",
-     "url": "https://www.afr.com/markets/equity-markets/asx-to-rise-after-wall-street-rally-extends-20261221-p61nv9",
-     "source": "AFR"
-    }
-   ]
-  },
-  {
-   "term": "alzheimers jab",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Dementia jab offers major hope for cure",
-     "url": "https://www.telegraph.co.uk/news/2026/12/20/alzheimers-jab-raises-hopes-of-a-cure/",
-     "source": "The Telegraph"
-    },
-    {
-     "title": "Jab raises hope for Alzheimer’s cure after early trial results",
-     "url": "https://www.thetimes.com/uk/healthcare/article/drug-medicine-alzheimers-dementia-aro-mapt-trial-968fjncmh",
-     "source": "The Times"
-    },
-    {
-     "title": "New Dementia jab offers major hope for cure of disease in huge Alzheimer’s breakthrough",
-     "url": "https://www.thesun.co.uk/health/41464958/dementia-jab-offers-cure-alzheimers-breakthrough/",
-     "source": "The Sun"
-    }
-   ]
-  },
-  {
-   "term": "morrisons",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Aldi, Lidl and Morrisons drop Christmas veg to just 1p in new low",
-     "url": "https://www.thegrocer.co.uk/news/aldi-lidl-and-morrisons-drop-christmas-veg-to-just-1p-in-new-low/727042.article",
-     "source": "The Grocer"
-    },
-    {
-     "title": "Christmas veg is cheaper at UK supermarket without 1p deal - not Morrisons or Aldi",
-     "url": "https://www.express.co.uk/news/uk/2275802/cheapest-uk-supermarket-get-christmas",
-     "source": "Daily Express"
-    },
-    {
-     "title": "Aldi and Morrisons cut price of festive veg to 1p in huge Christmas discounts",
-     "url": "https://www.independent.co.uk/news/uk/home-news/aldi-morrisons-christmas-veg-1p-discount-b3104971.html",
-     "source": "The Independent"
-    }
-   ]
-  },
-  {
-   "term": "affald",
+   "term": "nyheder",
    "countries": [
     "Denmark"
    ],
-   "traffic": 500,
+   "traffic": 2000,
    "news": [
     {
-     "title": "Her ligger 800.000 tons affald begravet - nu ender regningen hos borgerne",
-     "url": "https://www.tv2ostjylland.dk/odder/her-ligger-800000-tons-affald-begravet-nu-ender-regningen-hos-borgerne-82430",
-     "source": "TV2 Østjylland"
+     "title": "Clinton i voldsomt angreb: Putin har afpresningsmateriale af Trump | Udland | Nyheder",
+     "url": "https://www.bt.dk/udland/clinton-i-voldsomt-angreb-putin-har-afpresningsmateriale-af-trump?gaa_at=eafs&gaa_n=AWgc1ePLDg3StZr4BYkY_quL0zHzwpcJbuwEtJ57Osj5OSWFxYvB3jMq8Xdw&gaa_ts=6b29004a&gaa_sig=A9unWxTRVXKfzLSUzJZlrbMtwaewgnSRPO-h732UzHlCm5t3rXo8vjgtr6IiWddqCnQoxYsfJAKUy55Co5ZgUg%3D%3D",
+     "source": "B.T."
     },
     {
-     "title": "800.000 ton affald ligger begravet i Skårup – nu lander regningen i din postkasse",
-     "url": "https://dinavis.dk/samfund/ECE19939228/800000-ton-affald-ligger-begravet-i-skaarup-nu-lander-regningen-i-din-postkasse/",
-     "source": "Din Avis"
+     "title": "Donald Trump angribes voldsomt: Rammes af enormt barske beskyldninger",
+     "url": "https://presse-fotos.dk/meget-brutale-beskyldninger-mod-trump-putin-goer-det/",
+     "source": "Presse-fotos.dk"
     },
     {
-     "title": "Først var affaldet der, så var det væk: Nu er mysteriet løst",
-     "url": "https://www.tvmidtvest.dk/herning/forst-var-affaldet-der-sa-var-det-vaek-nu-er-mysteriet-lost-5d848",
-     "source": "TV Midtvest"
+     "title": "Hurra! Nu går vi mod lysere tider",
+     "url": "https://www.dr.dk/nyheder/vejret/hurra-nu-gaar-vi-mod-lysere-tider",
+     "source": "dr.dk"
     }
    ]
   },
   {
-   "term": "mathias gidsel",
+   "term": "em i håndbold",
    "countries": [
     "Denmark"
    ],
-   "traffic": 500,
+   "traffic": 1000,
    "news": [
     {
-     "title": "Gidsel holder liv i vild stime i Füchse-sejr",
-     "url": "https://sport.tv2.dk/live/haandbold/2025-09-14-seneste-nyt-fra-em-dansk-og-international-haandbold/gidsel-holder-liv-i-vild-stime-i-fuchse-sejr?entry=83c1b522-1493-4863-86d6-27adcd93032d",
+     "title": "Suveræne Frankrig vinder EM-guld",
+     "url": "https://sport.tv2.dk/live/haandbold/2026-12-20-suveraene-frankrig-vinder-em-guld",
      "source": "tv2.dk"
     },
     {
-     "title": "Barca-stjerne misser VM-opgør mod Danmark",
-     "url": "https://hbold.dk/barca-stjerne-misser-vm-opgoer-mod-danmark/",
-     "source": "Hbold"
+     "title": "Dansk pinsel: Ydmygelse i finalen | Håndbold | Sport",
+     "url": "https://www.bt.dk/haandbold/dansk-pinsel-ydmygelse-i-finalen?gaa_at=eafs&gaa_n=AWgc1eMmpnX6YqW8xGUPmZIcfyXk3gjVFniU4EZs5raXmo1nzaXTZyKVedou&gaa_ts=6b28fe9f&gaa_sig=9ewZ0vuFNJY8S8DpeVKmh5AC5kCC-L4dTYdSyc8plWLCfattyy8XFeeGqRj4Rgvk3gaCPq31Y7A_9Cx8E7m32A%3D%3D",
+     "source": "B.T."
     },
     {
-     "title": "Rhein-Neckar – Füchse Berlin i tal",
-     "url": "https://hbold.dk/rhein-neckar-fuchse-berlin-i-tal-2/",
-     "source": "Hbold"
-    }
-   ]
-  },
-  {
-   "term": "sociale medier",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Professor: Politikere bør omgående fjerne alle billeder af deres børn fra sociale medier",
-     "url": "https://www.dr.dk/nyheder/politik/professor-politikere-boer-omgaaende-fjerne-alle-billeder-af-deres-boern-fra-sociale-medier",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Politikere risikerer at krænke egne børns rettigheder på sociale medier – nu sletter Mette Frederiksen Instagram-foto af søn",
-     "url": "https://www.berlingske.dk/samfund/politikere-risikerer-at-kraenke-egne-boerns-rettigheder-paa-sociale-medier--nu-sletter-mette-frederiksen-instagram-foto-af-soen?gaa_at=eafs&gaa_n=AWgc1eN_BUv61iHOOl8VeDqKW1jff3OBdwi9czlZAzEv3bgx5B-HhSlhU3DV&gaa_ts=6b28d685&gaa_sig=b_xCSgPLdB7-GogoYZocqOpWGl22utwc87BBmokaX4-mwSDwUNGQ4I2YuW379hNbw62Z2GIW-9EY9V_Pt4fBkQ%3D%3D",
+     "title": "Tyskland møder Frankrig i sin første EM-finale i 32 år",
+     "url": "https://www.berlingske.dk/sport/tyskland-moeder-frankrig-i-sin-foerste-em-finale-i-32-aar?gaa_at=eafs&gaa_n=AWgc1eMaQzIxUUdwshckzwlH8KDFgAlRl6VdSK0fSPjNI6uVhByBvDujaTh8&gaa_ts=6b28fe9f&gaa_sig=531FuSI_PLECh6ir8MsTQ1qnSQWYvlexl4MVNdgFdfmE6OBuxfYI4UOa7xQr0RSeOU_c6xSAHWkOQ1bio-7Fyg%3D%3D",
      "source": "Berlingske"
-    },
-    {
-     "title": "I åben krig med manden: Klagede over Elvira Pitzner",
-     "url": "https://ekstrabladet.dk/underholdning/dkkendte/mortada-og-elvira-i-aaben-krig-klagede-til-datatilsynet/11385538",
-     "source": "Ekstra Bladet"
     }
    ]
   },
   {
-   "term": "nz vs aus",
+   "term": "tv2 nord",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Sådan bliver vejret på årets mørkeste dag",
+     "url": "https://www.tv2nord.dk/kort-nyt/nordjylland/sadan-bliver-vejret-pa-arets-morkeste-dag-d900e",
+     "source": "TV2 Nord"
+    },
+    {
+     "title": "Færge midlertidigt indstillet på grund af tekniske problemer",
+     "url": "https://www.tv2nord.dk/kort-nyt/aalborg/faerge-midlertidigt-indstillet-pa-grund-af-tekniske-problemer-045d6",
+     "source": "TV2 Nord"
+    },
+    {
+     "title": "Varslede tæt rimtåge i det meste af Nordjylland",
+     "url": "https://www.tv2nord.dk/kort-nyt/nordjylland/varsler-taet-rimtage-i-det-meste-af-nordjylland-a17b2",
+     "source": "TV2 Nord"
+    }
+   ]
+  },
+  {
+   "term": "vocm",
    "countries": [
     "Canada"
    ],
-   "traffic": 500,
+   "traffic": 1000,
    "news": [
     {
-     "title": "Australia v New Zealand: second men’s Test, day five – live",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
-     "source": "The Guardian"
+     "title": "Rapidly intensifying storm set to bring 50-70+ cm of snow",
+     "url": "https://www.theweathernetwork.com/en/news/weather/forecasts/rapidly-intensifying-storm-set-to-bring-50-70-cm-of-snow-newfoundland",
+     "source": "The Weather Network"
     },
     {
-     "title": "Australia need 163 runs in final session as Smith nears long-awaited fifty",
-     "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-report",
-     "source": "Cricinfo"
+     "title": "Winds Reaching 140 km/h Batter Newfoundland; Snow and Rain Expected Through Monday",
+     "url": "https://vocm.com/2026/12/21/winds-reaching-140-km-h-batter-newfoundland-snow-and-rain-expected-through-monday/",
+     "source": "VOCM"
     },
     {
-     "title": "LIVE BLOG: Rae's ripper gives NZ advantage in final session",
-     "url": "https://www.cricket.com.au/news/4625004/live-blog-scores-video-highlights-wicket-replays-updates-latest-news-australia-new-zealand-second-test-xi-adelaide-oval",
-     "source": "cricket.com.au"
+     "title": "Special weather statement is in effect - Halifax",
+     "url": "https://waterfrontmediahfx.ca/news/special-weather-statement-is-in-effect-halifax",
+     "source": "Waterfront Media HFX"
     }
    ]
   },
   {
-   "term": "michael bolton",
+   "term": "a league",
    "countries": [
     "Australia"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
-     "title": "Music legend ‘not doing well’ after diagnosis",
-     "url": "https://www.news.com.au/entertainment/celebrity-life/extremely-frail-michael-bolton-not-doing-well-three-years-after-being-diagnosed-with-brain-cancer/news-story/d860bc4fb74a1d2cc7972f59a45f6c07",
-     "source": "News.com.au"
+     "title": "CommBank Matildas at Home Preview: Melbourne Derby awaits, while Sydney host Mariners",
+     "url": "https://matildas.com.au/news/commbank-matildas-home-melbourne-derby-awaits-while-sydney-host-mariners",
+     "source": "CommBank Matildas"
     },
     {
-     "title": "'Frail' Michael Bolton's heartbreaking decline amid cancer battle",
-     "url": "https://www.dailymail.com/tvshowbiz/article-16374667/michael-bolton-frail-friends-cancer.html",
-     "source": "Daily Mail"
+     "title": "Ninja A-League Highlights Show | Matchweek 8 | A-League Women | 22 Dec 2026",
+     "url": "https://aleagues.com.au/videos/id/ninja-a-league-highlights-show-matchweek-8/6409977500112/",
+     "source": "A-Leagues"
     },
     {
-     "title": "Michael Bolton's Health Declining Rapidly, All About His Ex-Wife Maureen Amid Brain Cancer Battle",
-     "url": "https://www.bollywoodshaadis.com/articles/who-is-michael-bolton-ex-wife-all-about-maureen-87861",
-     "source": "BollywoodShaadis"
+     "title": "Weekend Review: What YOUR Ninja A-League club had to say (MW 8)",
+     "url": "https://aleagues.com.au/news/weekend-review-what-your-ninja-a-league-club-had-to-say-mw8/",
+     "source": "A-Leagues"
     }
    ]
   },
   {
-   "term": "meteor showers",
+   "term": "royal navy tracking device prank",
    "countries": [
     "UK"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
-     "title": "Ursid meteor shower 2026: How and when to see it",
-     "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro",
-     "source": "BBC"
+     "title": "Influencers ‘smuggle tracking device’ aboard HMS Prince of Wales",
+     "url": "https://www.telegraph.co.uk/news/2026/12/21/influencers-smuggle-tracking-device-hms-prince-of-wales/",
+     "source": "The Telegraph"
     },
     {
-     "title": "Ursids 2026: How to see Christmas 'shooting stars' on the longest night of the year",
-     "url": "https://www.livescience.com/space/meteoroids/ursid-meteor-shower-2026-when-to-see-christmas-shooting-stars-as-the-moon-meets-the-seven-sisters",
-     "source": "Live Science"
+     "title": "UK navy probing Australian comics' tracking device on aircraft carrier",
+     "url": "https://www.euronews.com/2026/12/21/australian-comedian-says-no-laws-broken-after-planting-tracking-device-on-uk-aircraft-carr",
+     "source": "Euronews.com"
     },
     {
-     "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
-     "url": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
-     "source": "Space"
+     "title": "YouTubers claim to have hid tracker aboard British aircraft carrier",
+     "url": "https://ukdefencejournal.org.uk/youtubers-claim-to-have-hid-tracker-aboard-british-aircraft-carrier/",
+     "source": "UK Defence Journal"
     }
    ]
   },
   {
-   "term": "myles lewis-skelly left out arsenal",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Why Lewis-Skelly was missing from Arsenal squad against Man Utd",
-     "url": "https://www.standard.co.uk/sport/football/myles-lewis-skelly-arsenal-fc-squad-man-utd-b1309721.html",
-     "source": "London Evening Standard"
-    },
-    {
-     "title": "'Madness': Arsenal fans rue absence of one player in nervy Man United win",
-     "url": "https://tribuna.com/en/blogs/madness-arsenal-fans-rue-absence-of-one-player-in-nervy-man/",
-     "source": "Tribuna.com"
-    },
-    {
-     "title": "Arsenal injury update: Saka, Lewis-Skelly, Mosquera latest return dates",
-     "url": "https://www.standard.co.uk/sport/football/arsenal-fc-injury-update-saka-lewis-skelly-mosquera-latest-news-return-dates-b1309724.html",
-     "source": "London Evening Standard"
-    }
-   ]
-  },
-  {
-   "term": "steps on royal variety performance",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Steps' routine at Royal Variety Performance has fans rushing to say one thing",
-     "url": "https://www.mirror.co.uk/tv/tv-news/steps-routine-royal-variety-performance-37997516",
-     "source": "The Mirror"
-    },
-    {
-     "title": "Steps fans make vow after Royal Variety Performance as they rush to support them",
-     "url": "https://www.walesonline.co.uk/lifestyle/tv/steps-fans-make-vow-after-35082848",
-     "source": "Wales Online"
-    },
-    {
-     "title": "Royal Variety Performance – 2026 review",
-     "url": "https://www.whatsonstage.com/news/royal-variety-performance-2026-review_1740136/",
-     "source": "WhatsOnStage"
-    }
-   ]
-  },
-  {
-   "term": "frankie valli",
-   "countries": [
-    "Norway",
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Frankie Valli, Sky-High Voice of the Four Seasons, Has Died",
-     "url": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Frankie Valli dies, was once knighted in Naples, Florida",
-     "url": "https://www.naplesnews.com/story/news/local/2026/12/21/frankie-valli-dead-at-92-was-once-knighted-in-naples-florida/93263533007/",
-     "source": "Naples Daily News"
-    },
-    {
-     "title": "Frankie Valli, The Four Seasons frontman, dies at 92",
-     "url": "https://www.cnn.com/2026/12/21/entertainment/frankie-valli-death-four-seasons-hnk",
-     "source": "CNN"
-    }
-   ]
-  },
-  {
-   "term": "lance henriksen",
-   "countries": [
-    "Norway",
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Lance Henriksen, Actor in ‘Aliens’ and ‘Millennium,’ Dies at 86",
-     "url": "https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165/",
-     "source": "The Hollywood Reporter"
-    },
-    {
-     "title": "Lance Henriksen: a life in pictures",
-     "url": "https://www.theguardian.com/film/gallery/2026/dec/21/lance-henriksen-a-life-in-pictures",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Lance Henriksen, actor known for role as Bishop in 'Aliens,' dies at 86",
-     "url": "https://abc7.com/post/lance-henriksen-actor-known-role-aliens-dies-86/20183866/",
-     "source": "ABC7 Los Angeles"
-    }
-   ]
-  },
-  {
-   "term": "nyhet",
+   "term": "apanasje",
    "countries": [
     "Norway"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
-     "title": "Nyhet, Politi | Rykker ut til trafikkulykke",
-     "url": "https://www.varingen.no/rykker-ut-til-trafikkulykke/s/80-92-33700",
-     "source": "Varingen"
-    },
-    {
-     "title": "Får 16 millioner: – Vi er i ekstase",
-     "url": "https://www.bt.no/nyheter/direkte/i/BR649v/nyheter-direkte?pinnedEntry=343641",
-     "source": "Bergens Tidende"
-    },
-    {
-     "title": "Helse, Mental helse | Prosjekt mot ensomhet får 16 millioner kroner: – En fantastisk nyhet",
-     "url": "https://www.ba.no/prosjekt-mot-ensomhet-far-16-millioner-kroner-en-fantastisk-nyhet/s/80-8-163555",
-     "source": "Bergensavisen"
-    }
-   ]
-  },
-  {
-   "term": "fremskrittspartiet",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Pensjon: Dette sier Frp om ny AFP",
-     "url": "https://www.dagsavisen.no/nyheter/pensjon-dette-sier-frp-om-ny-afp/10686655",
-     "source": "Dagsavisen"
-    },
-    {
-     "title": "Foretrekker å betale taxi for lillesøsteren",
-     "url": "https://e24.no/naeringsliv/i/xJ481R/foretrekker-aa-betale-taxi-for-lillesoesteren",
-     "source": "E24"
-    },
-    {
-     "title": "Går hardt ut mot Oslo: – Uaktuelt for meg å sende lillesøsteren på T-banen",
-     "url": "https://www.ao.no/simen-velle-fremskrittspartiet-mener-det-er-blitt-utrygt-i-oslo/s/80-128-117861",
-     "source": "Avisa Oslo"
-    }
-   ]
-  },
-  {
-   "term": "hoppuka",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Marius Lindvik i storform før Hoppuka – tok sin andre strake seier i Engelberg",
-     "url": "https://www.vg.no/sport/i/kM3yKv/marius-lindvik-i-storform-foer-hoppuka-tok-sin-andre-strake-seier-i-engelberg",
+     "title": "Slottet ber om 1,5 millioner i året til kronprinsessen",
+     "url": "https://www.vg.no/rampelys/i/pMpbxW/hoffet-ber-om-32-3-millioner-i-apanasje",
      "source": "VG"
     },
     {
-     "title": "– Jeg føler at jeg kanskje har lært mer av tapene mine enn av seirene",
-     "url": "https://www.altaposten.no/sport/n/oMAXE7/jeg-foeler-at-jeg-kanskje-har-laert-mer-av-tapene-mine-enn-av-seirene",
-     "source": "altaposten.no"
+     "title": "Vil at kronprinsesse Ingrid Alexandra skal få apanasje",
+     "url": "https://www.aftenposten.no/norge/i/0v4k7G/slik-vil-kongehuset-fordele-apanasjen-vil-at-kronprinsesse-ingrid-alexandra-faar-apanasje",
+     "source": "Aftenposten"
     },
     {
-     "title": "Ingen norsk palljubel i Sveits",
-     "url": "https://www.folkebladet.no/norgeogverden/n/r8WV7l/ingen-norsk-palljubel-i-sveits",
-     "source": "folkebladet.no"
+     "title": "VG: Slottet ber om 1,5 millioner i apanasje til kronprinsessen",
+     "url": "https://www.tv2.no/underholdning/vg-slottet-ber-om-15-millioner-i-apanasje-til-kronprinsessen/19555672/",
+     "source": "TV 2"
     }
    ]
   },
   {
-   "term": "denise richards",
+   "term": "rune støstad",
    "countries": [
     "Norway"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
-     "title": "Charlie Sheen and Denise Richards’ Daughter Lola Admits She ‘Didn’t Think I Would Make It to 19’",
-     "url": "https://people.com/lola-sheen-didnt-think-she-would-hit-19-amid-mental-health-struggles-12389312",
-     "source": "People.com"
+     "title": "NRK erfarer: Rune Støstad blir ny landbruksminister",
+     "url": "https://www.nrk.no/artikkel/nrk-erfarer-rune-stostad-blir-ny-landbruksminister-1536621",
+     "source": "NRK"
     },
     {
-     "title": "Denise Richards' daughter Lola Sheen tells of moment that saved her life: 'Didn’t think I would make it to 19'",
-     "url": "https://www.hellomagazine.com/us/942054/denise-richards-daughter-lola-sheen-tells-of-moment-that-saved-her-life-didnt-think-i-would-make-it-to-19/",
-     "source": "HELLO!"
+     "title": "Opplysninger til Aftenposten: Sandtrøen ferdig i regjeringen",
+     "url": "https://www.aftenposten.no/norge/i/KLpqly/opplysninger-til-aftenposten-sandtroeen-ferdig-i-regjeringen",
+     "source": "Aftenposten"
     },
     {
-     "title": "Denise Richards looking for ‘friends with benefits’ amid messy Aaron Phypers divorce",
-     "url": "https://pagesix.com/2026/12/09/celebrity-news/denise-richards-looking-for-friends-with-benefits-amid-aaron-phypers-divorce/",
-     "source": "Page Six"
+     "title": "Opplysninger til VG: Landbruks­minister Nils Kristen Sandtrøen på vei ut",
+     "url": "https://www.vg.no/nyheter/i/ezPX6M/statsministeren-varsler-endringer-i-regjeringen",
+     "source": "VG"
     }
    ]
   },
   {
-   "term": "infektion",
+   "term": "afkast",
    "countries": [
     "Denmark"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
-     "title": "Drei MERS-Fälle in China nachgewiesen: Gesundheitsbehörde stuft Region als Quarantänegebiet ein",
-     "url": "https://news.jkn.co.kr/editions/german/post/1182920",
-     "source": "재경일보"
+     "title": "Nye beregninger: ATP har misset et afkast på 480 mia. kr.",
+     "url": "https://jyllands-posten.dk/erhverv/ECE19930881/nye-beregninger-atp-har-misset-et-afkast-paa-480-mia-kr/",
+     "source": "Jyllandsposten"
     },
     {
-     "title": "MERS in China: Drei Fälle in Xinjiang, ein Todesfall",
-     "url": "https://www.netz-trends.de/mers-china-xinjiang-faelle-dezember-2026/",
-     "source": "Netz Trends"
+     "title": "Nye beregninger: ATP har misset et afkast på 480 mia. kr.",
+     "url": "https://finans.dk/finans/ECE19930881/nye-beregninger-atp-har-misset-et-afkast-paa-480-mia-kr/?fp-exp=70120001&fp-alg=701200011",
+     "source": "Finans"
     },
     {
-     "title": "Ich habe bestätigt, dass ich vor meinem Tod im Jahr 2015 mit dem MERS-Virus infiziert bin, jetzt aber eine Person",
-     "url": "https://indeksonline.net/de/Ich-habe-eine-Best%C3%A4tigung-erhalten-und-bin-f%C3%BCr-mich-vor-einer-Woche-2015-gesorgt/",
-     "source": "Indeksonline"
+     "title": "Amerikansk kæmpe har haft accelererende vækst seks kvartaler i streg: Dansk investor spår afkast på 30 pct.",
+     "url": "https://www.euroinvestor.dk/dagens-aktietip/amerikansk-kaempe-har-haft-accelererende-vaekst-seks-kvartaler-i-streg-dansk-investor-spaar-afkast-paa-30-pct?gaa_at=eafs&gaa_n=AWgc1eM3emJqBXtcjT9kdkGrwvAaMoDtqbxc2Jg3LClX20x8F2wOeEartguN&gaa_ts=6b28fe9f&gaa_sig=TyRCsH9-uTG59zQPzzm7i4tk06AxE-chnVVmMz41ZRdVnHcwu44GG930wJwejLee2rYwVbdwqOSo9nL4ygCXxA%3D%3D",
+     "source": "Euroinvestor"
     }
    ]
   },
   {
-   "term": "erling haaland",
+   "term": "jens-frederik nielsen",
    "countries": [
     "Denmark"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
-     "title": "Manchester City vs Hull City: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/crjeq8q85j5jt",
-     "source": "BBC"
+     "title": "Grønlands ledere havde en plan klar, hvis USA bortførte Jens-Frederik Nielsen",
+     "url": "https://www.dr.dk/nyheder/indland/groenland/groenlands-ledere-havde-en-plan-klar-hvis-usa-bortfoerte-jens-frederik-nielsen",
+     "source": "dr.dk"
     },
     {
-     "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
-     "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
-     "source": "The Guardian"
+     "title": "Grønland havde plan klar i tilfælde af amerikansk bortførelse",
+     "url": "https://nyheder.tv2.dk/live/2025-01-06-kampen-om-groenlands-fremtid/groenland-havde-plan-klar-i-tilfaelde-af-amerikansk-bortfoerelse?entry=591f93be-1e84-4dc6-9efe-c536178d30f6",
+     "source": "tv2.dk"
     },
     {
-     "title": "Key talking points from Saturday's matches",
-     "url": "https://www.premierleague.com/en/news/4798163/matchweek-16-saturday-what-we-learned",
-     "source": "Premier League"
+     "title": "Grønlands leder frygtede at blive bortført: Havde plan klar",
+     "url": "https://ekstrabladet.dk/nyheder/samfund/groenlands-leder-frygtede-at-blive-bortfoert-havde-plan-klar/11390932",
+     "source": "Ekstra Bladet"
     }
    ]
   },
@@ -742,10 +318,10 @@
    "countries": [
     "Canada"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
-     "title": "Northern Lights Forecast: Aurora Could Be Visible From These 9 States Sunday",
+     "title": "Northern Lights Forecast: Here’s Where Aurora Could Be Visible Sunday",
      "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/20/northern-lights-forecast-heres-where-aurora-could-be-visible-sunday/",
      "source": "Forbes"
     },
@@ -766,7 +342,7 @@
    "countries": [
     "Canada"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
      "title": "Christa Pike’s sister reveals lasting injuries after botched execution",
@@ -782,6 +358,500 @@
      "title": "Christa Pike’s lawyers and Tennessee battle over mental health evaluation",
      "url": "https://edition.cnn.com/2026/12/15/us/christa-pike-hearing",
      "source": "CNN"
+    }
+   ]
+  },
+  {
+   "term": "suranne jones",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Future of BBC drama in doubt as main star confirmed third series was her last",
+     "url": "https://www.asianimage.co.uk/news/national/uk-today/26804918.bbc-dramas-main-star-reveals-third-season-last/",
+     "source": "Asian Image"
+    },
+    {
+     "title": "'Doctor Foster' Season 3 Trailer Shows Suranne Jones Getting Married",
+     "url": "https://deadline.com/2026/12/doctor-foster-season-3-trailer-bbc-suranne-jones-1237253008/",
+     "source": "Deadline"
+    },
+    {
+     "title": "Suranne Jones lifts lid on explosive Doctor Foster scenes ahead of hotly anticipated final series",
+     "url": "https://www.thesun.co.uk/tv/41390151/suranne-jones-teases-doctor-foster-finale/",
+     "source": "The Sun"
+    }
+   ]
+  },
+  {
+   "term": "queen",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Quote Of The Day By Brian May: 'The Stuff With My Kids Was The Worst, Feeling...'",
+     "url": "https://www.grunge.com/2347012/quote-of-the-day-brian-may-stuff-kids-worst/",
+     "source": "Grunge"
+    },
+    {
+     "title": "Quote Of The Day By Brian May: 'If I Could Have One Last Conversation With Anyone...'",
+     "url": "https://www.grunge.com/2343304/quote-of-the-day-brian-may-last-conversation/",
+     "source": "Grunge"
+    },
+    {
+     "title": "Mika 'could never' have replaced Freddie Mercury in Queen",
+     "url": "https://www.music-news.com/news/UK/193308/Mika-could-never-have-replaced-Freddie-Mercury-in-Queen",
+     "source": "Music-News.com"
+    }
+   ]
+  },
+  {
+   "term": "nick cannon net worth",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Nick Cannon was worth less than $500,000 when he married Mariah Carey; where does his $50 million fortune",
+     "url": "https://m.economictimes.com/entertainment/hollywood/nick-cannon-was-worth-less-than-500000-when-he-married-mariah-carey-where-does-his-50-million-fortune-come-from/articleshow/136875333.cms",
+     "source": "The Economic Times"
+    },
+    {
+     "title": "Nick Cannon’s net worth revealed ahead of Raising the Cannons release",
+     "url": "https://www.aol.com/articles/nick-cannon-net-worth-revealed-100000000.html",
+     "source": "AOL.com"
+    },
+    {
+     "title": "How Nick Cannon can afford $3M a year child support payments",
+     "url": "https://www.dailymail.com/tvshowbiz/article-16368135/Nick-Cannon-funds-family-business-child-support.html",
+     "source": "Daily Mail"
+    }
+   ]
+  },
+  {
+   "term": "seth rogen",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "80s Muppet Show Being Erased From Existence By Disney, Jim Henson’s Legacy Needs Saving",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/80s-muppet-show-being-erased-221300029.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Seth Rogen Wants To “Keep Making” ‘The Muppet Show’: “Would Love Nothing More”",
+     "url": "https://deadline.com/2026/12/seth-rogen-wants-keep-making-the-muppet-show-1237253606/",
+     "source": "Deadline"
+    },
+    {
+     "title": "Four Emmys, Roughly 7.58 Million Viewers: Still No Confirmed Return for 'The Muppet Show'",
+     "url": "https://www.disneyfanatic.com/seth-rogen-wants-to-make-more-of-the-muppet-show-jc1/",
+     "source": "Disney Fanatic"
+    }
+   ]
+  },
+  {
+   "term": "jumanji open world",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Official trailer for Jumanji Open World",
+     "url": "https://www.smh.com.au/culture/official-trailer-for-jumanji-open-world-20261221-p61nx1.html",
+     "source": "SMH.com.au"
+    },
+    {
+     "title": "‘Jumanji’ Stars Dwayne Johnson and Kevin Hart Insist ‘Open World’ Is Franchise’s Last Film: ‘Nobody Believes Us’",
+     "url": "https://variety.com/2026/film/columns/jumanji-dwayne-johnson-kevin-hart-open-world-last-film-1236977893/",
+     "source": "Variety"
+    },
+    {
+     "title": "How Jumanji: Open World honours the original Robin Williams movie",
+     "url": "https://www.nowtolove.com.au/entertainment/jumanji-open-world/",
+     "source": "Now To Love"
+    }
+   ]
+  },
+  {
+   "term": "macaulay culkin",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Macaulay Culkin on the decks! Bob Mortimer’s Shipping Forecast! Your guide to the greatest Christmas radio",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/macaulay-culkin-on-the-decks-bob-mortimers-shipping-forecast-your-guide-to-the-greatest-christmas-radio",
+     "source": "The Guardian"
+    },
+    {
+     "title": "13 Things You Probably Didn’t Know About Macaulay Culkin",
+     "url": "https://www.thepinknews.com/2026/12/20/unusual-macaulay-culkin-facts/",
+     "source": "PinkNews"
+    },
+    {
+     "title": "Millennial Win: Macaulay Culkin Turned Out Alright",
+     "url": "https://thoughtcatalog.com/january-nelson/2026/12/millennial-win-macaulay-culkin-turned-out-alright/",
+     "source": "Thought Catalog"
+    }
+   ]
+  },
+  {
+   "term": "emergency landing",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Watch: Pilot’s incredible emergency landing on highway",
+     "url": "https://www.adelaidenow.com.au/news/south-australia/rfds-pilot-lands-on-eyre-highway-to-rescue-urgent-patient-near-sa-border/news-story/0d89f1e04fe5755b20e0d0ed01c04769",
+     "source": "Adelaide Now"
+    },
+    {
+     "title": "RFDS landing a plane on Eyre highway",
+     "url": "https://www.theaustralian.com.au/news/rfds-landing-a-plane-on-eyre-highway/video/2dceb5a0f3ce08dadc705537fd284f99",
+     "source": "The Australian"
+    },
+    {
+     "title": "Family crossing the Nullarbor in caravan forced to pull over as ‘rare’ incident unfolds",
+     "url": "https://au.news.yahoo.com/caravan-family-forced-to-pull-over-on-outback-aussie-highway-as-last-resort-emergency-unfolds-051836269.html",
+     "source": "Yahoo News Australia"
+    }
+   ]
+  },
+  {
+   "term": "will best",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Strictly's Will Best lands major TV hosting job after announcing radio exit",
+     "url": "https://www.digitalspy.com/tv/reality-tv/a74740893/strictly-will-best-tv-hosting-this-morning/",
+     "source": "Digital Spy"
+    },
+    {
+     "title": "Will Best lands huge new ITV show alongside Josie Gibson after impressive stint on Strictly Come Dancing",
+     "url": "https://www.mirror.co.uk/tv/tv-news/best-lands-huge-new-itv-37993556",
+     "source": "The Mirror"
+    },
+    {
+     "title": "'Nervous' Strictly star Will Best bags huge new TV hosting job in 'pinch-me moment' after quitting radio show",
+     "url": "https://www.thesun.co.uk/tv/41427631/strictly-star-bags-huge-tv-job/",
+     "source": "The Sun"
+    }
+   ]
+  },
+  {
+   "term": "james trafford",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Why do goalkeepers like James Trafford rub Vaseline on their goalposts?",
+     "url": "https://www.nytimes.com/athletic/7876678/2026/12/21/james-trafford-vaseline-goalkeepers-premier-league/",
+     "source": "The New York Times"
+    },
+    {
+     "title": "What Trafford hilariously did during VAR penalty check",
+     "url": "https://www.leedsunited.news/news/what-james-trafford-hilariously-did-before-peter-bankes-awarded-leeds-united-a-penalty/",
+     "source": "Leeds United News"
+    },
+    {
+     "title": "Leeds 3-0 Fulham: Dominic Calvert-Lewin scores twice as Daniel Farke's Whites climb to fourth in the Premier League",
+     "url": "https://www.skysports.com/football/news/13623815/leeds-vs-fulham",
+     "source": "Sky Sports"
+    }
+   ]
+  },
+  {
+   "term": "dan skelton",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "A Dan Skelton seven-timer bid, a Gold Cup winner with a stunning Huntingdon strike-rate and the Brits take aim at France - what not to miss on Monday",
+     "url": "https://www.racingpost.com/news/raceday-intel/a-dan-skelton-seven-timer-bid-a-gold-cup-winner-with-a-stunning-huntingdon-strike-rate-and-the-brits-take-aim-at-france-what-not-to-miss-on-monday-ajUlZ4x9JSge/",
+     "source": "Racing Post"
+    },
+    {
+     "title": "Horse Racing Tips: Betfred's NAP of the Day for Monday 21 December 2026",
+     "url": "https://insights.betfred.com/horse-racing/nap-of-the-day/horse-racing-tips-best-bet-monday-21-december-2026/",
+     "source": "Betfred Insights"
+    },
+    {
+     "title": "Skelton taking great pleasure from winning spree of Nobody Told Me",
+     "url": "https://www.racingtv.com/news/skelton-taking-great-pleasure-from-winning-spree-of-nobody-told-me",
+     "source": "Racing TV"
+    }
+   ]
+  },
+  {
+   "term": "mers",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "China confirms first Mers virus cases since 2015, including one death",
+     "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+     "source": "The Guardian"
+    },
+    {
+     "title": "China confirms three MERS cases to WHO",
+     "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "WHO Probes Unexplained Spread of Deadly MERS Virus in China",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/who-investigates-mystery-mers-coronavirus-cases-in-china-s-xinjiang-region",
+     "source": "Bloomberg.com"
+    }
+   ]
+  },
+  {
+   "term": "hollywood",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Annie Potts says her ‘Young Sheldon’ coworkers are driving Ubers as Hollywood jobs disappear: “It’s just got to change”",
+     "url": "https://ew.com/annie-potts-young-sheldon-workers-driving-ubers-amid-hollywood-exodus-12252003",
+     "source": "Entertainment Weekly"
+    },
+    {
+     "title": "Annie Potts Asks Why CA Govt \"Not Helping More\" Amid Production Exodus",
+     "url": "https://deadline.com/2026/12/annie-potts-why-govt-not-helping-more-production-exodus-1237255299/",
+     "source": "Deadline"
+    },
+    {
+     "title": "Annie Potts says former ‘Young Sheldon’ coworkers are driving Ubers: ‘It’s just got to change’",
+     "url": "https://digg.com/entertainment/7apfb8q0",
+     "source": "Digg"
+    }
+   ]
+  },
+  {
+   "term": "datalekkasje",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Ikea utsatt for global datalekkasje – norske kunder rammet",
+     "url": "https://www.nrk.no/artikkel/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet-1536615",
+     "source": "NRK"
+    },
+    {
+     "title": "(+) Ikea utsett for global datalekkasje – norske kundar ramma",
+     "url": "https://www.grannar.no/npk-articles/ikea-utsett-for-global-datalekkasje-norske-kundar-ramma/565514",
+     "source": "Grannar"
+    },
+    {
+     "title": "Norske kunder rammet av datalekkasje",
+     "url": "https://www.rbnett.no/nyheter/s/4Ez0BG/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet",
+     "source": "rbnett.no"
+    }
+   ]
+  },
+  {
+   "term": "radar",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Første nye radar løftet på plass på Vågsøy",
+     "url": "https://www.tu.no/forsvar/forste-nye-radar-loftet-pa-plass-pa-vagsoy/7196259",
+     "source": "Teknisk Ukeblad"
+    },
+    {
+     "title": "Første nye luftradar installert på Vågsøy: Et viktig løft for Norges forsvarsevne.",
+     "url": "https://www.fma.no/aktuelt-og-media/2026/forste-nye-luftradar-installert-pa-vagsoy-et-viktig-loft-for-norges-forsvarsevne",
+     "source": "Forsvarsmateriell"
+    },
+    {
+     "title": "Krever å få utlevert radar-prototyp fra gründerselskap",
+     "url": "https://www.tu.no/forsvar/krever-a-fa-utlevert-radar-prototyp-fra-gruenderselskap/7195153",
+     "source": "Teknisk Ukeblad"
+    }
+   ]
+  },
+  {
+   "term": "henry cavill",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Henry Cavill's Highlander Reboot Is Better Than Game of Thrones",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/henry-cavills-highlander-reboot-better-203011479.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Henry Cavill's Highlander Reboot Officially Confirms a Release Window, But It's Far away",
+     "url": "https://www.imdb.com/news/ni66148798/?ref_=nmnw_art_perm",
+     "source": "IMDb"
+    }
+   ]
+  },
+  {
+   "term": "parkeringsbot",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Parkeringsbot, Parkeringsklagenemnda | Fikk P-bot på sin egen plass – slik endte det",
+     "url": "https://www.amta.no/fikk-p-bot-pa-sin-egen-plass-slik-endte-det/s/80-3-54917",
+     "source": "Akershus Amtstidende"
+    },
+    {
+     "title": "Parkeringsklagenemnda, Parkeringsbot | Fikk p-bot - tilhengeren hadde ikke HC-kort",
+     "url": "https://www.oblad.no/fikk-p-bot-tilhengeren-hadde-ikke-hc-kort/s/80-68-50489",
+     "source": "Østlandets Blad"
+    }
+   ]
+  },
+  {
+   "term": "trener",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Tom Cleverley ansatt som ny Rosenborg-trener – røper samtaler med Solskjær",
+     "url": "https://www.nrk.no/artikkel/tom-cleverley-ansatt-som-ny-rosenborg-trener-roper-samtaler-med-solskjar-1536583",
+     "source": "NRK"
+    },
+    {
+     "title": "Han er temmelig blank",
+     "url": "https://www.adressa.no/sport/i/g30RLa/et-stort-sjansespill",
+     "source": "adressa.no"
+    },
+    {
+     "title": "Rosenborg kaller inn til pressekonferanse om hovedtrenerjobben",
+     "url": "https://www.banett.no/nyheter/n/4EzVVE/rosenborg-kaller-inn-til-pressekonferanse-om-hovedtrenerjobben",
+     "source": "banett.no"
+    }
+   ]
+  },
+  {
+   "term": "bjarke ingels",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Det er designet af Bjarke Ingels' stjernearkitekter. Men nu står »8-tallet« efter blot syv år til at blive revet ned",
+     "url": "https://www.berlingske.dk/metropol/det-er-designet-af-bjarke-ingels-stjernearkitekter-men-nu-staar-8-tallet-efter-blot-syv-aar-til-at-blive-revet-ned?gaa_at=eafs&gaa_n=AWgc1eNW0qQNii6u6n8CTkiml4Mx8kYudYRu8ms9Dv8XCt3ltxlouYkzZwiZ&gaa_ts=6b28fe46&gaa_sig=JR0wucjaIRoFG-ZprPpA6V20jsyB-ieM8lBscuAyGbEV5vpy7mhraSnhEgxXclFa7Yibhc-sE_FG2zREUS-hsg%3D%3D",
+     "source": "Berlingske"
+    },
+    {
+     "title": "Det er at »gøre grin« med københavneres penge. Kommunen river prisbelønnet byggeri ned efter syv år",
+     "url": "https://www.berlingske.dk/metropol/det-er-at-goere-grin-med-koebenhavneres-penge-kommunen-river-prisbeloennet-byggeri-ned-efter-syv-aar?gaa_at=eafs&gaa_n=AWgc1eONO8Hcdu4dj8RQ6XAacCoKXM2yK_19N63S4t7svpmvWN5jUITwyQCw&gaa_ts=6b28fe46&gaa_sig=baxAoJkhWhlD32C02vvJtNNi0E-730OTfo9Fko_ljk-o6XDVizJofSM5_P49UlYCBs49T0GR9TG3TerrPNOfzg%3D%3D",
+     "source": "Berlingske"
+    },
+    {
+     "title": "Bjarke Ingels’ Remarkable $7.495M Penthouse Is for Sale",
+     "url": "https://parametric-architecture.com/bjarke-ingels-dumbo-penthouse-for-sale/",
+     "source": "Parametric Architecture"
+    }
+   ]
+  },
+  {
+   "term": "stock market today",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Indian shares fall tracking higher crude; state banks, pharma drag",
+     "url": "https://www.reuters.com/world/india/indian-shares-may-rise-early-analysts-expect-further-consolidation-2026-12-21/",
+     "source": "Reuters"
+    },
+    {
+     "title": "Indian shares slip about 0.5% in early trade as oil rises, Reuters reports",
+     "url": "https://digg.com/world-business/412uybk9",
+     "source": "Digg"
+    },
+    {
+     "title": "Sensex Dips 0.58% as Market Breadth Weakens; Mid and Small Caps Bear Pressure",
+     "url": "https://www.marketsmojo.com/news/stock-market-news/sensex-dips-058-as-market-breadth-weakens-mid-and-small-caps-bear-pressure-4300770",
+     "source": "MarketsMojo"
+    }
+   ]
+  },
+  {
+   "term": "movie times",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Theater Re-Creates Avengers Doomsday Post-Credits Amid Disney Backlash",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/",
+     "source": "The Hollywood Reporter"
+    },
+    {
+     "title": "We spoil 'Avengers: Doomsday’ : Pop Culture Happy Hour",
+     "url": "https://www.npr.org/2026/12/21/nx-s1-6083952/we-spoil-avengers-doomsday",
+     "source": "NPR"
+    },
+    {
+     "title": "Disney's Infinity Vision Is The Only Good Thing To Come Out Of Avengers: Doomsday",
+     "url": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
+     "source": "Engadget"
+    }
+   ]
+  },
+  {
+   "term": "weather vancouver",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Will Canadians wake up to a white Christmas? Here’s what the forecasts say",
+     "url": "https://www.ctvnews.ca/climate-and-environment/article/canada-weather-white-christmas-likely-forecasts-say/",
+     "source": "CTV News"
+    },
+    {
+     "title": "Temperatures dropping to -3 C, flurries in Metro Vancouver forecast",
+     "url": "https://www.vancouverisawesome.com/local-weather/metro-vancouver-weather-white-christmas-2026-13149982",
+     "source": "Vancouver Is Awesome"
+    },
+    {
+     "title": "Dreaming of a white Christmas in the Maritimes?",
+     "url": "https://www.cbc.ca/news/canada/nova-scotia/white-christmas-maritimes-2026-9.7465570",
+     "source": "CBC"
     }
    ]
   },
@@ -810,237 +880,266 @@
    ]
   },
   {
-   "term": "carhartt",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Carhartt’s Insulated Winter Jacket Is on Sale for $100 at Amazon",
-     "url": "https://www.mensjournal.com/shopping/carhartt-montana-loose-fit-insulated-jacket-amazon-sale-december-2026",
-     "source": "Men's Journal"
-    },
-    {
-     "title": "Carhartt’s Iconic $36 K288 Logo Hoodies Are Warm, Comfy, and on Sale Now for 40% Off",
-     "url": "https://shopping.yahoo.com/style/clothing/articles/carhartt-iconic-36-k288-logo-194219581.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Carhartt’s Rain-Resistant Hoodie Is Way Below Retail",
-     "url": "https://www.gearpatrol.com/deals/carhartt-paxton-logo-graphic-sweatshirt-sale/",
-     "source": "Gear Patrol"
-    }
-   ]
-  },
-  {
-   "term": "cook islands",
+   "term": "محمد منير",
    "countries": [
     "Australia"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Former Fiji sprinter focused on building Cook Islands' next generation of athletes",
-     "url": "https://www.rnz.co.nz/news/pacific/3267666/former-fiji-sprinter-focused-on-building-cook-islands-next-generation-of-athletes",
-     "source": "RNZ"
+     "title": "«غنى في فرحي من غير شغل بينا».. خالد تاج الدين يكشف موقفًا لا ينساه لمحمد منير",
+     "url": "https://www.almasryalyoum.com/news/details/4443864",
+     "source": "المصري اليوم"
     },
     {
-     "title": "Pukapuka loses 13.2m of shoreline as Cook Islands takes climate damage to global fund",
-     "url": "https://pmn.co.nz/read/environment/pukapuka-loses-13-2m-of-shoreline-as-cook-islands-takes-climate-damage-to-global-fund",
-     "source": "Pacific Media Network"
+     "title": "مصدر طبي يكشف تطورات الحالة الصحية لمحمد منير: في غيبوبة والوضع حرج",
+     "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/20/3096836/%D9%85%D8%B5%D8%AF%D8%B1-%D8%B7%D8%A8%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%84%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1-%D9%81%D9%8A-%D8%BA%D9%8A%D8%A8%D9%88%D8%A8%D8%A9-%D9%88%D8%A7%D9%84%D9%88%D8%B6%D8%B9-%D8%AD%D8%B1%D8%AC",
+     "source": "Masrawy"
+    },
+    {
+     "title": "الزمالك ينعى الفنان محمد منير: ترك بصمة استثنائية في تاريخ الفن المصري والعربي",
+     "url": "https://www.cairo24.com/2551469",
+     "source": "القاهرة 24"
     }
    ]
   },
   {
-   "term": "lisa marie presley",
+   "term": "barcola breaks salah record liverpool",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Lisa Marie Presley’s 18-year-old daughter proves the family resemblance is strong with rare snaps",
-     "url": "https://ew.com/lisa-marie-presley-teen-daughter-proves-family-resemblance-rare-photos-12400972",
-     "source": "Entertainment Weekly"
+     "title": "Bradley Barcola proves his worth to Liverpool by surpassing Mohamed Salah record",
+     "url": "https://www.liverpool.com/liverpool-fc-news/features/bradley-barcola-assists-record-salah-35082383",
+     "source": "Liverpool.com"
     },
     {
-     "title": "Rare photos of Elvis' 18-year-old granddaughter show striking resemblance",
-     "url": "https://www.usatoday.com/story/entertainment/music/2026/12/19/lisa-marie-presley-daughter-harper-vivienne-ann-priscilla-presley-photo/93303856007/",
-     "source": "USA Today"
+     "title": "Bradley Barcola's biggest problem is masking obvious Liverpool progress",
+     "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/bradley-barcolas-biggest-problem-masking-35082051",
+     "source": "Liverpool Echo"
     },
     {
-     "title": "Presley relative goes viral with rare snaps",
-     "url": "https://www.news.com.au/entertainment/celebrity-life/celebrity-kids/elvis-presleys-granddaughter-goes-viral-with-striking-family-resemblance-in-rare-snaps/news-story/2249b3c0884789ef05130f524166f266",
-     "source": "News.com.au"
+     "title": "Ex-Liverpool striker explains what failure would be for Andoni Iraola",
+     "url": "https://sportstalkflorida.com/premier-league/former-liverpool-striker-explains-what-failure-would-look-like-for-andoni-iraola-and-why-bradley-barcola-can-reach-mo-salah-levels/",
+     "source": "Sports Talk Florida"
     }
    ]
   },
   {
-   "term": "water polo",
+   "term": "william tyrrell",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Brisbane 2032 Olympics: British riders 'blindsided' by equestrian events missing out on automatic inclusion",
-     "url": "https://www.bbc.com/sport/olympics/articles/cqpv99djj2rno",
+     "title": "William Tyrrell: Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+     "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
      "source": "BBC"
     },
     {
-     "title": "Brisbane 2032 Olympic sports programme: IOC Executive Board confirms disciplines recommended for inclusion and those requiring further evaluation",
-     "url": "https://www.olympics.com/ioc/news/brisbane-2032-olympic-sports-programme-ioc-executive-board-confirms-disciplines-recommended-for-inclusion-and-those-requiring-further-evaluation",
-     "source": "Olympics"
-    },
-    {
-     "title": "Padel wants to be an Olympic sport. Does it really need to be? - The Athletic",
-     "url": "https://www.nytimes.com/athletic/7865790/2026/12/16/padel-olympics-inclusion-brisbane/",
-     "source": "The New York Times"
-    }
-   ]
-  },
-  {
-   "term": "bangladesh vs new zealand",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Green, Kerr lift White Ferns to ODI series victory over Bangladesh",
-     "url": "https://www.nzherald.co.nz/sport/cricket/white-ferns/white-ferns-v-bangladesh-live-updates-second-odi/M5A5GXK4UVACBIKJOFH7SDRDSI/",
-     "source": "NZ Herald"
-    },
-    {
-     "title": "Georgia Plimmer’s unbeaten century gives White Ferns win over Bangladesh in first ODI",
-     "url": "https://www.stuff.co.nz/sport/361071748/georgia-plimmers-unbeaten-century-gives-white-ferns-win-over-bangladesh-first-odi",
-     "source": "Stuff"
-    },
-    {
-     "title": "Green and Melie Kerr hammer Bangladesh to give New Zealand ODI series",
-     "url": "https://www.cricinfo.com/series/icc-women-s-championship-2025-26-2029-1525333/new-zealand-women-vs-bangladesh-women-2nd-odi-1539525/match-report",
-     "source": "Cricinfo"
-    }
-   ]
-  },
-  {
-   "term": "openai",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
-     "url": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
-     "source": "Sky News"
-    },
-    {
-     "title": "OpenAI cuts off an experimental AI model that followed self-selected goals | ITV News",
-     "url": "https://www.itv.com/news/2026-12-21/openai-cuts-off-an-experimental-ai-model-that-followed-self-selected-goals",
-     "source": "ITVX"
-    },
-    {
-     "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-     "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-     "source": "Reuters"
-    }
-   ]
-  },
-  {
-   "term": "harlan coben",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Netflix's New Harlan Coben Replacement Thriller is Officially One of the Biggest Shows on Streaming",
-     "url": "https://movieweb.com/will-trent-crime-series-biggest-show-on-streaming/",
-     "source": "MovieWeb"
-    },
-    {
-     "title": "Will Trent Stars, EPs Tee Up Season 5 'Rebirth': Will And Angie 'Playing House,' Faith Spiraling, And The Pitt Star's Arrival As New GBI Boss",
-     "url": "https://www.tvline.com/2346057/will-trent-season-5-preview-will-angie-faith-amanda-replacement/",
-     "source": "TVLine"
-    },
-    {
-     "title": "ABC’s Hit Crime Series Officially Scores 640 Million Minutes Watched Ahead of 2027 Return",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/abc-hit-crime-series-officially-214512565.html",
-     "source": "Yahoo"
-    }
-   ]
-  },
-  {
-   "term": "sun news",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Two young girls mauled by dog on NSW Central Coast",
-     "url": "https://www.abc.net.au/news/2026-12-20/two-girls-mauled-by-dog-killarney-vale-nsw-central-coast/107521862",
+     "title": "William Tyrrell is dead, coroner finds after 12-year mystery",
+     "url": "https://www.abc.net.au/news/2026-12-21/nsw-william-tyrrell-coronial-inquest-findings-being-delivered/107490356",
      "source": "ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
-     "title": "Clayton walks after being trapped in front",
-     "url": "https://www.dailytelegraph.com.au/sport/clayton-walks-after-being-trapped-in-front/video/587ed2eef6e0617552dda32f8fabf02e",
-     "source": "The Daily Telegraph"
-    },
-    {
-     "title": "Children injured in Central Coast dog attack",
-     "url": "https://2hd.com.au/articles/children-injured-in-central-coast-dog-attack/",
-     "source": "2HD"
+     "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
+     "source": "The Guardian"
     }
    ]
   },
   {
-   "term": "datasenter",
+   "term": "cardiff city f.c.",
    "countries": [
-    "Norway"
+    "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "FT: Delvis kollaps på Nscale-datasenter",
-     "url": "https://www.dn.no/marked/nscale/kunstig-intelligens/ft-delvis-kollaps-pa-nscale-datasenter/2-1-2091613",
-     "source": "Dagens Næringsliv | DN"
+     "title": "Bristol City 1-4 Cardiff: Moylan and Colwill star in Bluebirds' first away win",
+     "url": "https://www.bbc.co.uk/sport/football/live/cw5y1l1ln5jrt",
+     "source": "BBC"
     },
     {
-     "title": "FT: Byggeuhell på Nscale-prosjektet i USA",
-     "url": "https://e24.no/boers-og-finans/i/3B6z4L/ft-byggeuhell-paa-nscale-prosjektet-i-usa",
-     "source": "E24"
+     "title": "Championship wrap: Moylan and Lawal among the goals",
+     "url": "https://www.rte.ie/sport/soccer/2026/1219/1603471-championship-wrap-moylan-on-target-in-cardiff-win/",
+     "source": "RTE.ie"
     },
     {
-     "title": "Ulykke hos Nscale: Deler av datasenter raste sammen",
-     "url": "https://www.finansavisen.no/teknologi/2026/12/21/8405129/ulykke-hos-nscale-deler-av-datasenter-raste-sammen",
-     "source": "Finansavisen"
+     "title": "Bristol City reaction | Rubin Colwill",
+     "url": "https://www.cardiffcityfc.co.uk/news/bristol-city-reaction-rubin-colwill",
+     "source": "Cardiff City"
     }
    ]
   },
   {
-   "term": "personpåkørsel odense",
+   "term": "david bentley",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Ex-England footballer thrown out of Ally Pally by security due to his behaviour",
+     "url": "https://www.dailystar.co.uk/sport/darts/ex-england-footballer-thrown-out-37998284",
+     "source": "Daily Star"
+    },
+    {
+     "title": "Security drag ex-Arsenal and Tottenham star out of World Darts Championship",
+     "url": "https://www.express.co.uk/sport/othersport/2275813/Arsenal-Tottenham-World-Darts-Championship",
+     "source": "Daily Express"
+    },
+    {
+     "title": "Ex-Premier League star dragged out of World Darts Championship by security",
+     "url": "https://www.mirror.co.uk/sport/other-sports/darts/david-bentley-darts-kicked-out-37998269",
+     "source": "The Mirror"
+    }
+   ]
+  },
+  {
+   "term": "wyciek danych",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Wykradziono dane tysięcy pracowników elektrownii jądrowych",
+     "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wykradziono-dane-tysiecy-pracownikow-elektrownii-jadrowych",
+     "source": "CyberDefence24"
+    },
+    {
+     "title": "Rolex zhakowany. Wyciekły dane klientów",
+     "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/rolex-zhakowany-wyciekly-dane-klientow",
+     "source": "CyberDefence24"
+    },
+    {
+     "title": "Wyciek danych klientów Rolex: przestępcy celują w rynek dóbr ultraluksusowych",
+     "url": "https://www.computerworld.pl/article/100056273/wyciek-danych-klientow-rolex-przestepcy-celuja-w-rynek-dobr-ultraluksusowych.html",
+     "source": "Computerworld.pl"
+    }
+   ]
+  },
+  {
+   "term": "transfer",
    "countries": [
     "Denmark"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Politi: Personpåkørsel på banegård skyldtes ulykke",
-     "url": "https://www.dr.dk/nyheder/seneste/politi-personpaakoersel-paa-banegaard-skyldtes-ulykke",
+     "title": "Galatasaray'da ara transfer operasyonu başlıyor, 20 kişilik aday listesi hazırlandı",
+     "url": "https://www.patronlardunyasi.com/galatasarayda-ara-transfer-operasyonu-basliyor-20-kisilik-aday-listesi-hazirlandi",
+     "source": "Patronlar Dünyası"
+    },
+    {
+     "title": "Okan Buruk saniye düşünmeden 4 futbolcuyu sildi! Biri gitmemek için direniyor | Sporun manşetleri",
+     "url": "https://www.ntvspor.net/futbol/galeri-okan-buruk-saniye-dusunmeden-4-futbolcuyu-sildi-biri-gitmemek-icin-direniyor-sporun-mansetleri-435154",
+     "source": "NTVSpor"
+    },
+    {
+     "title": "Galatasaray'da Nhaga'ya kiralık veda",
+     "url": "https://www.sporx.com/galatasaray-da-nhaga-ya-kiralik-veda-SXHBQ1187477SXQ",
+     "source": "Sporx.com"
+    }
+   ]
+  },
+  {
+   "term": "randers amtsavis",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "De har aldrig mødt hinanden: Nu skal de bygge Randers' nye hjerteafdeling op",
+     "url": "https://amtsavisen.dk/randers/de-har-aldrig-moedt-hinanden-nu-skal-de-bygge-randers-nye-hjerteafdeling-op",
+     "source": "Randers Amtsavis"
+    },
+    {
+     "title": "Det startede på en bar mark: Nu tager Hans Jørgen imod kunder fra hele verden i sit eget designhus",
+     "url": "https://amtsavisen.dk/erhverv/det-startede-paa-en-bar-mark-nu-tager-hans-joergen-imod-kunder-fra-hele-verden-i-sit-eget-designhus",
+     "source": "Randers Amtsavis"
+    },
+    {
+     "title": "Underskuddet stiger i byggevirksomhed i Hobro",
+     "url": "https://amtsavisen.dk/mariagerfjord/underskuddet-stiger-i-byggevirksomhed-i-hobro-2026-12-20",
+     "source": "Randers Amtsavis"
+    }
+   ]
+  },
+  {
+   "term": "film",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Ny Avengers-film slår rekord for billetsalg",
+     "url": "https://www.dr.dk/nyheder/kultur/film/ny-avengers-film-slaar-rekord-billetsalg",
      "source": "dr.dk"
     },
     {
-     "title": "Mand døde efter påkørsel af tog: Nu deler politiet teori",
-     "url": "https://fyens.dk/112/mand-doede-efter-paakoersel-af-tog-nu-er-der-nyt-fra-poltiet",
-     "source": "Fyens.dk"
+     "title": "Smadrer rekord: Film tager verden med storm",
+     "url": "https://ekstrabladet.dk/underholdning/filmogtv/smadrer-rekord-film-tager-verden-med-storm/11390683",
+     "source": "Ekstra Bladet"
     },
     {
-     "title": "Johanne sad i toget under dødelig personpåkørsel: Hendes far stod og ventede på banegården",
-     "url": "https://avisendanmark.dk/krimi/johanne-sad-i-toget-under-doedelig-personpaakoersel-hendes-far-stod-og-ventede-paa-banegaarden",
-     "source": "Avisen Danmark"
+     "title": "Dunesday overgår Barbenheimer med længder: ‘Avengers: Doomsday’ slår vild rekord / Nyhed",
+     "url": "https://soundvenue.com/film/2026/12/dunesday-overgaar-barbenheimer-med-laengder-avengers-doomsday-slaar-vild-rekord-710727",
+     "source": "Soundvenue"
+    }
+   ]
+  },
+  {
+   "term": "openai",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+     "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+     "source": "CNBC"
+    },
+    {
+     "title": "OpenAI’s Rogue Agent Adds to List of Unusual Behavior From Models",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-21/openai-s-rogue-agent-adds-to-list-of-unusual-behavior-from-models",
+     "source": "Bloomberg.com"
+    },
+    {
+     "title": "OpenAI pauses experimental AI model after agents started pursuing their own goals",
+     "url": "https://finance.yahoo.com/markets/article/openai-pauses-expermitanal-ai-model-after-agents-started-pursuing-their-own-goals-025137558.html",
+     "source": "Yahoo Finance"
+    }
+   ]
+  },
+  {
+   "term": "vanessa kirby",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Avengers: Doomsday Fans Absolutely Love What Movie’s Sue Storm Twist Means for Secret Wars",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-fans-absolutely-love-221020152.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Invisible Woman’s MALICE Persona Explained, All Fantastic Four Comic Lore",
+     "url": "https://screenrant.com/fantastic-four-invisible-woman-malice-lore-explained/",
+     "source": "ScreenRant"
+    },
+    {
+     "title": "Vanessa Kirby Talks Sue Storm’s “Shadow Side” and the Potential for Malice in the MCU",
+     "url": "https://geektyrant.com/news/vanessa-kirby-wants-to-explore-sue-storms-dark-side-as-malice-and-marvel-fans-want-to-see-it-happen",
+     "source": "GeekTyrant"
     }
    ]
   },
@@ -1057,62 +1156,14 @@
      "source": "The Globe and Mail"
     },
     {
-     "title": "Krillion December 20: Know the prompts and answers for a deep dive in today’s Krillion #158",
-     "url": "https://m.economictimes.com/world/us/krillion-december-20-know-the-prompts-and-answers-for-a-deep-dive-in-todays-krillion-158/articleshow/136892546.cms",
-     "source": "The Economic Times"
+     "title": "What are today's, December 14, Krillion prompts and best answers?",
+     "url": "https://www.hertsad.co.uk/news/national/uk-today/26814652.december-14-krillion-prompts-answers/",
+     "source": "Herts Advertiser"
     },
     {
-     "title": "One in a Krillion",
-     "url": "https://thewheatonrecord.com/2026/12/14/one-in-a-krillion/",
-     "source": "The Wheaton Record"
-    }
-   ]
-  },
-  {
-   "term": "personpåkørsel odense",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Politi: Personpåkørsel på banegård skyldtes ulykke",
-     "url": "https://www.dr.dk/nyheder/seneste/politi-personpaakoersel-paa-banegaard-skyldtes-ulykke",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Mand døde efter påkørsel af tog: Nu deler politiet teori",
-     "url": "https://fyens.dk/112/mand-doede-efter-paakoersel-af-tog-nu-er-der-nyt-fra-poltiet",
-     "source": "Fyens.dk"
-    },
-    {
-     "title": "Johanne sad i toget under dødelig personpåkørsel: Hendes far stod og ventede på banegården",
-     "url": "https://avisendanmark.dk/krimi/johanne-sad-i-toget-under-doedelig-personpaakoersel-hendes-far-stod-og-ventede-paa-banegaarden",
-     "source": "Avisen Danmark"
-    }
-   ]
-  },
-  {
-   "term": "weather vancouver",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Will Canadians wake up to a white Christmas? Here’s what the forecasts say",
-     "url": "https://www.ctvnews.ca/climate-and-environment/article/canada-weather-white-christmas-likely-forecasts-say/",
-     "source": "CTV News"
-    },
-    {
-     "title": "Temperatures dropping to -3 C, flurries in Metro Vancouver forecast",
-     "url": "https://www.vancouverisawesome.com/local-weather/metro-vancouver-weather-white-christmas-2026-13149982",
-     "source": "Vancouver Is Awesome"
-    },
-    {
-     "title": "Dreaming of a white Christmas in the Maritimes?",
-     "url": "https://www.cbc.ca/news/canada/nova-scotia/white-christmas-maritimes-2026-9.7465570",
-     "source": "CBC"
+     "title": "Krillion takes over Staples",
+     "url": "https://www.inklingsnews.com/b/2026/12/20/krillion-takes-over-staples/",
+     "source": "Inklings News"
     }
    ]
   },
@@ -1137,30 +1188,6 @@
      "title": "Litigation over illumination: a legal battle between light display and HOA",
      "url": "https://www.qcnews.com/positively-charlotte/litigation-over-illumination-a-legal-battle-between-light-display-and-hoa/",
      "source": "Queen City News"
-    }
-   ]
-  },
-  {
-   "term": "jameson williams",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Jameson Williams to travel on his own to Minnesota, Lions rule out DeAndre Carter",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jameson-williams-to-travel-on-his-own-to-minnesota-lions-rule-out-deandre-carter",
-     "source": "NBC Sports"
-    },
-    {
-     "title": "Week 15 Fantasy Football Start 'Em, Sit 'Em: Jameson Williams or DeVonta Smith?",
-     "url": "https://ca.sports.yahoo.com/news/week-15-fantasy-football-start-033709662.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Detroit Lions WR Jameson Williams traveling separately but will play",
-     "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/19/detroit-lions-jameson-williams-travel-minnesota-vikings/93311949007/",
-     "source": "Detroit Free Press"
     }
    ]
   }
