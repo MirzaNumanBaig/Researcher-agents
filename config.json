@@ -119,7 +119,8 @@
     "Ben Affleck",
     "Pierce Brosnan",
     "Ian McKellen",
-    "Josh Hartnett"
+    "Josh Hartnett",
+    "Sigourney Weaver"
   ],
   "general_feeds": [
     "https://www.theguardian.com/au/culture/rss",
@@ -446,7 +447,18 @@
   },
   "max_articles_per_run": 50,
   "max_new_per_run": 1,
-  "gate": {"daily_cap": 5, "slots_utc": [11, 13, 15, 17, 19], "min_gap_items": 2, "fact_links": true},
+  "gate": {
+    "daily_cap": 5,
+    "slots_utc": [
+      11,
+      13,
+      15,
+      17,
+      19
+    ],
+    "min_gap_items": 2,
+    "fact_links": true
+  },
   "site": {
     "name": "Modus Carry",
     "url": "https://moduscarry.com/"
@@ -459,24 +471,7 @@
   "max_age_hours": 48,
   "headline_must_name": true,
   "ai_images": false,
-  "embed_accounts": [
-    "netflix",
-    "netflixfilm",
-    "marvel",
-    "marvelstudios",
-    "a24",
-    "hbo",
-    "max",
-    "disney",
-    "disneystudios",
-    "universalpictures",
-    "warnerbros",
-    "sonypictures",
-    "paramountpics",
-    "primevideo",
-    "applestudios",
-    "neonrated"
-  ],
+  "embed_accounts": ["netflix", "netflixfilm", "marvel", "marvelstudios", "a24", "hbo", "max", "disney", "disneystudios", "universalpictures", "warnerbros", "sonypictures", "paramountpics", "primevideo", "applestudios", "neonrated"],
   "image_pipeline": {
     "enabled": true,
     "real_photos": true,
@@ -547,7 +542,8 @@
     "Martin Clunes": "2026-12-11",
     "Jason Statham": "2026-12-12",
     "Jeffrey Dean Morgan": "2026-12-15",
-    "Michelle Yeoh": "2026-12-17"
+    "Michelle Yeoh": "2026-12-17",
+    "Sigourney Weaver": "2026-12-21"
   },
   "movies": [
     "The Take",
@@ -664,7 +660,8 @@
     "Martin Clunes": "UK",
     "Jason Statham": "UK",
     "Jeffrey Dean Morgan": "USA",
-    "Michelle Yeoh": "Other"
+    "Michelle Yeoh": "Other",
+    "Sigourney Weaver": "USA"
   },
   "social": {
     "platforms": [
