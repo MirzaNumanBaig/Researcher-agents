@@ -1,8 +1,8 @@
-# Publish report 2026-12-22 15:09 UTC
+# Publish report 2026-12-22 16:15 UTC
 
-Published 0, rejected 1.
+Published 1, rejected 0.
 
 ## Published
+- Jim Carrey and Taylor Momsen Share Grinch 'Then to Now' Photo (WordPress #5824)
 
 ## Rejected
-- Jim Carrey and Taylor Momsen Share Grinch 'Then to Now' Photo: rule 6, a figure or quote has no source link in its paragraph: 'Nothing in the sources suggests otherwise. BuzzFeed says the photo app'
