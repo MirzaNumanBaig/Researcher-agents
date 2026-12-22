@@ -35,10 +35,11 @@ wp_id: 5812
 wp_link: "https://moduscarry.com/dacre-montgomery-wedding/"
 wp_synced: publish
 embed_checked: 1
-embed: "[{\"kind\": \"instagram\", \"url\": \"https://www.instagram.com/p/DhPRKKrGZxd/\", \"who\": \"Liv Pollock\"}, {\"kind\": \"instagram\", \"url\": \"https://www.instagram.com/p/DhPOvdPknwg/\", \"who\": \"Vogue Australia\"}]"
-update_pending: 1
+embed: [{"kind": "instagram", "url": "https://www.instagram.com/p/DhPRKKrGZxd/", "who": "Liv Pollock"}, {"kind": "instagram", "url": "https://www.instagram.com/p/DhPOvdPknwg/", "who": "Vogue Australia"}, {"kind": "instagram", "url": "https://www.instagram.com/p/CliXc5hydl5/", "who": "LIV POLLOCK"}]
 updates: 1
 updated_at: 2026-12-22T16:27:19Z
+update_pending: 0
+seo_synced: 1
 ---
 
 **Quick summary**
@@ -83,6 +84,7 @@ Friends and family celebrated over dinner and left handwritten messages on the w
 ## Who is Liv Pollock?
 
 <!-- photo: Dacre Montgomery -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Dacre_Montgomery_by_Gage_Skidmore.jpg/1280px-Dacre_Montgomery_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Dacre Montgomery" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Dacre Montgomery. Photo: Gage Skidmore, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Dacre_Montgomery_by_Gage_Skidmore.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 According to [Just Jared](https://www.justjared.com/2026/12/22/dacre-montgomery-wife-liv-pollock/), Pollock has worked internationally as a model in swimwear campaigns and fashion editorials, and the couple appeared on the cover of Harper's Bazaar Kazakhstan in 2020. She studied architecture at the University of Western Australia before moving to Atlanta with Montgomery in 2018, and has worked as a recipe developer and food stylist.
 
@@ -97,6 +99,7 @@ Screenwriter John Gatins officiated, and guests watched a pod of dolphins from t
 ## Who is Dacre Montgomery?
 
 <!-- photo: Dacre Montgomery -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Natalia_Dyer%2C_Dacre_Montgomery%2C_Caleb_McLaughlin_%26_Sadie_Sink_%2836046753432%29.jpg/1280px-Natalia_Dyer%2C_Dacre_Montgomery%2C_Caleb_McLaughlin_%26_Sadie_Sink_%2836046753432%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Dacre Montgomery" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Dacre Montgomery. Photo: <a href="https://www.flickr.com/people/22007612@N05" rel="noopener">Gage Skidmore from Peoria, AZ, United States of America</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Natalia_Dyer,_Dacre_Montgomery,_Caleb_McLaughlin_%26_Sadie_Sink_(36046753432).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 Montgomery is best known for playing [Billy Hargrove](https://en.wikipedia.org/wiki/Billy_Hargrove) in [Stranger Things](https://en.wikipedia.org/wiki/Stranger_Things), the older stepbrother of Sadie Sink's character Max, as [Geo News](https://www.geo.tv/latest/696141-stranger-things-star-dacre-montgomery-marries-liv-pollock-after-9-years) notes. [Film-News](https://www.film-news.co.uk/news/UK/131215/Dacre-Montgomery-marries-Liv-Pollock-in-Sydney) also lists Elvis, The Broken Hearts Gallery, Faces of Death and [Dead Man's Wire](https://en.wikipedia.org/wiki/Dead_Man's_Wire) among his films.
 

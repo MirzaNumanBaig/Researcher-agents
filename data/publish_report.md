@@ -1,8 +1,8 @@
-# Publish report 2026-12-22 16:15 UTC
+# Publish report 2026-12-22 16:33 UTC
 
-Published 1, rejected 0.
+Published 0, rejected 1.
 
 ## Published
-- Jim Carrey and Taylor Momsen Share Grinch 'Then to Now' Photo (WordPress #5824)
 
 ## Rejected
+- Ryan Gosling Ghost Rider Reportedly Joins Avengers: Secret Wars: rule 4, already published as 'Ryan Gosling's Ghost Rider: Rosamund Pike Casting Talk' (WordPress #3486): slugs differ only by a numeric ending
