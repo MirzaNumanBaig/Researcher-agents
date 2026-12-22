@@ -377,7 +377,7 @@ def gate_post(f, front, body):
     """The facts the gate judges: headline, slug, person, sources and body text of one article."""
     slug = seo_fields(front)[3] or gate.clean_slug(field(front, "title"))[:75].strip("-")
     return {"name": f.name, "title": field(front, "title"), "slug": slug, "celebrity": field(front, "celebrity"),
-            "focus": field(front, "focus_keyword"), "sources": source_urls(front), "body": body, "readable": field(front, "readable_sources"),
+            "focus": field(front, "focus_keyword"), "sources": source_urls(front), "body": body, "readable": field(front, "readable_sources"), "embed": field(front, "embed"),
             "gap_items": [u.strip().strip('"\'') for u in re.findall(r"^[ \t]+-\s*(.+)$", (re.search(r"^gap_items:\s*\n((?:[ \t]+-.*\n?)+)", front + "\n", re.M) or [None, ""])[1], re.M)]}
 
 

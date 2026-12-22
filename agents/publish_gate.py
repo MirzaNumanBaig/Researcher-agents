@@ -35,7 +35,7 @@ ROOT = Path(__file__).resolve().parent.parent
 LOG = ROOT / "data" / "published.json"
 REPORT = ROOT / "data" / "publish_report.md"
 ALL_STATUSES = "publish,draft,pending,future,private,trash"
-DEFAULTS = {"min_words": 500, "min_sources": 2, "daily_cap": 15, "days": 7, "min_gap_items": 0, "fact_links": False, "slots_utc": []}
+DEFAULTS = {"min_words": 500, "min_sources": 2, "daily_cap": 15, "days": 7, "min_gap_items": 0, "fact_links": False, "slots_utc": [], "min_body_images": 0}
 FACT = re.compile(r"[\u201c\"][^\u201d\"\n]{12,}[\u201d\"]|\$\s?\d|\d+(?:\.\d+)?\s?(?:%|per ?cent|million|billion)|\b\d{2,}\b", re.I)  # a quote or a figure that needs a source link
 
 Decision = namedtuple("Decision", "ok rule reason permanent", defaults=(True, 0, "", False))
@@ -351,6 +351,9 @@ class Gate:
             r = same_story(st, sc)
             if r:
                 return Decision(False, 3, f"the site already has '{sc['title']}' (#{p['id']}, {p.get('status')}): {r}", True)
+        n_img = len(re.findall(r"<figure\b", post["body"])) + (1 if post.get("embed") else 0)
+        if n_img < self.g["min_body_images"]:
+            return Decision(False, 9, f"{n_img} picture(s) in the body besides the featured image (minimum {self.g['min_body_images']}): no credited free photo or official embed found", True)
         why = self.outside_slot()
         if why:
             return Decision(False, 8, why, False)

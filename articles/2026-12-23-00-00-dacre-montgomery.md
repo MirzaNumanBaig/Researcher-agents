@@ -45,6 +45,8 @@ The Dacre Montgomery wedding has happened in Sydney. The Stranger Things actor, 
 
 ## Why Wylie's Baths?
 
+<!-- photo: Wylie's Baths -->
+
 The answer is personal. Pollock told Vogue Australia, as quoted by [Film-News](https://www.film-news.co.uk/news/UK/131215/Dacre-Montgomery-marries-Liv-Pollock-in-Sydney), that the couple swim there most days and that it is one of their favourite spots.
 
 "We both grew up in Perth by the beach, so the ocean has always been a through-line in our lives and our relationship," she [told Vogue Australia](https://www.film-news.co.uk/news/UK/131215/Dacre-Montgomery-marries-Liv-Pollock-in-Sydney). She described walking down the cliff into a "private oasis" where the ocean "becomes the soundtrack".
@@ -72,6 +74,8 @@ Asked for her favourite moment, Pollock named the speeches. "It was everything w
 Screenwriter John Gatins officiated, and guests watched a pod of dolphins from the water's edge over sunset cocktails, [the same report](https://www.film-news.co.uk/news/UK/131215/Dacre-Montgomery-marries-Liv-Pollock-in-Sydney) said. Pollock posted a set of photos on Instagram with the caption "The bread to my butter forever".
 
 ## Who is Dacre Montgomery?
+
+<!-- photo: Dacre Montgomery -->
 
 Montgomery is best known for playing [Billy Hargrove](https://en.wikipedia.org/wiki/Billy_Hargrove) in [Stranger Things](https://en.wikipedia.org/wiki/Stranger_Things). [Film-News](https://www.film-news.co.uk/news/UK/131215/Dacre-Montgomery-marries-Liv-Pollock-in-Sydney) also lists Elvis, The Broken Hearts Gallery, Faces of Death and [Dead Man's Wire](https://en.wikipedia.org/wiki/Dead_Man's_Wire) among his films.
 
