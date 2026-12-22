@@ -1,8 +1,8 @@
-# Publish report 2026-12-22 14:32 UTC
+# Publish report 2026-12-22 15:09 UTC
 
 Published 0, rejected 1.
 
 ## Published
 
 ## Rejected
-- Ian McKellen's 'You are Aragorn' whisper to Jamie Dornan: rule 6, a figure or quote has no source link in its paragraph: '- McKellen, 87, was already in Gandalf's beard and hat, according to t'
+- Jim Carrey and Taylor Momsen Share Grinch 'Then to Now' Photo: rule 6, a figure or quote has no source link in its paragraph: 'Nothing in the sources suggests otherwise. BuzzFeed says the photo app'
