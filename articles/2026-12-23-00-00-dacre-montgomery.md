@@ -5,7 +5,7 @@ seo_title: "Dacre Montgomery wedding: Inside the Sydney ocean pool vows"
 seo_description: "The Dacre Montgomery wedding took place at Wylie's Baths in Sydney. See the gowns, the officiant, the dolphins and what Liv Pollock said."
 focus_keyword: "Dacre Montgomery wedding"
 permalink: "dacre-montgomery-wedding"
-status: skipped
+status: pending
 wp_status: publish
 batch: "2026-12-23 00:00"
 celebrity: "Dacre Montgomery"
@@ -26,14 +26,13 @@ outlets_n: 6
 image: "images/2026-12-23-00-00-dacre-montgomery.webp"
 image_alt: "Dacre Montgomery: Dacre Montgomery"
 image_credit: "Photo: <a href=\"https://www.flickr.com/photos/82924988@N05/28750167272\" rel=\"noopener\">iDominick</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/82924988@N05/28750167272\" rel=\"noopener\">Flickr</a> (cropped)"
-skip_reason: "publish gate rule 6: a figure or quote has no source link in its paragraph: '- The couple have been together since 2017 and were engaged for three '"
 ---
 
 **Quick summary**
 
 - [Dacre Montgomery](https://en.wikipedia.org/wiki/Dacre_Montgomery) has married model Liv Pollock in Sydney, [People](https://people.com/stranger-things-star-dacre-montgomery-is-married-12405780) reported on 22 December, citing Vogue Australia.
 - The ceremony was at Wylie's Baths, a heritage-listed tidal pool, according to [Film-News](https://www.film-news.co.uk/news/UK/131215/Dacre-Montgomery-marries-Liv-Pollock-in-Sydney).
-- The couple have been together since 2017 and were engaged for three years, says People.
+- The couple have been together since 2017 and were engaged for three years, says [People](https://people.com/stranger-things-star-dacre-montgomery-is-married-12405780).
 - Screenwriter John Gatins officiated.
 
 The Dacre Montgomery wedding has happened in Sydney. The Stranger Things actor, 32, married Liv Pollock, 27, at Wylie's Baths, a rock-cut ocean pool, according to [People](https://people.com/stranger-things-star-dacre-montgomery-is-married-12405780), which cited Vogue Australia. The pair are both from Perth. So why choose a tidal pool in Coogee?
@@ -42,7 +41,7 @@ The Dacre Montgomery wedding has happened in Sydney. The Stranger Things actor, 
 
 The answer is personal. Pollock told Vogue Australia, as quoted by [Film-News](https://www.film-news.co.uk/news/UK/131215/Dacre-Montgomery-marries-Liv-Pollock-in-Sydney), that the couple swim there most days and that it is one of their favourite spots.
 
-"We both grew up in Perth by the beach, so the ocean has always been a through-line in our lives and our relationship," she said. She described walking down the cliff into a "private oasis" where the ocean "becomes the soundtrack".
+"We both grew up in Perth by the beach, so the ocean has always been a through-line in our lives and our relationship," she [told Vogue Australia](https://www.film-news.co.uk/news/UK/131215/Dacre-Montgomery-marries-Liv-Pollock-in-Sydney). She described walking down the cliff into a "private oasis" where the ocean "becomes the soundtrack".
 
 The guests were taken on a tour of the couple's favourite Sydney places too, from the harbour to the eastern beaches and the city centre, [Film-News](https://www.film-news.co.uk/news/UK/131215/Dacre-Montgomery-marries-Liv-Pollock-in-Sydney) reported. [Mid-Day](https://www.mid-day.com/entertainment/hollywood-news/photo/inside-stranger-things-star-dacre-montgomery-and-liv-pollock-fairytale-wedding-114425) described the setting as misty, at one of the city's oldest tidal pools.
 
@@ -64,7 +63,7 @@ She told Vogue Australia their first date became a "12 hour day together". Montg
 
 Asked for her favourite moment, Pollock named the speeches. "It was everything we could have hoped for and more," she told Vogue Australia, per [People](https://people.com/stranger-things-star-dacre-montgomery-is-married-12405780).
 
-Screenwriter John Gatins officiated, and guests watched a pod of dolphins from the water's edge over sunset cocktails, the same report said. Pollock posted a set of photos on Instagram with the caption "The bread to my butter forever".
+Screenwriter John Gatins officiated, and guests watched a pod of dolphins from the water's edge over sunset cocktails, [the same report](https://www.film-news.co.uk/news/UK/131215/Dacre-Montgomery-marries-Liv-Pollock-in-Sydney) said. Pollock posted a set of photos on Instagram with the caption "The bread to my butter forever".
 
 ## Who is Dacre Montgomery?
 

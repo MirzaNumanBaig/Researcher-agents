@@ -43,7 +43,8 @@ Write at least 2 gap items into the front matter `gap_items`, one per line as `"
 If you cannot find 2, do not write the article: use `status: skipped` with `skip_reason: "fewer than 2 gap items"`.
 Build the sections around the gap items (lead with the news, then the added sections). The FAQ is optional: only real reader questions.
 Every paragraph or bullet that has a number of two or more digits, a money amount, a percentage or a quotation must contain a markdown link
-to the source of that figure or quote (the publisher checks this and refuses the post otherwise).
+to the source of that figure or quote (the publisher checks this and refuses the post otherwise). That includes the Quick summary bullets,
+and it holds even when the outlet was named or linked earlier: "says People" or "the same report said" without a link fails.
 
 ## Pictures in the body
 Under 1 or 2 `##` headings, put a line `<!-- photo: Full Name -->` on its own (blank line before and after) for a TRACKED person the section is
