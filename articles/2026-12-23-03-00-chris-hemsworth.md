@@ -30,9 +30,11 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-23-03-00-ch
 wp_id: 5829
 wp_link: "https://moduscarry.com/chris-hemsworth-subversion/"
 wp_synced: publish
-update_pending: 1
 updates: 1
 updated_at: 2026-12-22T20:14:46Z
+update_pending: 0
+embed_checked: 1
+seo_synced: 1
 ---
 
 **Quick summary**
@@ -55,6 +57,7 @@ Hemsworth plays Case Cameron, described by the actor to EW as "a former naval co
 Vollrath told EW that Case's daughter "keeps him going" and that Hemsworth makes him "a leader whose authority is being tested" ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)).
 
 <!-- photo: Chris Hemsworth -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/5340/7400860530_fa58324517_b.jpg" alt="Chris Hemsworth" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Hemsworth. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/7400860530" rel="noopener">Openverse</a></figcaption></figure>
 
 ## Why Hemsworth wanted something grounded
 

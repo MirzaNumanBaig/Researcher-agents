@@ -5,7 +5,7 @@ seo_title: "Dakota Johnson Aspen: Double Date and a Family Day Out"
 seo_description: "Dakota Johnson Aspen trip: a Saturday double date with Machine Gun Kelly, then Monday with Goldie Hawn and Kate Hudson. See who she was with."
 focus_keyword: "Dakota Johnson Aspen"
 permalink: "dakota-johnson-aspen"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-12-23 07:00"
 celebrity: "Dakota Johnson"
@@ -20,13 +20,16 @@ sources:
   - "https://pagesix.com/2026/12/22/photos/mariah-carey-kendall-jenner-dakota-johnson-and-more-celebs-flock-to-aspen-for-holiday-festivities/"
   - "https://en.wikipedia.org/wiki/Verity_(film)"
 outlets_n: 3
+image: "images/2026-12-23-07-00-dakota-johnson.webp"
+image_alt: "Dakota Johnson: Dakota Johnson at the 59th Karlovy Vary International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:59th_Karlovy_Vary_International_Film_Festival,_Dakota_Johnson_02.jpg\" rel=\"noopener\">Jan Ber\u00e1nek</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:59th_Karlovy_Vary_International_Film_Festival,_Dakota_Johnson_02.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 ---
 
 **Quick summary**
 
 - [Dakota Johnson](https://en.wikipedia.org/wiki/Dakota_Johnson) has spent the past few days in Aspen, Colorado, according to [W Magazine](https://www.wmagazine.com/fashion/dakota-johnson-aspen-machine-gun-kelly-kendall-jenner).
 - On Saturday she went to dinner at Casa Tua with Machine Gun Kelly, Kendall Jenner and Jacob Elordi, W reports.
-- On Monday 22 December she joined Goldie Hawn, Kate Hudson and her brother Jesse for a lodge stop and a stroll, per W.
+- On Monday 22 December she joined [Goldie Hawn](https://en.wikipedia.org/wiki/Goldie_Hawn), Kate Hudson and her brother Jesse for a lodge stop and a stroll, per W.
 - [Page Six](https://pagesix.com/2026/12/22/photos/mariah-carey-kendall-jenner-dakota-johnson-and-more-celebs-flock-to-aspen-for-holiday-festivities/) lists her among several celebrities in Aspen for the holidays.
 
 Dakota Johnson has had a packed week in Aspen, with a Saturday double date and a Monday outing with family friends, according to [W Magazine](https://www.wmagazine.com/fashion/dakota-johnson-aspen-machine-gun-kelly-kendall-jenner). Page Six also named her among the [celebrities heading to the Colorado ski town](https://pagesix.com/2026/12/22/photos/mariah-carey-kendall-jenner-dakota-johnson-and-more-celebs-flock-to-aspen-for-holiday-festivities/) this holiday season. So who was at the table?
@@ -36,6 +39,7 @@ Dakota Johnson has had a packed week in Aspen, with a Saturday double date and a
 W says Johnson went to dinner at the Italian restaurant Casa Tua with her rumoured partner, [Machine Gun Kelly](https://en.wikipedia.org/wiki/MGK), plus [Kendall Jenner](https://en.wikipedia.org/wiki/Kendall_Jenner) and [Jacob Elordi](https://en.wikipedia.org/wiki/Jacob_Elordi).
 
 <!-- photo: Dakota Johnson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_02.jpg/1920px-Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Dakota Johnson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Dakota Johnson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Quejaytee" rel="noopener">Quejaytee</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_02.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The outfits were the talking point. Johnson wore an all-black fur trench coat, while Jenner wore a fur suited to après-ski. W also noted that Elordi had tried a mullet. Machine Gun Kelly kept to a gothic look with his half-and-half hairstyle, the magazine said.
 
@@ -52,6 +56,7 @@ Johnson was photographed arm in arm with Hawn, who W says has been friends with 
 Machine Gun Kelly didn't appear to make it to the Monday outing. W says he had posted a photo of himself on a plane earlier that day.
 
 <!-- photo: Dakota Johnson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/MKr384187_Dakota_Johnson_%28Women_In_Motion%2C_Cannes_2025%29.jpg/1920px-MKr384187_Dakota_Johnson_%28Women_In_Motion%2C_Cannes_2025%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Dakota Johnson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Dakota Johnson. Photo: Martin Kraft, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:MKr384187_Dakota_Johnson_(Women_In_Motion,_Cannes_2025).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## A holiday tradition with Kate Hudson
 
@@ -63,7 +68,7 @@ Aspen also has a personal link for Johnson. The ski town is a regular stop in th
 
 The Aspen sightings arrive after a big year at the cinema. Johnson starred opposite Anne Hathaway and Josh Hartnett in the thriller Verity, directed by Michael Showalter and released on 1 October, according to [Wikipedia](https://en.wikipedia.org/wiki/Verity_(film)).
 
-Wikipedia lists a US$40 million budget and a box office of about US$181 million, roughly 4.5 times the cost. Critics were less kind. The film sits at 31% on Rotten Tomatoes, where the consensus found its plot twists more deflating than intriguing.
+[Wikipedia](https://en.wikipedia.org/wiki/Verity_(film) lists a US$40 million budget and a box office of about US$181 million, roughly 4.5 times the cost. Critics were less kind. The film sits at 31% on Rotten Tomatoes, where the consensus found its plot twists more deflating than intriguing.
 
 For more on the stars of the season, see our [Celebrities](https://moduscarry.com/category/celebrities/) and [Fashion](https://moduscarry.com/category/fashion/) pages.
 

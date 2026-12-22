@@ -38,11 +38,12 @@ embed_checked: 1
 embed: [{"kind": "instagram", "url": "https://www.instagram.com/p/DhPRKKrGZxd/", "who": "Liv Pollock"}, {"kind": "instagram", "url": "https://www.instagram.com/p/DhPOvdPknwg/", "who": "Vogue Australia"}, {"kind": "instagram", "url": "https://www.instagram.com/p/CliXc5hydl5/", "who": "LIV POLLOCK"}]
 updates: 5
 updated_at: 2026-12-22T20:17:30Z
-update_pending: 1
+update_pending: 0
 
 
 
 
+seo_synced: 1
 ---
 
 **Quick summary**

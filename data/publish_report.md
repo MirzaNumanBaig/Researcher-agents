@@ -1,8 +1,8 @@
-# Publish report 2026-12-22 19:30 UTC
+# Publish report 2026-12-22 20:22 UTC
 
-Published 1, rejected 0.
+Published 0, rejected 1.
 
 ## Published
-- Chris Hemsworth's Subversion first look: sub thriller on 3 Feb (WordPress #5829)
 
 ## Rejected
+- Dakota Johnson in Aspen: Double Date, Then Goldie Hawn and Kate Hudson: rule 8, the 19:00 UTC slot already has its post; retried in the next slot
