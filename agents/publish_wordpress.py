@@ -533,6 +533,15 @@ def main():
                     print(f"  published log not updated for {f.name}: {ex}", file=sys.stderr)
             elif status == "approved" and not field(front, "wp_id"):
                 post_info = gate_post(f, front, body)
+                if "<figure" not in body and not post_info["embed"]:  # no body photo: an official post of the person counts as the body picture (gate rule 9)
+                    try:
+                        import embeds
+                        emb = embeds.find(source_urls(front), field(front, "celebrity"))
+                        if emb:
+                            front = set_field(front, "embed", json.dumps(emb))
+                            post_info["embed"] = json.dumps(emb)
+                    except Exception as e:
+                        print(f"  embed lookup failed for {f.name}: {e}", file=sys.stderr)
                 decision = the_gate.can_publish(post_info)
                 if not decision.ok:
                     print(f"REJECTED {f.name}: rule {decision.rule}, {decision.reason}")
@@ -543,7 +552,7 @@ def main():
                 content = to_html(body)
                 try:  # an official post from the person (or the studio) shown as the original picture; never blocks sending
                     import embeds
-                    emb = json.loads(field(front, "embed") or "null") or embeds.find(items(front, "sources"), field(front, "celebrity"))
+                    emb = json.loads(field(front, "embed") or "null") or embeds.find(source_urls(front), field(front, "celebrity"))
                     if emb:
                         content = embeds.insert(content, emb)
                         front = set_field(front, "embed", json.dumps(emb))

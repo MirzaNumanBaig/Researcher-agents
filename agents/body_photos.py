@@ -1,5 +1,6 @@
 """Put a credited Wikimedia Commons photo under every `<!-- photo: Name -->` marker in keyword guides (articles/*-kw-*.md) and in news articles
-(the writer puts 1-2 markers under `##` headings; write-articles.yml runs this on articles not sent yet).
+(the writer puts 1-2 markers under `##` headings; the workflows run this before sending, and on live posts and updates).
+Body pictures always show a person the article is about (owner 2026-12-22): never a place or a random picture.
 
 Photos come from data/character-sheet.json (character_sheet.py adds the `people:` of keyword guides to its search), so every picture has
 already passed the licence rules (CC0, public domain, CC BY, CC BY-SA) and the one-clear-face check. data/photo_blocklist.json is honoured.
@@ -11,11 +12,13 @@ import html
 import json
 import re
 import sys
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MARK = re.compile(r"^<!-- photo: (.+?) -->\n(?!<figure)", re.M)
 MARK_ANY = re.compile(r"^<!-- photo: .+? -->", re.M)
+BODY_MIN_W, BODY_MIN_H = 600, 400
 
 
 def fits(p):
@@ -40,30 +43,54 @@ def figure(name, p):
             f'<figcaption style="font-size:12px;color:#666">{e(name)}. {credit}</figcaption></figure>\n')
 
 
-def search_commons(name):
-    """Free-licence Commons photos whose title or description names `name` (a person, place or venue), for names the pool has nothing for."""
+def _commons_pages(**params):
+    """Commons API pages with the metadata parse_photo needs; [] on any error."""
     import commons_photos as cp
     try:
-        d = cp.api(cp.COMMONS, action="query", generator="search", gsrnamespace=6, gsrsearch=name, gsrlimit=12, prop="imageinfo",
-                   iiprop="url|size|mime|extmetadata", iiurlwidth=1280, iiextmetadatafilter=cp.META_FIELDS)
+        d = cp.api(cp.COMMONS, action="query", prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=1280,
+                   iiextmetadatafilter=cp.META_FIELDS, **params)
     except Exception as e:
-        print(f"  Commons search failed for {name}: {e}", file=sys.stderr)
+        print(f"  Commons lookup failed ({e})", file=sys.stderr)
         return []
+    return (d.get("query") or {}).get("pages", [])
+
+
+def _parse(page, min_w=BODY_MIN_W, min_h=BODY_MIN_H):
+    """parse_photo with body-size limits (the body shows pictures at column width, so 600 px is enough; the featured image keeps 1200)."""
+    import commons_photos as cp
+    old = cp.MIN_WIDTH, cp.MIN_HEIGHT
+    cp.MIN_WIDTH, cp.MIN_HEIGHT = min_w, min_h
+    try:
+        return cp.parse_photo(page)
+    finally:
+        cp.MIN_WIDTH, cp.MIN_HEIGHT = old
+
+
+def person_photos(name, profile):
+    """Free-licence Commons photos OF this person: the file named in their profile (photo_credit), then files whose title or description names them."""
+    import commons_photos as cp
     out = []
-    for page in (d.get("query") or {}).get("pages", []):
-        ph = cp.parse_photo(page)
-        if ph and cp.mentions(name, ph):
+    m = re.search(r"commons\.wikimedia\.org/wiki/(File:[^?#\s]+)", (profile or {}).get("photo_credit", ""))
+    if m:
+        for page in _commons_pages(titles=urllib.parse.unquote(m.group(1)).replace("_", " ")):
+            ph = _parse(page)
+            if ph:
+                out.append(ph)
+    for page in _commons_pages(generator="search", gsrnamespace=6, gsrsearch=f'"{name}"', gsrlimit=12):
+        ph = _parse(page)
+        if ph and cp.mentions(name, ph) and ph["page"] not in {o["page"] for o in out}:
             out.append(ph)
     return out
 
 
-def pick(name, sheet, ban, used):
-    """A credited free-licence photo for `name` that this article does not show yet (`used`: photo pages already in it, the featured one too).
-    Pool first (Commons and Openverse, CC0/PD/CC BY/CC BY-SA, face-checked), then a Commons search."""
+def pick(name, sheet, ban, used, profile=None):
+    """A credited free-licence photo of the person `name` that this article does not show yet (`used`: photo pages already in it, the featured
+    one too). Owner 2026-12-22: body pictures show the article's people, never a random place. Pool first (Commons + Openverse, face-checked),
+    then the person's own Commons file and Commons files that name them."""
     photos = [p for p in (sheet.get(name) or {}).get("photos") or [] if p.get("file") not in ban and p.get("page") not in used]
     photos.sort(key=lambda p: not fits(p))  # a photo whose face fits the 3:2 frame comes first (stable: pool order otherwise)
     if not photos:
-        photos = [p for p in search_commons(name) if p.get("file") not in ban and p.get("page") not in used]
+        photos = [p for p in person_photos(name, profile) if p.get("file") not in ban and p.get("page") not in used]
     return photos[0] if photos else None
 
 
@@ -84,19 +111,27 @@ def add_markers(text):
     return front + "\n---" + body
 
 
-def fill(text, sheet, ban):
+def fill(text, sheet, ban, cfg=None):
+    """Fill the photo markers that name a person: the article's own person or a tracked one (config.json celebrities). Other markers stay empty."""
+    cfg = cfg if cfg is not None else json.loads((ROOT / "config.json").read_text())
     front = text.split("\n---", 1)[0]
+    cm = re.search(r'^celebrity: ?"?(.*?)"?\s*$', front, re.M)
+    people = {n.lower() for n in cfg.get("celebrities", [])} | ({cm.group(1).lower()} if cm and cm.group(1) else set())
+    profiles = cfg.get("profiles") or {}
     used = set(re.findall(r'https?://[^"\s<>\\]+', html.unescape(re.search(r"^image_credit:.*$", front, re.M).group(0)) if re.search(r"^image_credit:.*$", front, re.M) else ""))
     used |= set(re.findall(r'via <a href="([^"]+)"', text))  # photos already in the body
     missing = []
 
     def sub(mm):
-        p = pick(mm.group(1).strip(), sheet, ban, used)
+        name = mm.group(1).strip()
+        if name.lower() not in people:
+            return mm.group(0)  # not a person we follow: no picture rather than a random one
+        p = pick(name, sheet, ban, used, profiles.get(name))
         if not p:
-            missing.append(mm.group(1).strip())
+            missing.append(name)
             return mm.group(0)
         used.add(p["page"])
-        return mm.group(0) + figure(mm.group(1).strip(), p)
+        return mm.group(0) + figure(name, p)
 
     return MARK.sub(sub, text), missing
 

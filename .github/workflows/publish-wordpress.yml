@@ -38,7 +38,7 @@ jobs:
       - name: Credited photos under the headings of live posts that still have an empty photo marker
         continue-on-error: true
         run: |
-          f=$(ls articles/*.md | tail -n 120 | xargs grep -l '^<!-- photo:' 2>/dev/null || true)
+          f=$(ls articles/*.md | tail -n 120 | xargs grep -l -e '^<!-- photo:' -e '^update_pending: "\?1' 2>/dev/null || true)
           [ -n "$f" ] && python agents/body_photos.py $f || true
       - name: Self-test the publisher
         run: python -m unittest discover tests

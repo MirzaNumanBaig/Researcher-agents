@@ -56,7 +56,7 @@ WEB = ("The downloaded sources for this story are thin (only one readable page).
 UPDATE = ("This is an UPDATE of an article that is ALREADY LIVE (its current text is at the end of the sources below). Since it was published, more outlets covered the same news. "
           "Do not read other files; if you need to overwrite the file, Read that one path first (a file must be read before it can be overwritten), then Write the improved full article to the same path in the usual format with `status: pending`. "
           "Keep the headline's meaning, the `focus_keyword` and the `permalink`; keep every fact that is still right; add only NEW verified facts from the sources and attribute them. "
-          "Directly under the Quick summary add one short italic line: *Updated {today}: <what is new>.* Keep the length rules (600-800 words). "
+          "Directly under the Quick summary add one short italic line: *Updated {today}: <what is new>.* The update may be longer than 800 words when the new outlets add real facts: cover every outlet (no length limit, no padding). Keep the `<!-- photo: Full Name -->` lines for the people in the story. "
           "If the sources contain nothing new and worth adding, write the file with `status: skipped` and a one-line `skip_reason:` instead (or simply stop without writing); the live version stays as it is.")
 CHECKLIST = """# FINAL CHECKLIST (check before you save; each item failed in recent articles)
 1. `focus_keyword` (2-4 words) appears word for word in: `seo_title`, `seo_description`, the FIRST paragraph of the body (the lead right after the Quick summary), one `##` heading and `permalink`.
@@ -65,7 +65,7 @@ CHECKLIST = """# FINAL CHECKLIST (check before you save; each item failed in rec
 4. Every named person linked once at first mention, only with URLs from the link menu. No em dashes. `status: pending`. One Write call.
 5. At least 2 `gap_items` (what the article adds beyond the outlets), each with a source URL that is also in `sources`; otherwise `status: skipped`.
 6. Every paragraph or bullet with a 2+ digit number, money, a percentage or a quotation has a markdown link to its source in that same paragraph.
-7. Two `<!-- photo: Name -->` lines under two different `##` headings (a person in the brief, or a real place or venue named in that section)."""
+7. Two `<!-- photo: Full Name -->` lines under two different `##` headings, each naming a PERSON the article is about (never a place)."""
 
 
 def build(a):
