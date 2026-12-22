@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T18:43:52+00:00",
-   "batch": "2026-11-26 04:00",
-   "celebrity": "The Hunger Games: Sunrise on the Reaping",
-   "article": "2026-11-26-04-00-the-hunger-games-sunrise-on-the-reaping.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4861,
-   "cache_read_tokens": 143274,
-   "cache_write_tokens": 38999,
-   "turns": 7,
-   "seconds": 34,
-   "cost_usd": 0.2193
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T18:46:13+00:00",
    "batch": "2026-11-26 04:00",
    "celebrity": "Tom Hardy",
@@ -23999,6 +23983,22 @@
    "turns": 1,
    "seconds": 4,
    "cost_usd": 0.1257
+  },
+  {
+   "date": "2026-12-22",
+   "time": "2026-12-22T19:12:47+00:00",
+   "batch": "2026-12-23 01:00",
+   "celebrity": "Troye Sivan",
+   "article": "2026-12-23-01-00-troye-sivan.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 741,
+   "cache_read_tokens": 48303,
+   "cache_write_tokens": 21610,
+   "turns": 2,
+   "seconds": 7,
+   "cost_usd": 0.1003
   }
  ]
 }
