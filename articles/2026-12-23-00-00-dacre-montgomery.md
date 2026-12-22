@@ -5,7 +5,7 @@ seo_title: "Dacre Montgomery wedding: Inside the Sydney ocean pool vows"
 seo_description: "The Dacre Montgomery wedding took place at Wylie's Baths in Sydney. See the gowns, the officiant, the dolphins and what Liv Pollock said."
 focus_keyword: "Dacre Montgomery wedding"
 permalink: "dacre-montgomery-wedding"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-23 00:00"
 celebrity: "Dacre Montgomery"
@@ -26,6 +26,12 @@ outlets_n: 6
 image: "images/2026-12-23-00-00-dacre-montgomery.webp"
 image_alt: "Dacre Montgomery: Dacre Montgomery"
 image_credit: "Photo: <a href=\"https://www.flickr.com/photos/82924988@N05/28750167272\" rel=\"noopener\">iDominick</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/82924988@N05/28750167272\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 5811
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-23-00-00-dacre-montgomery-768x432.webp"
+wp_id: 5812
+wp_link: "https://moduscarry.com/dacre-montgomery-wedding/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
