@@ -33,7 +33,7 @@ wp_link: "https://moduscarry.com/dacre-montgomery-wedding/"
 wp_synced: publish
 seo_synced: 1
 embed_checked: 1
-update_pending: "1"
+update_pending: 0
 ---
 
 **Quick summary**
