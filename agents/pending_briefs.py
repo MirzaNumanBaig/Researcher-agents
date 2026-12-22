@@ -3,7 +3,8 @@
 config.json: article_batches_back (default 2), max_articles_per_run (default 8), max_new_per_run (default 3: new articles per run, strongest
 stories first, never more than gate.daily_cap minus posts already made today), wp_default_status (default "pending"),
 min_outlets (default 2: a story needs this many different outlets before it is written; `single_source_ok` lists outlets allowed alone),
-updates {enabled, max_age_hours 24, min_new_outlets 2, max_per_run 3, max_per_article 3}.
+updates {enabled, max_age_hours 24, min_new_outlets 2, max_per_run 3, max_per_article 0}. max_per_article 0 = no limit (owner 2026-12-22: every same-story
+item within 24 hours is merged into the live post, however many there are).
 Follow-up (owner 2026-12-20, a story lives 24 hours): a story of a later batch on the SAME topic as a post that went live in the last max_age_hours
 (cluster_stories.related: same source page, slug, focus keyword, similar title, or same person/film + event words) and that brings a source the post
 does not cite is not written as a new post: the live post is queued as an update with its old stories plus the new ones. A different film, show or event = new post.
@@ -67,6 +68,12 @@ def published_today(log):
     return sum(1 for e in log if str(e.get("time", "")).startswith(day))
 
 
+def update_cap_reached(front, up):
+    """max_per_article 0 (or missing) means a live post takes every update within its 24 hours."""
+    cap = int(up.get("max_per_article", 0) or 0)
+    return cap > 0 and int(fm(front, "updates") or 0) >= cap
+
+
 def live_posts(cfg, all_batches, log, names):
     """Posts live on the site whose story is younger than updates.max_age_hours and that may still be updated: a later story on the same topic updates them."""
     up = cfg.get("updates", {})
@@ -77,7 +84,7 @@ def live_posts(cfg, all_batches, log, names):
         front = front_of(f.read_text())
         if fm(front, "status") != "sent" or fm(front, "wp_synced") != "publish" or not fm(front, "wp_id").isdigit():
             continue
-        if fm(front, "update_pending") == "1" or int(fm(front, "updates") or 0) >= up.get("max_per_article", 3):
+        if fm(front, "update_pending") == "1" or update_cap_reached(front, up):
             continue
         batch = fm(front, "batch")
         if hours_between(batch, newest) > up.get("max_age_hours", 24):
@@ -208,7 +215,7 @@ def main():
             front = front_of(f.read_text())
             if fm(front, "status") != "sent" or not fm(front, "wp_id").isdigit() or fm(front, "wp_synced") != "publish" or not fm(front, "outlets_n").isdigit():
                 continue
-            if int(fm(front, "updates") or 0) >= up.get("max_per_article", 1) or fm(front, "update_pending") == "1":
+            if update_cap_reached(front, up) or fm(front, "update_pending") == "1":
                 continue
             if hours_between(fm(front, "batch"), newest) > up.get("max_age_hours", 24):
                 continue
