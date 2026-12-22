@@ -36,5 +36,12 @@ class BodyPhotoTests(unittest.TestCase):
         self.assertIn("c.test/zed", new)
         self.assertIn("<!-- photo: Some Pool -->\n\nText", new)  # a place gets no picture
 
+    def test_photo_by_featured_photographer_is_skipped(self):
+        art = ART.replace('status: pending\n', 'status: pending\nwp_image: "https://s.test/feat.webp"\n')
+        sheet = {"Zed Star": {"photos": [dict(PH("https://x.test/dup"), author="A"), dict(PH("https://x.test/other"), author="B")]}}
+        new, _ = bp.fill(art.replace("## One\n", "## One\n\n<!-- photo: Zed Star -->\n"), sheet, set(), {})
+        self.assertNotIn("x.test/dup", new)
+        self.assertIn("x.test/other", new)
+
 if __name__ == "__main__":
     unittest.main()
