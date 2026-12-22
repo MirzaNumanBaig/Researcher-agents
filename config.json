@@ -457,7 +457,8 @@
       19
     ],
     "min_gap_items": 2,
-    "fact_links": true
+    "fact_links": true,
+    "min_body_images": 1
   },
   "site": {
     "name": "Modus Carry",

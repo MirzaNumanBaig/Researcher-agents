@@ -46,9 +46,10 @@ Every paragraph or bullet that has a number of two or more digits, a money amoun
 to the source of that figure or quote (the publisher checks this and refuses the post otherwise). That includes the Quick summary bullets,
 and it holds even when the outlet was named or linked earlier: "says People" or "the same report said" without a link fails.
 
-## Pictures in the body
-Under 1 or 2 `##` headings, put a line `<!-- photo: Full Name -->` on its own (blank line before and after) for a TRACKED person the section is
-about (exact name from the brief or `config.json` celebrities). The publisher puts a credited Wikimedia Commons photo there, or leaves nothing.
+## Pictures in the body (required: every post needs at least one besides the featured image)
+Under 2 different `##` headings, put a line `<!-- photo: Name -->` on its own (blank line before and after). Name either a person the section
+is about (exact name from the brief or `config.json` celebrities) or a real place, venue or landmark the section names (e.g. `Wylie's Baths`,
+`Royal Albert Hall`). The publisher puts a credited free-licence photo there (Wikimedia Commons or Flickr CC); a post with no body picture is not published.
 Never add other images, agency photos (Getty, Shutterstock, AP, Reuters) or pictures copied from news sites.
 
 ## If the article file already exists with `status: rewrite`

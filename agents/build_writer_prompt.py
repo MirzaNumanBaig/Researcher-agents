@@ -64,7 +64,8 @@ CHECKLIST = """# FINAL CHECKLIST (check before you save; each item failed in rec
 3. Internal links: 2 to 4 from the link menu. When the menu lists earlier posts about this person that fit the story, link 1 or 2 of them where they help the reader (descriptive anchor text, never "click here"); skip any that do not fit.
 4. Every named person linked once at first mention, only with URLs from the link menu. No em dashes. `status: pending`. One Write call.
 5. At least 2 `gap_items` (what the article adds beyond the outlets), each with a source URL that is also in `sources`; otherwise `status: skipped`.
-6. Every paragraph or bullet with a 2+ digit number, money, a percentage or a quotation has a markdown link to its source in that same paragraph."""
+6. Every paragraph or bullet with a 2+ digit number, money, a percentage or a quotation has a markdown link to its source in that same paragraph.
+7. Two `<!-- photo: Name -->` lines under two different `##` headings (a person in the brief, or a real place or venue named in that section)."""
 
 
 def build(a):

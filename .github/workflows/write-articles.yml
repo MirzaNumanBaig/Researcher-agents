@@ -229,7 +229,8 @@ jobs:
       - name: Credited Commons photos under the article's headings (photo markers)
         continue-on-error: true
         run: |
-          f=$(grep -l '^status: *\(pending\|approved\)' articles/*.md || true)
+          # new articles, plus live posts of the last few days that still have an empty photo marker (their live text is updated)
+          f=$( { grep -l '^status: *\(pending\|approved\)' articles/*.md; ls articles/*.md | tail -n 120 | xargs grep -l '^<!-- photo:'; } 2>/dev/null | sort -u || true)
           [ -n "$f" ] && python agents/body_photos.py $f || true
       - name: Send to WordPress (and sync status changes made in WordPress)
         run: |

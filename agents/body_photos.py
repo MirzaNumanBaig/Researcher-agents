@@ -15,6 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MARK = re.compile(r"^<!-- photo: (.+?) -->\n(?!<figure)", re.M)
+MARK_ANY = re.compile(r"^<!-- photo: .+? -->", re.M)
 
 
 def fits(p):
@@ -39,25 +40,62 @@ def figure(name, p):
             f'<figcaption style="font-size:12px;color:#666">{e(name)}. {credit}</figcaption></figure>\n')
 
 
-def pick(name, sheet, ban, featured_name):
-    photos = [p for p in (sheet.get(name) or {}).get("photos") or [] if p.get("file") not in ban and p.get("source") != "openverse"]  # body: Commons only (owner 2026-12-20)
-    if name == featured_name and len(photos) > 1:
-        photos = photos[1:]  # the best one is usually the featured image: show a different picture in the body
+def search_commons(name):
+    """Free-licence Commons photos whose title or description names `name` (a person, place or venue), for names the pool has nothing for."""
+    import commons_photos as cp
+    try:
+        d = cp.api(cp.COMMONS, action="query", generator="search", gsrnamespace=6, gsrsearch=name, gsrlimit=12, prop="imageinfo",
+                   iiprop="url|size|mime|extmetadata", iiurlwidth=1280, iiextmetadatafilter=cp.META_FIELDS)
+    except Exception as e:
+        print(f"  Commons search failed for {name}: {e}", file=sys.stderr)
+        return []
+    out = []
+    for page in (d.get("query") or {}).get("pages", []):
+        ph = cp.parse_photo(page)
+        if ph and cp.mentions(name, ph):
+            out.append(ph)
+    return out
+
+
+def pick(name, sheet, ban, used):
+    """A credited free-licence photo for `name` that this article does not show yet (`used`: photo pages already in it, the featured one too).
+    Pool first (Commons and Openverse, CC0/PD/CC BY/CC BY-SA, face-checked), then a Commons search."""
+    photos = [p for p in (sheet.get(name) or {}).get("photos") or [] if p.get("file") not in ban and p.get("page") not in used]
     photos.sort(key=lambda p: not fits(p))  # a photo whose face fits the 3:2 frame comes first (stable: pool order otherwise)
+    if not photos:
+        photos = [p for p in search_commons(name) if p.get("file") not in ban and p.get("page") not in used]
     return photos[0] if photos else None
+
+
+def add_markers(text):
+    """News articles (owner 2026-12-20: every post has photos in the body): when the writer put no photo marker, put one for the article's
+    person under the first `##` heading, and one under the last content heading before Sources when the body has 4 or more sections."""
+    if MARK_ANY.search(text):
+        return text
+    front, body = text.split("\n---", 1)
+    m = re.search(r'^celebrity: ?"?(.*?)"?\s*$', front, re.M)
+    if not m or not m.group(1):
+        return text
+    heads = [h for h in re.finditer(r"^## (.+)$", body, re.M) if not re.match(r"(sources|frequently asked|faq)", h.group(1), re.I)]
+    if not heads:
+        return text
+    for h in reversed([heads[0]] + ([heads[-1]] if len(heads) >= 4 else [])):
+        body = body[:h.end()] + f"\n\n<!-- photo: {m.group(1)} -->" + body[h.end():]
+    return front + "\n---" + body
 
 
 def fill(text, sheet, ban):
     front = text.split("\n---", 1)[0]
-    m = re.search(r'^celebrity: ?"?(.*?)"?\s*$', front, re.M)
-    featured = m.group(1) if m else ""
+    used = set(re.findall(r'https?://[^"\s<>\\]+', html.unescape(re.search(r"^image_credit:.*$", front, re.M).group(0)) if re.search(r"^image_credit:.*$", front, re.M) else ""))
+    used |= set(re.findall(r'via <a href="([^"]+)"', text))  # photos already in the body
     missing = []
 
     def sub(mm):
-        p = pick(mm.group(1).strip(), sheet, ban, featured)
+        p = pick(mm.group(1).strip(), sheet, ban, used)
         if not p:
             missing.append(mm.group(1).strip())
             return mm.group(0)
+        used.add(p["page"])
         return mm.group(0) + figure(mm.group(1).strip(), p)
 
     return MARK.sub(sub, text), missing
@@ -72,6 +110,8 @@ def main(paths):
     for f in paths or sorted((ROOT / "articles").glob("*-kw-*.md")):
         f = Path(f)
         text = f.read_text()
+        if "-kw-" not in f.name:
+            text = add_markers(text)
         new, missing = fill(text, sheet, ban)
         if new != text:
             if re.search(r"^status: ?sent\s*$", new.split("\n---", 1)[0], re.M):  # already on the site: publish_wordpress.py updates the live post

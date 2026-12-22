@@ -366,3 +366,12 @@ class Stage1Rules(unittest.TestCase):
         self.assertEqual(d.rule, 6)
         good = BODY + f"\n\nThe tour sold 120,000 tickets, [the Guardian]({SRC[0]}) reported.\n\n## Sources\n- 2026 list\n"
         self.assertTrue(gate(gate={"fact_links": True}).can_publish(post("Kylie Minogue open to a stadium tour", "kylie-minogue-stadium-tour", body=good)).ok)
+
+
+class BodyImageRule(unittest.TestCase):
+    def test_post_needs_a_body_picture(self):
+        d = gate(gate={"min_body_images": 1}).can_publish(post("Kylie Minogue open to a stadium tour", "kylie-minogue-stadium-tour"))
+        self.assertEqual((d.rule, d.permanent), (9, True))
+        body = BODY + '\n\n<figure class="mc-person"><img src="x"></figure>\n'
+        self.assertTrue(gate(gate={"min_body_images": 1}).can_publish(post("Kylie Minogue open to a stadium tour", "kylie-minogue-stadium-tour", body=body)).ok)
+        self.assertTrue(gate(gate={"min_body_images": 1}).can_publish(post("Kylie Minogue open to a stadium tour", "kylie-minogue-stadium-tour", embed='{"kind": "x"}')).ok)
