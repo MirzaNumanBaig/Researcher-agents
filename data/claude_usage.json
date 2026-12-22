@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T18:21:46+00:00",
-   "batch": "2026-11-26 04:00",
-   "celebrity": "Keira Knightley",
-   "article": "2026-11-26-04-00-keira-knightley.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3243,
-   "cache_read_tokens": 118168,
-   "cache_write_tokens": 24693,
-   "turns": 7,
-   "seconds": 24,
-   "cost_usd": 0.1432
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T18:23:38+00:00",
    "batch": "2026-11-26 04:00",
    "celebrity": "Mckenna Grace",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 29,
    "cost_usd": 0.182
+  },
+  {
+   "date": "2026-12-22",
+   "time": "2026-12-22T15:08:56+00:00",
+   "batch": "2026-12-23 01:00",
+   "celebrity": "Jim Carrey",
+   "article": "2026-12-23-01-00-jim-carrey.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4806,
+   "cache_read_tokens": 50049,
+   "cache_write_tokens": 27127,
+   "turns": 2,
+   "seconds": 29,
+   "cost_usd": 0.1634
   }
  ]
 }
