@@ -93,6 +93,7 @@ jobs:
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
+          allowed_bots: "github-actions"  # the Keep-alive chain starts this workflow at each posting slot
           prompt: ${{ env.WRITER_PROMPT }}
           claude_args: |
             --model sonnet
@@ -110,6 +111,7 @@ jobs:
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_2 }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
+          allowed_bots: "github-actions"  # the Keep-alive chain starts this workflow at each posting slot
           prompt: ${{ env.WRITER_PROMPT }}
           claude_args: |
             --model sonnet
@@ -127,6 +129,7 @@ jobs:
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_3 }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
+          allowed_bots: "github-actions"  # the Keep-alive chain starts this workflow at each posting slot
           prompt: ${{ env.WRITER_PROMPT }}
           claude_args: |
             --model sonnet
