@@ -538,6 +538,11 @@ def main():
                 except Exception as ex:
                     print(f"  published log not updated for {f.name}: {ex}", file=sys.stderr)
             elif status == "approved" and not field(front, "wp_id"):
+                fixed = gate.link_named_sources(body)  # "BuzzFeed says 2025 ..." gets the BuzzFeed link the article already uses elsewhere
+                if fixed != body:
+                    body = fixed
+                    f.write_text(f"---\n{front}\n---\n\n{body}")
+                    print(f"  linked named sources in {f.name}")
                 post_info = gate_post(f, front, body)
                 try:  # official posts about the story (the person's own, a person or outlet the article names) are the first body pictures, newest first (gate rule 9)
                     import embeds

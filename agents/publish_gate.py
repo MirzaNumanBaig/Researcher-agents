@@ -89,6 +89,32 @@ def body_text(body):
     return re.sub(r"\(https?://[^)\s]+\)", "", re.sub(r"<[^>]+>", " ", text))
 
 
+def link_named_sources(body):
+    """Repair before the fact-link check: where a paragraph with a figure or quote names an outlet in plain text ("BuzzFeed says ...") that the same
+    article already links elsewhere ([BuzzFeed](url)), link that first plain mention to the same url. Nothing new is invented: only names and urls
+    the article itself pairs. Returns the body unchanged when there is nothing to repair."""
+    m = SOURCES_HEAD.search(body)
+    names = {}
+    for name, url in re.findall(r"\[([^\]]{2,40})\]\((https?://[^)\s]+)\)", body):
+        name = re.sub(r"^(per|via)\s+|\s+(says|said|reports|reported|notes|noted|writes|wrote|adds|added)$", "", name.strip(), flags=re.I)
+        if re.fullmatch(r"[A-Z][\w.&'-]*(?: [A-Z][\w.&'-]*){0,3}", name):
+            names.setdefault(name, url)
+    if not names:
+        return body
+    for para in unlinked_facts(body):
+        hits = [(h.start(), -len(n), n, h) for n in names if (h := re.search(r"(?<![\w\[])" + re.escape(n) + r"(?![\w\]])", para))]
+        new = para
+        if hits:  # the outlet named first in the paragraph
+            _, _, name, hit = min(hits, key=lambda x: x[:2])
+            new = para[:hit.start()] + f"[{name}]({names[name]})" + para[hit.end():]
+        if new != para:
+            end = m.start() if (m := SOURCES_HEAD.search(body)) else len(body)
+            i = body.find(para)
+            if 0 <= i < end:
+                body = body[:i] + new + body[i + len(para):]
+    return body
+
+
 def unlinked_facts(body):
     """Paragraphs and list items (headings and the Sources section left out) that hold a quote or a figure but no markdown link."""
     m = SOURCES_HEAD.search(body)

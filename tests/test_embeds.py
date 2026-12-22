@@ -71,3 +71,17 @@ class EmbedTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NamedSourceLinkTests(unittest.TestCase):
+    def test_plain_outlet_name_gets_the_link_the_article_already_uses(self):
+        body = ("Intro [BuzzFeed says](https://b.test/x) a thing.\n\nBuzzFeed says the photo is from the 2025 show, which Billboard confirms.\n\n"
+                "Later [per Billboard](https://bb.test/y).\n\n## Sources\n- [BuzzFeed](https://b.test/x)\n")
+        out = publish_gate.link_named_sources(body)
+        self.assertIn("[BuzzFeed](https://b.test/x) says the photo", out)
+        self.assertEqual(publish_gate.unlinked_facts(out), [])
+
+    def test_unknown_outlet_is_left_for_the_gate(self):
+        body = "Intro [BuzzFeed](https://b.test/x).\n\nVariety says it made 90 million.\n"
+        self.assertEqual(publish_gate.link_named_sources(body), body)
+        self.assertEqual(len(publish_gate.unlinked_facts(body)), 1)
