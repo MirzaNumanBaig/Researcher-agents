@@ -16,10 +16,12 @@ gap_items:
   - "Background: the project was reported in April 2025 with Andrew Ferguson writing and Lorenzo di Bonaventura producing; Vollrath's earlier feature was 7500 | https://www.thewrap.com/chris-hemsworth-amazon-mgm-subversion"
   - "What happens next: Subversion streams on Prime Video on 3 February | https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279"
   - "The star's own words on why he chose a grounded role and an Australian shoot | https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279"
+  - "The star's own Instagram thank-you after the Avengers: Doomsday opening, placing Subversion right after his tenth turn as Thor | https://www.geo.tv/latest/696146-chris-hemsworth-reacts-to-avengers-doomsday-box-office-record"
 sources:
   - "https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279"
   - "https://www.thewrap.com/chris-hemsworth-amazon-mgm-subversion"
-outlets_n: 1
+  - "https://www.geo.tv/latest/696146-chris-hemsworth-reacts-to-avengers-doomsday-box-office-record"
+outlets_n: 3
 image: "images/2026-12-23-03-00-chris-hemsworth.webp"
 image_alt: "Chris Hemsworth: Chris Hemsworth at a Q&A for Crime 101 in Los Angeles, California"
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Kevin Paul</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
@@ -28,7 +30,9 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-23-03-00-ch
 wp_id: 5829
 wp_link: "https://moduscarry.com/chris-hemsworth-subversion/"
 wp_synced: publish
-seo_synced: 1
+update_pending: 1
+updates: 1
+updated_at: 2026-12-22T20:14:46Z
 ---
 
 **Quick summary**
@@ -37,6 +41,8 @@ seo_synced: 1
 - The film streams on Prime Video on 3 February, according to [EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279).
 - Hemsworth plays Case Cameron, a former naval commander blackmailed into running contraband on a narco sub.
 - It was shot in Australia, which Hemsworth calls his favourite place to film.
+
+*Updated 22 December 2026: Hemsworth has also thanked fans on Instagram after the record opening of Avengers: Doomsday, his tenth outing as Thor ([Geo News](https://www.geo.tv/latest/696146-chris-hemsworth-reacts-to-avengers-doomsday-box-office-record)).*
 
 [Chris Hemsworth](https://en.wikipedia.org/wiki/Chris_Hemsworth) is going under the surface for his next action film. The first look at Subversion, a submarine thriller from German director [Patrick Vollrath](https://en.wikipedia.org/wiki/Patrick_Vollrath), arrived on 22 December, and the film lands on Prime Video on 3 February, according to [Entertainment Weekly](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279).
 
@@ -49,7 +55,6 @@ Hemsworth plays Case Cameron, described by the actor to EW as "a former naval co
 Vollrath told EW that Case's daughter "keeps him going" and that Hemsworth makes him "a leader whose authority is being tested" ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)).
 
 <!-- photo: Chris Hemsworth -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/5340/7400860530_fa58324517_b.jpg" alt="Chris Hemsworth" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Hemsworth. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/7400860530" rel="noopener">Openverse</a></figcaption></figure>
 
 ## Why Hemsworth wanted something grounded
 
@@ -61,9 +66,17 @@ The practical sets did some of the acting for him. The hardest part was "the hea
 
 Fans of his earlier work can find more in [our Chris Hemsworth coverage](https://moduscarry.com/tag/chris-hemsworth/), including [his Rush role](https://moduscarry.com/chris-hemsworth-rush-hesketh/).
 
+## Fresh off a record Avengers opening
+
+The timing is notable. The 42-year-old shared an Instagram video after Avengers: Doomsday set what he called the "biggest opening of all time", according to [Geo News](https://www.geo.tv/latest/696146-chris-hemsworth-reacts-to-avengers-doomsday-box-office-record). Geo News did not give a box office figure, so none is quoted here.
+
+He said he had played Thor "ten times" and called it "the highlight of my career", adding that fans had "grown up alongside" him and the character ([Geo News](https://www.geo.tv/latest/696146-chris-hemsworth-reacts-to-avengers-doomsday-box-office-record)). Subversion, with no superpowers and no [Marvel Cinematic Universe](https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe) tie-in, is the contrast he described to EW.
+
 ## The cast and crew around him
 
 [Lily James](https://en.wikipedia.org/wiki/Lily_James) plays Coast Guard officer Page Gamble, who Vollrath says is "excellent at her job but often clashes with her superiors" ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)). Michael Peña plays the first mate and is the only help Case gets. The pair worked together on Vacation (2015) and 12 Strong (2018), and Hemsworth says they're "like an old married couple down in the sub" ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)).
+
+<!-- photo: Lily James -->
 
 Stunt coordinator Kyle Gardiner, who worked with Hemsworth on Thor: Love and Thunder, returns for the action, per the same EW story.
 
@@ -72,8 +85,6 @@ Stunt coordinator Kyle Gardiner, who worked with Hemsworth on Thor: Love and Thu
 The film was first reported on 30 April 2025 as an Amazon MGM deep-sea thriller, according to [TheWrap](https://www.thewrap.com/chris-hemsworth-amazon-mgm-subversion). Andrew Ferguson wrote the script and Lorenzo di Bonaventura produced. TheWrap noted that Vollrath earned an Oscar nomination for the short Everything Will Be Okay and made his feature debut with 7500.
 
 Vollrath says the submarine interiors were harder to shoot than the water scenes because of limited camera angles, so he built the visuals around faces and conflicts ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)).
-
-<!-- photo: Lily James -->
 
 ## Shot at home in Australia
 
@@ -87,3 +98,4 @@ Subversion streams on Prime Video on 3 February, per [EW](https://ew.com/chris-h
 
 - [Entertainment Weekly: first look at Subversion](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)
 - [TheWrap: Chris Hemsworth to star in Amazon MGM deep-sea thriller Subversion](https://www.thewrap.com/chris-hemsworth-amazon-mgm-subversion)
+- [Geo News: Chris Hemsworth reacts to Avengers: Doomsday box office record](https://www.geo.tv/latest/696146-chris-hemsworth-reacts-to-avengers-doomsday-box-office-record)
