@@ -32,8 +32,8 @@ wp_id: 5812
 wp_link: "https://moduscarry.com/dacre-montgomery-wedding/"
 wp_synced: publish
 seo_synced: 1
-update_pending: "1"
 embed_checked: 1
+update_pending: 0
 ---
 
 **Quick summary**
@@ -76,6 +76,7 @@ Screenwriter John Gatins officiated, and guests watched a pod of dolphins from t
 ## Who is Dacre Montgomery?
 
 <!-- photo: Dacre Montgomery -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Dacre_Montgomery.jpg/1280px-Dacre_Montgomery.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Dacre Montgomery" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Dacre Montgomery. Photo: iDominick, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Dacre_Montgomery.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 Montgomery is best known for playing [Billy Hargrove](https://en.wikipedia.org/wiki/Billy_Hargrove) in [Stranger Things](https://en.wikipedia.org/wiki/Stranger_Things). [Film-News](https://www.film-news.co.uk/news/UK/131215/Dacre-Montgomery-marries-Liv-Pollock-in-Sydney) also lists Elvis, The Broken Hearts Gallery, Faces of Death and [Dead Man's Wire](https://en.wikipedia.org/wiki/Dead_Man's_Wire) among his films.
 
