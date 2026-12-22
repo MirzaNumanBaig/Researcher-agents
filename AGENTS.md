@@ -103,3 +103,10 @@ Event clustering: `agents/cluster_stories.py`, used by `pending_briefs.py`, merg
 Dry run: `WP_URL=https://moduscarry.com python agents/publish_wordpress.py --dry-run [--replay 2026-12-18] [--no-log]` prints what would be published and what is rejected (and why) and changes nothing; without credentials only published posts are visible (no trash).
 One-time cleanup: `agents/cleanup_duplicates.py` (workflow `cleanup-duplicates.yml`): dry run writes `cleanup-report.csv` (duplicate groups with the earliest post kept, `confidence` high/check, plus thin posts listed apart and never trashed); `--apply` adds a Rank Math 301 per duplicate, moves it to Trash (never permanent), adds kept posts to the log; `--only-high` limits it. Tests: `tests/test_publish_gate.py`.
 Cleanup safety (2026-12-19): `cleanup_duplicates.py --apply` trashes a duplicate ONLY after its Rank Math 301 really answers (the live URL is fetched without following redirects and must 301 to the kept post); otherwise the post is left alone and the run fails loudly. `duplicate-audit.yml` (weekly, read-only) re-runs the same detection on the live site and uploads the report: a growing count means the gate is bypassed or needs tuning. A traffic drop with a clean audit is NOT a duplicate problem: look at Search Console first.
+
+## Official post embeds (Dec 22)
+Body pictures come from official social posts first: `agents/embeds.py` reads up to 6 source articles and collects every Instagram or X post they embed
+from the celebrity's own account, an `embed_accounts` studio, or an account whose display name is a person or outlet the article names (a spouse in a
+wedding story, the magazine with the exclusive), never fan or update accounts. Newest post first (post ids carry the time), up to 3 per article, the first
+after the summary and the rest spread before later sections. The `embed` field holds the list (older articles: one object). Updates add newer posts from
+the new sources. Free-licence person photos (`body_photos.py`) stay as backup, and gate rule 9 counts both. Outlet or agency photos are never copied.

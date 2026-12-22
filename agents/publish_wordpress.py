@@ -199,14 +199,15 @@ def wp_get(path):
 def backfill_embed(f, front, body):
     """A post sent before embeds existed: look for the person's official post once, add it to the live content, remember that we looked."""
     import embeds
-    emb = embeds.find(items(front, "sources"), field(front, "celebrity"))
+    found = embeds.find_all(items(front, "sources"), field(front, "celebrity"), body)
     front = set_field(front, "embed_checked", "1")
-    if emb:
+    if found:
         raw = wp_get(f"posts/{field(front, 'wp_id')}?context=edit&_fields=content")["content"]["raw"]
-        if emb["url"].split("/status/")[-1].split("/")[-1] not in raw:
-            wp(f"posts/{field(front, 'wp_id')}", {"content": embeds.insert(raw, emb)})
-        front = set_field(front, "embed", json.dumps(emb))
-        print(f"  embed added to {f.name}: {emb['url']}")
+        new = embeds.insert_all(raw, found)
+        if new != raw:
+            wp(f"posts/{field(front, 'wp_id')}", {"content": new})
+        front = set_field(front, "embed", json.dumps(embeds.newest(embeds.as_list(field(front, "embed")) + found)))
+        print(f"  embeds added to {f.name}: {', '.join(e['url'] for e in found)}")
     f.write_text(f"---\n{front}\n---\n\n{body}")
     return front
 
@@ -499,11 +500,16 @@ def main():
                     print(f"update dropped for {f.name}: the post no longer exists in WordPress")
                     continue
                 content = to_html(body)
-                try:
+                try:  # the official posts already shown plus any newer ones the new sources embed, newest first
                     import embeds
-                    emb = json.loads(field(front, "embed") or "null")
-                    if emb:
-                        content = embeds.insert(content, emb)
+                    embs = embeds.as_list(field(front, "embed"))
+                    try:
+                        embs = embeds.newest(embs + embeds.find_all(source_urls(front), field(front, "celebrity"), body))
+                    except Exception as e:
+                        print(f"  embed lookup failed for {f.name}: {e}", file=sys.stderr)
+                    if embs:
+                        content = embeds.insert_all(content, embs)
+                        front = set_field(front, "embed", json.dumps(embs))
                 except Exception as e:
                     print(f"  embed not re-inserted for {f.name}: {e}", file=sys.stderr)
                 payload = {"title": field(front, "title"), "content": content}
@@ -533,15 +539,14 @@ def main():
                     print(f"  published log not updated for {f.name}: {ex}", file=sys.stderr)
             elif status == "approved" and not field(front, "wp_id"):
                 post_info = gate_post(f, front, body)
-                if "<figure" not in body and not post_info["embed"]:  # no body photo: an official post of the person counts as the body picture (gate rule 9)
-                    try:
-                        import embeds
-                        emb = embeds.find(source_urls(front), field(front, "celebrity"))
-                        if emb:
-                            front = set_field(front, "embed", json.dumps(emb))
-                            post_info["embed"] = json.dumps(emb)
-                    except Exception as e:
-                        print(f"  embed lookup failed for {f.name}: {e}", file=sys.stderr)
+                try:  # official posts about the story (the person's own, a person or outlet the article names) are the first body pictures, newest first (gate rule 9)
+                    import embeds
+                    embs = embeds.newest(embeds.as_list(field(front, "embed")) + embeds.find_all(source_urls(front), field(front, "celebrity"), body))
+                    if embs:
+                        front = set_field(front, "embed", json.dumps(embs))
+                        post_info["embed"] = json.dumps(embs)
+                except Exception as e:
+                    print(f"  embed lookup failed for {f.name}: {e}", file=sys.stderr)
                 decision = the_gate.can_publish(post_info)
                 if not decision.ok:
                     print(f"REJECTED {f.name}: rule {decision.rule}, {decision.reason}")
@@ -550,15 +555,14 @@ def main():
                         f.write_text(f"---\n{front}\n---\n\n{body}")
                     continue
                 content = to_html(body)
-                try:  # an official post from the person (or the studio) shown as the original picture; never blocks sending
+                try:  # official posts shown as the original pictures on their platform; never blocks sending
                     import embeds
-                    emb = json.loads(field(front, "embed") or "null") or embeds.find(source_urls(front), field(front, "celebrity"))
-                    if emb:
-                        content = embeds.insert(content, emb)
-                        front = set_field(front, "embed", json.dumps(emb))
-                        print(f"  embed for {f.name}: {emb['url']}")
+                    embs = embeds.as_list(field(front, "embed"))
+                    if embs:
+                        content = embeds.insert_all(content, embs)
+                        print(f"  embeds for {f.name}: {', '.join(e['url'] for e in embs)}")
                 except Exception as e:
-                    print(f"  embed lookup failed for {f.name}: {e}", file=sys.stderr)
+                    print(f"  embeds not inserted for {f.name}: {e}", file=sys.stderr)
                 payload = {"title": field(front, "title"), "content": content, "status": want, "slug": post_info["slug"]}
                 if want in ("publish", "future") and not has_image(front):
                     payload["status"] = "pending"  # no picture yet: held for review, published automatically once the image is added
