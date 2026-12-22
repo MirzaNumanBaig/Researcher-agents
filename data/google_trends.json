@@ -1,76 +1,100 @@
 {
- "updated": "2026-12-22T13:28:53+00:00",
+ "updated": "2026-12-22T14:29:21+00:00",
  "terms": [
   {
-   "term": "nrk",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 10000,
-   "news": [
-    {
-     "title": "NRK fjernet «Familien Nerdrum»: –⁠ Terskelen er svært høy",
-     "url": "https://www.vg.no/rampelys/i/qORX3g/nrk-fjernet-familien-nerdrum-etter-henvendelse",
-     "source": "VG"
-    },
-    {
-     "title": "Odd Nerdrum er ikke forfulgt. Han er siktet.",
-     "url": "https://www.aftenposten.no/meninger/kommentar/i/ezPm7R/faa-mennesker-er-blitt-saa-mildt-rettslig-behandlet-som-odd-nerdrum-han-er-ikke-forfulgt-han-er-siktet",
-     "source": "Aftenposten"
-    },
-    {
-     "title": "Kaller Nerdrum-identifisering «helt på trynet»",
-     "url": "https://klassekampen.no/artikkel/2026-12-22/kaller-identifisering-helt-pa-trynet",
-     "source": "Klassekampen"
-    }
-   ]
-  },
-  {
-   "term": "ind vs sl",
+   "term": "sl vs ind",
    "countries": [
     "Australia",
     "UK"
    ],
-   "traffic": 5000,
+   "traffic": 10000,
    "news": [
     {
-     "title": "Ind vs SL 1st T20I LIVE - Can Sri Lanka challenge favourites India in Rajkot?",
-     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-t20i-1529238/live-match-blog",
+     "title": "Vaibhav Sooryavanshi makes home T20I debut as India bowl first",
+     "url": "https://www.cricinfo.com/story/ind-vs-sl-1st-t20i-vaibhav-sooryavanshi-makes-home-t20i-debut-as-india-bowl-first-1568047",
      "source": "Cricinfo"
-    },
-    {
-     "title": "Cricbuzz Live: India opt to bowl | Sooryavanshi in the XI! | IND vs SL, 1st T20I",
-     "url": "https://www.cricbuzz.com/cricket-videos/225749/cricbuzz-live-india-vs-sri-lanka-1st-t20i-pre-match-show",
-     "source": "Cricbuzz"
     },
     {
      "title": "India vs Sri Lanka LIVE: First T20 cricket international",
      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international",
      "source": "Al Jazeera"
+    },
+    {
+     "title": "Not just Vaibhav; there are 11 players in Team India: Shreyas Iyer",
+     "url": "http://www.cricbuzz.com/cricket-videos/225694/not-just-vaibhav-there-are-11-players-in-team-india-shreyas-iyer",
+     "source": "Cricbuzz"
     }
    ]
   },
   {
-   "term": "xbox outage",
+   "term": "winter storm",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 10000,
+   "news": [
+    {
+     "title": "Major damage across island and around 19,000 still without power after N.L. winter storm",
+     "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/major-damage-across-island-and-around-19-000-still-without-power-after-n-l-winter-storm-9.7471313",
+     "source": "CBC"
+    },
+    {
+     "title": "UPADTE: Homes Evacuated, Multiple Road Closures Island-Wide in Fierce Winter Storm",
+     "url": "https://vocm.com/2026/12/21/multiple-road-closures-island-wide/",
+     "source": "VOCM"
+    },
+    {
+     "title": "Heavy winds bring down power lines, forcing road closures in metro area",
+     "url": "https://ntv.ca/news/heavy-winds-bring-down-power-lines-forcing-road-closures-in-metro-area/",
+     "source": "NTV News"
+    }
+   ]
+  },
+  {
+   "term": "woolworths billion dollar cyber loss",
    "countries": [
     "Australia"
    ],
    "traffic": 5000,
    "news": [
     {
-     "title": "An Xbox Outage Is Stopping Users From Playing 'Most Games'",
-     "url": "https://www.engadget.com/2353777/xbox-outage-december-2026/",
-     "source": "Engadget"
+     "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+     "url": "https://www.reuters.com/world/asia-pacific/australias-albanese-vows-protect-supply-chains-amid-wave-cyberattacks-2026-12-22/",
+     "source": "Reuters"
     },
     {
-     "title": "Xbox is down, stopping users from signing in and playing games",
-     "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-     "source": "The Verge"
+     "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+     "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+     "source": "NPR"
     },
     {
-     "title": "Is Xbox Network Down Right Now? Xbox Live Server Status (December 22)",
-     "url": "https://www.vice.com/en/article/is-the-xbox-network-down-december-22-202/",
-     "source": "VICE"
+     "title": "Woolworths Lost Revenue Seen Soaring Past A$1 Billion After Hack",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/woolworths-lost-revenue-seen-soaring-past-a-1-billion-after-hack",
+     "source": "Bloomberg.com"
+    }
+   ]
+  },
+  {
+   "term": "carrot",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 5000,
+   "news": [
+    {
+     "title": "Tesco is giving away free carrots to ‘keep a Christmas tradition alive’",
+     "url": "https://www.independent.co.uk/bulletin/news/tesco-free-carrots-december-23-b3106487.html",
+     "source": "The Independent"
+    },
+    {
+     "title": "Morrisons announces new carrot rule in 497 UK stores – started Monday, December 21",
+     "url": "https://www.express.co.uk/life-style/food/2276178/morrisons-announces-new-carrot-rule",
+     "source": "Daily Express"
+    },
+    {
+     "title": "Forget 1p veg - two major UK supermarkets are giving away FREE carrots in run-up to Christmas",
+     "url": "https://www.thesun.co.uk/money/41470602/supermarket-gives-free-carrots-christmas/",
+     "source": "The Sun"
     }
    ]
   },
@@ -82,14 +106,14 @@
    "traffic": 2000,
    "news": [
     {
-     "title": "Nedgang i overskuddet i Odense C-selskabet Odense Maritime Technology A/S",
-     "url": "https://fyens.dk/odense/nedgang-i-overskuddet-i-odense-c-selskabet-odense-maritime-technology-a-s",
-     "source": "Fyens.dk"
-    },
-    {
      "title": "Prisen på stadion-ombygning stiger",
      "url": "https://sport.tv2.dk/live/fodbold/2024-12-19-brentford-henter-liverpool-keeper/prisen-paa-stadion-ombygning-stiger?entry=52ff5f70-6ebe-4d74-b528-0c5afbeb5d8d",
      "source": "tv2.dk"
+    },
+    {
+     "title": "Melder ud: Så meget stiger prisen på Odense Stadion",
+     "url": "https://www.tv2fyn.dk/odense/sa-meget-stiger-prisen-pa-odense-stadion-33e69",
+     "source": "TV 2 Fyn"
     },
     {
      "title": "Slækker på sikkerhedskrav i jagt efter besparelser på stadion-byggeri: - Må aldrig have betydning",
@@ -113,187 +137,11 @@
    ]
   },
   {
-   "term": "xbox server status",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Xbox is down, stopping users from signing in and playing games",
-     "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-     "source": "The Verge"
-    },
-    {
-     "title": "An Xbox Outage Is Stopping Users From Playing 'Most Games'",
-     "url": "https://www.engadget.com/2353777/xbox-outage-december-2026/",
-     "source": "Engadget"
-    },
-    {
-     "title": "Xbox Live Servers Are Going Down Across Console, PC & Mobile",
-     "url": "https://www.purexbox.com/news/2026/12/xbox-live-servers-are-going-down-across-console-pc-and-mobile",
-     "source": "Pure Xbox"
-    }
-   ]
-  },
-  {
-   "term": "india vs south africa",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Shafali Verma and Richa Ghosh Sum Up Commanding Cape Town Win",
-     "url": "https://www.bcci.tv/videos/s-shafali-verma-and-richa-ghosh-sum-up-commanding-cape-town-win-q1kc7o",
-     "source": "BCCI"
-    },
-    {
-     "title": "Satghare, Harmanpreet power India to series win in Cape Town",
-     "url": "https://www.cricbuzz.com/cricket-news/141367/satghare-harmanpreet-power-india-to-series-win-in-cape-town-cricbuzzcom",
-     "source": "Cricbuzz"
-    },
-    {
-     "title": "India Women vs South Africa Women, 3rd ODI Live Score: Shafali Verma, Smriti Mandhana hit fifties to lead India's run charge",
-     "url": "https://timesofindia.indiatimes.com/sports/cricket/india-women-vs-south-africa-women-3rd-odi-live-score-ind-w-sa-w-scorecard-when-and-where-to-watch-live-streaming-smriti-mandhana-bloemfontein/liveblog/136947724.cms",
-     "source": "The Times of India"
-    }
-   ]
-  },
-  {
-   "term": "rosberg on hamilton and leclerc",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Charles Leclerc not facing peak Lewis Hamilton at Ferrari, says Rosberg",
-     "url": "https://www.planetf1.com/news/lewis-hamilton-past-peak-ferrari-nico-rosberg",
-     "source": "PlanetF1"
-    },
-    {
-     "title": "Autosport Top 50 of 2026: #5 Lewis Hamilton",
-     "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-5-lewis-hamilton/10883301/",
-     "source": "Autosport"
-    },
-    {
-     "title": "Rosberg: 2026 F1 Rules Fueled Hamilton’s Ferrari Comeback",
-     "url": "https://bvmsports.com/2026/12/20/rosberg-2026-f1-rules-fueled-hamiltons-ferrari-comeback/",
-     "source": "BVM Sports"
-    }
-   ]
-  },
-  {
-   "term": "u.s. flight cancellations winter storm",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "US winter storm live: Hundreds of flight delays and cancellations days before Christmas",
-     "url": "https://www.bbc.co.uk/news/live/cm9301lyk1qlt",
-     "source": "BBC"
-    },
-    {
-     "title": "Licensable picture: Snow Slows Nationwide Christmas Travel Rush",
-     "url": "https://www.reutersconnect.com/item/snow-slows-nationwide-christmas-travel-rush/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBOQ0dWTlM",
-     "source": "Reuters Connect"
-    },
-    {
-     "title": "The FAA Expects 305,000 Christmas Flights. Here's What US Passengers Are Owed If Theirs Goes Wrong",
-     "url": "https://aeroxplorer.com/articles/the-faa-expects-305000-christmas-flights-heres-what-us-passengers-are-owed-if-theirs-goes-wrong",
-     "source": "AeroXplorer"
-    }
-   ]
-  },
-  {
-   "term": "flyktning",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Ville ha null flyktninger – møtte stor motstand",
-     "url": "https://www.andalsnes-avis.no/nyheter/n/g304bB/ville-ha-null-flyktninger-moette-stor-motstand",
-     "source": "andalsnes-avis.no"
-    },
-    {
-     "title": "Innvandrere er ikke problemet, Frp",
-     "url": "https://www.smp.no/meninger/leserinnlegg/o/j3zmjz/innvandrere-er-ikke-problemet-frp",
-     "source": "smp.no"
-    },
-    {
-     "title": "FrP, vær ærlige om innvandring!",
-     "url": "https://www.tb.no/frp-var-arlige-om-innvandring/o/80-76-114157",
-     "source": "Tønsbergs Blad"
-    }
-   ]
-  },
-  {
-   "term": "tv2 østjylland",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 1000,
-   "news": []
-  },
-  {
-   "term": "peter grønborg",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Mads Laudrup bliver ny CL-vært på Viaplay",
-     "url": "https://bold.dk/fodbold/stillinger/champions-league/nyheder/mads-laudrup-bliver-ny-cl-vaert-pa-viaplay",
-     "source": "Bold"
-    },
-    {
-     "title": "Varsler ændringer: Formatet får et tvist",
-     "url": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/championsleague/ansigtsloeftning-til-champions-league-formatet-faar-et-tvist/11391594",
-     "source": "Ekstra Bladet"
-    },
-    {
-     "title": "Færdig som Champions League-vært",
-     "url": "https://www.tipsbladet.dk/nyhed/champions-league/faerdig-som-champions-league-vaert",
-     "source": "Tipsbladet.dk"
-    }
-   ]
-  },
-  {
-   "term": "tv-julekalender",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "DR's julekalender vækker harme for brug af AI: - På min faglighed føler jeg mig forarget",
-     "url": "https://nyheder.tv2.dk/samfund/2026-12-11-drs-julekalender-vaekker-harme-for-brug-af-ai-paa-min-faglighed-foeler-jeg-mig-forarget",
-     "source": "tv2.dk"
-    },
-    {
-     "title": "Anmeldelse: DR gør TV 2 til grin - her er ugens store forskel | Anmeldelser | Underholdning | Video",
-     "url": "https://www.bt.dk/anmeldelser/anmeldelse-dr-goer-tv-2-til-grin-her-er-ugens-store-forskel?gaa_at=eafs&gaa_n=AWgc1eNVydL8D4Cf8okHXMAkIdd3hp4hA9dMo8c2HaKJxNDSjYpQnXNy0oH_&gaa_ts=6b2a7c87&gaa_sig=RxG7Qjd6gBP9XosuQnx9P5GX3ycaZOj88GeZ1C9IUcekOxmzmHFpCNbjcKZ2JrbB78KsvNlNbvk27hTvyEG5TA%3D%3D",
-     "source": "B.T."
-    },
-    {
-     "title": "TV 2’s nisser trækker fra DR i kampen om julekalenderseerne",
-     "url": "https://opdateret.dk/kultur/tv-2s-nisser-traekker-fra-dr-i-kampen-om-julekalenderseerne/",
-     "source": "opdateret.dk"
-    }
-   ]
-  },
-  {
    "term": "roblox",
    "countries": [
     "Australia"
    ],
-   "traffic": 500,
+   "traffic": 1000,
    "news": [
     {
      "title": "FTC suing Roblox for misleading parents on child safety",
@@ -313,115 +161,155 @@
    ]
   },
   {
+   "term": "india vs south africa",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Shafali Verma and Richa Ghosh Sum Up Commanding Cape Town Win",
+     "url": "https://www.bcci.tv/videos/s-shafali-verma-and-richa-ghosh-sum-up-commanding-cape-town-win-q1kc7o",
+     "source": "BCCI"
+    },
+    {
+     "title": "Match Predictions: India Women Tour of South Africa 2026 - 3rd ODI Match - South Africa Women vs India Women - December 22nd",
+     "url": "https://www.cricketworld.com/match-predictions-india-women-tour-of-south-africa-2026-3rd-odi-match-south-africa-women-vs-india-women-december-22nd/114924.htm",
+     "source": "Cricket World"
+    },
+    {
+     "title": "Satghare, Harmanpreet power India to series win in Cape Town",
+     "url": "https://www.cricbuzz.com/cricket-news/141367/satghare-harmanpreet-power-india-to-series-win-in-cape-town-cricbuzzcom",
+     "source": "Cricbuzz"
+    }
+   ]
+  },
+  {
    "term": "steve smith mitchell marsh psl",
    "countries": [
     "Australia"
    ],
-   "traffic": 500,
+   "traffic": 1000,
    "news": [
     {
-     "title": "Now, Steve Smith joins PSL money rush to sign $2.9 million three-year deal with Multan Sultans",
-     "url": "https://timesofindia.indiatimes.com/sports/cricket/news/now-steve-smith-joins-psl-money-rush-to-sign-2-9-million-three-year-deal-with-multan-sultans/articleshow/136950126.cms",
-     "source": "The Times of India"
+     "title": "Multan Sultans retain Smith for USD 700,000 per season",
+     "url": "https://www.cricinfo.com/story/psl-2027-multan-sultans-retain-steve-smith-for-usd-700-000-per-season-1568040",
+     "source": "Cricinfo"
     },
     {
-     "title": "Steve Smith signs three-year deal with Multan Sultans",
-     "url": "https://www.dawn.com/news/2053035/steve-smith-signs-three-year-deal-with-multan-sultans",
-     "source": "Dawn"
+     "title": "Steve Smith agrees three-year PSL deal with Multan Sultans",
+     "url": "https://www.cricbuzz.com/cricket-news/141404/steve-smith-agrees-three-year-psl-deal-with-multan-sultans",
+     "source": "Cricbuzz"
     },
     {
-     "title": "PSL Lands Another Big Australian Star With $4.5 Million Deal For Steve Smith: Reports",
-     "url": "https://www.etvbharat.com/en/sports/steve-smith-signs-4-dollars-5-cents-million-deal-with-multan-sultan-in-psl-reports-enn26122205531",
-     "source": "ETV Bharat"
+     "title": "Smith joins Marsh with mega Pakistan deal as stunning spending spree continues",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/steve-smith-signs-with-multan-sultans-in-pakistan-super-league-45-million-three-years/vqbdi0g941b9174p1go7ao8k2",
+     "source": "Fox Sports"
     }
    ]
   },
   {
-   "term": "mauricio pochettino",
+   "term": "avengers doomsday post credits scene",
    "countries": [
-    "Australia"
+    "UK"
    ],
-   "traffic": 500,
+   "traffic": 1000,
    "news": [
     {
-     "title": "Who is Roberto Martínez? Meet the new USMNT head coach",
-     "url": "https://www.espn.com.au/football/story/_/id/50850623/usmnt-head-coach-roberto-martinez-career-history",
-     "source": "ESPN"
+     "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
+     "url": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do",
+     "source": "BBC"
     },
     {
-     "title": "Roberto Martinez appointed United States head coach",
-     "url": "https://www.canberratimes.com.au/story/9412975/roberto-martinez-appointed-united-states-head-coach/",
-     "source": "The Canberra Times"
+     "title": "Avengers: Doomsday is ditching the InfinityVision post-credit sting paywall following fan backlash",
+     "url": "https://www.empireonline.com/movies/news/avengers-doomsday-pulls-post-credit-sting-u-turn-no-longer-infinityvision-exclusive/",
+     "source": "Empire"
     },
     {
-     "title": "New boss Roberto Martinez outlines path to success for U.S. Soccer",
-     "url": "https://www.news.com.au/sport/new-boss-roberto-martinez-outlines-path-to-success-for-us-soccer/video/8b0c4553ce33eb3c9ddde29c7c4d06dd",
-     "source": "News.com.au"
+     "title": "‘Doomsday’ Post-Credits Scene Now Included On Standard Non-Infinity Vision Screens",
+     "url": "https://deadline.com/2026/12/avengers-doomsday-post-credits-infinity-vision-screen-scandal-1237256088/",
+     "source": "Deadline"
     }
    ]
   },
   {
-   "term": "tour de ski",
+   "term": "immigration rules",
    "countries": [
-    "Norway"
+    "UK"
    ],
-   "traffic": 500,
+   "traffic": 1000,
    "news": [
     {
-     "title": "Tour de Ski season 2026/2027: Complete program",
-     "url": "https://www.proxcskiing.com/traditional-skiing/tour-de-ski-season-2026-2027-complete-program/",
-     "source": "ProXCskiing"
+     "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
+     "url": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o",
+     "source": "BBC"
     },
     {
-     "title": "Cross-country skiing: With Antoine Cyr and Sonjaa Schmidt, Canada unveils its squad for the Tour de Ski",
-     "url": "https://www.nordicmag.info/en/cross-country-skiing-with-antoine-cyr-and-sonjaa-schmidt-canada-unveils-its-squad-for-the-tour-de-ski-1222/",
-     "source": "Nordic Mag"
+     "title": "Immigration rules will drive top scientists out, academics warn",
+     "url": "https://www.thetimes.com/uk/politics/article/immigration-rules-scientists-uk-nobel-laureate-69rzf9mjg",
+     "source": "The Times"
     },
     {
-     "title": "Team Finland announced for Tour de Ski 2027 - Huge names absent",
-     "url": "https://etusuora.com/en/news/cross-country-skiing-team-finland-at-tour-de-ski-2027-announcement",
-     "source": "Etusuora.com"
+     "title": "Immigration crackdown will drive out scientists, academics claim",
+     "url": "https://www.telegraph.co.uk/news/2026/12/22/immigration-crackdown-scientists-from-uk-academics/",
+     "source": "The Telegraph"
     }
    ]
   },
   {
-   "term": "avfall",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Søppel, Avfall | Sliter med vanskelig søppelproblem",
-     "url": "https://www.budstikka.no/sliter-med-vanskelig-soppelproblem/s/80-55-84997",
-     "source": "Budstikka"
-    },
-    {
-     "title": "Henter juletrær hele januar",
-     "url": "https://www.stavanger.kommune.no/nyheter/henter-juletrar-hele-januar/",
-     "source": "Stavanger kommune"
-    },
-    {
-     "title": "Stavangers innbyggere får velge om juletreet skal hentes passe tidlig eller passe seint",
-     "url": "https://www.rastavanger.no/sjekk-nar-juletrar-blir-hentet-i-stavanger-kommune/s/80-165-106788",
-     "source": "RA Stavanger"
-    }
-   ]
-  },
-  {
-   "term": "det norske kongehus",
+   "term": "tv2 østjylland",
    "countries": [
     "Denmark"
    ],
-   "traffic": 500,
-   "news": []
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Valter blev kun et år: - Tavsheden gør sorgen meget værre",
+     "url": "https://www.tv2ostjylland.dk/aarhus/tavsheden-gor-sorgen-meget-vaerre-ea1ad",
+     "source": "TV2 Østjylland"
+    },
+    {
+     "title": "Valter blev kun et år: - Tavsheden gør sorgen meget værre",
+     "url": "https://nyheder.tv2.dk/video/2026-12-22-valter-blev-kun-et-aar--tavsheden-goer-sorgen-meget-vaerre-6410026669112",
+     "source": "tv2.dk"
+    },
+    {
+     "title": "37-årig anholdt for hærværk mod fiskekuttere",
+     "url": "https://www.tv2ostjylland.dk/oestjylland/37-arig-anholdt-for-haervaerk-mod-fiskekuttere-i-nordjylland-146b5",
+     "source": "TV2 Østjylland"
+    }
+   ]
+  },
+  {
+   "term": "peter grønborg",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Scorer kæmpe job: Ny værtsrolle til Laudrup",
+     "url": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/championsleague/mads-laudrup-bliver-ny-champions-league-vaert/11391322",
+     "source": "Ekstra Bladet"
+    },
+    {
+     "title": "Færdig som Champions League-vært",
+     "url": "https://www.tipsbladet.dk/nyhed/champions-league/faerdig-som-champions-league-vaert",
+     "source": "Tipsbladet.dk"
+    },
+    {
+     "title": "Laudrup scorer kæmpe job: 'Jeg er glad og stolt' | Fodbold | Sport",
+     "url": "https://www.bt.dk/fodbold/laudrup-scorer-kaempe-job-jeg-er-glad-og-stolt?gaa_at=eafs&gaa_n=AWgc1eOGCkB1n881hB5bUu_kiPc4awn-dZD67Gy9mI5yMuTSqlyoFPxs2dNw&gaa_ts=6b2a8c89&gaa_sig=kmV-bQY0w6e1ujHgZlFoQVaAZGgL4phQSI1CQ8c-tO6R24zeC7XV281SqKdyOGuJWZYWne9QgjevT_iJq7cc-w%3D%3D",
+     "source": "B.T."
+    }
+   ]
   },
   {
    "term": "grønland",
    "countries": [
     "Denmark"
    ],
-   "traffic": 500,
+   "traffic": 1000,
    "news": [
     {
      "title": "Amerikanske medier skriver om grønlandsk frygt for bortførelse",
@@ -434,11 +322,117 @@
      "source": "dr.dk"
     },
     {
-     "title": "Grønlandsk frygt for bortførelse skaber overskrifter i USA",
-     "url": "https://ekstrabladet.dk/nyheder/samfund/groenlandsk-frygt-for-bortfoerelse-skaber-overskrifter-i-usa/11391937",
+     "title": "Grønlands leder frygtede at blive bortført: Havde plan klar",
+     "url": "https://ekstrabladet.dk/nyheder/samfund/groenlands-leder-frygtede-at-blive-bortfoert-havde-plan-klar/11390932",
      "source": "Ekstra Bladet"
     }
    ]
+  },
+  {
+   "term": "tv-julekalender",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "DR's julekalender vækker harme for brug af AI: - På min faglighed føler jeg mig forarget",
+     "url": "https://nyheder.tv2.dk/samfund/2026-12-11-drs-julekalender-vaekker-harme-for-brug-af-ai-paa-min-faglighed-foeler-jeg-mig-forarget",
+     "source": "tv2.dk"
+    },
+    {
+     "title": "Anmeldelse: DR gør TV 2 til grin - her er ugens store forskel | Anmeldelser | Underholdning | Video",
+     "url": "https://www.bt.dk/anmeldelser/anmeldelse-dr-goer-tv-2-til-grin-her-er-ugens-store-forskel?gaa_at=eafs&gaa_n=AWgc1ePnsIkFOsWnPZIbCPdoV2O-az2QHv8tD0_mWH3nbJOiiqMlMEkkQ4u8&gaa_ts=6b2a8cc5&gaa_sig=iwFhnQSBXXlbhj7LW8kD6KV4iksEPLvI1-SK4KDUNGSa28u9Xd8y4zuWCjYJ6sMGzRuUhIx3jUiPGpQpQ8hFcg%3D%3D",
+     "source": "B.T."
+    },
+    {
+     "title": "TV 2’s nisser trækker fra DR i kampen om julekalenderseerne",
+     "url": "https://opdateret.dk/kultur/tv-2s-nisser-traekker-fra-dr-i-kampen-om-julekalenderseerne/",
+     "source": "opdateret.dk"
+    }
+   ]
+  },
+  {
+   "term": "kuwait attack",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Iran war live: Tehran pledges ‘painful revenge’ after deadly strike in Iraq",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+     "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Iranian security chief warns of \"painful revenge\" for \"hasty assassinations\" in Iraq and Tehran",
+     "url": "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
+     "source": "CBS News"
+    }
+   ]
+  },
+  {
+   "term": "sam neill",
+   "countries": [
+    "Australia",
+    "UK",
+    "Canada"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Sam Neill’s 3-Part Agatha Christie Thriller Is the Definitive British Murder Mystery",
+     "url": "https://www.cbr.com/sam-neill-and-then-there-were-none-best-british-murder-mystery/",
+     "source": "Comic Book Resources"
+    },
+    {
+     "title": "Sam Neill's 3-Part Mystery Thriller Is the Tightest Adaptation of an Agatha Christie Novel",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/sam-neills-3-part-mystery-133011444.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Dario Russo and Emily Browning talk THE FOX",
+     "url": "https://www.filmink.com.au/dario-russo-and-emily-browning-the-fox/",
+     "source": "FilmInk"
+    }
+   ]
+  },
+  {
+   "term": "el niño",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "El impacto del fenómeno de El Niño esta semana en el mundo",
+     "url": "https://www.france24.com/es/minuto-a-minuto/20261222-el-impacto-del-fen%C3%B3meno-de-el-ni%C3%B1o-esta-semana-en-el-mundo",
+     "source": "France 24"
+    },
+    {
+     "title": "Lluvias asociadas a El Niño dejan más de 100 muertos en Ecuador y Perú",
+     "url": "https://potosinoticias.com/2026/12/21/lluvias-asociadas-a-el-nino-dejan-mas-de-100-muertos-en-ecuador-y-peru/",
+     "source": "Potosinoticias.com"
+    },
+    {
+     "title": "¿Mucho calor? Esto advierte la ONU sobre el clima de diciembre a marzo",
+     "url": "https://www.semana.com/mundo/articulo/mucho-calor-esto-advierte-la-onu-sobre-el-clima-de-diciembre-a-marzo/202625/",
+     "source": "Revista Semana"
+    }
+   ]
+  },
+  {
+   "term": "det norske kongehus",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 500,
+   "news": []
   },
   {
    "term": "william clem",
@@ -465,26 +459,26 @@
    ]
   },
   {
-   "term": "sri lanka national cricket team vs india national cricket team match scorecard",
+   "term": "musician",
    "countries": [
     "Canada"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Ind vs SL 1st T20I LIVE - Can Sri Lanka challenge favourites India in Rajkot?",
-     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-t20i-1529238/live-match-blog",
-     "source": "Cricinfo"
+     "title": "C.J. Vanston, Def Leppard and Spinal Tap Collaborator, Dead at 70",
+     "url": "https://ultimateclassicrock.com/c-j-vanston-def-leppard-spinal-tap-dead/",
+     "source": "Ultimate Classic Rock"
     },
     {
-     "title": "Cricbuzz Live: India opt to bowl | Sooryavanshi in the XI! | IND vs SL, 1st T20I",
-     "url": "https://www.cricbuzz.com/cricket-videos/225749/cricbuzz-live-india-vs-sri-lanka-1st-t20i-pre-match-show",
-     "source": "Cricbuzz"
+     "title": "Beloved rock, pop musician dies at 70: ‘The world will miss him’",
+     "url": "https://www.pennlive.com/entertainment/2026/12/beloved-rock-pop-musician-dies-at-70-the-world-will-miss-him.html",
+     "source": "PennLive.com"
     },
     {
-     "title": "India vs Sri Lanka LIVE: First T20 cricket international",
-     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international",
-     "source": "Al Jazeera"
+     "title": "CJ Vanston death: Beloved Spinal Tap producer dies after brief illness",
+     "url": "https://www.independent.co.uk/arts-entertainment/music/news/cj-vanston-death-cause-films-spinal-tap-b3106302.html",
+     "source": "The Independent"
     }
    ]
   },
@@ -513,6 +507,30 @@
    ]
   },
   {
+   "term": "funding",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "US Funding Market Pros See Year-End Pressures Lifting Repo Costs",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-funding-market-pros-see-year-end-pressures-lifting-repo-costs",
+     "source": "Bloomberg.com"
+    },
+    {
+     "title": "Year-end funding jitters? Why repo is better built today",
+     "url": "https://www.housingwire.com/articles/repo-year-end-funding/",
+     "source": "HousingWire"
+    },
+    {
+     "title": "LETTER: The federal debt ceiling is an obsolete artifact | Letters | Opinion",
+     "url": "https://www.reviewjournal.com/opinion/letters/letter-the-federal-debt-ceiling-is-an-obsolete-artifact-3929018/",
+     "source": "Las Vegas Review-Journal"
+    }
+   ]
+  },
+  {
    "term": "olympic medal",
    "countries": [
     "Australia"
@@ -537,218 +555,218 @@
    ]
   },
   {
-   "term": "harry potter series fan reactions",
+   "term": "tabby stoecker after strictly victory",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Fans weigh new Harry Potter series against JK Rowling’s politics: ‘I don’t feel guilty’",
-     "url": "https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans",
-     "source": "The Guardian"
-    },
-    {
-     "title": "JK Rowling and the world’s most pathetic protest",
-     "url": "https://www.thetimes.com/comment/columnists/article/jk-rowling-pathetic-protest-harry-potter-602gtxd9r",
-     "source": "The Times"
-    },
-    {
-     "title": "‘Harry Potter And The Philosopher’s Stone’ Red Carpet Premiere Photos",
-     "url": "https://deadline.com/gallery/harry-potter-and-the-philosophers-stone-red-carpet-premiere-photos-hbo/",
-     "source": "Deadline"
-    }
-   ]
-  },
-  {
-   "term": "daryl gurney",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "World Darts Championship Betting Tips: 15/4 Day Twelve Accumulator",
-     "url": "https://www.oddschecker.com/tips/darts/20261222-world-darts-championship-betting-tips-15-4-day-twelve-accumulator",
-     "source": "Oddschecker"
-    },
-    {
-     "title": "Daryl Gurney: essential guide to tough 12.30pm clash",
-     "url": "https://dave.sport/news/daryl-gurney-mensur-suljovic-preview/",
-     "source": "Dave.Sport"
-    },
-    {
-     "title": "World Darts Championship Preview: Bunting bids to shine, Hood eyes more glory and Suljovic returns",
-     "url": "https://dartsnews.com/pdc/world-darts-championship-preview-bunting-bids-to-shine-hood-eyes-more-glory-and-suljovic-returns",
-     "source": "Dartsnews.com"
-    }
-   ]
-  },
-  {
-   "term": "tadej pogačar",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Leaked police report sheds light on Tadej Pogačar's transgressions while setting Coll de Rates climbing record",
-     "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/leaked-police-report-sheds-light-on-tadej-pogacars-transgressions-while-setting-coll-de-rates-climbing-record/",
-     "source": "Cyclingnews"
-    },
-    {
-     "title": "Police halt Pogacar progress - but he still sets record Coll de Rates time",
-     "url": "https://www.tntsports.co.uk/cycling/police-tadej-pogacar-uae-team-emirates-xrg-record-time-coll-de-rates-climb_sto23366750/story.shtml",
-     "source": "TNT Sports"
-    },
-    {
-     "title": "Tadej Pogacar stopped by Spanish police after breaking Coll de Rates climbing record - The Athletic",
-     "url": "https://www.nytimes.com/athletic/7880461/2026/12/21/tadej-pogacar-spanish-police-coll-de-rates/",
-     "source": "The New York Times"
-    }
-   ]
-  },
-  {
-   "term": "missile",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Zelenskyy: Ukrainian FP-7 ballistic missile successfully strikes Russian military site – video",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068858/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says",
-     "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
-     "source": "The Kyiv Independent"
-    },
-    {
-     "title": "Ukraine Successfully Strikes Russian Military Target With Its Own FP-7 Ballistic Missile for First Time",
-     "url": "https://united24media.com/war-in-ukraine/ukraine-successfully-strikes-russian-military-target-with-its-own-fp-7-ballistic-missile-for-first-time-25443",
-     "source": "UNITED24 Media"
-    }
-   ]
-  },
-  {
-   "term": "winter storm warning",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Strong winter storm threatens Christmas travel for millions",
-     "url": "https://www.cnn.com/2026/12/22/weather/live-news/snow-storm-holiday-travel-climate",
-     "source": "CNN"
-    },
-    {
-     "title": "US: Watch weather forecast in run-up to Christmas",
-     "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o",
+     "title": "Strictly Come Dancing crowns its latest winner after John Nellis, Tabby Stoecker and Delta Goodrem perform in finale",
+     "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo",
      "source": "BBC"
     },
     {
-     "title": "Santa's sleigh may need snow chains: A trio of storms targets the West this week",
-     "url": "https://www.accuweather.com/en/winter-weather/santas-sleigh-may-need-snow-chains-a-trio-of-storms-targets-the-west-this-week/1977580",
-     "source": "AccuWeather"
+     "title": "Tabby Stoecker reveals exciting next move just days after Strictly win",
+     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/tabby-stoecker-strictly-come-dancing-tour-2027-b3107032.html",
+     "source": "The Independent"
+    },
+    {
+     "title": "Strictly Come Dancing: winners crowned in high-scoring final – as it happened",
+     "url": "https://www.theguardian.com/tv-and-radio/live/2026/dec/19/strictly-come-dancing-the-final-live?page=with%3Ablock-6b26ed7a8f08de29718a08dd",
+     "source": "The Guardian"
     }
    ]
   },
   {
-   "term": "vogue williams",
+   "term": "a47",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Fame in the family: Mothers of Paul Mescal, Vogue Williams and Chupi on their new-found celebrity",
-     "url": "https://www.irishtimes.com/life-style/people/2026/12/19/fame-in-the-family-mothers-of-paul-mescal-vogue-williams-and-chupi-on-their-new-found-celebrity/",
-     "source": "The Irish Times"
+     "title": "Live updates as crash closes part of A47 with emergency services at scene",
+     "url": "https://www.edp24.co.uk/news/26839597.updates-crash-closes-a47-narborough-swaffham/",
+     "source": "EDP24"
     },
     {
-     "title": "Vogue Williams decorates Dublin dream home for Christmas in Ireland",
-     "url": "https://www.rsvplive.ie/news/celebs/vogue-williams-decorates-dublin-dream-37989937",
-     "source": "RSVP Live"
+     "title": "Part of A47 closed after two-vehicle crash",
+     "url": "https://www.wattonandswaffhamtimes.co.uk/news/26839499.a47-narborough-swaffham-closed-crash/",
+     "source": "wattonandswaffhamtimes.co.uk"
     },
     {
-     "title": "Vogue Williams shows off stunning Christmas decorations in Howth dream home",
-     "url": "https://www.irishmirror.ie/showbiz/celebrity-news/vogue-williams-shows-stunning-christmas-37990921",
-     "source": "Irish Mirror"
+     "title": "Part of A47 closed after two-vehicle crash",
+     "url": "https://www.edp24.co.uk/news/26839499.a47-narborough-swaffham-closed-crash/",
+     "source": "EDP24"
     }
    ]
   },
   {
-   "term": "avisa oslo",
+   "term": "m66",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "LIVE: Motorway SHUT both ways in police incident",
+     "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m66-traffic-live-motorway-shut-35090587",
+     "source": "Manchester Evening News"
+    },
+    {
+     "title": "Live updates as M66 closed in both directions due to police incident",
+     "url": "https://www.burytimes.co.uk/news/26839264.live-updates-m66-closed-police-directions/",
+     "source": "The Bury Times"
+    },
+    {
+     "title": "Traffic LIVE as all traffic held on M66 following 'police incident'",
+     "url": "https://www.lancs.live/news/lancashire-news/traffic-live-traffic-held-m66-35090538",
+     "source": "Lancs Live"
+    }
+   ]
+  },
+  {
+   "term": "terminliste eliteserien 2027",
    "countries": [
     "Norway"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Tok gjestene rett tilbake til 80-tallet. Nå er baren historie: – Veldig lei situasjon",
-     "url": "https://www.ao.no/utestedet-rebell-pa-gr-nerlokka-har-gatt-konkurs/s/80-128-120243",
-     "source": "Avisa Oslo"
+     "title": "Terminlisten er klar: Slik blir Brann-sesongen 2027",
+     "url": "https://www.bt.no/sport/ballspark/i/8PBVod/eliteserien-2027-terminlisten-er-klar-for-brann",
+     "source": "Bergens Tidende"
     },
     {
-     "title": "Snart stenger de her for godt",
-     "url": "https://www.pd.no/snart-stenger-de-her-for-godt/s/80-40-40593",
+     "title": "Slik spilles Branns kamper i Toppserien i 2027",
+     "url": "https://www.brann.no/nyheter/slik-spilles-branns-kamper-i-toppserien-i-2027",
+     "source": "Brann"
+    },
+    {
+     "title": "Slik blir Eliteserien 2027",
+     "url": "https://www.rbk.no/nyheter/slik-blir-eliteserien-2027",
+     "source": "Rosenborg"
+    }
+   ]
+  },
+  {
+   "term": "snøskred",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Advarer før ny skredsesong",
+     "url": "https://www.nrk.no/artikkel/advarer-for-ny-skredsesong-1535106",
+     "source": "NRK"
+    },
+    {
+     "title": "Tre ordførere ber staten om 13 millioner: – Stor belastning for verts­kommuner og lokal­samfunnet",
+     "url": "https://www.framtidinord.no/nyheter/n/Oy3ePw/vi-ha-snoeskredsenteret-her-og-i-lyngen-fagmiljoeene-finnes-her-allerede",
+     "source": "framtidinord.no"
+    },
+    {
+     "title": "Snøskred, Søknad | Søker om millionbeløp til snøskredsenter: – Håper de kjenner sin besøkelsestid",
+     "url": "https://www.nyetroms.no/soker-om-millionbelop-til-snoskredsenter-haper-de-kjenner-sin-besokelsestid/s/80-163-27798",
+     "source": "Nye Troms"
+    }
+   ]
+  },
+  {
+   "term": "fond",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "OpenAI stoppe des agents IA qui souhaitaient se marier, un nouvel incident pour le créateur de Chat GPT",
+     "url": "https://www.dw.com/fr/open-ai-nouvel-incident-agent-ia-marriage/a-80271786",
+     "source": "DW.com"
+    },
+    {
+     "title": "SLB entame un programme triennal de soutien aux puits pour Shell au Venezuela",
+     "url": "https://fr.tradingview.com/news/reuters.com,2026:newsml_L8N47X0P4:0/",
+     "source": "TradingView"
+    },
+    {
+     "title": "OpenAI suspend EIM1 après un accès accidentel à Internet",
+     "url": "https://www.briefia.fr/article/openai-suspend-eim1-apres-un-acces-accidentel-a-internet",
+     "source": "Brief IA"
+    }
+   ]
+  },
+  {
+   "term": "nye veier",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Fikk millionbot etter brubygginga – nå har kommunen politianmeldt Nye Veier",
+     "url": "https://www.pd.no/fikk-millionbot-etter-brubygginga-na-har-kommunen-politianmeldt-nye-veier/s/80-40-41307",
      "source": "Porsgrunns Dagblad"
     },
     {
-     "title": "Nok en butikk legges ned. Nå er det bare én igjen i byen",
-     "url": "https://www.ao.no/flying-tiger-tgr-i-bogstadveien-legges-ned/s/80-128-119403",
-     "source": "Avisa Oslo"
+     "title": "Anmeldt etter E18-arbeid: – Dette var vi fullstendig uvitende om",
+     "url": "https://www.ta.no/anmeldt-etter-e18-arbeid-i-porsgrunn-all-vegetasjon-er-fjernet/s/80-50-117608",
+     "source": "Telemarksavisa"
+    },
+    {
+     "title": "Kommunen anmelder E18-utbyggerne: – Helt rasert",
+     "url": "https://www.varden.no/nyheter/naeringsliv/n/wd8kXA/kommunen-anmelder-e18-utbyggerne-helt-rasert",
+     "source": "varden.no"
     }
    ]
   },
   {
-   "term": "skaugum",
+   "term": "arbeiderpartiet",
    "countries": [
     "Norway"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Julefoto uten dronning Mette-Marit",
-     "url": "https://www.vg.no/rampelys/i/nLwlaQ/en-annerledes-jul-for-kongefamilien",
-     "source": "VG"
+     "title": "Opplysninger til Aftenposten: Sandtrøen ferdig i regjeringen",
+     "url": "https://www.aftenposten.no/norge/i/KLpqly/opplysninger-til-aftenposten-sandtroeen-ferdig-i-regjeringen",
+     "source": "Aftenposten"
     },
     {
-     "title": "Her er det lite som minner om «øvrig kongelig»",
-     "url": "https://www.nettavisen.no/norsk-debatt/kongehusekspertens-dom-over-arets-julefoto-fra-kongefamilien/o/80-95-359134",
-     "source": "Nettavisen"
+     "title": "Full politisk ordkrig etter Sandtrøen-avgang: – Han ble overkjørt og parkert",
+     "url": "https://www.retten.no/full-politisk-ordkrig-etter-sandtroen-avgang-han-ble-overkjort-og-parkert/s/80-44-47200",
+     "source": "Arbeidets Rett"
     },
     {
-     "title": "Kongehuset deler nytt julebilde: Mette-Marit uteblir",
-     "url": "https://www.seher.no/kongelig/mette-marit-uteblir/85583140",
-     "source": "Seoghør.no"
+     "title": "Nyheter, Nord-Fron | To statsråder fra samme kommune: – Det er sjelden",
+     "url": "https://www.gd.no/to-statsrader-fra-samme-kommune-det-er-sjelden/s/80-18-94939",
+     "source": "Gudbrandsdølen Dagningen"
     }
    ]
   },
   {
-   "term": "daniel radcliffe",
+   "term": "norovirus",
    "countries": [
-    "Norway"
+    "Denmark"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Why Harry Potter's Daniel Radcliffe Has No Desire to Star In—Or Watch—Cursed Child",
-     "url": "https://www.eonline.com/news/1439006/harry-potters-daniel-radcliffe-says-he-wont-redo-role-see-cursed-child",
-     "source": "E! News"
+     "title": "Norovirus in der Feiertagssaison: Symptome, Behandlung und Ansteckungsrisiken",
+     "url": "https://www.it-boltwise.de/norovirus-in-der-feiertagssaison-symptome-behandlung-und-ansteckungsrisiken.html",
+     "source": "it boltwise"
     },
     {
-     "title": "Daniel Radcliffe Rejects Harry Potter Return With Rupert Grint and Tom Felton; Liam Neeson Says Taken 4 Would Need Kidnapped Grandkids",
-     "url": "https://www.toy-people.com/en/?p=118006",
-     "source": "玩具人 TOY PEOPLE"
+     "title": "Norovirus nimmt in den USA zu, und diese Maßnahmen können Sie schützen.",
+     "url": "https://de.qz.com/ways-to-avoid-norovirus-and-care-for-yourself-if-you-get-sick",
+     "source": "de.qz.com"
     },
     {
-     "title": "Daniel Radcliffe Officially Sets the Record Straight About ‘Harry Potter’ Sequel Return",
-     "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/daniel-radcliffe-officially-sets-record-004420867.html",
-     "source": "Yahoo"
+     "title": "Norovirus in St.Gallen: Pflegeheim passt Weihnachtsfest an",
+     "url": "https://www.bzbasel.ch/ostschweiz/ressort-ostschweiz/norovirus-in-stgallen-pflegeheim-passt-weihnachtsfest-an-ld.4288413",
+     "source": "bz Basel"
     }
    ]
   },
@@ -777,194 +795,218 @@
    ]
   },
   {
-   "term": "andrew mahn",
+   "term": "danielle smith",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
-     "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
-     "source": "WIRED"
-    },
-    {
-     "title": "Missing plane found in Canada, pilot reported to be in Russia",
-     "url": "https://abcnews.com/US/missing-plane-found-canada-pilot-reported-russia/story?id=139091743",
-     "source": "ABC News - Breaking News, Latest News and Videos"
-    },
-    {
-     "title": "Justin Ling: How a strange tip led me to a stolen plane in Quebec— and the hacker who took it",
-     "url": "https://www.thestar.com/opinion/star-columnists/i-got-a-call-from-my-russian-hacker-source-about-a-stolen-plane-i-found-it-a-couple-of-hours-later/article_946be218-71c5-412c-b0eb-8074a1f9dda4.html",
+     "title": "Richard Warnica: Danielle Smith just completed the most stunning political reversal in recent memory. That’s bad news for Alberta",
+     "url": "https://www.thestar.com/opinion/star-columnists/danielle-smith-just-completed-the-most-stunning-political-reversal-in-recent-memory-that-s-bad-news-for-alberta/article_7bfee6bf-f240-47c2-af1f-32a6b6b0ce10.html",
      "source": "Toronto Star"
+    },
+    {
+     "title": "Watching for Danielle Smith's pivot to the 2027 election, just like she did in 2023",
+     "url": "https://www.cbc.ca/news/canada/calgary/watching-for-danielle-smith-s-pivot-to-the-2027-election-just-like-she-did-in-2023-9.7458443",
+     "source": "CBC"
+    },
+    {
+     "title": "Daniel Smith reshuffles priorities in preparation for the 2027 Alberta elections",
+     "url": "https://arabcanadanews.ca/en/article/daniel-smith-reshuffles-priorities-in-preparation-for-the-2027-alberta-elections",
+     "source": "arabcanadanews.ca"
     }
    ]
   },
   {
-   "term": "prix",
+   "term": "paul st-pierre plamondon",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "L'opération devait s'arrêter fin janvier: le gouvernement réunit les distributeurs à Bercy pour prolonger la baisse des prix des carburants jusqu'à fin février",
-     "url": "https://www.bfmtv.com/economie/economie-social/france/l-operation-devait-s-arreter-fin-janvier-le-gouvernement-reunit-les-distributeurs-a-bercy-pour-prolonger-la-baisse-des-prix-des-carburants-jusqu-a-fin-fevrier_AV-202612210397.html",
-     "source": "BFM"
+     "title": "Plaques d’immatriculation | Paul St-Pierre Plamondon veut changer la devise pour « Maîtres chez nous »",
+     "url": "https://www.lapresse.ca/actualites/2026-12-22/plaques-d-immatriculation/paul-st-pierre-plamondon-veut-changer-la-devise-pour-maitres-chez-nous.php",
+     "source": "La Presse"
     },
     {
-     "title": "En chute de 7 centimes, le diesel passe sous les 1,9 €/l pour la première fois depuis juillet",
-     "url": "https://www.auto-moto.com/carburant/chute-diesel-sous-1-9-e-l-89418",
-     "source": "Auto Moto"
+     "title": "PSPP souhaite voir «Maîtres chez nous» sur les plaques d'immatriculation",
+     "url": "https://www.lavoixdelest.ca/affaires/2026/12/22/pspp-souhaite-voir-maitres-chez-nous-sur-les-plaques-d-immatriculation-453EZ3ZJLJF5LO7BSA42KP5XH4/",
+     "source": "La Voix de l'Est"
     },
     {
-     "title": "Carburant : une nouvelle taxe prévue en 2027 ?",
-     "url": "https://www.autoplus.fr/actualite/carburant-une-nouvelle-taxe-prevue-en-2027-1482455.html",
-     "source": "Auto Plus"
+     "title": "Parcours universitaire d’Anne Nguyen | Le supplice de la goutte",
+     "url": "https://www.lapresse.ca/actualites/chroniques/2026-12-18/parcours-universitaire-d-anne-nguyen/le-supplice-de-la-goutte.php",
+     "source": "La Presse"
     }
    ]
   },
   {
-   "term": "james gunn",
+   "term": "missile",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "‘Man Of Tomorrow’: David Corenswet Teases A Deeper Superman & Lex Luthor Rivalry: “Maybe Figure Out That They’re Not So Different” [Exclusive]",
-     "url": "https://theplaylist.net/man-of-tomorrow-david-corenswet-superman-lex-luthor-exclusive-20261221/",
-     "source": "The Playlist"
+     "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
+     "url": "https://apnews.com/article/ukraine-russia-war-fp-7-ballistic-missile-6780ecf6eed37dc81bbe8c2d88cee46b",
+     "source": "AP News"
     },
     {
-     "title": "Man Of Tomorrow's Supergirl Change Is A Huge Relief After DC's $126 Million Box Office Bomb",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/man-tomorrows-supergirl-change-huge-142017751.html",
-     "source": "Yahoo"
+     "title": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says",
+     "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+     "source": "The Kyiv Independent"
     },
     {
-     "title": "David Corenswet On Why He Thinks 'Superman' Sequel Is Better & How 'Man Of Tomorrow' Will Explore \"Deeper\" Relationship With Lex Luthor",
-     "url": "https://deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313/",
-     "source": "Deadline"
+     "title": "Russia Confirms Using S-400 Air Defences to Shoot Down Missiles From Ukraine’s Soviet S-200 Systems",
+     "url": "https://militarywatchmagazine.com/article/russia-using-s400-shoot-missiles-ukraine-s200",
+     "source": "Military Watch Magazine"
     }
    ]
   },
   {
-   "term": "repentigny",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Importante intervention: la police de Repentigny arrête le conducteur d’un poids lourd",
-     "url": "https://www.noovo.info/nouvelles/patrouille/article/importante-intervention-la-police-de-repentigny-arrete-le-conducteur-dun-poids-lourd/",
-     "source": "Noovo Info"
-    },
-    {
-     "title": "Un individu au volant d'un camion lourd cause tout un émoi à Repentigny",
-     "url": "https://zone911.com/scenes-policieres/un-individu-au-volant-dun-camion-lourd-cause-tout-un-emoi-a-repentigny",
-     "source": "Zone911"
-    },
-    {
-     "title": "Un camionneur récalcitrant à Repentigny",
-     "url": "https://cfnj.net/un-camionneur-recalcitrant-a-repentigny/",
-     "source": "CFNJ"
-    }
-   ]
-  },
-  {
-   "term": "funding",
+   "term": "frankie valli died",
    "countries": [
     "Australia"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "How Erebor is changing banking — funding Silicon Valley’s hottest companies to build robots, factories and more",
-     "url": "https://nypost.com/2026/12/22/business/the-99-how-erebor-is-changing-banking-funding-silicon-valleys-hottest-companies-to-build-robots-factories-and-more/",
-     "source": "New York Post"
+     "title": "Doo-wop, psychedelia, disco … Frankie Valli had a sound for every season of American pop | Alexis Petridis",
+     "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-four-seasons-tribute",
+     "source": "The Guardian"
     },
     {
-     "title": "Palmer Luckey's $10 billion bank has trillion-dollar ambitions",
-     "url": "https://finance.yahoo.com/markets/article/palmer-luckeys-10-billion-bank-has-trillion-dollar-ambitions-113656382.html",
-     "source": "Yahoo Finance"
+     "title": "Frankie Valli, lead singer of The Four Seasons, dies aged 92",
+     "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
-     "title": "Entrepreneur Palmer Luckey argues China 'doesn't hold a candle' to American capital markets",
-     "url": "https://www.foxbusiness.com/video/6409809855112",
-     "source": "Fox Business"
+     "title": "Frankie Valli’s Four Seasons Bandmate Bob Gaudio Mourns Singer’s Death (Exclusive)",
+     "url": "https://people.com/frankie-valli-four-seasons-bandmate-bob-gaudio-pays-tribute-after-death-exclusive-12397361",
+     "source": "People.com"
     }
    ]
   },
   {
-   "term": "bre tiesi",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Are Abby and Nick Together? Your Raising the Cannons Finale Questions Answered",
-     "url": "https://www.netflix.com/tudum/articles/raising-the-cannons-season-1-finale-questions",
-     "source": "Netflix"
-    },
-    {
-     "title": "Abby De La Rosa Pretends She Doesn’t Know Who Bre Tiesi Is Amid Tension Over Nick Cannon: ‘Who?’",
-     "url": "https://www.usmagazine.com/entertainment/news/abby-de-la-rosa-pretends-not-to-know-bre-tiesi-amid-nick-cannon-feud/",
-     "source": "Us Weekly"
-    },
-    {
-     "title": "Abby De La Rosa's estimated net worth after devastating Raising the Cannons cliffhanger",
-     "url": "https://www.themirror.com/entertainment/celebrity-news/abby-de-la-rosa-net-2139727",
-     "source": "The Mirror US - News, Sports, Celebrities and Showbiz"
-    }
-   ]
-  },
-  {
-   "term": "cryptocurrency",
+   "term": "southampton f.c.",
    "countries": [
     "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Daiwa Securities Plans to Enter Institutional Crypto Trading in 2027",
-     "url": "https://www.tradingview.com/news/binance_news:0803bfd8f094b:0-daiwa-securities-plans-to-enter-institutional-crypto-trading-in-2027/",
-     "source": "TradingView"
+     "title": "Southampton FC and Middlesbrough FC update",
+     "url": "https://www.thefa.com/news/2026/dec/22/southampton-and-middlesbrough-update-221226",
+     "source": "TheFA.com"
     },
     {
-     "title": "Daiwa aims to be first securities firm itself to register as Japan crypto exchange, Scott Melker notes",
-     "url": "https://tradersunion.com/news/market-voices/show/4815878-daiwa-crypto-trading-plans/",
-     "source": "Traders Union"
+     "title": "Saints receive FA fine after incident in victory over Middlesbrough",
+     "url": "https://uk.sports.yahoo.com/news/saints-receive-fa-fine-incident-125107003.html",
+     "source": "Yahoo"
     },
     {
-     "title": "Japan's No. 2 Brokerage Daiwa to Offer Crypto Trading Service for Institutions Next Year",
-     "url": "https://en.bloomingbit.io/feed/news/127086",
-     "source": "bloomingbit"
+     "title": "Southampton fined £80,000 over ‘Spygate’ taunts in heated Middlesbrough clash",
+     "url": "https://www.belfasttelegraph.co.uk/sport/football/southampton-fined-80000-over-spygate-taunts-in-heated-middlesbrough-clash/a/166636386.html",
+     "source": "Belfast Telegraph"
     }
    ]
   },
   {
-   "term": "nye veier",
+   "term": "scots taxi driver lottery win",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "East Lothian taxi driver becomes millionaire after playing Lotto for 30 years",
+     "url": "https://www.eastlothiancourier.com/news/26838369.east-lothian-taxi-driver-wins-1m-30-years-lotto/",
+     "source": "East Lothian Courier"
+    },
+    {
+     "title": "Lucky Scots taxi driver & wife scoop £1million lottery win before Christmas",
+     "url": "https://www.thescottishsun.co.uk/money/17231423/scots-taxi-driver-wife-win-lotto-fry-up/",
+     "source": "The Scottish Sun"
+    },
+    {
+     "title": "Scottish taxi driver and wife scoop £1m lottery jackpot in Christmas miracle",
+     "url": "https://www.dailyrecord.co.uk/news/scottish-news/scots-taxi-driver-wife-scoop-38002362",
+     "source": "Daily Record"
+    }
+   ]
+  },
+  {
+   "term": "inntekt",
    "countries": [
     "Norway"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Fikk millionbot etter brubygginga – nå har kommunen politianmeldt Nye Veier",
-     "url": "https://www.pd.no/fikk-millionbot-etter-brubygginga-na-har-kommunen-politianmeldt-nye-veier/s/80-40-41307",
-     "source": "Porsgrunns Dagblad"
+     "title": "Skatten øker mer enn inntektene",
+     "url": "https://www.finansavisen.no/skatt/2026/12/22/8405529/skatten-oker-mer-enn-inntektene",
+     "source": "Finansavisen"
     },
     {
-     "title": "Anmeldt etter E18-arbeid: – Dette var vi fullstendig uvitende om",
-     "url": "https://www.ta.no/anmeldt-etter-e18-arbeid-i-porsgrunn-all-vegetasjon-er-fjernet/s/80-50-117608",
-     "source": "Telemarksavisa"
+     "title": "Skatten steg mer enn inntektene i 2025",
+     "url": "https://radioh.no/skatten-steg-mer-enn-inntektene-i-2025/",
+     "source": "Radio Haugaland"
     },
     {
-     "title": "Kommunen anmelder E18-utbyggerne: – Helt rasert",
-     "url": "https://www.varden.no/nyheter/naeringsliv/n/wd8kXA/kommunen-anmelder-e18-utbyggerne-helt-rasert",
-     "source": "varden.no"
+     "title": "- Vi må glede oss mer til å bli pensjonister",
+     "url": "https://www.mynewsdesk.com/no/storebrand-asa/pressreleases/vi-maa-glede-oss-mer-til-aa-bli-pensjonister-3490969",
+     "source": "Mynewsdesk"
+    }
+   ]
+  },
+  {
+   "term": "nff",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "(+) Kjempar vidare for å redda Lysekloster IL",
+     "url": "https://www.osogfusa.no/nyhende/har-ikkje-gitt-opp-lysekloster-samstundes-forebur-bustyraren-sal-av-eigedomen/550958",
+     "source": "os og fusa"
+    },
+    {
+     "title": "Strømbrudd i Alver",
+     "url": "https://www.bt.no/nyheter/direkte/i/BR649v/nyheter-direkte?pinnedEntry=343505",
+     "source": "Bergens Tidende"
+    },
+    {
+     "title": "Nyheter, Fotball | Anken er avvist. Lysekloster er konkurs.",
+     "url": "https://www.ba.no/anken-er-avvist-lysekloster-er-konkurs/s/80-8-157278",
+     "source": "Bergensavisen"
+    }
+   ]
+  },
+  {
+   "term": "hovedtrener",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Sport, Rosenborg | RBK kunne velge fra øverste hylle. Ville heller ha hyllevare",
+     "url": "https://www.t-a.no/rbk-kunne-velge-fra-overste-hylle-ville-heller-ha-hyllevare/o/80-116-74458",
+     "source": "Trønder-Avisa"
+    },
+    {
+     "title": "RBK-kapteinen innrømmer: – Så ikke den komme",
+     "url": "https://www.adressa.no/sport/fotball/i/8PBWqr/rbk-kapteinen-innroemmer-saa-ikke-den-komme",
+     "source": "adressa.no"
+    },
+    {
+     "title": "RBK, Fotball | Det er ingen enkel jobb han har tatt på seg",
+     "url": "https://www.nidaros.no/debatt-det-er-ingen-enkel-jobb-cleverley-har-tatt-pa-seg/o/80-113-69063",
+     "source": "Nidaros"
     }
    ]
   },
@@ -993,146 +1035,74 @@
    ]
   },
   {
-   "term": "arbeiderpartiet",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Lær forhandling av MDG",
-     "url": "https://www.dn.no/innlegg/lar-forhandling-av-mdg/2-1-2091387",
-     "source": "Dagens Næringsliv | DN"
-    },
-    {
-     "title": "Debatt, Politikk | Hvor lenge skal Arbeiderpartiet plage det norske folk?",
-     "url": "https://www.gd.no/hvor-lenge-skal-arbeiderpartiet-plage-det-norske-folk/o/80-18-94618",
-     "source": "Gudbrandsdølen Dagningen"
-    },
-    {
-     "title": "(+) Minerva avslører: Møtet ble avlyst før det begynte",
-     "url": "https://www.minerva.no/borgerlig-samarbeid-budsjettforhandlinger-fremskrittspartiet/minerva-avslorer-motet-ble-avlyst-for-det-begynte/527907",
-     "source": "Avisen Minerva"
-    }
-   ]
-  },
-  {
-   "term": "norovirus",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Norovirus in der Feiertagssaison: Symptome, Behandlung und Ansteckungsrisiken",
-     "url": "https://www.it-boltwise.de/norovirus-in-der-feiertagssaison-symptome-behandlung-und-ansteckungsrisiken.html",
-     "source": "it boltwise"
-    },
-    {
-     "title": "Norovirus nimmt in den USA zu, und diese Maßnahmen können Sie schützen.",
-     "url": "https://de.qz.com/ways-to-avoid-norovirus-and-care-for-yourself-if-you-get-sick",
-     "source": "de.qz.com"
-    },
-    {
-     "title": "Norovirus in St.Gallen: Pflegeheim passt Weihnachtsfest an",
-     "url": "https://www.bzbasel.ch/ostschweiz/ressort-ostschweiz/norovirus-in-stgallen-pflegeheim-passt-weihnachtsfest-an-ld.4288413",
-     "source": "bz Basel"
-    }
-   ]
-  },
-  {
-   "term": "service de police de la ville de montréal",
+   "term": "zelda movie",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Le budget du SPVM est-il trop gros?",
-     "url": "https://www.ledevoir.com/politique/montreal/1033913/budget-spvm-est-il-trop-gros",
-     "source": "Le Devoir"
+     "title": "The Legend of Zelda (Movie) Direct 12.22.2026",
+     "url": "https://www.nintendo.com/us/nintendo-direct/12-22-2026/",
+     "source": "Nintendo"
     },
     {
-     "title": "La mairesse de Montréal avait-elle raison?",
-     "url": "https://www.lequotidien.com/chroniques/mickael-bergeron/2026/12/16/martinez-ferrada-avait-elle-raison-A66ZPRWACJA4JOFTCAINJJOLEA/?cb_rec=djRfMl82XzBfMl8xXzBfMF8",
-     "source": "Le Quotidien"
+     "title": "'The Legend of Zelda' Officially Makes History With First Trailer for Live-Action Adaptation",
+     "url": "https://movieweb.com/the-legend-of-zelda-trailer/",
+     "source": "MovieWeb"
     },
     {
-     "title": "Budget 2027 | Les élus montréalais votent en faveur de la hausse de taxes de 6,5 %",
-     "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-12-16/budget-2027/les-elus-montrealais-votent-en-faveur-de-la-hausse-de-taxes-de-6-5.php",
-     "source": "La Presse"
+     "title": "Watch: The Legend Of Zelda Movie Direct - Live!",
+     "url": "https://www.nintendolife.com/news/2026/12/watch-the-legend-of-zelda-movie-direct-live",
+     "source": "Nintendo Life"
     }
    ]
   },
   {
-   "term": "spcx stock",
+   "term": "stokes",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-     "url": "https://www.bbc.com/news/articles/crlyy43184q7o",
+     "title": "Ben Stokes: Kolkata Knight Riders name ex-England international as captain",
+     "url": "https://www.bbc.com/sport/cricket/articles/c6p99rexd8kvo",
      "source": "BBC"
     },
     {
-     "title": "Elon Musk Just Gave Away $1.5 Billion of SpaceX Stock to Kids’ Trump Accounts",
-     "url": "https://www.theglobeandmail.com/investing/markets/stocks/GS/pressreleases/9392705/elon-musk-just-gave-away-15-billion-of-spacex-stock-to-kids-trump-accounts/",
-     "source": "The Globe and Mail"
+     "title": "Ben Stokes named KKR captain ahead of IPL 2027",
+     "url": "https://www.cricbuzz.com/cricket-news/141398/ben-stokes-named-kkr-captain-ahead-of-ipl-2027",
+     "source": "Cricbuzz"
     },
     {
-     "title": "Trump Announces New Trump Account Donations From Uber, Fannie Mae And Freddie Mac",
-     "url": "https://www.forbes.com/sites/saradorn/2026/12/21/trump-announces-new-trump-account-donations-from-uber-frannie-mae-and-freddie-mac/",
-     "source": "Forbes"
+     "title": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+     "url": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season",
+     "source": "Al Jazeera"
     }
    ]
   },
   {
-   "term": "austin aries",
+   "term": "manuel rocha",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Austin Aries Brings the Old School to MLW and The Opera Cup [Exclusive]",
-     "url": "https://www.si.com/fannation/wrestling/features/austin-aries-brings-the-old-school-to-mlw-and-the-opera-cup",
-     "source": "Sports Illustrated"
+     "title": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
+     "url": "https://apnews.com/article/miami-cuba-espionage-spying-state-department-666b19eddc030b37dfd6340548b527d5",
+     "source": "AP News"
     },
     {
-     "title": "Former WWE Superstar Announces Retirement At 48 After Giving Himself 7 More Years In The Ring",
-     "url": "https://sports.ndtv.com/us/wwe/former-wwe-superstar-announces-retirement-at-48-after-giving-himself-7-more-years-in-the-ring-12493629",
-     "source": "NDTV Sports"
+     "title": "Former US ambassador who spied for Cuba for decades to lose American citizenship",
+     "url": "https://www.foxnews.com/us/former-us-ambassador-who-spied-cuba-decades-lose-american-citizenship",
+     "source": "Fox News"
     },
     {
-     "title": "Austin Aries' retirement tour coming in 2033",
-     "url": "https://www.cagesideseats.com/post/d4w3DV2hU4Ju",
-     "source": "Cageside Seats"
-    }
-   ]
-  },
-  {
-   "term": "lockheed martin f-35 lightning ii",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "RSAF Rolls Out First F-35B Fighter Aircraft",
-     "url": "https://www.f35.com/f35/news-and-features/RSAF_Rolls_Out_First_F-35B_Fighter_Aircraft.html",
-     "source": "F35.com"
-    },
-    {
-     "title": "Singapore Rolls Out Its First F-35B Lightning II",
-     "url": "https://theaviationist.com/2026/12/19/singapore-rolls-out-its-first-f-35b-lightning-ii/",
-     "source": "The Aviationist"
-    },
-    {
-     "title": "First F-35B fighter for Singapore’s future fifth-gen fleet unveiled in Texas",
-     "url": "https://www.aerotime.aero/articles/first-f-35b-fighter-singapore-air-force-fifth-gen-fleet-lockheed-martin",
-     "source": "AeroTime"
+     "title": "Convicted Cuban Spy Agrees to Denaturalization of U.S. Citizenship",
+     "url": "https://floridianpress.com/2026/12/convicted-cuban-spy-agrees-to-denaturalization-of-u-s-citizenship/",
+     "source": "Floridian Press"
     }
    ]
   }
