@@ -1,8 +1,8 @@
-# Publish report 2026-12-21 20:12 UTC
+# Publish report 2026-12-22 13:47 UTC
 
 Published 0, rejected 1.
 
 ## Published
 
 ## Rejected
-- Jim Carrey's Margot Robbie Joke Resurfaces and Draws Backlash: rule 6, only 459 words of content (minimum 500)
+- Dacre Montgomery marries Liv Pollock at Sydney's Wylie's Baths: rule 6, a figure or quote has no source link in its paragraph: '- The couple have been together since 2017 and were engaged for three '

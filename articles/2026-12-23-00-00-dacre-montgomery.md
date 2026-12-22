@@ -5,7 +5,7 @@ seo_title: "Dacre Montgomery wedding: Inside the Sydney ocean pool vows"
 seo_description: "The Dacre Montgomery wedding took place at Wylie's Baths in Sydney. See the gowns, the officiant, the dolphins and what Liv Pollock said."
 focus_keyword: "Dacre Montgomery wedding"
 permalink: "dacre-montgomery-wedding"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-23 00:00"
 celebrity: "Dacre Montgomery"
@@ -23,6 +23,10 @@ sources:
   - "https://inshorts.com/en/news/-stranger-things--actor-dacre-montgomery-gets-married-1797934854000"
   - "https://www.mid-day.com/entertainment/hollywood-news/photo/inside-stranger-things-star-dacre-montgomery-and-liv-pollock-fairytale-wedding-114425"
 outlets_n: 6
+image: "images/2026-12-23-00-00-dacre-montgomery.webp"
+image_alt: "Dacre Montgomery: Dacre Montgomery"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/82924988@N05/28750167272\" rel=\"noopener\">iDominick</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/82924988@N05/28750167272\" rel=\"noopener\">Flickr</a> (cropped)"
+skip_reason: "publish gate rule 6: a figure or quote has no source link in its paragraph: '- The couple have been together since 2017 and were engaged for three '"
 ---
 
 **Quick summary**
