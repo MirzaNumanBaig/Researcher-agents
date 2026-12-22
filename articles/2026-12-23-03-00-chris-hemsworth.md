@@ -17,10 +17,12 @@ gap_items:
   - "What happens next: Subversion streams on Prime Video on 3 February | https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279"
   - "The star's own words on why he chose a grounded role and an Australian shoot | https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279"
   - "The star's own Instagram thank-you after the Avengers: Doomsday opening, placing Subversion right after his tenth turn as Thor | https://www.geo.tv/latest/696146-chris-hemsworth-reacts-to-avengers-doomsday-box-office-record"
+  - "Full supporting cast and the official synopsis released by Prime Video | https://www.upi.com/Entertainment_News/Movies/2026/12/22/subversion-chris-hemsworth-prime-video/1901797959868/"
 sources:
   - "https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279"
   - "https://www.thewrap.com/chris-hemsworth-amazon-mgm-subversion"
   - "https://www.geo.tv/latest/696146-chris-hemsworth-reacts-to-avengers-doomsday-box-office-record"
+  - "https://www.upi.com/Entertainment_News/Movies/2026/12/22/subversion-chris-hemsworth-prime-video/1901797959868/"
 outlets_n: 3
 image: "images/2026-12-23-03-00-chris-hemsworth.webp"
 image_alt: "Chris Hemsworth: Chris Hemsworth at a Q&A for Crime 101 in Los Angeles, California"
@@ -30,21 +32,21 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-23-03-00-ch
 wp_id: 5829
 wp_link: "https://moduscarry.com/chris-hemsworth-subversion/"
 wp_synced: publish
-updates: 1
-updated_at: 2026-12-22T20:14:46Z
-update_pending: 0
+updates: 2
+updated_at: 2026-12-22T23:48:59Z
+update_pending: 1
 embed_checked: 1
-seo_synced: 1
+
 ---
 
 **Quick summary**
 
 - [Entertainment Weekly](https://en.wikipedia.org/wiki/Entertainment_Weekly) published an exclusive first look at Subversion, a submarine thriller starring Chris Hemsworth, on 22 December ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)).
-- The film streams on Prime Video on 3 February, according to [EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279).
+- The film streams on Prime Video on 3 February, according to [EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279) and [UPI](https://www.upi.com/Entertainment_News/Movies/2026/12/22/subversion-chris-hemsworth-prime-video/1901797959868/).
 - Hemsworth plays Case Cameron, a former naval commander blackmailed into running contraband on a narco sub.
 - It was shot in Australia, which Hemsworth calls his favourite place to film.
 
-*Updated 22 December 2026: Hemsworth has also thanked fans on Instagram after the record opening of Avengers: Doomsday, his tenth outing as Thor ([Geo News](https://www.geo.tv/latest/696146-chris-hemsworth-reacts-to-avengers-doomsday-box-office-record)).*
+*Updated 22 December 2026: Prime Video has released an official synopsis and the full supporting cast, and Hemsworth has thanked fans on Instagram after the record opening of Avengers: Doomsday ([UPI](https://www.upi.com/Entertainment_News/Movies/2026/12/22/subversion-chris-hemsworth-prime-video/1901797959868/), [Geo News](https://www.geo.tv/latest/696146-chris-hemsworth-reacts-to-avengers-doomsday-box-office-record)).*
 
 [Chris Hemsworth](https://en.wikipedia.org/wiki/Chris_Hemsworth) is going under the surface for his next action film. The first look at Subversion, a submarine thriller from German director [Patrick Vollrath](https://en.wikipedia.org/wiki/Patrick_Vollrath), arrived on 22 December, and the film lands on Prime Video on 3 February, according to [Entertainment Weekly](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279).
 
@@ -55,6 +57,8 @@ So what is a Thor star doing in a cramped, sweaty sub?
 Hemsworth plays Case Cameron, described by the actor to EW as "a former naval commander who was at the top of his game before everything went wrong" ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)). Five years on, after a failed marriage and a stint running a party boat, Case is kidnapped and forced to move contraband on a narco sub, with his family held as leverage.
 
 Vollrath told EW that Case's daughter "keeps him going" and that Hemsworth makes him "a leader whose authority is being tested" ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)).
+
+Prime Video's official synopsis, quoted by [UPI](https://www.upi.com/Entertainment_News/Movies/2026/12/22/subversion-chris-hemsworth-prime-video/1901797959868/), says that "with enemies closing in on all sides" Case "must push his skills to the limit in a lethal underwater game of cat and mouse, fighting not just for his name, but for his family". The streamer shared the first-look photo and the 3 February date on Tuesday, per UPI.
 
 <!-- photo: Chris Hemsworth -->
 <figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/5340/7400860530_fa58324517_b.jpg" alt="Chris Hemsworth" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Hemsworth. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/7400860530" rel="noopener">Openverse</a></figcaption></figure>
@@ -81,11 +85,13 @@ He said he had played Thor "ten times" and called it "the highlight of my career
 
 <!-- photo: Lily James -->
 
+The wider ensemble, listed by [UPI](https://www.upi.com/Entertainment_News/Movies/2026/12/22/subversion-chris-hemsworth-prime-video/1901797959868/), includes [Joe Cole](https://en.wikipedia.org/wiki/Joe_Cole), [David Wenham](https://en.wikipedia.org/wiki/David_Wenham), Robert John Burke, [Simone Kessell](https://en.wikipedia.org/wiki/Simone_Kessell), [Damon Herriman](https://en.wikipedia.org/wiki/Damon_Herriman), [Alex Meraz](https://en.wikipedia.org/wiki/Alex_Meraz), Jimmy Gonzales, Saffron Deacon and [Teresa Palmer](https://en.wikipedia.org/wiki/Teresa_Palmer). Several of them are Australian or New Zealand screen veterans, which fits a local shoot.
+
 Stunt coordinator Kyle Gardiner, who worked with Hemsworth on Thor: Love and Thunder, returns for the action, per the same EW story.
 
 ## How the project came together
 
-The film was first reported on 30 April 2025 as an Amazon MGM deep-sea thriller, according to [TheWrap](https://www.thewrap.com/chris-hemsworth-amazon-mgm-subversion). Andrew Ferguson wrote the script and Lorenzo di Bonaventura produced. TheWrap noted that Vollrath earned an Oscar nomination for the short Everything Will Be Okay and made his feature debut with 7500.
+The film was first reported on 30 April 2025 as an Amazon MGM deep-sea thriller, according to [TheWrap](https://www.thewrap.com/chris-hemsworth-amazon-mgm-subversion). Andrew Ferguson wrote the script, which [UPI](https://www.upi.com/Entertainment_News/Movies/2026/12/22/subversion-chris-hemsworth-prime-video/1901797959868/) confirms, and Lorenzo di Bonaventura produced. TheWrap noted that Vollrath earned an Oscar nomination for the short Everything Will Be Okay and made his feature debut with 7500.
 
 Vollrath says the submarine interiors were harder to shoot than the water scenes because of limited camera angles, so he built the visuals around faces and conflicts ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)).
 
@@ -95,10 +101,11 @@ Hemsworth, who has increasingly weighed a local shoot when picking projects, say
 
 ## What happens next
 
-Subversion streams on Prime Video on 3 February, per [EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279). More on the actor's year is in our [Movies](https://moduscarry.com/category/movies/) section.
+Subversion streams on Prime Video on 3 February, per [EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279) and [UPI](https://www.upi.com/Entertainment_News/Movies/2026/12/22/subversion-chris-hemsworth-prime-video/1901797959868/). More on the actor's year is in our [Movies](https://moduscarry.com/category/movies/) section.
 
 ## Sources
 
 - [Entertainment Weekly: first look at Subversion](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)
 - [TheWrap: Chris Hemsworth to star in Amazon MGM deep-sea thriller Subversion](https://www.thewrap.com/chris-hemsworth-amazon-mgm-subversion)
 - [Geo News: Chris Hemsworth reacts to Avengers: Doomsday box office record](https://www.geo.tv/latest/696146-chris-hemsworth-reacts-to-avengers-doomsday-box-office-record)
+- [UPI: Chris Hemsworth thriller Subversion coming Feb. 3 to Prime Video](https://www.upi.com/Entertainment_News/Movies/2026/12/22/subversion-chris-hemsworth-prime-video/1901797959868/)
