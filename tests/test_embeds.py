@@ -85,3 +85,21 @@ class NamedSourceLinkTests(unittest.TestCase):
         body = "Intro [BuzzFeed](https://b.test/x).\n\nVariety says it made 90 million.\n"
         self.assertEqual(publish_gate.link_named_sources(body), body)
         self.assertEqual(len(publish_gate.unlinked_facts(body)), 1)
+
+
+class HandleNameTests(unittest.TestCase):
+    def test_linked_post_by_the_named_person_is_found(self):
+        page = '<p>Momsen posted <a href="https://www.instagram.com/p/DhOX7FRn71q/">this</a> as @taylormomsen.</p>'
+        hits = embeds.scan_all(page, set(), "Taylor Momsen shared a reel with Jim Carrey.")
+        self.assertEqual(hits[0]["url"], "https://www.instagram.com/p/DhOX7FRn71q/")
+
+    def test_linked_post_by_an_unnamed_account_is_refused(self):
+        page = '<a href="https://www.instagram.com/p/DhOX7FRn71q/">x</a> @grinchfanpage'
+        self.assertEqual(embeds.scan_all(page, set(), "Taylor Momsen shared a reel."), [])
+
+
+class UpdateCapTests(unittest.TestCase):
+    def test_no_cap_by_default(self):
+        import pending_briefs as pb
+        self.assertFalse(pb.update_cap_reached('updates: 9', {"max_per_article": 0}))
+        self.assertTrue(pb.update_cap_reached('updates: 3', {"max_per_article": 3}))

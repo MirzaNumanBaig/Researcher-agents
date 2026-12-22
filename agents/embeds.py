@@ -71,7 +71,27 @@ def scan_all(page, ok, body=""):
         who = (shared.group(1).strip() if shared else "") or next(iter(handles_in & ok), "")
         if handles_in & ok or (shared and _named(shared.group(1), body)):
             hits.append({"kind": "instagram", "url": f"https://www.instagram.com/{link.group(1)}/{link.group(2)}/", "who": who})
-    return hits
+    for m in re.finditer(r"https?://(?:www\.)?instagram\.com/(?:[A-Za-z0-9_.]+/)?(p|reel)/([A-Za-z0-9_-]{6,})", page):
+        # a post the outlet links or embeds by script: its account must appear right next to it and be the person's own (handle = a name the article uses)
+        near = page[max(0, m.start() - 600):m.end() + 600]
+        for h in re.findall(r"(?:@|instagram\.com/)([A-Za-z0-9_.]{3,30})\b", near):
+            if h.lower() in ("p", "reel", "explore", "accounts") or not (h.lower() in ok or _handle_is_named(h, body)):
+                continue
+            hits.append({"kind": "instagram", "url": f"https://www.instagram.com/{m.group(1)}/{m.group(2)}/", "who": "@" + h})
+            break
+    seen = set()
+    return [h for h in hits if not (h["url"] in seen or seen.add(h["url"]))]
+
+
+def _handle_is_named(handle, body):
+    """@taylormomsen is the person the article calls Taylor Momsen: the handle, letters only, equals a two- or three-word name in the article."""
+    key = re.sub(r"[^a-z]", "", handle.lower())
+    if len(key) < 6 or not body:
+        return False
+    for name in set(re.findall(r"\b[A-Z][a-z]+(?: [A-Z][a-z]+){1,2}\b", body)):
+        if re.sub(r"[^a-z]", "", name.lower()) == key and not NOT_OFFICIAL.search(name):
+            return True
+    return False
 
 
 def scan(page, ok):
