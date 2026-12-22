@@ -1,4 +1,4 @@
-"""body_photos: markers added when the writer put none, the featured photo is never repeated, Commons search fills a name the pool lacks."""
+"""body_photos: markers added when the writer put none, the featured photo is never repeated, the person's own Commons photos fill a gap, places never get a picture."""
 import sys
 import unittest
 from pathlib import Path
@@ -22,18 +22,19 @@ class BodyPhotoTests(unittest.TestCase):
 
     def test_featured_photo_not_repeated_and_two_different_photos(self):
         sheet = {"Zed Star": {"photos": [PH("https://x.test/featured"), PH("https://x.test/p2"), PH("https://x.test/p3")]}}
-        new, missing = bp.fill(bp.add_markers(ART), sheet, set())
+        new, missing = bp.fill(bp.add_markers(ART), sheet, set(), {})
         self.assertNotIn('src="https://x.test/featured"', new)
         self.assertIn("x.test/p2", new)
         self.assertIn("x.test/p3", new)
         self.assertEqual(missing, [])
 
-    def test_commons_search_when_pool_has_nothing(self):
-        with mock.patch.object(bp, "search_commons", return_value=[PH("https://c.test/place")]) as s:
-            new, missing = bp.fill(ART.replace("## One\n", "## One\n\n<!-- photo: Some Pool -->\n"), {}, set())
-        s.assert_called_with("Some Pool")
-        self.assertIn("c.test/place", new)
-
+    def test_person_photos_when_pool_has_nothing_and_places_stay_empty(self):
+        with mock.patch.object(bp, "person_photos", return_value=[PH("https://c.test/zed")]) as s:
+            text = ART.replace("## One\n", "## One\n\n<!-- photo: Zed Star -->\n").replace("## Two\n", "## Two\n\n<!-- photo: Some Pool -->\n")
+            new, missing = bp.fill(text, {}, set(), {"profiles": {"Zed Star": {"photo_credit": "https://commons.wikimedia.org/wiki/File:Zed.jpg"}}})
+        s.assert_called_once_with("Zed Star", {"photo_credit": "https://commons.wikimedia.org/wiki/File:Zed.jpg"})
+        self.assertIn("c.test/zed", new)
+        self.assertIn("<!-- photo: Some Pool -->\n\nText", new)  # a place gets no picture
 
 if __name__ == "__main__":
     unittest.main()

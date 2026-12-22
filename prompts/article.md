@@ -47,9 +47,10 @@ to the source of that figure or quote (the publisher checks this and refuses the
 and it holds even when the outlet was named or linked earlier: "says People" or "the same report said" without a link fails.
 
 ## Pictures in the body (required: every post needs at least one besides the featured image)
-Under 2 different `##` headings, put a line `<!-- photo: Name -->` on its own (blank line before and after). Name either a person the section
-is about (exact name from the brief or `config.json` celebrities) or a real place, venue or landmark the section names (e.g. `Wylie's Baths`,
-`Royal Albert Hall`). The publisher puts a credited free-licence photo there (Wikimedia Commons or Flickr CC); a post with no body picture is not published.
+Under 2 different `##` headings, put a line `<!-- photo: Full Name -->` on its own (blank line before and after) for a PERSON the article is
+about: the brief's celebrity, or another tracked person in `config.json` celebrities who is in that section. Never a place, venue, film or
+object. The publisher puts a credited free-licence photo of that person there (Wikimedia Commons or Flickr CC), or the person's own official
+post; a post with no body picture of its people is not published.
 Never add other images, agency photos (Getty, Shutterstock, AP, Reuters) or pictures copied from news sites.
 
 ## If the article file already exists with `status: rewrite`
