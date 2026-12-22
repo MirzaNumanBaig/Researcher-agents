@@ -32,6 +32,8 @@ wp_id: 5812
 wp_link: "https://moduscarry.com/dacre-montgomery-wedding/"
 wp_synced: publish
 seo_synced: 1
+update_pending: 0
+embed_checked: 1
 ---
 
 **Quick summary**
@@ -46,6 +48,7 @@ The Dacre Montgomery wedding has happened in Sydney. The Stranger Things actor, 
 ## Why Wylie's Baths?
 
 <!-- photo: Wylie's Baths -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Wylie%27s_Baths_1.jpg/1280px-Wylie%27s_Baths_1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Wylie&#x27;s Baths" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Wylie&#x27;s Baths. Photo: <a href="https://unsplash.com/@ikasalovic" rel="noopener">Igor Kasalovic ikasalovic</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener">CC0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Wylie%27s_Baths_1.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The answer is personal. Pollock told Vogue Australia, as quoted by [Film-News](https://www.film-news.co.uk/news/UK/131215/Dacre-Montgomery-marries-Liv-Pollock-in-Sydney), that the couple swim there most days and that it is one of their favourite spots.
 
