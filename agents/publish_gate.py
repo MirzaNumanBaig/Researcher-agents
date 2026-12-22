@@ -211,6 +211,17 @@ def add_to_log(entry, path=None):
 
 # ---------- the gate ----------
 
+def count_embeds(value):
+    """The article's `embed` field holds one official post (older articles) or a list of them."""
+    try:
+        value = json.loads(value) if isinstance(value, str) and value else value
+    except ValueError:
+        return 0
+    if isinstance(value, dict):
+        return 1
+    return len([e for e in value or [] if isinstance(e, dict)])
+
+
 class Gate:
     def __init__(self, site, cfg, log, now=None, log_path=None):
         g = {**DEFAULTS, **cfg.get("gate", {})}
@@ -351,7 +362,7 @@ class Gate:
             r = same_story(st, sc)
             if r:
                 return Decision(False, 3, f"the site already has '{sc['title']}' (#{p['id']}, {p.get('status')}): {r}", True)
-        n_img = len(re.findall(r"<figure\b", post["body"])) + (1 if post.get("embed") else 0)
+        n_img = len(re.findall(r"<figure\b", post["body"])) + count_embeds(post.get("embed"))
         if n_img < self.g["min_body_images"]:
             return Decision(False, 9, f"{n_img} picture(s) in the body besides the featured image (minimum {self.g['min_body_images']}): no credited free photo or official embed found", True)
         why = self.outside_slot()

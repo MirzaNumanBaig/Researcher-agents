@@ -33,6 +33,7 @@ wp_link: "https://moduscarry.com/dacre-montgomery-wedding/"
 wp_synced: publish
 seo_synced: 1
 embed_checked: 1
+embed: "[{\"kind\": \"instagram\", \"url\": \"https://www.instagram.com/p/DhPRKKrGZxd/\", \"who\": \"Liv Pollock\"}, {\"kind\": \"instagram\", \"url\": \"https://www.instagram.com/p/DhPOvdPknwg/\", \"who\": \"Vogue Australia\"}]"
 update_pending: 0
 ---
 

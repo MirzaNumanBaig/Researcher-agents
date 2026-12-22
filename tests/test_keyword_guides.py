@@ -25,9 +25,9 @@ def test_keyword_check_needs_outline_and_body():
 def test_body_photos_fill_once_and_skip_featured_photo():
     sheet = {"Ann Lee": {"photos": [{"file": "File:1.jpg", "thumb": "https://x/1.jpg", "url": "https://x/1o.jpg", "page": "https://c/1", "license": "CC BY 4.0", "author": "Pat"},
                                     {"file": "File:2.jpg", "thumb": "https://x/2.jpg", "url": "https://x/2o.jpg", "page": "https://c/2", "license": "CC0", "author": "Sam"}]}}
-    text = '---\ncelebrity: "Ann Lee"\n---\n\n### Ann Lee\n<!-- photo: Ann Lee -->\n\n### Bo\n<!-- photo: Bo Zed -->\n'
+    text = '---\ncelebrity: "Ann Lee"\nimage_credit: "Photo: <a href=\\"https://c/1\\">Pat</a>"\n---\n\n### Ann Lee\n<!-- photo: Ann Lee -->\n\n### Bo\n<!-- photo: Bo Zed -->\n'
     new, missing = body_photos.fill(text, sheet, set())
-    assert 'src="https://x/2.jpg"' in new and "Sam" in new and missing == ["Bo Zed"]  # featured person gets their second photo
+    assert 'src="https://x/2.jpg"' in new and "Sam" in new and missing == []  # featured photo skipped; Bo Zed is not a tracked person, so no photo is looked for
     assert body_photos.fill(new, sheet, set())[0] == new  # already filled: unchanged
-    new2, _ = body_photos.fill(text, sheet, {"File:2.jpg"})
+    new2, _ = body_photos.fill(text.replace(text.split("\n")[2] + "\n", ""), sheet, {"File:2.jpg"})  # no featured credit
     assert 'src="https://x/1.jpg"' in new2  # blocklist honoured
