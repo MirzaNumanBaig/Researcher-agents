@@ -1,8 +1,8 @@
-# Publish report 2026-12-22 13:59 UTC
+# Publish report 2026-12-22 14:32 UTC
 
-Published 1, rejected 0.
+Published 0, rejected 1.
 
 ## Published
-- Dacre Montgomery marries Liv Pollock at Sydney's Wylie's Baths (WordPress #5812)
 
 ## Rejected
+- Ian McKellen's 'You are Aragorn' whisper to Jamie Dornan: rule 6, a figure or quote has no source link in its paragraph: '- McKellen, 87, was already in Gandalf's beard and hat, according to t'
