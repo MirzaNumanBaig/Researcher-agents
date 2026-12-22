@@ -3,7 +3,7 @@
     {
       "id": 1103,
       "name": "Actors",
-      "count": 32,
+      "count": 33,
       "link": "https://moduscarry.com/category/celebrity-profiles/actors/"
     },
     {
@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1803,
+      "count": 1804,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -694,6 +694,17 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Dacre Montgomery marries Liv Pollock at Sydney’s Wylie’s Baths",
+      "link": "https://moduscarry.com/dacre-montgomery-wedding/",
+      "categories": [
+        1103,
+        31
+      ],
+      "tags": [
+        1115
+      ]
+    },
     {
       "title": "Stallone says his mother may have wished him dead after Rocky",
       "link": "https://moduscarry.com/sylvester-stallone-mother/",
@@ -1952,21 +1963,6 @@
         27
       ],
       "tags": []
-    },
-    {
-      "title": "15 Highest Paid Male Actors in 2026 and the Deals That Made Them Millions, Plus the Star Whose Pay Nearly Doubled in a Year",
-      "link": "https://moduscarry.com/highest-paid-male-actors/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        658,
-        362,
-        280,
-        299,
-        810
-      ]
     }
   ]
 }
