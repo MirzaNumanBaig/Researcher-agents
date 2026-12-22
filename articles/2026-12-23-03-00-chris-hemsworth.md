@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Subversion: First Look at the Sub Thriller"
 seo_description: "Chris Hemsworth Subversion gets its first look: a grounded submarine thriller shot in Australia, streaming on Prime Video from 3 February."
 focus_keyword: "Chris Hemsworth Subversion"
 permalink: "chris-hemsworth-subversion"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-23 03:00"
 celebrity: "Chris Hemsworth"
@@ -20,6 +20,15 @@ sources:
   - "https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279"
   - "https://www.thewrap.com/chris-hemsworth-amazon-mgm-subversion"
 outlets_n: 1
+image: "images/2026-12-23-03-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth at a Q&A for Crime 101 in Los Angeles, California"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Kevin Paul</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5828
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-23-03-00-chris-hemsworth-768x432.webp"
+wp_id: 5829
+wp_link: "https://moduscarry.com/chris-hemsworth-subversion/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
@@ -40,6 +49,7 @@ Hemsworth plays Case Cameron, described by the actor to EW as "a former naval co
 Vollrath told EW that Case's daughter "keeps him going" and that Hemsworth makes him "a leader whose authority is being tested" ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)).
 
 <!-- photo: Chris Hemsworth -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/5340/7400860530_fa58324517_b.jpg" alt="Chris Hemsworth" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Hemsworth. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/7400860530" rel="noopener">Openverse</a></figcaption></figure>
 
 ## Why Hemsworth wanted something grounded
 
@@ -47,7 +57,7 @@ The Avengers: Doomsday actor says the appeal was distance from his blockbusters.
 
 He was sold after seeing previsualised action sequences, including one with him "running alongside the submarine" and "dragged underwater". He also leaned on a lifetime in the surf: "I've had my boat license, I've spent most of my life in the ocean," he said ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)).
 
-The practical sets did some of the acting for him. The hardest part was "the heat and the sweat inside the sub", but that "made it real", he told EW: "You don't have to fake being claustrophobic when you're stuck in one."
+The practical sets did some of the acting for him. The hardest part was "the heat and the sweat inside the sub", but that "made it real", he told [EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279): "You don't have to fake being claustrophobic when you're stuck in one."
 
 Fans of his earlier work can find more in [our Chris Hemsworth coverage](https://moduscarry.com/tag/chris-hemsworth/), including [his Rush role](https://moduscarry.com/chris-hemsworth-rush-hesketh/).
 
