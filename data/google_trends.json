@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-22T19:33:03+00:00",
+ "updated": "2026-12-22T20:12:49+00:00",
  "terms": [
+  {
+   "term": "weather",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 50000,
+   "news": [
+    {
+     "title": "Catastrophic fire warnings as heatwave sweeps across south-east Australia",
+     "url": "https://www.abc.net.au/news/2026-12-22/national-weather-wrap-high-fire-danger-south-east-heatwave/107525070",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "Cool change expected after fires in southern states",
+     "url": "https://www.canberratimes.com.au/story/9413420/cool-change-expected-after-fires-in-southern-states/",
+     "source": "The Canberra Times"
+    },
+    {
+     "title": "Bushfires continue to burn across southern Australia after power cut to thousands",
+     "url": "https://www.nine.com.au/australia-news/sa/fire-heatwave-warnings-australia-20261222-p61o9q.html",
+     "source": "Nine.com.au"
+    }
+   ]
+  },
   {
    "term": "microsoft xbox outages",
    "countries": [
@@ -19,105 +43,57 @@
      "source": "The Verge"
     },
     {
-     "title": "Xbox CTO Explains What Caused The December 22nd Server Outage",
-     "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage",
-     "source": "Pure Xbox"
+     "title": "Xbox Says Most Players Can Now Sign In After ‘Major Outage’",
+     "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/22/xbox-live-down-in-major-outage/",
+     "source": "Forbes"
     }
    ]
   },
   {
-   "term": "woolworths billion dollar cyber loss",
+   "term": "trade agreement",
    "countries": [
-    "Australia"
+    "Canada"
    ],
    "traffic": 5000,
    "news": [
     {
-     "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
-     "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
-     "source": "NPR"
+     "title": "Non-U.S. exports soar as Canada works to diversify its global trade ties",
+     "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/canada-exports-to-non-us-countries-soar-following-efforts-to-diversify-global-trade/",
+     "source": "CTV News"
     },
     {
-     "title": "Woolworths Lost Revenue to Soar Past A$1 Billion After Hack",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-22/woolworths-lost-revenue-seen-soaring-past-a-1-billion-after-hack",
-     "source": "Bloomberg.com"
+     "title": "Canada diversifies trade in tariff-free sectors, while manufacturers struggle",
+     "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/22/canada-diversifies-trade-in-tariff-free-sectors-while-manufacturers-struggle/",
+     "source": "BNN Bloomberg"
     },
     {
-     "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
-     "url": "https://www.reuters.com/world/asia-pacific/australias-albanese-vows-protect-supply-chains-amid-wave-cyberattacks-2026-12-22/",
-     "source": "Reuters"
+     "title": "Opinion: Carney goes around the world signing trade deals. But that’s not enough",
+     "url": "https://www.theglobeandmail.com/business/commentary/article-carney-goes-around-the-world-signing-trade-deals-but-thats-not-enough/",
+     "source": "The Globe and Mail"
     }
    ]
   },
   {
-   "term": "marselisborg slot",
+   "term": "konge",
    "countries": [
-    "Denmark"
-   ],
-   "traffic": 5000,
-   "news": [
-    {
-     "title": "Kongehuset har ændret planer for juleturen",
-     "url": "https://www.dr.dk/nyheder/indland/kongehuset-har-aendret-planer-juleturen",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Kongefamilien ændrer juleplanerne | Danmark | Indland | Samfund",
-     "url": "https://www.berlingske.dk/danmark/kongefamilien-aendrer-juleplanerne?gaa_at=eafs&gaa_n=AWgc1eO3AfXqkvHXPUSsnEMsxAXug_Miny4ahYCSw6PFcTAui-_vqjHQUk8Z&gaa_ts=6b2ad2b4&gaa_sig=RCjEF2M1ga1VNZ5ulzK76BNsdrV3sPcWfaObwdE9Kkej-M8prGUDwIMfyofY4AgMpsskd2kCkDt0xRu0JKMwSg%3D%3D",
-     "source": "Berlingske"
-    },
-    {
-     "title": "I dag indtager kongen Aarhus",
-     "url": "https://stiften.dk/samfund/i-dag-indtager-kongen-aarhus",
-     "source": "Århus Stiftstidende"
-    }
-   ]
-  },
-  {
-   "term": "darts tonight",
-   "countries": [
-    "UK"
+    "Norway"
    ],
    "traffic": 2000,
    "news": [
     {
-     "title": "World Darts Championship live updates: Stephen Bunting, Michael Smith, Gian van Veen and Ross Smith all in second-round action at Alexandra Palace",
-     "url": "https://www.skysports.com/darts/live-blog/13626451/world-darts-championship-live-updates-stephen-bunting-michael-smith-gian-van-veen-and-ross-smith-all-in-second-round-action-at-alexandra-palace",
-     "source": "Sky Sports"
+     "title": "Kong Haakon om dronning Mette-Marit: Var redd for å miste henne",
+     "url": "https://www.nrk.no/artikkel/kong-haakon-om-dronning-mette-marit-var-redd-for-a-miste-henne-1536009",
+     "source": "NRK"
     },
     {
-     "title": "PDC World Darts Championship 2027: Predictions, betting tips, acca, order of play and TV time for Tuesday December 22",
-     "url": "https://www.sportinglife.com/darts/news/pdc-world-darts-championship-2027-predictions-betting-tips-acca-order-of-play-and-tv-time-for-tuesday-december-22/236184",
-     "source": "Sporting Life"
+     "title": "Et dramatisk år for kongefamilien",
+     "url": "https://www.dagsavisen.no/nyheter/et-dramatisk-ar-for-kongefamilien/10689077",
+     "source": "Dagsavisen"
     },
     {
-     "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
-     "url": "https://www.pdc.tv/news/2026/december/22/2026-27-paddy-power-world-darts-championship---day-12-latest/",
-     "source": "PDC"
-    }
-   ]
-  },
-  {
-   "term": "man utd mauricio pochettino news",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Mauricio Pochettino's switch to a back three: Could tactical tweak keep Man Utd in Premier League?",
-     "url": "https://www.skysports.com/football/news/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
-     "source": "Sky Sports"
-    },
-    {
-     "title": "Mauricio Pochettino says he didn’t change system at half-time vs Arsenal. So what was different? - The Athletic",
-     "url": "https://www.nytimes.com/athletic/7880614/2026/12/21/manchester-united-system-pochettino-arsenal-premier-league/",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Mauricio Pochettino’s initial tactics didn’t work against Arsenal, Bruno Fernandes helped correct them, highlighting power dynamics in the Manchester United dressing room and the importance of style over form",
-     "url": "https://www.fourfourtwo.com/person/coaches-managers/mauricio-pochettinos-initial-tactics-didnt-work-against-arsenal-bruno-fernandes-helped-correct-them-highlighting-power-dynamics-in-the-manchester-united-dressing-room-and-the-importance-of-style-over-form",
-     "source": "FourFourTwo"
+     "title": "Fryktet å miste kona",
+     "url": "https://www.dagbladet.no/kjendis/fryktet-a-miste-kona/85586722",
+     "source": "Dagbladet"
     }
    ]
   },
@@ -146,146 +122,51 @@
    ]
   },
   {
-   "term": "sam kerr",
+   "term": "inter vs lazio",
+   "countries": [
+    "Australia",
+    "Canada"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Eto'o spirit! Lautaro channels Inter legend's winning motto ahead of blockbuster Lazio final",
+     "url": "https://www.goal.com/en-au/news/lautaro-martinez-samuel-etoo-inter-lazio-supercoppa-italiana/bltb4957b5bf8d70812",
+     "source": "Goal.com"
+    },
+    {
+     "title": "Internazionale vs Lazio - Prediction, where to watch, kick-off time and line-ups 22-12-2026",
+     "url": "https://onefootball.com/en/betting/predictions/internazionale-vs-lazio-22-12-2026",
+     "source": "OneFootball"
+    },
+    {
+     "title": "Licensable picture: SOCCER - Super Cup - Inter - FC Internazionale vs. SS Lazio",
+     "url": "https://www.reutersconnect.com/item/soccer-super-cup-inter-fc-internazionale-vs-ss-lazio/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDSDZHSlg",
+     "source": "Reuters Connect"
+    }
+   ]
+  },
+  {
+   "term": "tax",
    "countries": [
     "Australia"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "Sam Kerr transfer: Chelsea's record scorer returns on permanent deal",
-     "url": "https://www.bbc.com/sport/football/articles/c63rrl4p4zlyo",
-     "source": "BBC"
+     "title": "Rules for Tax Refund on First Croatian Property Change Today",
+     "url": "https://total-croatia-news.com/news/tax-refund-croatian-property/",
+     "source": "Total Croatia"
     },
     {
-     "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
-     "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
-     "source": "The Guardian"
+     "title": "Buying your first home in Croatia? New tax refund rules now apply",
+     "url": "https://www.croatiaweek.com/croatia-first-home-tax-refund-new-rules-2/",
+     "source": "Croatia Week"
     },
     {
-     "title": "Sam Kerr: Chelsea's joint-record women's goalscorer rejoins on three-and-a-half-year deal",
-     "url": "https://www.skysports.com/football/news/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
-     "source": "Sky Sports"
-    }
-   ]
-  },
-  {
-   "term": "sam neill",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
-     "url": "https://www.bbc.com/news/articles/cx5yy8ep0plpo",
-     "source": "BBC"
-    },
-    {
-     "title": "First trailer for The Legend of Zelda movie released",
-     "url": "https://www.theguardian.com/games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released",
-     "source": "The Guardian"
-    },
-    {
-     "title": "The Legend Of Zelda Nintendo Direct Is Happening Tonight And Here's All The Aussie Times",
-     "url": "https://press-start.com.au/news/nintendo/2026/12/22/the-legend-of-zelda-nintendo-direct-is-happening-tonight-and-heres-all-the-aussie-times/",
-     "source": "Press Start Australia"
-    }
-   ]
-  },
-  {
-   "term": "raymond van barneveld",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "De band tussen 'Barney' en Van Duijvenbode: 'Dirk zat met mijn shirt in de zaal'",
-     "url": "https://www.nu.nl/darts/6420593/de-band-tussen-barney-en-van-duijvenbode-dirk-zat-met-mijn-shirt-in-de-zaal.html",
-     "source": "NU"
-    },
-    {
-     "title": "LIVE WK darten | Ally Pally maakt zich op voor Nederlands onderonsje tussen Van Duijvenbode en Van Barneveld",
-     "url": "https://www.telegraaf.nl/sport/darts/live-wk-darten-ally-pally-maakt-zich-op-voor-nederlands-onderonsje-tussen-van-duijvenbode-en-van-barneveld/166454487.html",
-     "source": "De Telegraaf"
-    },
-    {
-     "title": "Darter Stef Kosters uit Enter op podium van Ally Pally: ‘Goede hoop dat ik er weer een keer sta’",
-     "url": "https://www.1twente.nl/artikel/6490624/darter-stef-kosters-uit-enter-op-podium-van-ally-pally-goede-hoop-dat-ik-er-weer-een-keer-sta",
-     "source": "1Twente"
-    }
-   ]
-  },
-  {
-   "term": "rockstar games gta vi",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Your Spoiler-Free Guide to Uncovering All of GTA 6's Weirdest Mysteries",
-     "url": "https://lifehacker.com/entertainment/how-to-uncover-gta-6s-weirdest-paranormal-mysteries",
-     "source": "Lifehacker"
-    },
-    {
-     "title": "GTA 6 Secrets and Easter Eggs: Where to Look for Leonida’s Strangest Finds",
-     "url": "https://influxmagazine.com/gta-6-secrets-and-easter-eggs-where-to-look-for-leonidas-strangest-finds/",
-     "source": "INFLUX Magazine"
-    },
-    {
-     "title": "8 GTA 6 Tips and Tricks for Cars, Combat, and Robberies",
-     "url": "https://www.mmoexp.com/News/8-gta-6-tips-and-tricks-for-cars-combat-and-robberies.html",
-     "source": "MMOexp"
-    }
-   ]
-  },
-  {
-   "term": "mette-marit av norge",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Julefoto uten dronning Mette-Marit",
-     "url": "https://www.vg.no/rampelys/i/nLwlaQ/en-annerledes-jul-for-kongefamilien",
-     "source": "VG"
-    },
-    {
-     "title": "Kongefamilien, Asker kirke | Sperrer av før kongelig julebesøk: – Veldig hyggelig at de kommer",
-     "url": "https://www.budstikka.no/sperrer-av-for-kongelig-julebesok-veldig-hyggelig-at-de-kommer/s/80-55-86380",
-     "source": "Budstikka"
-    },
-    {
-     "title": "Kongefamilien bryter juletradisjonen: – Ikke overraskende",
-     "url": "https://www.tv2.no/underholdning/kongefamilien-bryter-juletradisjonen-ikke-overraskende/19558299/",
-     "source": "TV 2"
-    }
-   ]
-  },
-  {
-   "term": "konge",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Kong Haakon om dronning Mette-Marit: Var redd for å miste henne",
-     "url": "https://www.nrk.no/artikkel/kong-haakon-om-dronning-mette-marit-var-redd-for-a-miste-henne-1536009",
-     "source": "NRK"
-    },
-    {
-     "title": "NRK: Kong Haakon var redd for å miste dronning Mette-Marit",
-     "url": "https://www.vg.no/rampelys/i/Pvy24R/kongen-forteller-om-mette-marits-sykdom",
-     "source": "VG"
-    },
-    {
-     "title": "Et dramatisk år for kongefamilien",
-     "url": "https://www.dagsavisen.no/nyheter/et-dramatisk-ar-for-kongefamilien/10689077",
-     "source": "Dagsavisen"
+     "title": "Croatia changes first-home tax refund rules from 22 December: What buyers need to know",
+     "url": "https://www.croatiaweek.com/croatia-first-home-tax-refund-new-rules/",
+     "source": "Croatia Week"
     }
    ]
   },
@@ -298,7 +179,7 @@
    "news": [
     {
      "title": "Landsholdsspiller forlovet med Jysk-arving: God for seks milliarder | Fodbold | Sport",
-     "url": "https://www.bt.dk/fodbold/landsholdsspiller-forlovet-med-jysk-arving-god-for-seks-milliarder?gaa_at=eafs&gaa_n=AWgc1eNoOWclOTE76ZZGKZYAYiQdP09daQw5nv1rq12qg55HmPzYRVgIM19I&gaa_ts=6b2ad3f2&gaa_sig=QSZHPjC1jx5LainP5gupDFNXImAG0Zn7gmozSLsrMdrs2FOw0PKDHVOmnHgyuByXMYnnj4Z8U7tfpjUJ55HN6g%3D%3D",
+     "url": "https://www.bt.dk/fodbold/landsholdsspiller-forlovet-med-jysk-arving-god-for-seks-milliarder?gaa_at=eafs&gaa_n=AWgc1eNpfOvpgojaVknzfJiiiZ7_NbpIMPIYfB3CB0dBRtPUfYKdonMOHlwm&gaa_ts=6b2add44&gaa_sig=fm9XSiTe1rp0arIii_gDxxqBdu0l7ocvRR8PDyKPTY82qwMppeQZTph_1_MqXWhHWD88_LFpXAUEd8xspl83Rw%3D%3D",
      "source": "B.T."
     },
     {
@@ -314,75 +195,138 @@
    ]
   },
   {
-   "term": "connor mcdavid",
+   "term": "spacex",
    "countries": [
-    "Canada"
+    "Australia",
+    "Norway"
    ],
-   "traffic": 1000,
+   "traffic": 500,
    "news": [
     {
-     "title": "Connor McDavid and wife Lauren announce they're expecting first child",
-     "url": "https://www.sportsnet.ca/nhl/article/connor-mcdavid-and-wife-lauren-announce-theyre-expecting-first-child/",
-     "source": "Sportsnet.ca"
+     "title": "SpaceX Starship Flight 16 live updates: TOWER CATCH! Starship landing nails 'holy grail of rocketry'",
+     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+     "source": "Space"
     },
     {
-     "title": "Edmonton Oilers captain Connor McDavid to become a McDaddy",
-     "url": "https://edmontonjournal.com/sports/edmonton-oilers-connor-mcdavid-lauren-kyle-pregnant-child/",
-     "source": "Edmonton Journal"
+     "title": "SpaceX recovers Starship’s booster and rocket for the first time in test flight",
+     "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+     "source": "CNBC"
     },
     {
-     "title": "Connor McDavid and his wife Lauren are having a baby",
-     "url": "https://dailyhive.com/edmonton/mcdavid-wife-lauren-having-baby",
-     "source": "Daily Hive"
+     "title": "SpaceX successfully catches booster after Starship rocket launch",
+     "url": "https://www.bbc.com/news/videos/cqg77970yn5lo",
+     "source": "BBC"
     }
    ]
   },
   {
-   "term": "theft",
+   "term": "날씨",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "동지 아침 전국 대부분 영하권…낮에 추위 다소 누그러져",
+     "url": "https://www.yna.co.kr/view/AKR20261222028300530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "눈은 안 오고 북극이 온다…성탄절 오후부터 올겨울 최강 한파",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=60989",
+     "source": "주간조선"
+    },
+    {
+     "title": "[날씨/XR] 내일 초미세먼지 나쁨…성탄절 찬 바람에 해소",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905375",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "term": "nasdaq",
    "countries": [
     "UK"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Olympic cyclist 'heartbroken' after medals theft in Cambridge",
-     "url": "https://www.bbc.co.uk/news/articles/cqlyylgnr54xo",
-     "source": "BBC"
+     "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, FMC & more",
+     "url": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
+     "source": "CNBC"
     },
     {
-     "title": "Irish Olympian ‘heartbroken’ after medals stolen from her car in Cambridge",
-     "url": "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge",
-     "source": "The Guardian"
+     "title": "US tech stocks slide after AI chip export crackdown",
+     "url": "https://www.telegraph.co.uk/business/2026/12/22/us-tech-stocks-slide-after-ai-chip-export-crackdown/",
+     "source": "The Telegraph"
     },
     {
-     "title": "‘Heartbroken’ Olympic cyclist Alice Sharpe appeals for return of medals after car break-in",
-     "url": "https://www.irishtimes.com/crime-law/2026/12/22/heartbroken-olympic-cyclist-alice-sharpe-appeals-for-return-of-medals-after-car-break-in/",
-     "source": "The Irish Times"
+     "title": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+     "source": "Bloomberg.com"
     }
    ]
   },
   {
-   "term": "maradona",
+   "term": "rachel duffy",
    "countries": [
-    "Norway",
+    "UK"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "What Nine Kids Taught Rachel Campos-Duffy About Motherhood",
+     "url": "https://www.eviemagazine.com/post/what-nine-kids-taught-rachel-campos-duffy-about-motherhood",
+     "source": "Evie Magazine"
+    }
+   ]
+  },
+  {
+   "term": "inter - lazio",
+   "countries": [
+    "UK",
     "Denmark"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "La Justicia argentina condena a penas de hasta 10 años al equipo médico de Maradona por homicidio",
-     "url": "https://elpais.com/argentina/2026-12-22/la-justicia-argentina-condena-a-penas-de-hasta-10-anos-al-equipo-medico-de-maradona-por-homicidio.html",
-     "source": "EL PAÍS"
+     "title": "LIVE Alle 21 Inter-Lazio: Chivu con la ThuLa, Frattesi e Taylor dal 1'",
+     "url": "https://www.gazzetta.it/Calcio/Serie-A/Inter/22-12-2026/inter-lazio-supercoppa-italiana-live-risultato-diretta.shtml",
+     "source": "La Gazzetta dello Sport"
     },
     {
-     "title": "El médico personal de Maradona fue condenado a 10 años de prisión 👉 https://bbc.in/4lqlG91",
-     "url": "https://www.facebook.com/BBCnewsMundo/photos/el-m%C3%A9dico-personal-de-maradona-fue-condenado-a-10-a%C3%B1os-de-prisi%C3%B3n/1725106502310996/",
-     "source": "Facebook"
+     "title": "Supercoppa Italiana, Inter-Lazio: le formazioni ufficiali",
+     "url": "https://www.fantacalcio.it/news/calcio-italia/22_12_2026/supercoppa-italiana-inter-lazio-le-formazioni-ufficiali-502376",
+     "source": "Fantacalcio"
     },
     {
-     "title": "Fanáticos a las puertas de los tribunales a la espera del veredicto del juicio Maradona",
-     "url": "https://www.beinsports.com/es-us/football/articles/fan%C3%A1ticos-a-las-puertas-de-los-tribunales-a-la-espera-del-veredicto-del-juicio-maradona-2026-12-22",
-     "source": "beIN SPORTS"
+     "title": "Inter - Lazio Supercoppa italiana 2026",
+     "url": "https://www.repubblica.it/sport/dirette/calcio/supercoppa-italiana-2026/diretta-inter-lazio-g2697382/",
+     "source": "la Repubblica"
+    }
+   ]
+  },
+  {
+   "term": "tottenham hotspur fc",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Tottenham beat Man United to major off-field signing days before January transfer window opens",
+     "url": "https://talksport.com/football/4783022/tottenham-man-utd-major-signing-january-transfer-window/",
+     "source": "talkSPORT"
+    },
+    {
+     "title": "Man United sporting director 'favourite' named by top source",
+     "url": "https://www.footballinsider247.com/manchester-united/finance/man-united-sporting-director-favourite-named-by-top-source",
+     "source": "Football Insider"
+    },
+    {
+     "title": "Could former BVB chief Sebastian Kehl save Manchester United?",
+     "url": "https://www.goal.com/en/news/nine-months-after-shock-bvb-exit-sebastian-kehl-reportedly-in-line-for-job-at-global-giant/bltd810f84e308cc5ba",
+     "source": "Goal.com"
     }
    ]
   },
@@ -399,288 +343,182 @@
      "source": "Tipsbladet.dk"
     },
     {
-     "title": "Man City henter ‘sensation’ til 75 millioner",
-     "url": "https://www.tipsbladet.dk/nyhed/premier-league/man-city-henter-sensation-til-75-millioner",
+     "title": "Er han Manchester Uniteds nye angriber?",
+     "url": "https://www.tipsbladet.dk/nyhed/premier-league/er-han-manchester-uniteds-nye-angriber",
      "source": "Tipsbladet.dk"
+    },
+    {
+     "title": "Medie: United overvejer Ivan Toney",
+     "url": "https://bold.dk/fodbold/klubber/manchester-united/nyheder/medie-united-overvejer-ivan-toney",
+     "source": "Bold"
     }
    ]
   },
   {
-   "term": "aalborg håndbold",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Følg årets sidste Aalborg Håndbold-kamp",
-     "url": "https://nordjyske.dk/nyheder/sport/foelg-aarets-sidste-aalborg-haandbold-kamp/6296016",
-     "source": "Nordjyske"
-    },
-    {
-     "title": "Praktisk info til årets sidste kamp",
-     "url": "https://aalborghaandbold.dk/praktisk-info-til-aarets-sidste-kamp/",
-     "source": "Aalborg Håndbold"
-    },
-    {
-     "title": "Skive-spiller før Aalborg-brag: De må gerne komme til at hade os lidt",
-     "url": "https://hbold.dk/skive-spiller-foer-aalborg-brag-de-maa-gerne-komme-til-at-hade-os-lidt/",
-     "source": "Hbold"
-    }
-   ]
-  },
-  {
-   "term": "soldat",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Amerikansk elitesoldat satsede penge på Maduros fald - og var selv med til at afsætte ham",
-     "url": "https://www.dr.dk/nyheder/udland/amerikansk-elitesoldat-satsede-penge-paa-maduros-fald-og-var-selv-med-til-afsaette-ham",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Tjente 400.000 dollar: Soldat skyldig i bedrageri efter væddemål",
-     "url": "https://ekstrabladet.dk/nyheder/soldat-kendt-skyldig-i-bedrageri-efter-vaeddemaal-om-maduro/11389405",
-     "source": "Ekstra Bladet"
-    },
-    {
-     "title": "Soldat kendt skyldig i bedrageri efter væddemål om Maduro | Internationalt | Samfund",
-     "url": "https://www.berlingske.dk/internationalt/soldat-kendt-skyldig-i-bedrageri-efter-vaeddemaal-om-maduro?gaa_at=eafs&gaa_n=AWgc1eMOGmUdxaBCg44z44YesBAycS7XGq96favilM95Np_pEjH6TdNaUhDk&gaa_ts=6b2ad3f2&gaa_sig=Pq5erllneWvWLCx-Lp7BBU7oF5Xo0-Hr6gR6FLugUMC41c9V8S1OO2dv-rGeTN1DVUiTrJQeOg_2WWCKIZkB9Q%3D%3D",
-     "source": "Berlingske"
-    }
-   ]
-  },
-  {
-   "term": "trade agreement",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Canada tentative on Taiwan trade deal amid Beijing lobbying",
-     "url": "https://www.theglobeandmail.com/politics/article-canada-more-tentative-about-taiwan-trade-deal-amid-beijing-lobbying/",
-     "source": "The Globe and Mail"
-    },
-    {
-     "title": "Canada takes cautious stance on Taiwan trade deal as China pushes back",
-     "url": "https://canadianinquirer.net/2026/12/22/canada-takes-cautious-stance-on-taiwan-trade-deal-as-china-pushes-back/",
-     "source": "Philippine Canadian Inquirer"
-    },
-    {
-     "title": "How Scott Moe's relationship with Mark Carney came into focus in 2026",
-     "url": "https://www.cbc.ca/news/canada/saskatchewan/scott-moe-carney-year-end-2026-9.7462500",
-     "source": "CBC"
-    }
-   ]
-  },
-  {
-   "term": "pspp quebec",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "«Maîtres chez nous», bientôt partout? | Changer «Je me souviens»: une réflexion politique risquée",
-     "url": "https://www.985fm.ca/audio/823755/changer-je-me-souviens-une-reflexion-politique-risquee",
-     "source": "98.5 Montréal"
-    },
-    {
-     "title": "PSPP aimerait un jour que «Maîtres chez nous» soit inscrit sur les plaques d’immatriculation du Québec",
-     "url": "https://www.tvanouvelles.ca/2026/12/22/pspp-aimerait-un-jour-que-maitres-chez-nous-soit-inscrit-sur-les-plaques-dimmatriculation-du-quebec",
-     "source": "TVA Nouvelles"
-    },
-    {
-     "title": "« Maîtres chez nous » : Paul St-Pierre Plamondon veut remplacer « Je me souviens »",
-     "url": "https://ici.radio-canada.ca/article/info/2308974/pspp-plaques-immatriculation-souviens-maitres",
-     "source": "Radio-Canada"
-    }
-   ]
-  },
-  {
-   "term": "tax",
+   "term": "thời tiết",
    "countries": [
     "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "New Rules for Croatian Private Landlords Start Soon: Who Will Pay More?",
-     "url": "https://total-croatia-news.com/news/new-rules-croatian-landlords/",
-     "source": "Total Croatia"
+     "title": "Đợt rét đậm rét hại mới ở Miền Bắc, nhiệt độ giảm sâu sau đêm Giáng sinh",
+     "url": "https://tienphong.vn/dot-ret-dam-ret-hai-moi-o-mien-bac-nhiet-do-giam-sau-sau-dem-giang-sinh-post1905149.tpo",
+     "source": "Báo Tiền Phong"
     },
     {
-     "title": "New tax changes are coming to Croatia for 2027 – here’s what you need to know",
-     "url": "https://www.croatiaweek.com/croatia-proposed-tax-changes-2027/",
-     "source": "Croatia Week"
+     "title": "Miền Bắc sắp đón thêm đợt không khí lạnh cường độ mạnh",
+     "url": "https://dantri.com.vn/thoi-tiet/mien-bac-sap-don-them-dot-khong-khi-lanh-cuong-do-manh-20261222205533552.htm",
+     "source": "Báo Dân trí"
     },
     {
-     "title": "How retiree couples can earn over $315,000 a year tax-free via super",
-     "url": "https://www.theaustralian.com.au/wealth/superannuation/how-retiree-couples-can-earn-over-315000-a-year-taxfree-via-super/news-story/8e238bf4854c090a07645f9a32a5e9c6",
-     "source": "The Australian"
+     "title": "Dự báo thời tiết đêm nay, ngày mai - 23/12/2026",
+     "url": "https://truyenhinhnghean.vn/media/chuyen-muc/ban-tin-thoi-tiet/202612/du-bao-thoi-tiet-dem-nay-ngay-mai-23122026-e8f2933/",
+     "source": "Báo và Phát thanh, Truyền hình Nghệ An"
     }
    ]
   },
   {
-   "term": "kamindu mendis",
+   "term": "weather radar",
    "countries": [
     "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Naman Dhirs Six T20I Wickets Have One Incredible Thing In Common",
-     "url": "https://www.freepressjournal.in/sports/naman-dhirs-six-t20i-wickets-have-one-incredible-thing-in-common",
-     "source": "Free Press Journal"
+     "title": "When Doppler Radar Underestimates Extreme Rainfall: The Value of Forensic Meteorology in Litigation",
+     "url": "https://www.accuweather.com/en/blogs-webinars/when-doppler-radar-underestimates-extreme-rainfall-the-value-of-forensic-meteorology-in-litigation/1968357",
+     "source": "AccuWeather"
     },
     {
-     "title": "Rajkot T20I: Kamindu Mendis hammers 24-ball half-century against India",
-     "url": "https://www.newsbytesapp.com/news/sports/kamindu-mendis-slams-his-fifth-t20i-half-century/story",
-     "source": "NewsBytes"
+     "title": "Congress Passes Weather Forecasting Modernization Act",
+     "url": "https://eos.org/research-and-developments/congress-passes-weather-forecasting-modernization-act",
+     "source": "Eos"
     },
     {
-     "title": "IND vs SL: Naman Dhir Dismisses Kamindu Mendis After Explosive 24-Ball Fifty During India vs Sri Lanka 1st...",
-     "url": "https://www.lokmattimes.com/cricket/news/ind-vs-sl-naman-dhir-dismisses-kamindu-mendis-after-explosive-24-ball-fifty-during-india-vs-sri-lanka-1st-t20i-video-a507/",
-     "source": "Lokmat Times"
+     "title": "U.S. Senator Katie Britt's bipartisan Water Research Optimization Act passes house, heads to President’s desk",
+     "url": "https://www.wvua23.com/news/u-s-senator-katie-britts-bipartisan-water-research-optimization-act-passes-house-heads-to-president/article_68f9bd64-de90-4e7f-982f-758554b1d559.html",
+     "source": "WVUA 23"
     }
    ]
   },
   {
-   "term": "mansfield town vs leyton orient",
+   "term": "spacex share price",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Preview: Stags v Leyton Orient",
-     "url": "https://www.mansfieldtown.net/news/2026/december/21/preview--stags-v-leyton-orient/",
-     "source": "Preston North End FC"
+     "title": "Jeff Bezos takes on Elon Musk without making the same mistake",
+     "url": "https://www.thestreet.com/technology/jeff-bezos-takes-on-elon-musk-without-making-the-same-mistake",
+     "source": "TheStreet"
     },
     {
-     "title": "Idris El Mizouni: O's vice-captain doubtful for Mansfield game with illness",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c6grrjk4vk0go",
+     "title": "Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-where-spacex-stock-goes-055002016.html",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "After Tesla’s 31 Big Drops, The S&P 500 Decided The Next Year",
+     "url": "https://www.trefis.com/stock/tsla/articles/634754/after-tesla-s-31-big-drops-the-s-p-500-decided-the-next-year/2026-12-15",
+     "source": "Trefis"
+    }
+   ]
+  },
+  {
+   "term": "arturo ruiz leaves brighton role",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Arturo Ruiz: Brighton manager leaves just four months into his tenure",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o",
      "source": "BBC"
     },
     {
-     "title": "Expert EFL and EFL Trophy predictions and free football tips from Dan Childs: Depleted Stags set for defeat",
-     "url": "https://www.racingpost.com/sport/football-tips/efl/expert-efl-and-efl-trophy-predictions-and-free-football-tips-from-dan-childs-aAIVd4R1yukb/",
-     "source": "Racing Post"
+     "title": "Brighton & Hove Albion announce shock departure of head coach Ruiz",
+     "url": "https://sports.yahoo.com/womens-college-basketball/articles/brighton-hove-albion-announce-shock-194300321.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Brighton part company with women's coach Ruiz after less than four months",
+     "url": "https://www.reuters.com/sports/soccer/brighton-part-company-with-womens-coach-ruiz-after-less-than-four-months-2026-12-22/",
+     "source": "Reuters"
     }
    ]
   },
   {
-   "term": "dirk van duijvenbode",
+   "term": "mansfield town",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Dirk van Duijvenbode vs Raymond van Barneveld LIVE, Set-by-Set Score, 180s and World Darts Championship Updates",
-     "url": "https://www.vavel.com/en/more-sport/2026/12/22/1284874-dirk-van-duijvenbode-vs-raymond-van-barneveld-live-set-by-set-score-180s-and-world-darts-champi.html",
-     "source": "VAVEL.com"
+     "title": "Ukrainian Drone Strike Halts Plant for Four Months—Disrupting 250 Iskander-M and All Yars Orders",
+     "url": "https://united24media.com/war-in-ukraine/ukrainian-drone-strike-halts-plant-for-four-months-disrupting-250-iskander-m-and-all-yars-orders-25353",
+     "source": "UNITED24 Media"
     },
     {
-     "title": "PDC World Championship: Dirk van Duijvenbode vs Raymond van Barneveld",
-     "url": "https://decrypt.co/predict/pdc-world-championship-dirk-van-duijvenbode-vs-raymond-van-barneveld--pxtbc",
-     "source": "Decrypt"
+     "title": "At least five injured after missile strikes Russian gunpowder factory",
+     "url": "https://www.independent.co.uk/bulletin/news/perm-gunpower-factory-strike-russia-russia-b3104032.html",
+     "source": "The Independent"
     },
     {
-     "title": "Dirk van Duijvenbode still thinks about 'traumatic' mistake he made against Raymond van Barneveld in 2015",
-     "url": "https://www.sportbible.com/darts/dirk-van-duijvenbode-traumatic-mistake-raymond-van-barneveld-darts-790588-20261222",
-     "source": "SPORTbible"
+     "title": "Russian plant producing warheads for Iskander missiles completely halts operations – General Staff",
+     "url": "https://www.ukrinform.net/rubric-ato/4196419-russian-plant-producing-warheads-for-iskander-missiles-completely-halts-operations-general-staff.html",
+     "source": "Ukrinform"
     }
    ]
   },
   {
-   "term": "catherine tyldesley",
+   "term": "goliath",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "The Good Ship Murder star responds to Catherine Tyldesley's final scenes and future of show",
-     "url": "https://www.digitalspy.com/tv/a74756914/good-ship-murder-catherine-tyldesley-final-scenes/",
-     "source": "Digital Spy"
+     "title": "‘Landman’ Star’s 10/10 ‘Lincoln Lawyer’ Rival Is a Streaming Hit",
+     "url": "https://collider.com/billy-bob-thornton-goliath-streaming-success-prime-video-december-2026/",
+     "source": "Collider"
     },
     {
-     "title": "Catherine Tyldesley bids sad farewell to hit show as final scenes air – leaving fans gutted",
-     "url": "https://www.thesun.co.uk/tv/41295653/catherine-tyldesley-quits-hit-show/",
-     "source": "The Sun"
+     "title": "Forget Landman, Billy Bob Thornton's 4-Season Legal Drama Just Quietly Landed on Netflix",
+     "url": "https://www.cbr.com/billy-bob-thornton-goliath-legal-drama-netflix-release-december-2026/",
+     "source": "Comic Book Resources"
     },
     {
-     "title": "The Good Ship Murder Christmas Special 2026 has a huge cast",
-     "url": "https://www.tvguide.co.uk/articles/the-good-ship-murder-christmas-special-2026-guest-cast-stars-from-outnumbered-coronation-street-doctor-foster/",
-     "source": "TVGuide.co.uk"
+     "title": "Prime Video’s ‘Goliath’ Starring Billy Bob Thornton Makes Surprise Drop on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/prime-videos-goliath-starring-billy-bob-thornton-makes-surprise-drop-on-netflix/",
+     "source": "What's on Netflix"
     }
    ]
   },
   {
-   "term": "celebrity escape to the country",
+   "term": "phil taylor",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Who is Carol Kirkwood's husband Steve Randall? The ex-police officer on Celebrity Escape to the Country",
-     "url": "https://www.nacionale.com/en/articles/who-is-carol-kirkwood-husband-steve-randall",
-     "source": "Nacionale"
-    }
-   ]
-  },
-  {
-   "term": "wycombe vs arsenal u-21",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Wycombe Wanderers vs Arsenal U21: EFL Trophy stats & head-to-head",
-     "url": "https://www.bbc.co.uk/sport/football/live/cq4gnn8lp2dpt",
-     "source": "BBC"
+     "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+     "url": "https://www.pdc.tv/news/2026/december/10/taylor-van-barneveld-renew-rivalry-ally-pally-charity-event/",
+     "source": "PDC"
     },
     {
-     "title": "U21s preview: Wycombe Wanderers v Arsenal",
-     "url": "https://www.arsenal.com/news/u21s-preview-wycombe-wanderers-v-arsenal-aldJt5r8qDJ5",
-     "source": "Arsenal.com"
+     "title": "Phil Taylor’s team wins Rivals Reunited 5-1",
+     "url": "https://dave.sport/news/phil-taylor-rivals-reunited-result-5-1/",
+     "source": "Dave.Sport"
     },
     {
-     "title": "Wycombe vs Arsenal U21 Prediction, 1/1 Bet Builder Tips",
-     "url": "https://insights.betfred.com/football/wycombe-vs-arsenal-u21-prediction-betting-tips-tuesday-22-december-2026/",
-     "source": "Betfred Insights"
-    }
-   ]
-  },
-  {
-   "term": "spacex",
-   "countries": [
-    "Norway",
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "SpaceX Starship Flight 16 live updates: SpaceX Starship reentering Earth's atmosphere for landing try",
-     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-     "source": "Space"
-    },
-    {
-     "title": "SpaceX successfully catches booster after Starship rocket launch",
-     "url": "https://www.bbc.com/news/videos/cqg77970yn5lo",
-     "source": "BBC"
-    },
-    {
-     "title": "SpaceX launch latest: Elon Musk's firm gives green light for rocket's return with world-first 'double-catch' in sight",
-     "url": "https://news.sky.com/story/spacex-launch-latest-elon-musks-firm-prepares-to-launch-historic-double-catch-mission-after-delay-13626598",
-     "source": "Sky News"
+     "title": "World Darts Championship LIVE! Stream Phil Taylor vs Raymond van Barneveld in 'Rivals Reunited' at Alexandra Palace",
+     "url": "https://www.skysports.com/darts/live-blog/13622208/world-darts-championship-live-stream-phil-taylor-vs-raymond-van-barneveld-in-rivals-reunited-at-alexandra-palace",
+     "source": "Sky Sports"
     }
    ]
   },
@@ -733,26 +571,26 @@
    ]
   },
   {
-   "term": "tottenham hotspur fc",
+   "term": "maradona",
    "countries": [
     "Norway"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Tottenham beat Man United to major off-field signing days before January transfer window opens",
-     "url": "https://talksport.com/football/4783022/tottenham-man-utd-major-signing-january-transfer-window/",
-     "source": "talkSPORT"
+     "title": "La reacción de Guillermo Coppola después de la sentencia por la muerte de Diego Maradona: \"Es un día de mierda, que no debería haber existido\"",
+     "url": "https://www.clarin.com/deportes/reaccion-guillermo-coppola-despues-sentencia-muerte-diego-maradona-dia-mierda-deberia-existido_0_1e7LW2pZFZ.html",
+     "source": "Clarin.com"
     },
     {
-     "title": "Man United sporting director 'favourite' named by top source",
-     "url": "https://www.footballinsider247.com/manchester-united/finance/man-united-sporting-director-favourite-named-by-top-source",
-     "source": "Football Insider"
+     "title": "Médico de cabecera de Maradona es condenado a 10 años de prisión por su muerte",
+     "url": "https://www.dw.com/es/el-m%C3%A9dico-de-cabecera-de-maradona-condenado-a-10-a%C3%B1os-de-prisi%C3%B3n/a-80280498",
+     "source": "DW.com"
     },
     {
-     "title": "Could former BVB chief Sebastian Kehl save Manchester United?",
-     "url": "https://www.goal.com/en/news/nine-months-after-shock-bvb-exit-sebastian-kehl-reportedly-in-line-for-job-at-global-giant/bltd810f84e308cc5ba",
-     "source": "Goal.com"
+     "title": "De llamativo accesorio que lució Gianinna al impactante cambio físico de Leopoldo Luque: las fotos del juicio por la muerte de Diego Maradona",
+     "url": "https://www.revistagente.com/actualidad/de-llamativo-accesorio-que-lucio-gianinna-al-impactante-cambio-fisico-de-leopoldo-luque-las-fotos-del-juicio-por-la-muerte-de-diego-maradona/",
+     "source": "Revista GENTE"
     }
    ]
   },
@@ -788,19 +626,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Lisandro Martinez wants Spain move as Atletico Madrid battle Chelsea and Liverpool for Man Utd star",
-     "url": "https://www.goal.com/en-za/news/barcelona-atletico-madrid-transfer-lisandro-martinez-man-utd-exit/blt6486e25a8b11ab0b",
-     "source": "Goal.com"
-    },
-    {
-     "title": "Barcelona not in active talks to sign Manchester United defender in January – Romano",
-     "url": "https://barcauniversal.com/barcelona-not-in-active-talks-to-sign-manchester-united-defender-in-january-romano/",
-     "source": "Barca Universal"
-    },
-    {
-     "title": "Man Utd pick Lisandro Martinez upgrade – and there's no downside",
-     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/man-utd-pick-lisandro-martinez-replacement-calvin-bassey",
+     "title": "Barcelona have won! €150m Julian Alvarez saga takes bizarre new twist",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/barcelona-julian-alvarez-atletico-madrid-appeal-arsenal",
      "source": "FootballTransfers.com"
+    },
+    {
+     "title": "RFEF cancels Barça's €602 fine over Julián Álvarez case",
+     "url": "https://www.tufutbolero.com/en/news/rfef-cancels-barca-s-602-fine-over-julian-alvarez-case-e11da2",
+     "source": "Tu Futbolero"
+    },
+    {
+     "title": "Barcelona win appeal against €602 fine over Atletico Madrid complaint regarding Julian Alvarez pursuit",
+     "url": "https://sports.yahoo.com/soccer/articles/barcelona-win-appeal-against-602-113700393.html",
+     "source": "Yahoo Sports"
     }
    ]
   },
@@ -812,14 +650,14 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Skogsamvirke fikk kjempebot etter hogst av fire fuglereir",
-     "url": "https://www.nationen.no/glommen-mjosen-skog-fikk-1-5-millioner-i-bot-for-miljokrim/s/80-148-107631",
-     "source": "Nationen"
-    },
-    {
      "title": "Sjekket ikke databasen – dømt til millionbot",
      "url": "https://www.vg.no/nyheter/i/z0rwQ4/hugstselskap-faar-millionbot-etter-oedelagte-hoensehaukreir",
      "source": "VG"
+    },
+    {
+     "title": "Skogsamvirke fikk kjempebot etter hogst av fire fuglereir",
+     "url": "https://www.nationen.no/glommen-mjosen-skog-fikk-1-5-millioner-i-bot-for-miljokrim/s/80-148-107631",
+     "source": "Nationen"
     },
     {
      "title": "Hogstselskap dømt til millionbot etter ødelagte hønsehaukreir",
@@ -829,26 +667,171 @@
    ]
   },
   {
-   "term": "full moon horoscope",
+   "term": "eiendom norge",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Eiendom Norge tror boligprisene vil stige med 2 prosent i 2027",
+     "url": "https://e24.no/naeringsliv/i/EbwXXA/eiendom-norge-tror-boligprisene-vil-stige-med-2-prosent-i-2027",
+     "source": "E24"
+    },
+    {
+     "title": "Forventer økte boligpriser i 2027 – høyest økning i Tromsø",
+     "url": "https://www.nrk.no/artikkel/forventer-okte-boligpriser-i-2027-hoyest-okning-i-tromso-1536763",
+     "source": "NRK"
+    },
+    {
+     "title": "Eiendom Norge venter boligprisvekst på to prosent i 2027",
+     "url": "https://www.dn.no/eiendom/eiendom-norge/bolig/eiendom/eiendom-norge-venter-boligprisvekst-pa-to-prosent-i-2027/2-1-2092538",
+     "source": "Dagens Næringsliv | DN"
+    }
+   ]
+  },
+  {
+   "term": "van barneveld",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "De band tussen 'Barney' en Van Duijvenbode: 'Dirk zat met mijn shirt in de zaal'",
+     "url": "https://www.nu.nl/darts/6420593/de-band-tussen-barney-en-van-duijvenbode-dirk-zat-met-mijn-shirt-in-de-zaal.html",
+     "source": "NU"
+    },
+    {
+     "title": "LIVE WK darten | Van Barneveld pakt eerste set in Nederlands onderonsje met Van Duijvenbode",
+     "url": "https://www.telegraaf.nl/sport/darts/live-wk-darten-van-barneveld-pakt-eerste-set-in-nederlands-onderonsje-met-van-duijvenbode/166454487.html",
+     "source": "De Telegraaf"
+    },
+    {
+     "title": "Darter Stef Kosters uit Enter op podium van Ally Pally: ‘Goede hoop dat ik er weer een keer sta’",
+     "url": "https://www.1twente.nl/artikel/6490624/darter-stef-kosters-uit-enter-op-podium-van-ally-pally-goede-hoop-dat-ik-er-weer-een-keer-sta",
+     "source": "1Twente"
+    }
+   ]
+  },
+  {
+   "term": "sport live",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Does the Premier League need Manchester United?",
+     "url": "https://www.nytimes.com/athletic/7880257/2026/12/22/premier-league-manchester-united-relegation-brand-impact/",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Emirates Emotions: Supporters react to win over United",
+     "url": "https://www.arsenal.com/news/emirates-emotions-supporters-react-to-win-over-united-aXyAg2G1r1mW",
+     "source": "Arsenal.com"
+    },
+    {
+     "title": "Man United's Arsenal loss leaves them bottom, but they can get out of this mess",
+     "url": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal",
+     "source": "ESPN"
+    }
+   ]
+  },
+  {
+   "term": "spcx",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Your special winter solstice 2026 horoscope is here",
-     "url": "https://www.cbc.ca/life/culture/winter-solstice-horoscope-2026-9.7465716",
-     "source": "CBC"
+     "title": "If You Bought $1,000 of SpaceX at Its $150 Opening Trade, Here's What You'd Have Now -- and What I'd Do Next",
+     "url": "https://www.theglobeandmail.com/investing/markets/stocks/SPCX/pressreleases/9382370/if-you-bought-1000-of-spacex-at-its-150-opening-trade-heres-what-youd-have-now-and-what-id-do-next/",
+     "source": "The Globe and Mail"
     },
     {
-     "title": "Your Daily Horoscope For Wednesday, December 23: The Last & Biggest Full Moon Of The Year Arrives",
-     "url": "https://www.yourtango.com/zodiac/daily-horoscope-wednesday-december-23-2026",
-     "source": "YourTango"
+     "title": "Here's the Price Where I'd Buy SpaceX Stock Now That Its $104 Billion Insider Unlock Is Behind It",
+     "url": "https://www.fool.com/investing/2026/12/21/here-s-the-price-where-i-d-buy-spacex-stock-now-that-its-usd104-billion-insider-unlock-is-behind-it/",
+     "source": "The Motley Fool"
     },
     {
-     "title": "What December’s Full Moon in Cancer Means for You, According to an Astrologer",
-     "url": "https://www.today.com/life/astrology/december-full-moon-cancer-astrology-2026-rcna615964",
-     "source": "TODAY.com"
+     "title": "Why Is SpaceX Stock (SPCX) Rising over 1% in Overnight Trading on December 21?",
+     "url": "https://www.tipranks.com/news/why-is-spacex-stock-spcx-rising-in-overnight-trading-on-december-21",
+     "source": "TipRanks"
+    }
+   ]
+  },
+  {
+   "term": "inter – lazio",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Quanto incassa chi vince la Supercoppa Italiana: bottino assicurato per Inter e Lazio",
+     "url": "https://www.dazn.com/it-IT/news/calcio/quanto-incassa-chi-vince-la-supercoppa-italiana-bottino-assicurato-per-inter-e-lazio/1bba9z53ra9h21o9t54wyc176m",
+     "source": "DAZN"
+    },
+    {
+     "title": "LIVE Alle 21 Inter-Lazio: Chivu con la ThuLa, Frattesi e Taylor dal 1'",
+     "url": "https://www.gazzetta.it/Calcio/Serie-A/Inter/22-12-2026/inter-lazio-supercoppa-italiana-live-risultato-diretta.shtml",
+     "source": "La Gazzetta dello Sport"
+    },
+    {
+     "title": "Supercoppa Italiana: Marotta: \"Scendiamo in campo per vincere\" Video",
+     "url": "https://mediasetinfinity.mediaset.it/video/supercoppaitaliana/marotta-scendiamo-in-campo-per-vincere_FD00000000558689",
+     "source": "Mediaset Infinity"
+    }
+   ]
+  },
+  {
+   "term": "cr belouizdad – js kabylie",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "CR Bélouizdad – JS Kabylie : à quelle heure et sur quelle chaine voir le choc ?",
+     "url": "https://www.algerie360.com/cr-belouizdad-js-kabylie-ligue-1/",
+     "source": "Algerie360"
+    },
+    {
+     "title": "Un rendez-vous capital entre deux prétendants au sacre",
+     "url": "https://lequotidien-oran.dz/sports/un-rendez-vous-capital-entre-deux-pretendants-au-sacre",
+     "source": "Le Quotidien d'Oran"
+    },
+    {
+     "title": "Ligue 1 Mobilis (13e journée) : JS Kabylie - CR Belouizdad, un choc décisif dans la course au podium ce soir au stade Nelson Mandela",
+     "url": "https://lavoiedalgerie.dz/ligue-1-mobilis-13e-journee-js-kabylie-cr-belouizdad-un-choc-decisif-dans-la-course-au-podium-ce-soir-au-stade-nelson-mandela/2026/22/00/",
+     "source": "lavoiedalgerie.dz"
+    }
+   ]
+  },
+  {
+   "term": "liverpool f.c.",
+   "countries": [
+    "Australia",
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Ronald Araujo fan Q&A: LFC love, idol, hidden talent and a painted-on moustache",
+     "url": "https://www.liverpoolfc.com/news/ronald-araujo-lfc-love-idol-hidden-talent-and-painted-on-moustache",
+     "source": "Liverpool FC"
+    },
+    {
+     "title": "Barcelona refuse to lower €55m price as Liverpool consider permanent move for Ronald Araujo",
+     "url": "https://barcauniversal.com/barcelona-refuse-to-lower-e55m-price-as-liverpool-consider-permanent-move-for-ronald-araujo/",
+     "source": "Barca Universal"
+    },
+    {
+     "title": "Gary Neville claims Liverpool star has “completely transformed” the Reds",
+     "url": "https://onefootball.com/en/news/gary-neville-claims-liverpool-star-has-completely-transformed-the-reds-44010441",
+     "source": "OneFootball"
     }
    ]
   },
@@ -877,74 +860,122 @@
    ]
   },
   {
-   "term": "weather radar",
+   "term": "spacex stock",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "When Doppler Radar Underestimates Extreme Rainfall: The Value of Forensic Meteorology in Litigation",
-     "url": "https://www.accuweather.com/en/blogs-webinars/when-doppler-radar-underestimates-extreme-rainfall-the-value-of-forensic-meteorology-in-litigation/1968357",
-     "source": "AccuWeather"
+     "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+     "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o",
+     "source": "BBC"
     },
     {
-     "title": "Congress Passes Weather Forecasting Modernization Act",
-     "url": "https://eos.org/research-and-developments/congress-passes-weather-forecasting-modernization-act",
-     "source": "Eos"
+     "title": "Elon Musk and SpaceX donation to Trump accounts for children could top $20bn",
+     "url": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
+     "source": "Financial Times"
     },
     {
-     "title": "U.S. Senator Katie Britt's bipartisan Water Research Optimization Act passes house, heads to President’s desk",
-     "url": "https://www.wvua23.com/news/u-s-senator-katie-britts-bipartisan-water-research-optimization-act-passes-house-heads-to-president/article_68f9bd64-de90-4e7f-982f-758554b1d559.html",
-     "source": "WVUA 23"
+     "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+     "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+     "source": "The Guardian"
     }
    ]
   },
   {
-   "term": "radar",
+   "term": "ravi kishan",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Emtech Bilişim launches Predics, a domestic radar cross-section simulation tool for stealth analysis",
-     "url": "https://ssbulten.com.tr/en/gundem/detay/emtech-bilisim-launches-predics-a-domestic-radar-cross-section-simulation-tool-for-stealth-analysis--33809",
-     "source": "ssbulten.com.tr"
+     "title": "\"Dreams Of Anarchy\": BJP, Congress Ally Slam MP's 'Chhattisgarh-Like' Warning",
+     "url": "https://www.ndtv.com/india-news/chhattisgarh-tribal-unrest-dreams-of-anarchy-bjp-congress-ally-sp-slam-mp-pariniti-shindes-chhattisgarh-like-warning-12497458",
+     "source": "NDTV"
     },
     {
-     "title": "India Signs $47.6M Deal for Homegrown Warship Radar-Jamming Suites",
-     "url": "https://thedefensepost.com/2026/12/22/india-warship-radar-jamming-suites/",
-     "source": "The Defense Post"
+     "title": "Kiren Rijiju dismisses Rahul Gandhi's remarks as \"non-serious\", urges focus on Parliament business amid Adivasi row",
+     "url": "https://www.indiagazette.com/news/279519239/kiren-rijiju-dismisses-rahul-gandhi-remarks-as-non-serious-urges-focus-on-parliament-business-amid-adivasi-row",
+     "source": "www.indiagazette.com"
     },
     {
-     "title": "Defence Ministry signs contract with BEL for 2 Shakti Electronic Warfare Systems for Indian Navy",
-     "url": "https://psuwatch.com/defencewatch/defence-ministry-signs-contract-with-bel-for-2-shakti-electronic-warfare-systems-for-indian-navy",
-     "source": "PSU Watch"
+     "title": "Ravi Kishan erupts in Lok Sabha, makes development claims about 'vantangiya' villages",
+     "url": "https://m.economictimes.com/news/short-videos/ravi-kishan-erupts-in-lok-sabha-makes-development-claims-about-vantangiya-villages/videoshow/136956534.cms",
+     "source": "The Economic Times"
     }
    ]
   },
   {
-   "term": "news today",
+   "term": "macaulay culkin",
    "countries": [
-    "Australia"
+    "Denmark"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "NDIS agency spends record $70m on external lawyers to fight participants",
-     "url": "https://www.abc.net.au/news/2026-12-23/ndis-external-legal-fees-hit-record-high/107517808",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+     "title": "Home Alone’s Macaulay Culkin Opens Up About Returning for New Sequel: ‘We’re Doing It’",
+     "url": "https://www.comingsoon.net/movies/news/2249297-home-alone-macaulay-culkin-opens-up-returning-sequel",
+     "source": "ComingSoon.net"
     },
     {
-     "title": "As rogue AI agents plan a wedding, world leaders plan for further disruption",
-     "url": "https://www.abc.net.au/news/2026-12-23/artificial-intelligence-2026-year-in-review/107526736",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+     "title": "Joe Pesci Hasn’t Been Approached About a ‘Home Alone’ Follow-Up",
+     "url": "https://www.cheatsheet.com/news/joe-pesci-hasnt-been-approached-about-a-home-alone-follow-up.html/",
+     "source": "Showbiz Cheat Sheet"
     },
     {
-     "title": "Information Age's 12 top stories of 2026",
-     "url": "https://ia.acs.org.au/article/2026/information-age-s-12-top-stories-of-2026.html",
-     "source": "Information Age | ACS"
+     "title": "Home Alone legend 'snubbed from reboot' of Christmas classic despite star Macaulay Culkin signing up",
+     "url": "https://www.the-sun.com/entertainment/17481452/home-alone-joe-pesci-snubbed-reboot/",
+     "source": "The Sun"
+    }
+   ]
+  },
+  {
+   "term": "amanda bynes",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Amanda Bynes Seemingly Spotted with Nitrous Oxide Canister on L.A. Sidewalk",
+     "url": "https://www.tmz.com/2026/12/21/amanda-bynes-seen-with-nitrous-oxide-canister/",
+     "source": "TMZ"
+    },
+    {
+     "title": "What Happened to Amanda Bynes? Troubling Photos Show Former Nickelodeon Star With Nitrous Canister",
+     "url": "https://www.ibtimes.co.uk/amanda-bynes-nitrous-oxide-canister-los-angeles-1840219",
+     "source": "International Business Times UK"
+    },
+    {
+     "title": "What happened to Amanda Bynes? A timeline of her life and career",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/happened-amanda-bynes-timeline-her-152551221.html",
+     "source": "Yahoo"
+    }
+   ]
+  },
+  {
+   "term": "jakob stegelmann",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "DR udvider kendt juletradition: ’Jeg er nødt til at sige det. Det er de bedste tegnefilm, der nogensinde er lavet’",
+     "url": "https://www.dr.dk/nyheder/kultur/dr-udvider-kendt-juletradition-jeg-er-noedt-til-sige-det-det-er-de-bedste-tegnefilm-der-nogensinde",
+     "source": "dr.dk"
+    },
+    {
+     "title": "Historisk ændring: Oplev Disneys Juleshow på ny måde",
+     "url": "https://migogesbjerg.dk/historisk-aendring-oplev-disneys-juleshow-paa-ny-maade/",
+     "source": "MigogEsbjerg"
+    },
+    {
+     "title": "Hvornår sendes Disneys Juleshow 2026? Se tidspunkt på DR1 og DRTV",
+     "url": "https://digitalt.tv/premierekalender/disneys-juleshow/",
+     "source": "digitalt.tv"
     }
    ]
   },
@@ -956,115 +987,91 @@
    "traffic": 100,
    "news": [
     {
-     "title": "Fenerbahçe'de Dorgeles Nene şov! Hat-trick ile geceye damga vurdu",
-     "url": "https://www.fanatik.com.tr/fenerbahce/galeri-fenerbahcede-dorgeles-nene-sov-hat-trick-ile-geceye-damga-vurdu-2649200",
+     "title": "(ÖZET) Fenerbahçe gol oldu yağdı! Adını üst tura yazdırdı | Fenerbahçe - Erzincanspor maç sonucu: 6-1",
+     "url": "https://www.fanatik.com.tr/fenerbahce/live-ozet-fenerbahce-gol-oldu-yagdi-adini-ust-tura-yazdirdi-fenerbahce-erzincanspor-mac-sonucu-6-1-2649086",
      "source": "Fanatik"
     },
     {
-     "title": "İstanbul'da Fenerbahçe'nin Futbolcusu Kojo Peprah Oppong Hastaneye Sevk Edildi",
-     "url": "https://www.mersinhaber.com/haber-istanbulda-fenerbahcenin-futbolcusu-kojo-peprah-oppong-hastaneye-sevk-edildi/879491",
-     "source": "Mersin Haber"
+     "title": "Gönder gönderebilirsen bu Nene'yi",
+     "url": "https://www.fotospor.com.tr/fenerbahce/gonder-gonderebilirsen-bu-neneyi-719923",
+     "source": "Fotospor"
     },
     {
-     "title": "Fenerbahçe'de kupa maçında Emre Belözoğlu rotasyonu",
-     "url": "https://nirvanahaber.com/haber/fenerbahce-de-kupa-macinda-emre-belozoglu-rotasyonu",
-     "source": "Nirvana Haber"
+     "title": "Bartuğ Elmaz: \"İyi oynadık ve turu geçtik\"",
+     "url": "https://ajansspor.com/haber/bartug-elmaz-iyi-oynadik-ve-turu-gectik-741692",
+     "source": "Ajansspor"
     }
    ]
   },
   {
-   "term": "grand theft auto vi",
+   "term": "barnet vs leicester city",
    "countries": [
-    "Denmark"
+    "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Iran bans sale of GTA 6 over violence and nudity",
-     "url": "https://www.bbc.com/news/articles/ckddd77d0769o",
+     "title": "Barnet vs Leicester City: EFL Trophy stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/c60evv2wngz8t",
      "source": "BBC"
     },
     {
-     "title": "Iran's GTA VI ban follows decades of Grand Theft Auto restrictions",
-     "url": "https://qz.com/irans-gta-vi-ban-follows-bans-and-censorship-of-the-series-since-2001",
-     "source": "qz.com"
+     "title": "EFL Trophy Predictions & Betting Tips: December 22",
+     "url": "https://news.williamhill.com/football/efl-trophy-predictions-tips-22-december/",
+     "source": "William Hill News"
     },
     {
-     "title": "Iran bans GTA VI over drug use, sexual content and ‘unconventional relationships’",
-     "url": "https://www.cnn.com/2026/12/20/middleeast/iran-gta-vi-ban-intl",
-     "source": "CNN"
+     "title": "Tshimanga boost and Leicester 'disaster' for Barnet",
+     "url": "https://malaysia.news.yahoo.com/tshimanga-boost-leicester-disaster-barnet-081335480.html",
+     "source": "Yahoo"
     }
    ]
   },
   {
-   "term": "trent alexander-arnold",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Liverpool urged to sign Trent Alexander-Arnold for just £30m as Anfield return mooted",
-     "url": "https://www.express.co.uk/sport/football/2276391/Liverpool-Trent-Alexander-Arnold",
-     "source": "Daily Express"
-    },
-    {
-     "title": "Trent Alexander-Arnold's transfer options include Liverpool return and release clause",
-     "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/trent-alexander-arnold-liverpool-transfer-35082399",
-     "source": "Liverpool Echo"
-    },
-    {
-     "title": "Trent Alexander-Arnold ‘desperate’ for Liverpool return after Real Madrid ‘mistake’",
-     "url": "https://www.football365.com/news/trent-alexander-arnold-desperate-liverpool-real-madrid",
-     "source": "Football365"
-    }
-   ]
-  },
-  {
-   "term": "lhjmq",
+   "term": "jerry o'connell",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Jérôme Daigle et Justin Cormier parmi les 36 meilleurs espoirs",
-     "url": "https://www.journalexpress.ca/sports/jerome-daigle-justin-cormier-espoirs-repechage-lhjmq-cantonniers-magog-drummondville/",
-     "source": "L'Express de Drummondville"
+     "title": "Jerry O’Connell says all of his Hollywood friends are fleeing L.A. for these East Coast towns",
+     "url": "https://uk.news.yahoo.com/jerry-o-connell-says-hollywood-140100658.html",
+     "source": "Yahoo News UK"
     },
     {
-     "title": "Le CSR dévoile sa première liste en vue du Repêchage 2027 de la LHJMQ",
-     "url": "https://sourceduhockey.com/2026/12/22/le-csr-devoile-sa-premiere-liste-en-vue-du-repechage-2027-de-la-lhjmq/",
-     "source": "Source du Hockey"
+     "title": "Jerry O’Connell reveals why his famous friends are fleeing Hollywood in droves",
+     "url": "https://pagesix.com/2026/12/22/celebrity-news/jerry-oconnell-says-his-famous-friends-are-fleeing-hollywood/",
+     "source": "Page Six"
     },
     {
-     "title": "État des forces de la LHJMQ : les Remparts passent Noël au sommet",
-     "url": "https://www.rds.ca/hockey/lhjmq/article/etat-des-forces-de-la-lhjmq-les-remparts-passent-noel-au-sommet/",
-     "source": "RDS"
+     "title": "Jerry OConnell Highlights Upstate New Yorks Growing Film Industry",
+     "url": "https://www.limapagi.id/en/oconnell-upstate-new-york-film-industry",
+     "source": "Limapagi"
     }
    ]
   },
   {
-   "term": "liverpool f.c.",
+   "term": "lucy guo",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Quansah vs Araujo?",
-     "url": "https://onefootball.com/en/video/quansah-vs-araujo-43988525",
-     "source": "OneFootball"
+     "title": "Billionaire Lucy Guo is paying for strangers' Christmas wishes, from rent money to Botox",
+     "url": "https://fortune.com/2026/12/19/billionaire-lucy-guo-granting-strangers-christmas-wishes-from-rent-botox-designer-shoes-givespree/",
+     "source": "Fortune"
     },
     {
-     "title": "Journalist suggests Liverpool unlikely to activate clause for Bundesliga defender",
-     "url": "https://onefootball.com/en/news/journalist-suggests-liverpool-unlikely-to-activate-clause-for-bundesliga-defender-44002832",
-     "source": "OneFootball"
+     "title": "Lucy Guo Teams Up With Fellow Billionaires to Make Christmas Wishes Come True",
+     "url": "https://www.tmz.com/watch/billionaire-shares-how-she-s-giving-back-for-holidays-12-11-2026/",
+     "source": "TMZ"
     },
     {
-     "title": "QUANSAH TO BE SIGNED OVER ARAUJO! + THE TRUTH ABOUT SCOTT CLAIMS! Liverpool Latest Transfer News",
-     "url": "https://onefootball.com/en/video/quansah-to-be-signed-over-araujo-the-truth-about-scott-claims-liverpool-latest-transfer-news-43982056",
-     "source": "OneFootball"
+     "title": "Who is Lucy Guo? Tech billionaire who co-founded Scale AI is granting strangers’ Christmas wishes through",
+     "url": "https://m.economictimes.com/world/us/who-is-lucy-guo-tech-billionaire-who-co-founded-scale-ai-is-granting-strangers-christmas-wishes-through-her-givespree/articleshow/136815238.cms",
+     "source": "The Economic Times"
     }
    ]
   },
@@ -1089,54 +1096,6 @@
      "title": "James Vowles Served Ultimatum as Abysmal 2026 Leaves Williams Looking at Christian Horner as Alternative",
      "url": "https://sports.yahoo.com/f1/articles/james-vowles-served-ultimatum-abysmal-211543714.html",
      "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "term": "xavier miles",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Memphis DL Xavier Miles dies after medical emergency at facility",
-     "url": "https://www.espn.com/college-football/story/_/id/50859049/memphis-dl-xavier-miles-dies-medical-emergency-facility",
-     "source": "ESPN"
-    },
-    {
-     "title": "Memphis football player Xavier Miles dies after medical emergency at team facility",
-     "url": "https://www.theguardian.com/sport/2026/dec/22/xavier-miles-university-of-memphis-football-dies",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Memphis defensive lineman Xavier Miles dies after medical emergency at practice facility",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/memphis-defensive-lineman-xavier-miles-dies-after-medical-emergency-at-practice-facility",
-     "source": "NBC Sports"
-    }
-   ]
-  },
-  {
-   "term": "cedric doumbe",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Jake Paul vs. Cedric Doumbe undercard: Who is on the Christmas Eve fight card?",
-     "url": "https://www.dazn.com/en-CA/news/boxing/paul-vs-doumbe-undercard-fighters-date-start-time-ringwalks-chantelle-cameron-mikaela-mayer-alistair-overeem/1wu3xm3l3sh581qhcabof53rje",
-     "source": "DAZN"
-    },
-    {
-     "title": "Jake Paul responds to Floyd Mayweather’s massive bet against him: ‘He clearly doesn’t know what’s he’s doing’",
-     "url": "https://www.mmafighting.com/boxing/527197/jake-paul-responds-to-floyd-mayweathers-massive-bet-against-him-he-clearly-doesnt-know-whats-he-doing",
-     "source": "MMA Fighting"
-    },
-    {
-     "title": "Floyd Mayweather, amid bankruptcy case, bets $1M on Jake Paul to lose next fight",
-     "url": "https://www.espn.com/boxing/story/_/id/50837451/floyd-mayweather-1m-jake-paul-cedric-doumbe",
-     "source": "ESPN"
     }
    ]
   }
