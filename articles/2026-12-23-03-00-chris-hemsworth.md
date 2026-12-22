@@ -1,0 +1,79 @@
+---
+title: "Chris Hemsworth's Subversion first look: sub thriller on 3 Feb"
+description: "Chris Hemsworth plays a kidnapped ex-naval commander in Subversion, a submarine thriller shot in Australia and landing on Prime Video on 3 February."
+seo_title: "Chris Hemsworth Subversion: First Look at the Sub Thriller"
+seo_description: "Chris Hemsworth Subversion gets its first look: a grounded submarine thriller shot in Australia, streaming on Prime Video from 3 February."
+focus_keyword: "Chris Hemsworth Subversion"
+permalink: "chris-hemsworth-subversion"
+status: pending
+wp_status: publish
+batch: "2026-12-23 03:00"
+celebrity: "Chris Hemsworth"
+categories: ["Movies", "Actors"]
+tags: ["Chris Hemsworth", "Netflix"]
+image_prompt: "A dark submarine interior with red emergency lighting, wet steel walls, dripping pipes and a glowing sonar screen"
+gap_items:
+  - "Background: the project was reported in April 2025 with Andrew Ferguson writing and Lorenzo di Bonaventura producing; Vollrath's earlier feature was 7500 | https://www.thewrap.com/chris-hemsworth-amazon-mgm-subversion"
+  - "What happens next: Subversion streams on Prime Video on 3 February | https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279"
+  - "The star's own words on why he chose a grounded role and an Australian shoot | https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279"
+sources:
+  - "https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279"
+  - "https://www.thewrap.com/chris-hemsworth-amazon-mgm-subversion"
+outlets_n: 1
+---
+
+**Quick summary**
+
+- [Entertainment Weekly](https://en.wikipedia.org/wiki/Entertainment_Weekly) published an exclusive first look at Subversion, a submarine thriller starring Chris Hemsworth, on 22 December ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)).
+- The film streams on Prime Video on 3 February, according to [EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279).
+- Hemsworth plays Case Cameron, a former naval commander blackmailed into running contraband on a narco sub.
+- It was shot in Australia, which Hemsworth calls his favourite place to film.
+
+[Chris Hemsworth](https://en.wikipedia.org/wiki/Chris_Hemsworth) is going under the surface for his next action film. The first look at Subversion, a submarine thriller from German director [Patrick Vollrath](https://en.wikipedia.org/wiki/Patrick_Vollrath), arrived on 22 December, and the film lands on Prime Video on 3 February, according to [Entertainment Weekly](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279).
+
+So what is a Thor star doing in a cramped, sweaty sub?
+
+## Who is Case Cameron in Subversion?
+
+Hemsworth plays Case Cameron, described by the actor to EW as "a former naval commander who was at the top of his game before everything went wrong" ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)). Five years on, after a failed marriage and a stint running a party boat, Case is kidnapped and forced to move contraband on a narco sub, with his family held as leverage.
+
+Vollrath told EW that Case's daughter "keeps him going" and that Hemsworth makes him "a leader whose authority is being tested" ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)).
+
+<!-- photo: Chris Hemsworth -->
+
+## Why Hemsworth wanted something grounded
+
+The Avengers: Doomsday actor says the appeal was distance from his blockbusters. "It wasn't something from another planet or a sort of superhero film, which I've done plenty of," he told [EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279).
+
+He was sold after seeing previsualised action sequences, including one with him "running alongside the submarine" and "dragged underwater". He also leaned on a lifetime in the surf: "I've had my boat license, I've spent most of my life in the ocean," he said ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)).
+
+The practical sets did some of the acting for him. The hardest part was "the heat and the sweat inside the sub", but that "made it real", he told EW: "You don't have to fake being claustrophobic when you're stuck in one."
+
+Fans of his earlier work can find more in [our Chris Hemsworth coverage](https://moduscarry.com/tag/chris-hemsworth/), including [his Rush role](https://moduscarry.com/chris-hemsworth-rush-hesketh/).
+
+## The cast and crew around him
+
+[Lily James](https://en.wikipedia.org/wiki/Lily_James) plays Coast Guard officer Page Gamble, who Vollrath says is "excellent at her job but often clashes with her superiors" ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)). Michael Peña plays the first mate and is the only help Case gets. The pair worked together on Vacation (2015) and 12 Strong (2018), and Hemsworth says they're "like an old married couple down in the sub" ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)).
+
+Stunt coordinator Kyle Gardiner, who worked with Hemsworth on Thor: Love and Thunder, returns for the action, per the same EW story.
+
+## How the project came together
+
+The film was first reported on 30 April 2025 as an Amazon MGM deep-sea thriller, according to [TheWrap](https://www.thewrap.com/chris-hemsworth-amazon-mgm-subversion). Andrew Ferguson wrote the script and Lorenzo di Bonaventura produced. TheWrap noted that Vollrath earned an Oscar nomination for the short Everything Will Be Okay and made his feature debut with 7500.
+
+Vollrath says the submarine interiors were harder to shoot than the water scenes because of limited camera angles, so he built the visuals around faces and conflicts ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)).
+
+<!-- photo: Lily James -->
+
+## Shot at home in Australia
+
+Hemsworth, who has increasingly weighed a local shoot when picking projects, says "Australia is my favorite place to shoot" because he can drive home each night and the crews and locations are "incredible" ([EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)).
+
+## What happens next
+
+Subversion streams on Prime Video on 3 February, per [EW](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279). More on the actor's year is in our [Movies](https://moduscarry.com/category/movies/) section.
+
+## Sources
+
+- [Entertainment Weekly: first look at Subversion](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279)
+- [TheWrap: Chris Hemsworth to star in Amazon MGM deep-sea thriller Subversion](https://www.thewrap.com/chris-hemsworth-amazon-mgm-subversion)
