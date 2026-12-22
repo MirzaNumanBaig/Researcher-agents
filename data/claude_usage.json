@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T18:57:39+00:00",
-   "batch": "2026-11-25 22:00",
-   "celebrity": "Connor Storrie",
-   "article": "2026-11-25-22-00-connor-storrie.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 833,
-   "cache_read_tokens": 79075,
-   "cache_write_tokens": 20066,
-   "turns": 6,
-   "seconds": 7,
-   "cost_usd": 0.0967
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T19:00:51+00:00",
    "batch": "2026-11-25 22:00",
    "celebrity": "David Walliams",
@@ -23999,6 +23983,22 @@
    "turns": 3,
    "seconds": 33,
    "cost_usd": 0.223
+  },
+  {
+   "date": "2026-12-22",
+   "time": "2026-12-22T23:52:03+00:00",
+   "batch": "2026-12-23 00:00",
+   "celebrity": "Dacre Montgomery",
+   "article": "2026-12-23-00-00-dacre-montgomery.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 2,
+   "output_tokens": 485,
+   "cache_read_tokens": 13817,
+   "cache_write_tokens": 31043,
+   "turns": 1,
+   "seconds": 5,
+   "cost_usd": 0.1331
   }
  ]
 }
