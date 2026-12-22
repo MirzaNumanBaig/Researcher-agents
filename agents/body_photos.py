@@ -83,7 +83,7 @@ def person_photos(name, profile):
     return out
 
 
-def pick(name, sheet, ban, used, profile=None):
+def pick(name, sheet, ban, used, profile=None, featured=None):
     """A credited free-licence photo of the person `name` that this article does not show yet (`used`: photo pages already in it, the featured
     one too). Owner 2026-12-22: body pictures show the article's people, never a random place. Pool first (Commons + Openverse, face-checked),
     then the person's own Commons file and Commons files that name them."""
@@ -91,7 +91,12 @@ def pick(name, sheet, ban, used, profile=None):
     photos.sort(key=lambda p: not fits(p))  # a photo whose face fits the 3:2 frame comes first (stable: pool order otherwise)
     if not photos:
         photos = [p for p in person_photos(name, profile) if p.get("file") not in ban and p.get("page") not in used]
-    return photos[0] if photos else None
+    for p in photos:
+        # same photographer as the featured image: often the same picture uploaded twice (Flickr and Commons), so it is never used in the body
+        if featured and featured.get("author") and featured["author"].lower() in (p.get("author") or "").lower():
+            continue
+        return p
+    return None
 
 
 def add_markers(text):
@@ -120,13 +125,17 @@ def fill(text, sheet, ban, cfg=None):
     profiles = cfg.get("profiles") or {}
     used = set(re.findall(r'https?://[^"\s<>\\]+', html.unescape(re.search(r"^image_credit:.*$", front, re.M).group(0)) if re.search(r"^image_credit:.*$", front, re.M) else ""))
     used |= set(re.findall(r'via <a href="([^"]+)"', text))  # photos already in the body
+    fc = re.search(r"^image_credit:.*$", front, re.M)
+    fa = re.search(r'Photo: <a [^>]*>([^<]+)</a>', html.unescape(json.loads(fc.group(0).split(":", 1)[1]) if fc and fc.group(0).split(":", 1)[1].strip().startswith('"') else "")) if fc else None
+    fw = re.search(r'^wp_image: ?"?([^"\s]+)"?', front, re.M)
+    featured = {"author": fa.group(1).strip(), "url": fw.group(1)} if fa and fw else None
     missing = []
 
     def sub(mm):
         name = mm.group(1).strip()
         if name.lower() not in people:
             return mm.group(0)  # not a person we follow: no picture rather than a random one
-        p = pick(name, sheet, ban, used, profiles.get(name))
+        p = pick(name, sheet, ban, used, profiles.get(name), featured)
         if not p:
             missing.append(name)
             return mm.group(0)
