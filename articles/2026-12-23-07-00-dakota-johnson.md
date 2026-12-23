@@ -22,7 +22,7 @@ sources:
 outlets_n: 3
 image: "images/2026-12-23-07-00-dakota-johnson.webp"
 image_alt: "Dakota Johnson: Dakota Johnson on the Green Carpet at the 2025 Zurich Film Festival."
-image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_02.jpg\" rel=\"noopener\">Quejaytee</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_02.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_07.jpg\" rel=\"noopener\">Quejaytee</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_07.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 ---
 
 **Quick summary**
