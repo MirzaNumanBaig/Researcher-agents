@@ -446,7 +446,8 @@
     "max_per_article": 0
   },
   "max_articles_per_run": 50,
-  "max_new_per_run": 1,
+  "max_new_per_run": 2,
+  "spare_articles": 1,
   "gate": {
     "daily_cap": 5,
     "slots_utc": [

@@ -103,9 +103,27 @@ jobs:
         run: |  # done = the article file exists and is no longer waiting for a rewrite
           if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE" && { [ "${{ matrix.item.update }}" != "1" ] || ! grep -q '^status: *sent' "$ARTICLE"; }; then echo done=true; else echo done=false; fi >> "$GITHUB_OUTPUT"
 
+      - name: "Writer 1 again: Claude account 1 stopped within seconds (a passing API error), one more try"
+        id: c1b
+        if: steps.d1.outputs.done != 'true' && env.HAS_CLAUDE1 == 'true'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          allowed_bots: "github-actions"  # the Keep-alive chain starts this workflow at each posting slot
+          prompt: ${{ env.WRITER_PROMPT }}
+          claude_args: |
+            --model sonnet
+            --max-turns ${{ env.WRITER_TURNS }}
+            --allowedTools "${{ env.WRITER_TOOLS }}"
+      - id: d1b
+        run: |  # done = the article file exists and is no longer waiting for a rewrite
+          if [ -s "$ARTICLE" ] && ! grep -q '^status: *rewrite' "$ARTICLE" && { [ "${{ matrix.item.update }}" != "1" ] || ! grep -q '^status: *sent' "$ARTICLE"; }; then echo done=true; else echo done=false; fi >> "$GITHUB_OUTPUT"
+
       - name: "Writer 2: Claude account 2 (if account 1 failed or hit its limit)"
         id: c2
-        if: steps.d1.outputs.done != 'true' && env.HAS_CLAUDE2 == 'true'
+        if: steps.d1b.outputs.done != 'true' && steps.d1.outputs.done != 'true' && env.HAS_CLAUDE2 == 'true'
         continue-on-error: true
         uses: anthropics/claude-code-action@v1
         with:

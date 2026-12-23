@@ -1,6 +1,7 @@
 """Print the article queue as JSON (for the GitHub Actions matrix): briefs in the latest batches with no article yet, then updates for live posts.
 
-config.json: article_batches_back (default 2), max_articles_per_run (default 8), max_new_per_run (default 3: new articles per run, strongest
+config.json: spare_articles (default 1: written articles kept ready beyond the next slot's, so a refused or failed one is replaced at once),
+article_batches_back (default 2), max_articles_per_run (default 8), max_new_per_run (default 3: new articles per run, strongest
 stories first, never more than gate.daily_cap minus posts already made today), wp_default_status (default "pending"),
 min_outlets (default 2: a story needs this many different outlets before it is written; `single_source_ok` lists outlets allowed alone),
 updates {enabled, max_age_hours 24, min_new_outlets 2, max_per_run 3, max_per_article 0}. max_per_article 0 = no limit (owner 2026-12-22: every same-story
@@ -177,9 +178,15 @@ def main():
     room = max(0, g["daily_cap"] - published_today(log))
     take = min(room, cfg.get("max_new_per_run", 3))
     slots, hour, waiting_new = g["slots_utc"], datetime.now(timezone.utc).hour, waiting_to_send()
-    if slots and (waiting_new or not min(slots) - 1 <= hour <= max(slots) + 1):
-        take = 0  # fixed posting slots: write the next post only when none waits and a slot is near, so nothing goes stale overnight
-        print(f"no new article this run ({'%d written article(s) wait for a slot' % waiting_new if waiting_new else 'outside the posting hours'})", file=sys.stderr)
+    ready = 1 + int(cfg.get("spare_articles", 1))  # owner 2026-12-23: 5 new posts a day; a spare is kept so a refused or failed story never leaves a slot empty
+    if slots and not min(slots) - 1 <= hour <= max(slots) + 1:
+        take = 0  # fixed posting slots: nothing is written overnight, so nothing goes stale
+        print("no new article this run (outside the posting hours)", file=sys.stderr)
+    elif slots and waiting_new >= ready:
+        take = 0
+        print(f"no new article this run ({waiting_new} written article(s) wait for a slot)", file=sys.stderr)
+    elif slots:
+        take = min(take, ready - waiting_new)  # updates of live posts run alongside and never use up a slot
     queue += [it for _, it in fresh[:take]]
     if len(fresh) > take:
         print(f"{len(fresh) - take} weaker new brief(s) not written (daily room {room}, per run {take})", file=sys.stderr)
