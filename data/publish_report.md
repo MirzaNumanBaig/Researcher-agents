@@ -1,9 +1,9 @@
-# Publish report 2026-12-23 15:10 UTC
+# Publish report 2026-12-23 15:36 UTC
 
-Published 1, rejected 1.
+Published 0, rejected 2.
 
 ## Published
-- David Walliams and Little Britain: Independent Column Resurfaces (WordPress #5839)
 
 ## Rejected
-- Dune: Part Three: Villeneuve's IMAX film gamble and the box office: rule 6, a figure or quote has no source link in its paragraph: '- Its Rotten Tomatoes score is 78%, with 67/100 on Metacritic, per the'
+- Anne Hathaway's third child and a 2028 Days of Thunder return: rule 6, a figure or quote has no source link in its paragraph: 'On CBS Mornings on 2 October she said the family wanted to enjoy its l'
+- Avengers Doomsday reviews: 39% score and a rewritten Doom: rule 4, already published as '10 Highest Paid Actors in Game of Thrones and 10 Highest Paid Marvel Actors in 2026 and the Paycheque You Will Not Believe Hollywood Agreed To' (WordPress #5383): same source en.wikipedia.org/wiki/avengers:_doomsday

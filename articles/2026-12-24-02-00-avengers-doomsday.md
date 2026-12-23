@@ -5,7 +5,7 @@ seo_title: "Avengers Doomsday Reviews: Why Critics Are Split on Doom"
 seo_description: "Avengers Doomsday reviews are in: a 39% Rotten Tomatoes score, a changed Doctor Doom origin and talk of a longer cut. See what critics say."
 focus_keyword: "Avengers Doomsday reviews"
 permalink: "avengers-doomsday-reviews"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-24 02:00"
 celebrity: "Avengers: Doomsday"
@@ -24,6 +24,7 @@ sources:
   - "https://collider.com/unwatchable-movies-better-than-avengers-doomsday/"
   - "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
 outlets_n: 5
+skip_reason: "publish gate rule 4: already published as '10 Highest Paid Actors in Game of Thrones and 10 Highest Paid Marvel Actors in 2026 and the Paycheque You Will Not Believe Hollywood Agreed To' (WordPress #5383): same source en.wikipedia.org/wiki/avengers:_doomsday"
 ---
 
 **Quick summary**
@@ -64,6 +65,7 @@ Neither outlet cites a studio source, so treat the longer cut as talk until Marv
 The film is directed by [Joe Russo](https://en.wikipedia.org/wiki/Russo_brothers) and Anthony Russo and is the 39th film in the [Marvel Cinematic Universe](https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe), per the Tampa Bay Beacons. That review praises solid turns from [Chris Hemsworth](https://en.wikipedia.org/wiki/Chris_Hemsworth), [Paul Rudd](https://en.wikipedia.org/wiki/Paul_Rudd), [Pedro Pascal](https://en.wikipedia.org/wiki/Pedro_Pascal) and [Florence Pugh](https://en.wikipedia.org/wiki/Florence_Pugh).
 
 <!-- photo: Chris Hemsworth -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/8/86/Chris_Hemsworth_-_Crime_101.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Chris Hemsworth" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Hemsworth. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 We covered the cast's own take earlier, including [Hemsworth on Thor leading the Avengers](https://moduscarry.com/chris-hemsworth-thor-doomsday-2/) and [fan reaction to Pascal's Reed Richards scene](https://moduscarry.com/pedro-pascal-reed-richards/). For more, see our [Movies coverage](https://moduscarry.com/category/movies/).
 
