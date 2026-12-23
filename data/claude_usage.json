@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T19:06:30+00:00",
-   "batch": "2026-11-25 22:00",
-   "celebrity": "Inde Navarrette",
-   "article": "2026-11-25-22-00-inde-navarrette.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 1183,
-   "cache_read_tokens": 82544,
-   "cache_write_tokens": 23877,
-   "turns": 6,
-   "seconds": 10,
-   "cost_usd": 0.1157
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T19:08:10+00:00",
    "batch": "2026-11-25 22:00",
    "celebrity": "Jacob Elordi",
@@ -23999,6 +23983,22 @@
    "turns": 3,
    "seconds": 35,
    "cost_usd": 0.2339
+  },
+  {
+   "date": "2026-12-23",
+   "time": "2026-12-23T11:08:12+00:00",
+   "batch": "2026-12-23 03:00",
+   "celebrity": "Chris Hemsworth",
+   "article": "2026-12-23-03-00-chris-hemsworth.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 7138,
+   "cache_read_tokens": 108813,
+   "cache_write_tokens": 43264,
+   "turns": 3,
+   "seconds": 37,
+   "cost_usd": 0.2583
   }
  ]
 }

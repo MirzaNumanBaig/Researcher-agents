@@ -16,9 +16,10 @@ gap_items:
   - "Background: the project was reported in April 2025 with Andrew Ferguson writing and Lorenzo di Bonaventura producing; Vollrath's earlier feature was 7500 | https://www.thewrap.com/chris-hemsworth-amazon-mgm-subversion"
   - "What happens next: Subversion streams on Prime Video on 3 February | https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279"
   - "The star's own words on why he chose a grounded role and an Australian shoot | https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279"
-  - "The star's own Instagram thank-you after the Avengers: Doomsday opening | https://www.geo.tv/latest/696146-chris-hemsworth-reacts-to-avengers-doomsday-box-office-record"
+  - "The star's own thank-you video after the Avengers: Doomsday opening, with the US$365 million domestic record and the US$360 million Spider-Man mark it beat | https://screenrant.com/chris-hemsworth-thor-avengers-doomsday-ending-fans-message/"
   - "Doomsday figures (US$975 million opening, past US$1 billion, 82% audience score) and his slate: Stuntnuts, Kockroach, Extraction 3 | https://screenrant.com/chris-hemsworth-subversion-next-movie-avengers-doomsday-first-look/"
   - "The eight-hour deadline at the heart of the plot | https://collider.com/chris-hemsworth-action-thriller-subversion-first-look/"
+  - "Where outlets differ: SlashFilm says 15 years as Thor, Hemsworth says almost two decades; his MCU debut was 2011 | https://www.slashfilm.com/2354699/chris-hemsworth-message-thor-fans-avengers-doomsday/"
 sources:
   - "https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279"
   - "https://www.thewrap.com/chris-hemsworth-amazon-mgm-subversion"
@@ -26,20 +27,21 @@ sources:
   - "https://www.upi.com/Entertainment_News/Movies/2026/12/22/subversion-chris-hemsworth-prime-video/1901797959868/"
   - "https://screenrant.com/chris-hemsworth-subversion-next-movie-avengers-doomsday-first-look/"
   - "https://collider.com/chris-hemsworth-action-thriller-subversion-first-look/"
-outlets_n: 5
-image: "images/2026-12-23-03-00-chris-hemsworth.webp"
-image_alt: "Chris Hemsworth: Chris Hemsworth at a Q&A for Crime 101 in Los Angeles, California"
-image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Kevin Paul</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
-wp_media_id: 5828
-wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-23-03-00-chris-hemsworth-768x432.webp"
+  - "https://www.slashfilm.com/2354699/chris-hemsworth-message-thor-fans-avengers-doomsday/"
+  - "https://screenrant.com/chris-hemsworth-thor-avengers-doomsday-ending-fans-message/"
+outlets_n: 8
 wp_id: 5829
 wp_link: "https://moduscarry.com/chris-hemsworth-subversion/"
 wp_synced: publish
+wp_media_id: 5828
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-23-03-00-chris-hemsworth-768x432.webp"
+image: "images/2026-12-23-03-00-chris-hemsworth.webp"
+image_alt: "Chris Hemsworth: Chris Hemsworth at a Q&A for Crime 101 in Los Angeles, California"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Kevin Paul</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 embed_checked: 1
-updates: 3
-update_pending: 0
-updated_at: 2026-12-23T01:04:35Z
-seo_synced: 1
+updates: 4
+update_pending: 1
+updated_at: 2026-12-23T11:08:12Z
 ---
 
 **Quick summary**
@@ -49,7 +51,7 @@ seo_synced: 1
 - Hemsworth plays Case Cameron, a former naval commander who has eight hours to deliver contraband on a narco sub while his daughter is held, per [Collider](https://collider.com/chris-hemsworth-action-thriller-subversion-first-look/).
 - It was shot in Australia, which Hemsworth calls his favourite place to film.
 
-*Updated 23 December 2026: ScreenRant and Collider add Avengers: Doomsday's opening figures, the eight-hour deadline in the plot and Hemsworth's upcoming slate ([ScreenRant](https://screenrant.com/chris-hemsworth-subversion-next-movie-avengers-doomsday-first-look/), [Collider](https://collider.com/chris-hemsworth-action-thriller-subversion-first-look/)).*
+*Updated 23 December 2026: SlashFilm and ScreenRant add the US$365 million domestic Avengers: Doomsday opening and the full text of Hemsworth's thank-you video to Thor fans ([SlashFilm](https://www.slashfilm.com/2354699/chris-hemsworth-message-thor-fans-avengers-doomsday/), [ScreenRant](https://screenrant.com/chris-hemsworth-thor-avengers-doomsday-ending-fans-message/)).*
 
 [Chris Hemsworth](https://en.wikipedia.org/wiki/Chris_Hemsworth) is going under the surface for his next action film. The first look at Subversion, a submarine thriller from German director [Patrick Vollrath](https://en.wikipedia.org/wiki/Patrick_Vollrath), arrived on 22 December, and the film lands on Prime Video on 3 February, according to [Entertainment Weekly](https://ew.com/chris-hemsworth-submarine-thriller-subversion-exclusive-first-look-12387279).
 
@@ -66,7 +68,6 @@ Vollrath told EW that Case's daughter "keeps him going" and that Hemsworth makes
 Prime Video's official synopsis, quoted by [UPI](https://www.upi.com/Entertainment_News/Movies/2026/12/22/subversion-chris-hemsworth-prime-video/1901797959868/), says that "with enemies closing in on all sides" Case "must push his skills to the limit in a lethal underwater game of cat and mouse, fighting not just for his name, but for his family".
 
 <!-- photo: Chris Hemsworth -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/5340/7400860530_fa58324517_b.jpg" alt="Chris Hemsworth" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Hemsworth. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/7400860530" rel="noopener">Openverse</a></figcaption></figure>
 
 ## Why Hemsworth wanted something grounded
 
@@ -78,11 +79,23 @@ The hardest part was "the heat and the sweat inside the sub", but that "made it 
 
 Fans of his earlier work can find more in [our Chris Hemsworth coverage](https://moduscarry.com/tag/chris-hemsworth/), including [his Rush role](https://moduscarry.com/chris-hemsworth-rush-hesketh/).
 
-## Fresh off a record Avengers opening
+## Fresh off a record Avengers: Doomsday opening
 
-The 42-year-old shared an Instagram video after Avengers: Doomsday set what he called the "biggest opening of all time", according to [Geo News](https://www.geo.tv/latest/696146-chris-hemsworth-reacts-to-avengers-doomsday-box-office-record). He said he had played Thor "ten times" and called it "the highlight of my career".
+The 42-year-old shared a video after Avengers: Doomsday set what he called the "biggest opening of all time", according to [Geo News](https://www.geo.tv/latest/696146-chris-hemsworth-reacts-to-avengers-doomsday-box-office-record), which says it went on Instagram. [SlashFilm](https://www.slashfilm.com/2354699/chris-hemsworth-message-thor-fans-avengers-doomsday/) and [ScreenRant](https://screenrant.com/chris-hemsworth-thor-avengers-doomsday-ending-fans-message/) both say it was posted on X.
 
-Geo News gave no figure, but [ScreenRant](https://screenrant.com/chris-hemsworth-subversion-next-movie-avengers-doomsday-first-look/) reports the film grossed US$975 million worldwide on opening weekend and has since passed US$1 billion. It says critics have been cool on the film while audiences gave it 82% on [Rotten Tomatoes](https://en.wikipedia.org/wiki/Rotten_Tomatoes).
+The new detail is the number behind the boast. Both outlets put the domestic opening weekend at US$365 million. ScreenRant says that beat the US$360 million debut of Spider-Man: Brand New Day.
+
+In the video he said he had played Thor "ten times" and called it "the highlight of my career". He also joked that he first thought he could "get away with this once or twice before someone realises I've got no idea what I'm doing" ([ScreenRant](https://screenrant.com/chris-hemsworth-thor-avengers-doomsday-ending-fans-message/)). He added: "I've grown up alongside this character. You've grown up alongside me in the character."
+
+The outlets differ on the timeline. Hemsworth says "almost two decades", [SlashFilm](https://www.slashfilm.com/2354699/chris-hemsworth-message-thor-fans-avengers-doomsday/) says 15 years at this point, and ScreenRant dates his MCU debut to 2011's Thor.
+
+[ScreenRant](https://screenrant.com/chris-hemsworth-subversion-next-movie-avengers-doomsday-first-look/) reports the film grossed US$975 million worldwide on opening weekend and has since passed US$1 billion. It says critics have been cool on the film while audiences gave it 82% on [Rotten Tomatoes](https://en.wikipedia.org/wiki/Rotten_Tomatoes).
+
+## Why the message reads like a farewell
+
+Spoiler warning. [ScreenRant](https://screenrant.com/chris-hemsworth-thor-avengers-doomsday-ending-fans-message/) says Thor is killed fighting [Doctor Doom](https://en.wikipedia.org/wiki/Doctor_Doom), played by [Robert Downey Jr](https://en.wikipedia.org/wiki/Robert_Downey_Jr.), in Latveria, and that Marvel has since listed Thor's Instagram location as Valhalla, like Loki. SlashFilm says Marvel officially confirmed Thor and Loki's status after the film.
+
+Neither outlet treats it as final. ScreenRant notes Thor could return in Avengers: Secret Wars in 2027, and SlashFilm says it is hard to tell whether this is his last turn as the God of Thunder.
 
 Subversion, with no superpowers and no [Marvel Cinematic Universe](https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe) tie-in, is the contrast he described to EW.
 
@@ -116,3 +129,5 @@ After that, [ScreenRant](https://screenrant.com/chris-hemsworth-subversion-next-
 - [UPI: Chris Hemsworth thriller Subversion coming Feb. 3 to Prime Video](https://www.upi.com/Entertainment_News/Movies/2026/12/22/subversion-chris-hemsworth-prime-video/1901797959868/)
 - [ScreenRant: Chris Hemsworth's next thriller after Avengers: Doomsday](https://screenrant.com/chris-hemsworth-subversion-next-movie-avengers-doomsday-first-look/)
 - [Collider: Subversion gets a Prime Video release date](https://collider.com/chris-hemsworth-action-thriller-subversion-first-look/)
+- [SlashFilm: Chris Hemsworth has a message for Thor fans](https://www.slashfilm.com/2354699/chris-hemsworth-message-thor-fans-avengers-doomsday/)
+- [ScreenRant: Chris Hemsworth thanks MCU fans after Thor's Doomsday ending](https://screenrant.com/chris-hemsworth-thor-avengers-doomsday-ending-fans-message/)
