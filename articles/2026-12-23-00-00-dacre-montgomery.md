@@ -40,9 +40,9 @@ wp_synced: publish
 embed: [{"kind": "instagram", "url": "https://www.instagram.com/p/DhPRKKrGZxd/", "who": "Liv Pollock"}, {"kind": "instagram", "url": "https://www.instagram.com/p/DhPOvdPknwg/", "who": "Vogue Australia"}, {"kind": "instagram", "url": "https://www.instagram.com/p/CliXc5hydl5/", "who": "LIV POLLOCK"}]
 embed_checked: 1
 updates: 7
-update_pending: 0
 updated_at: 2026-12-23T01:07:40Z
 seo_synced: 1
+update_pending: "1"
 ---
 
 **Quick summary**
@@ -97,6 +97,7 @@ Asked for her favourite moment, Pollock named the speeches. "There was so much l
 ## Who is Dacre Montgomery?
 
 <!-- photo: Dacre Montgomery -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Dacre_Montgomery_by_Gage_Skidmore.jpg/1280px-Dacre_Montgomery_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Dacre Montgomery" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Dacre Montgomery. Photo: Gage Skidmore, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Dacre_Montgomery_by_Gage_Skidmore.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 Montgomery is best known for playing [Billy Hargrove](https://en.wikipedia.org/wiki/Billy_Hargrove) in [Stranger Things](https://en.wikipedia.org/wiki/Stranger_Things), the older stepbrother of Sadie Sink's character Max. PinkNews also lists [Power Rangers](https://en.wikipedia.org/wiki/Power_Rangers) (2017) and Baz Luhrmann's Elvis (2022), and notes he has spoken about stepping back from the spotlight to focus on directing.
 
