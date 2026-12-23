@@ -29,6 +29,7 @@ wp_id: 5837
 wp_link: "https://moduscarry.com/dakota-johnson-aspen/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
