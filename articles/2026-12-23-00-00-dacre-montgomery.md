@@ -42,7 +42,7 @@ embed_checked: 1
 updates: 7
 updated_at: 2026-12-23T01:07:40Z
 seo_synced: 1
-update_pending: "1"
+update_pending: 0
 ---
 
 **Quick summary**
@@ -81,6 +81,7 @@ The outlets differ a little on the groom. People says Montgomery wore two silk s
 ## Nine years from first messages to vows
 
 <!-- photo: Dacre Montgomery -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Natalia_Dyer%2C_Dacre_Montgomery%2C_Caleb_McLaughlin_%26_Sadie_Sink_%2836046753432%29.jpg/1280px-Natalia_Dyer%2C_Dacre_Montgomery%2C_Caleb_McLaughlin_%26_Sadie_Sink_%2836046753432%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Dacre Montgomery" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Dacre Montgomery. Photo: <a href="https://www.flickr.com/people/22007612@N05" rel="noopener">Gage Skidmore from Peoria, AZ, United States of America</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Natalia_Dyer,_Dacre_Montgomery,_Caleb_McLaughlin_%26_Sadie_Sink_(36046753432).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The couple have been together since 2017, [People](https://people.com/stranger-things-star-dacre-montgomery-is-married-12405780) said. Pollock told Vogue Australia their first date became a "12 hour day together", and that Montgomery was the one who reached out on social media, according to [Just Jared](https://www.justjared.com/2026/12/22/dacre-montgomery-wife-liv-pollock/).
 
