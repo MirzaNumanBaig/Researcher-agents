@@ -106,12 +106,12 @@
         {
           "source": "TheWrap",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNXVEVTZsbHFQUVNyUDg2QUxvYXU2dzFZSVBOR2g3bWlBc1BwdU9ybnI5QXZSZWN2LXNnc2hzNFNSbnJqbS02WXRLSTVNYTRXVjB4S2k5aUFwSVM4MGRINHMwdmRaTTRTV2lMM3pMRXNCQVZFQWRscDl4ZUtWUW96Q1RFeFV1WUNmTXUzLWxfQTJvTU1Pb3VFbk51a3luVkp4X3M5Umt5bFd4VGpMNkNB?oc=5",
-          "article_url": "",
-          "image": ""
+          "article_url": "https://www.thewrap.com/creative-content/movies/dune-part-three-opening-battle-scene-details-denis-villeneuve/",
+          "image": "https://www.thewrap.com/wp-content/uploads/2026/12/Denis-Villeneuve.jpg"
         }
       ],
-      "image": "",
-      "image_source": ""
+      "image": "https://www.thewrap.com/wp-content/uploads/2026/12/Denis-Villeneuve.jpg",
+      "image_source": "https://www.thewrap.com/creative-content/movies/dune-part-three-opening-battle-scene-details-denis-villeneuve/"
     },
     {
       "title": "Robert Pattinson’s Dune 3 Character Perfectly Set Him up To Be Denis Villeneuve’s James Bond Movie",
@@ -259,5 +259,34 @@
         "source": "Yahoo News UK"
       }
     ]
-  }
+  },
+  "film_facts": [
+    {
+      "title": "Dune: Part Three",
+      "release": "2026-12-02",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Jason Momoa",
+        "Robert Pattinson",
+        "Anya Taylor-Joy"
+      ],
+      "budget_usd": 250000000,
+      "box_office_usd": 203700000,
+      "scope": "Blockbuster",
+      "verdict": "Weak",
+      "gross_vs_budget": 0.81,
+      "rotten_tomatoes": "78%",
+      "metacritic": "67/100 from 60 critics",
+      "critics_consensus": "A sobering spectacle that cuts like a crysknife, Dune: Part Three follows through on Frank Herbert's subversion of the hero's journey with a contemplative conclusion that still makes room for awe-inspiring set pieces.",
+      "critics_overview": "On December 16, 2026, its opening day in France, it sold 225,874 seats (including 95,592 seats in previews) on 750 screens throughout the country. This was Denis Villeneuve's best Paris opening (to date) on initial screenings (4,960 admissions over 32 film prints).",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q124714245",
+        "wikipedia": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+      }
+    }
+  ]
 }

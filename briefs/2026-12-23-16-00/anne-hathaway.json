@@ -14,6 +14,12 @@
           "image": ""
         },
         {
+          "source": "inkl",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaVAzcHN0WlpVaENYUmZOMUNSb0RPZVBJN0pWZnVVeHQyX0Etalpxdm5CRVA2TUhqNXBsTDBRR25pTkY4ZGlmTUIxdDROWXZySWZvWTRTa2VJdDhiWmNLX1VjWE1kT0JZS3JacEtoZS0tQ0hiSzZEN01HRVNXNmljdUdaNUhubUstWExPdnVTLS1EM29m?oc=5",
+          "article_url": "https://www.inkl.com/news/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
+          "image": "https://images.inkl.com/s3/article/lead_image/24197362/1000.jpg"
+        },
+        {
           "source": "theguardian.com",
           "url": "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
           "article_url": "",
@@ -54,16 +60,15 @@
       ],
       "cast": [
         "Anne Hathaway",
-        "Dakota Johnson",
         "Josh Hartnett",
         "Ismaël Cruz Córdova",
         "Irina Dvorovenko"
       ],
       "budget_usd": 40000000,
-      "box_office_usd": 181000000,
+      "box_office_usd": 182000000,
       "scope": "Mid-budget",
       "verdict": "Hit",
-      "gross_vs_budget": 4.53,
+      "gross_vs_budget": 4.55,
       "rotten_tomatoes": "31%",
       "metacritic": "44/100 from 35 critics",
       "critics_consensus": "Possessing all the ingredients for a guilty pleasure, Verity leans more towards guilty than pleasurable due to plot twists that are more deflating than intriguing.",
@@ -71,33 +76,6 @@
       "sources": {
         "wikidata": "https://www.wikidata.org/wiki/Q131523413",
         "wikipedia": "https://en.wikipedia.org/wiki/Verity_(film)"
-      }
-    },
-    {
-      "title": "The End of Oak Street",
-      "release": "2026-08-09",
-      "director": [
-        "David Robert Mitchell"
-      ],
-      "cast": [
-        "Anne Hathaway",
-        "Ewan McGregor",
-        "Maisy Stella",
-        "Christian Convery",
-        "Jordan Alexa Davis"
-      ],
-      "budget_usd": 80000000,
-      "box_office_usd": 122000000,
-      "scope": "Big studio",
-      "verdict": "Modest",
-      "gross_vs_budget": 1.52,
-      "rotten_tomatoes": "86%",
-      "metacritic": "69/100 from 52 critics",
-      "critics_consensus": "Tapping into the primal pleasures of the classic creature feature, The End of Oak Street is pulpy good fun carried off with a light touch and a sharp bite.",
-      "critics_overview": "Due to its high production and marketing costs, Variety estimated the film would lose Warner Bros. Zachary Lee of RogerEbert.com awarded The End of Oak Street four out of four, praising its combination of family drama, apocalyptic imagery, and dinosaur horror.",
-      "sources": {
-        "wikidata": "https://www.wikidata.org/wiki/Q124804916",
-        "wikipedia": "https://en.wikipedia.org/wiki/The_End_of_Oak_Street"
       }
     }
   ]
