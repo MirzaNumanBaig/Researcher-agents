@@ -1,9 +1,9 @@
-# Publish report 2026-12-23 13:10 UTC
+# Publish report 2026-12-23 13:32 UTC
 
 Published 0, rejected 2.
 
 ## Published
 
 ## Rejected
-- Anne Hathaway baby bump claims debunked as Verity streams: rule 6, a figure or quote has no source link in its paragraph: '- The claims followed her August premiere appearance for The End of Oa'
-- Avengers: Doomsday hits $1 billion in six days, but isn't in profit yet: rule 4, already published as '10 Highest Paid Actors in Game of Thrones and 10 Highest Paid Marvel Actors in 2026 and the Paycheque You Will Not Believe Hollywood Agreed To' (WordPress #5383): same source en.wikipedia.org/wiki/avengers:_doomsday
+- Ian McKellen whispered 'You are Aragorn' to Jamie Dornan on day one: rule 6, a figure or quote has no source link in its paragraph: '- Dornan, 44, plays a young Aragorn. McKellen, 87, returns as Gandalf.'
+- Cliff Booth Netflix Debut: 7pm AEDT Start for Brad Pitt Film: rule 6, a figure or quote has no source link in its paragraph: '- Sydney and Melbourne viewers can expect it around 7:00 PM AEDT, and '

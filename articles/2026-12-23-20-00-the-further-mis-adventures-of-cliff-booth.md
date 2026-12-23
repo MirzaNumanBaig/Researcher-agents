@@ -5,7 +5,7 @@ seo_title: "Cliff Booth Netflix: Start Time in Australia and Reviews"
 seo_description: "Cliff Booth Netflix release lands 23 December. See the Sydney start time, the cast, the AI talking point and how critics rated Brad Pitt's return."
 focus_keyword: "Cliff Booth Netflix"
 permalink: "cliff-booth-netflix-release-time"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-23 20:00"
 celebrity: "The Further Mis-Adventures of Cliff Booth"
@@ -22,6 +22,7 @@ sources:
   - "https://www.newson6.com/entertainment/movie-review-the-further-mis-adventures-of-cliff-booth"
   - "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
 outlets_n: 9
+skip_reason: "publish gate rule 6: a figure or quote has no source link in its paragraph: '- Sydney and Melbourne viewers can expect it around 7:00 PM AEDT, and '"
 ---
 
 **Quick summary**
@@ -41,7 +42,7 @@ Netflix has confirmed the date but not a separate time, [Pratidin Time reports](
 
 The same outlet cites Netflix's Tudum listing for a runtime of roughly 2 hours and 26 minutes.
 
-The path to the couch was short. The film premiered at the TCL Chinese Theatre in Los Angeles on 16 November, then ran exclusively in IMAX for two weeks from 25 November, per Pratidin Time.
+The path to the couch was short. The film premiered at the TCL Chinese Theatre in Los Angeles on 16 November, then ran exclusively in IMAX for two weeks from 25 November, per [Pratidin Time](https://www.pratidintime.com/entertainment/the-further-mis-adventures-of-cliff-booth-netflix-release-date-cast-and-story-12937264).
 
 <!-- photo: Brad Pitt -->
 
@@ -56,6 +57,7 @@ Pratidin Time adds demolition derby driving to the list. Trouble starts when tel
 Pitt also produces, alongside Peter Mavromates and Ceán Chaffin. Netflix acquired the project in 2025, according to the same report.
 
 <!-- photo: Elizabeth Debicki -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/8082/8432642392_91170012d0_b.jpg" alt="Elizabeth Debicki" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Elizabeth Debicki. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/8432642392" rel="noopener">Openverse</a></figcaption></figure>
 
 ## How are critics reacting to the film?
 
