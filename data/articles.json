@@ -1,5 +1,65 @@
 [
   {
+    "path": "articles/2026-12-24-02-00-anne-hathaway.md",
+    "title": "Anne Hathaway's third child and a 2028 Days of Thunder return",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-24 02:00",
+    "celebrity": "Anne Hathaway",
+    "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: 'On CBS Mornings on 2 October she said the family wanted to enjoy its l'",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-24-02-00-avengers-doomsday.md",
+    "title": "Avengers Doomsday reviews: 39% score and a rewritten Doom",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-24 02:00",
+    "celebrity": "Avengers: Doomsday",
+    "skip_reason": "publish gate rule 4: already published as '10 Highest Paid Actors in Game of Thrones and 10 Highest Paid Marvel Actors in 2026 and the Paycheque You Will Not Believe Hollywood Agreed To' (WordPress #5383): same source en.wikipedia.org/wiki/avengers:_doomsday",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-24-02-00-dakota-johnson.md",
+    "title": "Dakota Johnson and MGK plan first Christmas together",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-24 02:00",
+    "celebrity": "Dakota Johnson",
+    "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: '- Christmas morning will be with his 17-year-old daughter, then the pa'",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-24-02-00-nicole-kidman.md",
+    "title": "Nicole Kidman is dating again and 'much happier', source says",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-24 02:00",
+    "celebrity": "Nicole Kidman",
+    "skip_reason": "publish gate rule 6: 1 independent source(s) (minimum 2)",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-24-02-00-sylvester-stallone.md",
+    "title": "Sylvester Stallone's five children: what his memoir reveals",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-24 02:00",
+    "celebrity": "Sylvester Stallone",
+    "skip_reason": "publish gate rule 6: 1 independent source(s) (minimum 2)",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
     "path": "articles/2026-12-23-20-00-avengers-doomsday.md",
     "title": "Avengers: Doomsday hits $1 billion in six days, but isn't in profit yet",
     "status": "skipped",
@@ -12,6 +72,38 @@
     "categories": []
   },
   {
+    "path": "articles/2026-12-23-20-00-david-walliams.md",
+    "title": "David Walliams and Little Britain: Independent Column Resurfaces",
+    "description": "The Independent has republished a column attacking Little Britain and David Walliams. Here is what it says, what is alleged, and what Walliams denies.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-23 20:00",
+    "celebrity": "David Walliams",
+    "wp_link": "https://moduscarry.com/david-walliams-little-britain/",
+    "wp_id": 5839,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-23-20-00-david-walliams-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "TV & Dramas"
+    ],
+    "slug": "david-walliams-little-britain"
+  },
+  {
+    "path": "articles/2026-12-23-20-00-denis-villeneuve.md",
+    "title": "Dune: Part Three: Villeneuve's IMAX film gamble and the box office",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-23 20:00",
+    "celebrity": "Denis Villeneuve",
+    "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: '- Its Rotten Tomatoes score is 78%, with 67/100 on Metacritic, per the'",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
     "path": "articles/2026-12-23-20-00-ian-mckellen.md",
     "title": "Ian McKellen whispered 'You are Aragorn' to Jamie Dornan on day one",
     "status": "skipped",
@@ -19,6 +111,30 @@
     "batch": "2026-12-23 20:00",
     "celebrity": "Ian McKellen",
     "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: '- Dornan, 44, plays a young Aragorn. McKellen, 87, returns as Gandalf.'",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-23-20-00-justine-lupe.md",
+    "title": "Justine Lupe on the Nobody Wants This kiss and baby number two",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-23 20:00",
+    "celebrity": "Justine Lupe",
+    "skip_reason": "publish gate rule 6: 1 independent source(s) (minimum 2)",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-23-20-00-sandra-oh.md",
+    "title": "Sandra Oh",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-23 20:00",
+    "celebrity": "Sandra Oh",
+    "skip_reason": "no readable source text",
     "image": "",
     "description": "",
     "categories": []
