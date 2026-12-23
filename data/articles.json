@@ -1,18 +1,30 @@
 [
   {
+    "path": "articles/2026-12-23-20-00-the-legend-of-zelda.md",
+    "title": "Legend of Zelda movie trailer: Sam Neill's last role and an April date",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-23 20:00",
+    "celebrity": "The Legend of Zelda",
+    "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: '- 28 April 2027: France, Belgium, South Korea, Taiwan and others.'",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
     "path": "articles/2026-12-23-07-00-dakota-johnson.md",
     "title": "Dakota Johnson in Aspen: Double Date, Then Goldie Hawn and Kate Hudson",
     "description": "Dakota Johnson has spent a busy week in Aspen, with a double date on Saturday and a Monday outing with Goldie Hawn and Kate Hudson.",
-    "status": "approved",
+    "status": "sent",
     "wp_status": "publish",
-    "wp_synced": "",
+    "wp_synced": "publish",
     "batch": "2026-12-23 07:00",
     "celebrity": "Dakota Johnson",
-    "wp_link": "",
-    "wp_id": null,
+    "wp_link": "https://moduscarry.com/dakota-johnson-aspen/",
+    "wp_id": 5837,
     "skip_reason": "",
     "rewrite_note": "",
-    "image": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-23-07-00-dakota-johnson-768x432.webp",
     "categories": [
       "Celebrities",
       "Fashion"
