@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-25",
-   "time": "2026-11-25T19:20:03+00:00",
-   "batch": "2026-11-25 22:00",
-   "celebrity": "Pamela Anderson",
-   "article": "2026-11-25-22-00-pamela-anderson.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 794,
-   "cache_read_tokens": 79952,
-   "cache_write_tokens": 20954,
-   "turns": 6,
-   "seconds": 7,
-   "cost_usd": 0.0999
-  },
-  {
-   "date": "2026-11-25",
    "time": "2026-11-25T19:21:56+00:00",
    "batch": "2026-11-25 22:00",
    "celebrity": "Robert Pattinson",
@@ -23999,6 +23983,22 @@
    "turns": 5,
    "seconds": 36,
    "cost_usd": 0.1943
+  },
+  {
+   "date": "2026-12-23",
+   "time": "2026-12-23T15:10:11+00:00",
+   "batch": "2026-12-23 20:00",
+   "celebrity": "David Walliams",
+   "article": "2026-12-23-20-00-david-walliams.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 10,
+   "output_tokens": 4188,
+   "cache_read_tokens": 154349,
+   "cache_write_tokens": 26047,
+   "turns": 5,
+   "seconds": 66,
+   "cost_usd": 0.1748
   }
  ]
 }
