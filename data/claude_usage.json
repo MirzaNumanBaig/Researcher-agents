@@ -1,22 +1,6 @@
 {
  "records": [
   {
-   "date": "2026-11-25",
-   "time": "2026-11-25T19:24:39+00:00",
-   "batch": "2026-11-25 22:00",
-   "celebrity": "Russell Brand",
-   "article": "2026-11-25-22-00-russell-brand.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3730,
-   "cache_read_tokens": 129685,
-   "cache_write_tokens": 31066,
-   "turns": 7,
-   "seconds": 27,
-   "cost_usd": 0.1747
-  },
-  {
    "date": "2026-11-26",
    "time": "2026-11-26T01:34:08+00:00",
    "batch": "2026-11-26 12:00",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 27,
    "cost_usd": 0.1745
+  },
+  {
+   "date": "2026-12-23",
+   "time": "2026-12-23T15:36:08+00:00",
+   "batch": "2026-12-24 02:00",
+   "celebrity": "Avengers: Doomsday",
+   "article": "2026-12-24-02-00-avengers-doomsday.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4687,
+   "cache_read_tokens": 55723,
+   "cache_write_tokens": 32709,
+   "turns": 2,
+   "seconds": 30,
+   "cost_usd": 0.1856
   }
  ]
 }
