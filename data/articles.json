@@ -12,24 +12,28 @@
     "categories": []
   },
   {
+    "path": "articles/2026-12-23-20-00-ian-mckellen.md",
+    "title": "Ian McKellen whispered 'You are Aragorn' to Jamie Dornan on day one",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-23 20:00",
+    "celebrity": "Ian McKellen",
+    "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: '- Dornan, 44, plays a young Aragorn. McKellen, 87, returns as Gandalf.'",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
     "path": "articles/2026-12-23-20-00-the-further-mis-adventures-of-cliff-booth.md",
     "title": "Cliff Booth Netflix Debut: 7pm AEDT Start for Brad Pitt Film",
-    "description": "The Further Mis-Adventures of Cliff Booth reaches Netflix today. Here is the Australian start time, the cast, and what critics made of the David Fincher film.",
-    "status": "pending",
+    "status": "skipped",
     "wp_status": "publish",
-    "wp_synced": "",
     "batch": "2026-12-23 20:00",
     "celebrity": "The Further Mis-Adventures of Cliff Booth",
-    "wp_link": "",
-    "wp_id": null,
-    "skip_reason": "",
-    "rewrite_note": "",
+    "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: '- Sydney and Melbourne viewers can expect it around 7:00 PM AEDT, and '",
     "image": "",
-    "categories": [
-      "Movies",
-      "Celebrities"
-    ],
-    "slug": "cliff-booth-netflix-release-time"
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-12-23-20-00-the-legend-of-zelda.md",
