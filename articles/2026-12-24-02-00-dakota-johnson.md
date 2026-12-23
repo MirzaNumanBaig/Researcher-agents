@@ -5,7 +5,7 @@ seo_title: "Dakota Johnson MGK Holiday Plans: Where They're Headed"
 seo_description: "Dakota Johnson MGK holiday plans revealed: Christmas in California, a stop in Colorado, then a tropical New Year's Eve trip. See what a source says."
 focus_keyword: "Dakota Johnson MGK holiday plans"
 permalink: "dakota-johnson-mgk-holiday-plans"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-24 02:00"
 celebrity: "Dakota Johnson"
@@ -19,6 +19,10 @@ sources:
   - "https://www.justjared.com/2026/12/23/dakota-johnson-machine-gun-kelly-first-christmas-new-years/"
   - "https://www.thenews.com.pk/latest/1428780-dakota-johnson-and-mgks-holiday-plans-revealed"
 outlets_n: 3
+image: "images/2026-12-24-02-00-dakota-johnson.webp"
+image_alt: "Dakota Johnson: Dakota Johnson on the Green Carpet at the 2025 Zurich Film Festival."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_07.jpg\" rel=\"noopener\">Quejaytee</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_07.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+skip_reason: "publish gate rule 6: a figure or quote has no source link in its paragraph: '- Christmas morning will be with his 17-year-old daughter, then the pa'"
 ---
 
 **Quick summary**
@@ -39,6 +43,7 @@ After that, the source said, "They're planning on hopping from California to Col
 The two outlets agree on every detail of the plan. Both are relaying a single People report, so this is one insider's account rather than two separate confirmations.
 
 <!-- photo: Dakota Johnson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/59th_Karlovy_Vary_International_Film_Festival%2C_Dakota_Johnson_02.jpg/1920px-59th_Karlovy_Vary_International_Film_Festival%2C_Dakota_Johnson_02.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Dakota Johnson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Dakota Johnson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Janbery" rel="noopener">Jan Beránek</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:59th_Karlovy_Vary_International_Film_Festival,_Dakota_Johnson_02.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## A tropical New Year's Eve
 
@@ -55,6 +60,7 @@ On 12 September they were photographed together outside Swift's apartment, [acco
 The same source described it as "a very new start", saying the two "started off as friends and were texting often". The outlet adds that they recently went to a Kansas City Chiefs game with Swift to support Kelce.
 
 <!-- photo: Dakota Johnson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_02.jpg/1920px-Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Dakota Johnson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Dakota Johnson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Quejaytee" rel="noopener">Quejaytee</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_02.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## Her own comments on the headlines
 
