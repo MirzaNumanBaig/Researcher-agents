@@ -150,6 +150,21 @@ class DailyCapTests(unittest.TestCase):
             self.assertEqual([x["celebrity"] for x in queue(root)], ["P5"])  # 7 made today: room for one more
 
 
+class SpareArticleTests(unittest.TestCase):
+    def test_one_spare_is_kept_ready_and_updates_do_not_count(self):
+        from datetime import datetime
+        cfg = {"article_batches_back": 2, "max_new_per_run": 2, "gate": {"daily_cap": 8, "slots_utc": [0, 23]}}
+        b = {f"2026-12-06-07-00/p{i}.json": brief("2026-12-06 07:00", [chr(65 + k) for k in range(i)], f"P{i}") for i in (2, 5, 3)}
+        now = datetime.utcnow().strftime("%Y-%m-%d %H:%M")
+        with tempfile.TemporaryDirectory() as tmp:
+            root = workspace(tmp, cfg, b, {})
+            self.assertEqual(len(queue(root)), 2)  # nothing waits: the next post and a spare
+            (root / "articles" / "w1.md").write_text(f'---\ntitle: "W"\nstatus: approved\nbatch: "{now}"\n---\n\nx\n')
+            self.assertEqual(len(queue(root)), 1)  # one waits: one more is written
+            (root / "articles" / "w2.md").write_text(f'---\ntitle: "W2"\nstatus: pending\nbatch: "{now}"\n---\n\nx\n')
+            self.assertEqual(queue(root), [])  # next post and spare both ready
+
+
 class StampTests(unittest.TestCase):
     def stamp(self, tmp, new_text, previous):
         d = Path(tmp)
