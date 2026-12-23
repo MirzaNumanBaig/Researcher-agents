@@ -555,6 +555,18 @@ def main():
                 decision = the_gate.can_publish(post_info)
                 if not decision.ok:
                     print(f"REJECTED {f.name}: rule {decision.rule}, {decision.reason}")
+                    tries_file = ROOT / "data" / "fix_tries.json"
+                    tries = json.loads(tries_file.read_text()) if tries_file.exists() else {}
+                    if decision.permanent and decision.rule == 6 and not tries.get(f.stem):
+                        # owner 2026-12-23: 5 posts a day. A missing source link is fixable: the writer gets the article back once, with the reason
+                        note = (f"The publisher refused this article: {decision.reason}. Keep the story, and put a markdown link to the source inside every "
+                                "paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.")
+                        front = set_field(set_field(front, "status", "rewrite"), "rewrite_note", json.dumps(note))
+                        tries[f.stem] = 1
+                        tries_file.write_text(json.dumps(tries, indent=1, sort_keys=True))
+                        f.write_text(f"---\n{front}\n---\n\n{body}")
+                        print(f"  sent back to the writer once to add source links: {f.name}")
+                        continue
                     if decision.permanent:  # a policy rejection is final; "could not read the site" and the daily cap stay approved and retry
                         front = set_field(set_field(front, "status", "skipped"), "skip_reason", json.dumps(f"publish gate rule {decision.rule}: {decision.reason}"))
                         f.write_text(f"---\n{front}\n---\n\n{body}")

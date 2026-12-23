@@ -5,7 +5,7 @@ seo_title: "Cliff Booth Netflix: Start Time in Australia and Reviews"
 seo_description: "Cliff Booth Netflix release lands 23 December. See the Sydney start time, the cast, the AI talking point and how critics rated Brad Pitt's return."
 focus_keyword: "Cliff Booth Netflix"
 permalink: "cliff-booth-netflix-release-time"
-status: skipped
+status: rewrite
 wp_status: publish
 batch: "2026-12-23 20:00"
 celebrity: "The Further Mis-Adventures of Cliff Booth"
@@ -22,7 +22,8 @@ sources:
   - "https://www.newson6.com/entertainment/movie-review-the-further-mis-adventures-of-cliff-booth"
   - "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
 outlets_n: 9
-skip_reason: "publish gate rule 6: a figure or quote has no source link in its paragraph: '- Sydney and Melbourne viewers can expect it around 7:00 PM AEDT, and '"
+
+rewrite_note: "The publisher refused this article: a figure or quote has no source link in its paragraph: '- Sydney and Melbourne viewers can expect it around 7:00 PM AEDT, and '. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states."
 ---
 
 **Quick summary**

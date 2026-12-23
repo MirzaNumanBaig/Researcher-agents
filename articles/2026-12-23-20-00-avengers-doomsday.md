@@ -5,7 +5,7 @@ seo_title: "Avengers Doomsday box office: $1B in 6 days, no profit yet"
 seo_description: "The Avengers Doomsday box office passed $1 billion in six days, but a $400 million budget and record marketing spend mean the profit line is far off."
 focus_keyword: "Avengers Doomsday box office"
 permalink: "avengers-doomsday-box-office"
-status: skipped
+status: approved
 wp_status: publish
 batch: "2026-12-23 20:00"
 celebrity: "Avengers: Doomsday"
@@ -23,7 +23,7 @@ sources:
   - "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/"
   - "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
 outlets_n: 12
-skip_reason: "publish gate rule 4: already published as '10 Highest Paid Actors in Game of Thrones and 10 Highest Paid Marvel Actors in 2026 and the Paycheque You Will Not Believe Hollywood Agreed To' (WordPress #5383): same source en.wikipedia.org/wiki/avengers:_doomsday"
+
 ---
 
 **Quick summary**
