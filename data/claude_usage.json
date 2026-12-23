@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-26",
-   "time": "2026-11-26T01:34:08+00:00",
-   "batch": "2026-11-26 12:00",
-   "celebrity": "Alexander Skarsg\u00e5rd",
-   "article": "2026-11-26-12-00-alexander-skarsg-rd.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3619,
-   "cache_read_tokens": 117789,
-   "cache_write_tokens": 27882,
-   "turns": 7,
-   "seconds": 26,
-   "cost_usd": 0.1597
-  },
-  {
-   "date": "2026-11-26",
    "time": "2026-11-26T01:36:41+00:00",
    "batch": "2026-11-26 12:00",
    "celebrity": "Amanda Seyfried",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 30,
    "cost_usd": 0.1856
+  },
+  {
+   "date": "2026-12-23",
+   "time": "2026-12-23T17:08:17+00:00",
+   "batch": "2026-12-24 02:00",
+   "celebrity": "Dakota Johnson",
+   "article": "2026-12-24-02-00-dakota-johnson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3647,
+   "cache_read_tokens": 47014,
+   "cache_write_tokens": 26702,
+   "turns": 2,
+   "seconds": 25,
+   "cost_usd": 0.1497
   }
  ]
 }
