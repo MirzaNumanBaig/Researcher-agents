@@ -1,4 +1,4 @@
-# Hot people (2026-11-25)
+# Hot people (2026-12-23)
 
 Source: Wikipedia most-viewed pages (last 7 days vs last full month) + Wikidata. Trend = views per day this week / last month.
 
@@ -6,92 +6,92 @@ Source: Wikipedia most-viewed pages (last 7 days vs last full month) + Wikidata.
 
 | Person | Roles | Views 7d | Views month | Trend | Tracked | Films (release date) |
 |---|---|---|---|---|---|---|
-| [Robert Pattinson](https://en.wikipedia.org/wiki/Robert_Pattinson) | actor | 1.8M | 340k | 22.11 | yes | Primetime (2026-12-03); The Take (2027-01-15) |
-| [Suki Waterhouse](https://en.wikipedia.org/wiki/Suki_Waterhouse) | actor, singer | 685k | 0 | - | no | - |
-| [Stephen Wilson Jr.](https://en.wikipedia.org/wiki/Stephen_Wilson_Jr.) | musician | 461k | 0 | - | no | - |
-| [Joseph Zada](https://en.wikipedia.org/wiki/Joseph_Zada) | actor | 419k | 334k | 5.38 | yes | The Hunger Games: Sunrise on the Reaping (2026-11-20) |
-| [Mckenna Grace](https://en.wikipedia.org/wiki/Mckenna_Grace) | actor, singer | 387k | 391k | 4.25 | yes | The Last Kiss (2026-09-15); The Hunger Games: Sunrise on the Reaping (2026-11-20) |
-| [Sara Boustany](https://en.wikipedia.org/wiki/Sara_Boustany) | actor | 378k | 0 | - | no | - |
-| [Russell Brand](https://en.wikipedia.org/wiki/Russell_Brand) | actor, producer, writer, comedian, singer | 369k | 535k | 2.96 | yes | - |
-| [Manni L. Perez](https://en.wikipedia.org/wiki/Manni_L._Perez) | actor | 356k | 0 | - | no | - |
-| [Hunter Schafer](https://en.wikipedia.org/wiki/Hunter_Schafer) | actor, writer | 356k | 506k | 3.01 | no | - |
-| [Miley](https://en.wikipedia.org/wiki/Miley_Cyrus) | actor, musician, producer, singer | 313k | 290k | 4.63 | no | - |
-| [Daniel Craig](https://en.wikipedia.org/wiki/Daniel_Craig) | actor | 279k | 234k | 5.1 | no | - |
-| [Jennifer Lawrence](https://en.wikipedia.org/wiki/Jennifer_Lawrence) | actor, producer, director | 276k | 369k | 3.21 | no | - |
-| [Sylvester Stallone](https://en.wikipedia.org/wiki/Sylvester_Stallone) | actor, producer, director, writer | 269k | 704k | 1.64 | yes | - |
-| [Kristina Bogic](https://en.wikipedia.org/wiki/Kristina_Bogic) | actor, singer | 260k | 0 | - | no | - |
-| [Leighton Meester](https://en.wikipedia.org/wiki/Leighton_Meester) | actor, singer | 249k | 236k | 4.51 | no | Guarding Stars (2026-11-18) |
-| [Pierce Brosnan](https://en.wikipedia.org/wiki/Pierce_Brosnan) | actor, producer, musician, singer | 233k | 346k | 2.89 | no | - |
-| [Johnny Flynn](https://en.wikipedia.org/wiki/Johnny_Flynn) | musician, singer, actor | 225k | 276k | 3.49 | yes | Elsinore (2027-03-11) |
-| [Jared Padalecki](https://en.wikipedia.org/wiki/Jared_Padalecki) | actor | 197k | 0 | - | no | Guarding Stars (2026-11-18) |
-| [Kristen Stewart](https://en.wikipedia.org/wiki/Kristen_Stewart) | actor, director | 188k | 0 | - | no | The Wrong Girls (2026-08-14) |
-| [Anne Hathaway](https://en.wikipedia.org/wiki/Anne_Hathaway) | actor, musician | 185k | 678k | 1.17 | no | The End of Oak Street (2026-08-14); Verity (2026-10-02) |
-| [Geena Meszaros](https://en.wikipedia.org/wiki/Geena_Meszaros) | actor | 184k | 0 | - | no | - |
-| [Florence Pugh](https://en.wikipedia.org/wiki/Florence_Pugh) | actor, singer | 181k | 1.2M | 0.65 | no | Spider-Man: Brand New Day (2026-08-06) |
-| [Sharad Kapoor](https://en.wikipedia.org/wiki/Sharad_Kapoor) | actor | 176k | 0 | - | no | - |
-| [Nathan Fielder](https://en.wikipedia.org/wiki/Nathan_Fielder) | actor, director, producer, comedian, writer | 173k | 1.3M | 0.56 | yes | You Can See Everything (2026-11-20) |
-| [Tom Hardy](https://en.wikipedia.org/wiki/Tom_Hardy) | actor, producer, writer | 172k | 398k | 1.85 | yes | - |
+| [Anya Taylor-Joy](https://en.wikipedia.org/wiki/Anya_Taylor-Joy) | actor | 451k | 267k | 7.24 | no | Dune: Part Three (2026-12-18) |
+| [Florence Pugh](https://en.wikipedia.org/wiki/Florence_Pugh) | actor, singer | 400k | 555k | 3.09 | yes | Avengers: Doomsday (2026-12-17); Dune: Part Three (2026-12-18) |
+| [Robert Downey Jr.](https://en.wikipedia.org/wiki/Robert_Downey_Jr.) | actor, producer, director, musician, writer | 399k | 278k | 6.15 | no | Avengers: Doomsday (2026-12-16) |
+| [Nick Cannon](https://en.wikipedia.org/wiki/Nick_Cannon) | actor, producer, director, comedian, writer | 378k | 0 | - | no | - |
+| [Sylvester Stallone](https://en.wikipedia.org/wiki/Sylvester_Stallone) | actor, producer, director, writer | 359k | 1.0M | 1.49 | yes | - |
+| [Timothée Chalamet](https://en.wikipedia.org/wiki/Timothée_Chalamet) | actor | 332k | 313k | 4.56 | no | Dune: Part Three (2026-12-18) |
+| [Justin Timberlake](https://en.wikipedia.org/wiki/Justin_Timberlake) | actor | 310k | 0 | - | no | - |
+| [Vanessa Kirby](https://en.wikipedia.org/wiki/Vanessa_Kirby) | actor | 300k | 0 | - | no | Avengers: Doomsday (2026-12-17) |
+| [Zendaya](https://en.wikipedia.org/wiki/Zendaya) | actor, singer | 293k | 514k | 2.45 | no | Dune: Part Three (2026-12-18) |
+| [Mariah Carey](https://en.wikipedia.org/wiki/Mariah_Carey) | musician, singer, actor | 285k | 323k | 3.79 | no | - |
+| [Ian McKellen](https://en.wikipedia.org/wiki/Ian_McKellen) | actor, musician, writer | 248k | 425k | 2.5 | yes | Ebenezer (2026-11-13); Avengers: Doomsday (2026-12-16) |
+| [Macaulay Culkin](https://en.wikipedia.org/wiki/Macaulay_Culkin) | actor, musician | 244k | 550k | 1.9 | no | - |
+| [Chris Evans](https://en.wikipedia.org/wiki/Chris_Evans_(actor)) | actor, producer, director | 239k | 0 | - | no | Avengers: Doomsday (2026-12-17) |
+| [Chris Hemsworth](https://en.wikipedia.org/wiki/Chris_Hemsworth) | actor | 235k | 250k | 4.03 | yes | Avengers: Doomsday (2026-12-16) |
+| [Jason Momoa](https://en.wikipedia.org/wiki/Jason_Momoa) | actor, director, producer, writer | 233k | 227k | 4.39 | no | Street Fighter (2026-10-16); Dune: Part Three (2026-12-18) |
+| [Pedro Pascal](https://en.wikipedia.org/wiki/Pedro_Pascal) | actor | 227k | 379k | 2.56 | yes | Behemoth! (2026-12-04); Avengers: Doomsday (2026-12-17) |
+| [Jonathan Majors](https://en.wikipedia.org/wiki/Jonathan_Majors) | actor | 218k | 0 | - | no | Run Hide Fight: Infidels (2026-09-16) |
+| [Jessica Biel](https://en.wikipedia.org/wiki/Jessica_Biel) | actor | 213k | 0 | - | no | Matchbox: The Movie (2026-10-09) |
+| [Denis Villeneuve](https://en.wikipedia.org/wiki/Denis_Villeneuve) | director, writer | 199k | 342k | 2.49 | yes | Dune: Part Three (2026-12-18); Rendezvous with Rama (2027-01-01) |
+| [Lewis Pullman](https://en.wikipedia.org/wiki/Lewis_Pullman) | actor | 197k | 0 | - | no | Avengers: Doomsday (2026-12-17) |
+| [Cameron Diaz](https://en.wikipedia.org/wiki/Cameron_Diaz) | producer, actor | 190k | 0 | - | no | Bad Day (2026-12-11) |
+| [Robert Pattinson](https://en.wikipedia.org/wiki/Robert_Pattinson) | actor | 190k | 3.7M | 0.22 | yes | Primetime (2026-12-03); Dune: Part Three (2026-12-18); The Take (2027-01-15) |
+| [Kelsey Grammer](https://en.wikipedia.org/wiki/Kelsey_Grammer) | actor, director, producer, comedian, writer | 184k | 0 | - | no | Avengers: Doomsday (2026-12-17) |
+| [James Marsden](https://en.wikipedia.org/wiki/James_Marsden) | actor, musician, singer | 174k | 0 | - | no | Avengers: Doomsday (2026-12-17) |
+| [Simu Liu](https://en.wikipedia.org/wiki/Simu_Liu) | actor, writer | 172k | 0 | - | no | Avengers: Doomsday (2026-12-17) |
 
 ## Always popular
 
 | Person | Roles | Views 7d | Views month | Trend | Tracked | Films (release date) |
 |---|---|---|---|---|---|---|
-| [Nathan Fielder](https://en.wikipedia.org/wiki/Nathan_Fielder) | actor, director, producer, comedian, writer | 173k | 1.3M | 0.56 | yes | You Can See Everything (2026-11-20) |
-| [Bella Ramsey](https://en.wikipedia.org/wiki/Bella_Ramsey) | actor | 0 | 1.3M | 0.0 | no | The Liberation (2026-11-01) |
-| [Dakota Johnson](https://en.wikipedia.org/wiki/Dakota_Johnson) | producer, actor | 80k | 1.2M | 0.28 | no | Verity (2026-10-02) |
-| [Florence Pugh](https://en.wikipedia.org/wiki/Florence_Pugh) | actor, singer | 181k | 1.2M | 0.65 | no | Spider-Man: Brand New Day (2026-08-06) |
-| [Sebastian Croft](https://en.wikipedia.org/wiki/Sebastian_Croft) | actor | 0 | 1.2M | 0.0 | no | - |
-| [Jerry Hall](https://en.wikipedia.org/wiki/Jerry_Hall) | actor | 0 | 1.1M | 0.0 | no | - |
-| [Josh Hartnett](https://en.wikipedia.org/wiki/Josh_Hartnett) | actor, producer | 0 | 1.1M | 0.0 | no | Verity (2026-10-02) |
-| [James Blunt](https://en.wikipedia.org/wiki/James_Blunt) | musician, singer | 110k | 1.0M | 0.46 | yes | - |
-| [Selma Blair](https://en.wikipedia.org/wiki/Selma_Blair) | actor | 0 | 998k | 0.0 | no | - |
-| [Sunny Ozell](https://en.wikipedia.org/wiki/Sunny_Ozell) | singer | 9k | 987k | 0.04 | no | - |
-| [Richard E. Grant](https://en.wikipedia.org/wiki/Richard_E._Grant) | actor, director, writer | 0 | 936k | 0.0 | no | - |
-| [Michael Douglas](https://en.wikipedia.org/wiki/Michael_Douglas) | actor, producer | 36k | 843k | 0.18 | no | - |
-| [Keri Russell](https://en.wikipedia.org/wiki/Keri_Russell) | actor | 75k | 813k | 0.4 | no | - |
-| [Josie Totah](https://en.wikipedia.org/wiki/Josie_Totah) | actor, singer | 9k | 733k | 0.05 | no | - |
-| [Christopher Abbott](https://en.wikipedia.org/wiki/Christopher_Abbott) | actor | 25k | 730k | 0.15 | no | You Can See Everything (2026-11-20) |
-| [Catherine Zeta-Jones](https://en.wikipedia.org/wiki/Catherine_Zeta-Jones) | actor, musician, singer | 29k | 722k | 0.17 | no | - |
-| [Michael Sheen](https://en.wikipedia.org/wiki/Michael_Sheen) | actor, producer, director | 10k | 716k | 0.06 | no | - |
-| [Sylvester Stallone](https://en.wikipedia.org/wiki/Sylvester_Stallone) | actor, producer, director, writer | 269k | 704k | 1.64 | yes | - |
-| [Amanda Seyfried](https://en.wikipedia.org/wiki/Amanda_Seyfried) | actor, singer | 136k | 688k | 0.85 | yes | - |
-| [Anne Hathaway](https://en.wikipedia.org/wiki/Anne_Hathaway) | actor, musician | 185k | 678k | 1.17 | no | The End of Oak Street (2026-08-14); Verity (2026-10-02) |
-| [Miranda Hart](https://en.wikipedia.org/wiki/Miranda_Hart) | actor, director, producer, comedian, writer | 0 | 664k | 0.0 | no | - |
-| [Sydney Sweeney](https://en.wikipedia.org/wiki/Sydney_Sweeney) | actor, producer | 84k | 654k | 0.55 | no | - |
-| [Ben Affleck](https://en.wikipedia.org/wiki/Ben_Affleck) | actor, producer, director, writer | 67k | 650k | 0.44 | no | Animals (2026-10-09) |
-| [Shane Gillis](https://en.wikipedia.org/wiki/Shane_Gillis) | comedian, actor | 0 | 644k | 0.0 | no | - |
-| [Summer H. Howell](https://en.wikipedia.org/wiki/Summer_H._Howell) | actor | 0 | 643k | 0.0 | no | - |
+| [Russell Brand](https://en.wikipedia.org/wiki/Russell_Brand) | actor, producer, comedian, singer, writer | 7k | 4.4M | 0.01 | yes | - |
+| [Robert Pattinson](https://en.wikipedia.org/wiki/Robert_Pattinson) | actor | 190k | 3.7M | 0.22 | yes | Primetime (2026-12-03); Dune: Part Three (2026-12-18); The Take (2027-01-15) |
+| [David Walliams](https://en.wikipedia.org/wiki/David_Walliams) | actor, producer, comedian, writer | 0 | 1.7M | 0.0 | yes | - |
+| [Suki Waterhouse](https://en.wikipedia.org/wiki/Suki_Waterhouse) | actor, singer | 74k | 1.3M | 0.25 | no | - |
+| [Mckenna Grace](https://en.wikipedia.org/wiki/Mckenna_Grace) | actor, singer | 168k | 1.2M | 0.6 | yes | The Last Kiss (2026-09-15); The Hunger Games: Sunrise on the Reaping (2026-11-20) |
+| [Sylvester Stallone](https://en.wikipedia.org/wiki/Sylvester_Stallone) | actor, producer, director, writer | 359k | 1.0M | 1.49 | yes | - |
+| [Nathan Fielder](https://en.wikipedia.org/wiki/Nathan_Fielder) | actor, director, producer, comedian, writer | 109k | 966k | 0.48 | yes | You Can See Everything (2026-12-03) |
+| [Hunter Schafer](https://en.wikipedia.org/wiki/Hunter_Schafer) | actor, writer | 88k | 961k | 0.39 | yes | - |
+| [Joseph Zada](https://en.wikipedia.org/wiki/Joseph_Zada) | actor | 66k | 922k | 0.31 | yes | The Hunger Games: Sunrise on the Reaping (2026-10-28) |
+| [Sara Boustany](https://en.wikipedia.org/wiki/Sara_Boustany) | actor | 93k | 875k | 0.45 | no | - |
+| [Johnny Flynn](https://en.wikipedia.org/wiki/Johnny_Flynn) | musician, singer, actor | 51k | 765k | 0.28 | yes | Elsinore (2027-03-11) |
+| [Inde Navarrette](https://en.wikipedia.org/wiki/Inde_Navarrette) | actor | 94k | 735k | 0.55 | yes | - |
+| [Amanda Seyfried](https://en.wikipedia.org/wiki/Amanda_Seyfried) | actor, singer | 117k | 722k | 0.7 | yes | You Can See Everything (2026-12-03) |
+| [Jennifer Lawrence](https://en.wikipedia.org/wiki/Jennifer_Lawrence) | actor, producer, director | 89k | 707k | 0.54 | yes | - |
+| [Katy Perry](https://en.wikipedia.org/wiki/Katy_Perry) | actor, musician, singer | 8k | 675k | 0.05 | yes | - |
+| [Miley](https://en.wikipedia.org/wiki/Miley_Cyrus) | actor, musician, producer, singer | 0 | 637k | 0.0 | no | - |
+| [Kristina Bogic](https://en.wikipedia.org/wiki/Kristina_Bogic) | actor, singer | 69k | 630k | 0.47 | no | - |
+| [Callum Turner](https://en.wikipedia.org/wiki/Callum_Turner) | actor, director | 100k | 609k | 0.7 | yes | - |
+| [Daniel Craig](https://en.wikipedia.org/wiki/Daniel_Craig) | actor | 55k | 609k | 0.39 | yes | - |
+| [Stephen Wilson Jr.](https://en.wikipedia.org/wiki/Stephen_Wilson_Jr.) | musician | 0 | 590k | 0.0 | no | - |
+| [Pierce Brosnan](https://en.wikipedia.org/wiki/Pierce_Brosnan) | actor, producer, musician, singer | 56k | 585k | 0.41 | yes | - |
+| [Rob Lowe](https://en.wikipedia.org/wiki/Rob_Lowe) | actor, producer, director, writer | 76k | 577k | 0.57 | no | Confession (2026-11-11); In a Holidaze (2026-12-02) |
+| [Tom Hardy](https://en.wikipedia.org/wiki/Tom_Hardy) | actor, producer, writer | 77k | 573k | 0.57 | yes | - |
+| [Keira Knightley](https://en.wikipedia.org/wiki/Keira_Knightley) | actor, musician, singer | 98k | 572k | 0.73 | yes | - |
+| [Manni L. Perez](https://en.wikipedia.org/wiki/Manni_L._Perez) | actor | 105k | 571k | 0.79 | no | - |
 
 ## Directors, producers and writers
 
 | Person | Roles | Views 7d | Views month | Trend | Tracked | Films (release date) |
 |---|---|---|---|---|---|---|
-| [Russell Brand](https://en.wikipedia.org/wiki/Russell_Brand) | actor, producer, writer, comedian, singer | 369k | 535k | 2.96 | yes | - |
-| [Hunter Schafer](https://en.wikipedia.org/wiki/Hunter_Schafer) | actor, writer | 356k | 506k | 3.01 | no | - |
-| [Nathan Fielder](https://en.wikipedia.org/wiki/Nathan_Fielder) | actor, director, producer, comedian, writer | 173k | 1.3M | 0.56 | yes | You Can See Everything (2026-11-20) |
-| [Miley](https://en.wikipedia.org/wiki/Miley_Cyrus) | actor, musician, producer, singer | 313k | 290k | 4.63 | no | - |
-| [Dakota Johnson](https://en.wikipedia.org/wiki/Dakota_Johnson) | producer, actor | 80k | 1.2M | 0.28 | no | Verity (2026-10-02) |
-| [Jennifer Lawrence](https://en.wikipedia.org/wiki/Jennifer_Lawrence) | actor, producer, director | 276k | 369k | 3.21 | no | - |
-| [Sylvester Stallone](https://en.wikipedia.org/wiki/Sylvester_Stallone) | actor, producer, director, writer | 269k | 704k | 1.64 | yes | - |
-| [Josh Hartnett](https://en.wikipedia.org/wiki/Josh_Hartnett) | actor, producer | 0 | 1.1M | 0.0 | no | Verity (2026-10-02) |
-| [Richard E. Grant](https://en.wikipedia.org/wiki/Richard_E._Grant) | actor, director, writer | 0 | 936k | 0.0 | no | - |
-| [Pierce Brosnan](https://en.wikipedia.org/wiki/Pierce_Brosnan) | actor, producer, musician, singer | 233k | 346k | 2.89 | no | - |
-| [Michael Douglas](https://en.wikipedia.org/wiki/Michael_Douglas) | actor, producer | 36k | 843k | 0.18 | no | - |
-| [Kristen Stewart](https://en.wikipedia.org/wiki/Kristen_Stewart) | actor, director | 188k | 0 | - | no | The Wrong Girls (2026-08-14) |
-| [Michael Sheen](https://en.wikipedia.org/wiki/Michael_Sheen) | actor, producer, director | 10k | 716k | 0.06 | no | - |
-| [Tom Hardy](https://en.wikipedia.org/wiki/Tom_Hardy) | actor, producer, writer | 172k | 398k | 1.85 | yes | - |
-| [Miranda Hart](https://en.wikipedia.org/wiki/Miranda_Hart) | actor, director, producer, comedian, writer | 0 | 664k | 0.0 | no | - |
-| [Sam Houser](https://en.wikipedia.org/wiki/Sam_Houser) | writer | 166k | 0 | - | no | - |
-| [Dan Houser](https://en.wikipedia.org/wiki/Dan_Houser) | writer | 165k | 0 | - | no | - |
-| [Sydney Sweeney](https://en.wikipedia.org/wiki/Sydney_Sweeney) | actor, producer | 84k | 654k | 0.55 | no | - |
-| [Ben Affleck](https://en.wikipedia.org/wiki/Ben_Affleck) | actor, producer, director, writer | 67k | 650k | 0.44 | no | Animals (2026-10-09) |
-| [Leigh Francis](https://en.wikipedia.org/wiki/Leigh_Francis) | actor, comedian, writer | 161k | 0 | - | no | - |
-| [Mike Flanagan](https://en.wikipedia.org/wiki/Mike_Flanagan_(filmmaker)) | director, producer, actor, writer | 0 | 632k | 0.0 | no | - |
-| [Julia Stiles](https://en.wikipedia.org/wiki/Julia_Stiles) | actor, director | 0 | 621k | 0.0 | no | - |
-| [Dylan Rourke](https://en.wikipedia.org/wiki/Dylan_Rourke) | actor, writer | 154k | 0 | - | no | - |
-| [James Acaster](https://en.wikipedia.org/wiki/James_Acaster) | actor, musician, comedian, writer | 0 | 606k | 0.0 | no | - |
-| [Ian McKellen](https://en.wikipedia.org/wiki/Ian_McKellen) | actor, musician, writer | 81k | 601k | 0.58 | no | Ebenezer (2026-11-13) |
+| [Russell Brand](https://en.wikipedia.org/wiki/Russell_Brand) | actor, producer, comedian, singer, writer | 7k | 4.4M | 0.01 | yes | - |
+| [David Walliams](https://en.wikipedia.org/wiki/David_Walliams) | actor, producer, comedian, writer | 0 | 1.7M | 0.0 | yes | - |
+| [Robert Downey Jr.](https://en.wikipedia.org/wiki/Robert_Downey_Jr.) | actor, producer, director, musician, writer | 399k | 278k | 6.15 | no | Avengers: Doomsday (2026-12-16) |
+| [Nick Cannon](https://en.wikipedia.org/wiki/Nick_Cannon) | actor, producer, director, comedian, writer | 378k | 0 | - | no | - |
+| [Sylvester Stallone](https://en.wikipedia.org/wiki/Sylvester_Stallone) | actor, producer, director, writer | 359k | 1.0M | 1.49 | yes | - |
+| [Ian McKellen](https://en.wikipedia.org/wiki/Ian_McKellen) | actor, musician, writer | 248k | 425k | 2.5 | yes | Ebenezer (2026-11-13); Avengers: Doomsday (2026-12-16) |
+| [Nathan Fielder](https://en.wikipedia.org/wiki/Nathan_Fielder) | actor, director, producer, comedian, writer | 109k | 966k | 0.48 | yes | You Can See Everything (2026-12-03) |
+| [Hunter Schafer](https://en.wikipedia.org/wiki/Hunter_Schafer) | actor, writer | 88k | 961k | 0.39 | yes | - |
+| [Chris Evans](https://en.wikipedia.org/wiki/Chris_Evans_(actor)) | actor, producer, director | 239k | 0 | - | no | Avengers: Doomsday (2026-12-17) |
+| [Jason Momoa](https://en.wikipedia.org/wiki/Jason_Momoa) | actor, director, producer, writer | 233k | 227k | 4.39 | no | Street Fighter (2026-10-16); Dune: Part Three (2026-12-18) |
+| [Denis Villeneuve](https://en.wikipedia.org/wiki/Denis_Villeneuve) | director, writer | 199k | 342k | 2.49 | yes | Dune: Part Three (2026-12-18); Rendezvous with Rama (2027-01-01) |
+| [Cameron Diaz](https://en.wikipedia.org/wiki/Cameron_Diaz) | producer, actor | 190k | 0 | - | no | Bad Day (2026-12-11) |
+| [Kelsey Grammer](https://en.wikipedia.org/wiki/Kelsey_Grammer) | actor, director, producer, comedian, writer | 184k | 0 | - | no | Avengers: Doomsday (2026-12-17) |
+| [Jennifer Lawrence](https://en.wikipedia.org/wiki/Jennifer_Lawrence) | actor, producer, director | 89k | 707k | 0.54 | yes | - |
+| [Simu Liu](https://en.wikipedia.org/wiki/Simu_Liu) | actor, writer | 172k | 0 | - | no | Avengers: Doomsday (2026-12-17) |
+| [Dick Van Dyke](https://en.wikipedia.org/wiki/Dick_Van_Dyke) | actor, producer, musician, comedian, singer, writer | 164k | 290k | 2.43 | no | - |
+| [Miley](https://en.wikipedia.org/wiki/Miley_Cyrus) | actor, musician, producer, singer | 0 | 637k | 0.0 | no | - |
+| [Alan Cumming](https://en.wikipedia.org/wiki/Alan_Cumming) | actor, producer, director, comedian, writer | 158k | 265k | 2.56 | no | Avengers: Doomsday (2026-12-17) |
+| [Scarlett Johansson](https://en.wikipedia.org/wiki/Scarlett_Johansson) | actor, producer, director, singer | 157k | 451k | 1.49 | yes | - |
+| [Callum Turner](https://en.wikipedia.org/wiki/Callum_Turner) | actor, director | 100k | 609k | 0.7 | yes | - |
+| [Pierce Brosnan](https://en.wikipedia.org/wiki/Pierce_Brosnan) | actor, producer, musician, singer | 56k | 585k | 0.41 | yes | - |
+| [Channing Tatum](https://en.wikipedia.org/wiki/Channing_Tatum) | actor, producer, director | 146k | 249k | 2.51 | no | Avengers: Doomsday (2026-12-18) |
+| [Rob Lowe](https://en.wikipedia.org/wiki/Rob_Lowe) | actor, producer, director, writer | 76k | 577k | 0.57 | no | Confession (2026-11-11); In a Holidaze (2026-12-02) |
+| [Tom Hardy](https://en.wikipedia.org/wiki/Tom_Hardy) | actor, producer, writer | 77k | 573k | 0.57 | yes | - |
+| [Alan Ritchson](https://en.wikipedia.org/wiki/Alan_Ritchson) | actor, producer, director, singer | 139k | 358k | 1.66 | no | Runner (2026-09-11); The Man with the Bag (2026-12-02) |
 
 ## Not tracked yet (candidates to add to config.json)
 
-Suki Waterhouse, Stephen Wilson Jr., Sara Boustany, Manni L. Perez, Hunter Schafer, Miley, Daniel Craig, Jennifer Lawrence, Kristina Bogic, Leighton Meester, Pierce Brosnan, Jared Padalecki, Kristen Stewart, Anne Hathaway, Geena Meszaros, Florence Pugh, Sharad Kapoor, Sam Houser, Macaulay Culkin, Dan Houser, Leigh Francis, Dylan Rourke, Bella Ramsey, Dakota Johnson, Sebastian Croft, Jerry Hall, Josh Hartnett, Selma Blair, Sunny Ozell, Richard E. Grant, Michael Douglas, Keri Russell, Josie Totah, Christopher Abbott, Catherine Zeta-Jones, Michael Sheen, Miranda Hart, Sydney Sweeney, Ben Affleck, Shane Gillis
+Anya Taylor-Joy, Robert Downey Jr., Nick Cannon, Timothée Chalamet, Justin Timberlake, Vanessa Kirby, Zendaya, Mariah Carey, Macaulay Culkin, Chris Evans, Jason Momoa, Jonathan Majors, Jessica Biel, Lewis Pullman, Cameron Diaz, Kelsey Grammer, James Marsden, Simu Liu, Tom Holland, Dick Van Dyke, Alan Cumming, Suki Waterhouse, Sara Boustany, Miley, Kristina Bogic, Stephen Wilson Jr., Rob Lowe, Manni L. Perez, Leighton Meester, Phil Collins, Channing Tatum, Alan Ritchson, Lisa Bonet, Tobey Maguire

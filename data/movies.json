@@ -1,25 +1,21 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-23",
  "films": [
   {
-   "qid": "Q131523413",
-   "title": "Verity",
-   "release": "2026-10-01",
+   "qid": "Q113244839",
+   "title": "Avengers: Doomsday",
+   "release": "2026-12-14",
    "director": [
-    "Michael Showalter"
+    "Joe Russo",
+    "Anthony Russo"
    ],
    "cast": [
-    "Anne Hathaway",
-    "Dakota Johnson",
-    "Josh Hartnett",
-    "Ismaël Cruz Córdova",
-    "Irina Dvorovenko"
+    "Chris Hemsworth",
+    "Sebastian Stan",
+    "Paul Rudd"
    ],
    "producers": [
-    "Nick Antosca",
-    "Stacey Sher",
-    "Michael Showalter",
-    "Anne Hathaway"
+    "Kevin Feige"
    ],
    "language": [
     "English"
@@ -28,79 +24,142 @@
     "United States"
    ],
    "genres": [
-    "crime film",
-    "drama film",
-    "mystery film"
+    "science fiction film",
+    "action film",
+    "adventure film"
    ],
-   "budget": 40000000,
-   "gross": 181000000,
-   "wikipedia": "Verity (film)",
+   "budget": 400000000,
+   "gross": 1080000000,
+   "wikipedia": "Avengers: Doomsday",
    "critics": {
-    "metacritic": "44/100 from 35 critics",
-    "rotten_tomatoes": "31%",
-    "consensus": "Possessing all the ingredients for a guilty pleasure, Verity leans more towards guilty than pleasurable due to plot twists that are more deflating than intriguing.",
-    "overview": "Ivan-Zadeh highlighted Johnson's return to the sensual thriller style associated with Fifty Shades of Grey, as well as Showalter's ability to balance the film's darker subject matter with a playful, self-aware tone. She also praised the performances and described the film as a \"wild and fun ride\", while criticizing its excessive twists and lengthy reveal."
+    "rotten_tomatoes": "39%",
+    "metacritic": "38/100 from 58 critics",
+    "consensus": "While Robert Downey Jr. cuts a fittingly menacing figure as Doctor Doom, this apocalyptic Avengers entry buckles under the weight of trying to reassemble an MCU that's become too cluttered for its own good.",
+    "overview": "It was the top film in all territories, with 28 having the highest opening weekend ever and 17 more having the second-highest opening weekend ever. Several other territories had the second-highest opening day ever."
    },
-   "scale": "Mid-budget",
-   "verdict": "Hit",
-   "multiple": 4.53,
+   "scale": "Blockbuster",
+   "verdict": "Too early",
+   "multiple": 2.7,
    "people": [
-    "Anne Hathaway",
-    "Dakota Johnson",
-    "Josh Hartnett"
+    "Alan Cumming",
+    "Channing Tatum",
+    "Chris Evans",
+    "Chris Hemsworth",
+    "Florence Pugh",
+    "Ian McKellen",
+    "James Marsden",
+    "Kelsey Grammer",
+    "Lewis Pullman",
+    "Pedro Pascal",
+    "Robert Downey Jr.",
+    "Simu Liu",
+    "Vanessa Kirby"
    ],
    "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q131523413",
-    "wikipedia": "https://en.wikipedia.org/wiki/Verity_(film)"
+    "wikidata": "https://www.wikidata.org/wiki/Q113244839",
+    "wikipedia": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
    }
   },
   {
-   "qid": "Q141189422",
-   "title": "Guarding Stars",
-   "release": "2026-11-18",
+   "qid": "Q124714245",
+   "title": "Dune: Part Three",
+   "release": "2026-12-02",
    "director": [
-    "Elizabeth Allen Rosenbaum"
+    "Denis Villeneuve"
    ],
    "cast": [
-    "Leighton Meester",
-    "Jared Padalecki",
-    "Walker Hayes",
-    "Noah LaLonde",
-    "Andie MacDowell",
-    "Siobhan Williams"
+    "Timothée Chalamet",
+    "Zendaya",
+    "Jason Momoa",
+    "Robert Pattinson",
+    "Anya Taylor-Joy"
    ],
-   "producers": [
-    "Gina Matthews",
-    "Jared Padalecki",
-    "Genevieve Padalecki"
-   ],
+   "producers": [],
    "language": [
     "English"
    ],
    "countries": [
+    "United States",
+    "Canada",
+    "Hungary",
+    "United Arab Emirates"
+   ],
+   "genres": [
+    "epic film",
+    "science fiction film"
+   ],
+   "budget": 250000000,
+   "gross": 203700000,
+   "wikipedia": "Dune: Part Three",
+   "critics": {
+    "rotten_tomatoes": "78%",
+    "metacritic": "67/100 from 60 critics",
+    "consensus": "A sobering spectacle that cuts like a crysknife, Dune: Part Three follows through on Frank Herbert's subversion of the hero's journey with a contemplative conclusion that still makes room for awe-inspiring set pieces.",
+    "overview": "On December 16, 2026, its opening day in France, it sold 225,874 seats (including 95,592 seats in previews) on 750 screens throughout the country. This was Denis Villeneuve's best Paris opening (to date) on initial screenings (4,960 admissions over 32 film prints)."
+   },
+   "scale": "Blockbuster",
+   "verdict": "Weak",
+   "multiple": 0.81,
+   "people": [
+    "Anya Taylor-Joy",
+    "Denis Villeneuve",
+    "Florence Pugh",
+    "Jason Momoa",
+    "Robert Pattinson",
+    "Timothée Chalamet",
+    "Zendaya"
+   ],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q124714245",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+   }
+  },
+  {
+   "qid": "Q136650058",
+   "title": "Ebenezer",
+   "release": "2026-11-01",
+   "director": [
+    "Ti West"
+   ],
+   "cast": [
+    "Johnny Depp",
+    "Andrea Riseborough",
+    "Tramell Tillman",
+    "Ian McKellen",
+    "Rupert Grint",
+    "Daisy Ridley"
+   ],
+   "producers": [],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United Kingdom",
     "United States"
    ],
    "genres": [
-    "Christmas film",
-    "romantic comedy film"
+    "fantasy film",
+    "Christmas film"
    ],
-   "budget": null,
-   "gross": null,
-   "wikipedia": "Guarding Stars",
+   "budget": 38000000,
+   "gross": 151000000,
+   "wikipedia": "Ebenezer (2026 film)",
    "critics": {
-    "rotten_tomatoes": "87%",
-    "metacritic": "55/100 from 4 critics"
+    "metacritic": "46/100 from 38 critics",
+    "rotten_tomatoes": "55%",
+    "consensus": "Decking its halls with evocative production design while Johnny Depp is filled with the 'bah humbug!' spirit, Ebenezer doesn't scrooge Dickens' classic tale up but plays things too safe to stand out amongst its long line of remakes.",
+    "overview": "Peter Bradshaw, in a review for The Guardian, gave the film 3 out of 5 stars, calling it a \"perfectly serviceable, faithful adaptation... as Scrooge himself, Depp is pretty good.\" Brandon Wu of The New York Times called the film bland and said of Depp's performance, \"at his worst, Depp appears as if he is in a Scrooge costume in a Christmas-season ad campaign for Verizon."
    },
-   "scale": "",
-   "verdict": "Too early",
-   "multiple": null,
+   "scale": "Mid-budget",
+   "verdict": "Hit",
+   "multiple": 3.97,
    "people": [
-    "Jared Padalecki",
-    "Leighton Meester"
+    "Ian McKellen",
+    "Johnny Depp"
    ],
    "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q141189422",
-    "wikipedia": "https://en.wikipedia.org/wiki/Guarding_Stars"
+    "wikidata": "https://www.wikidata.org/wiki/Q136650058",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ebenezer_(2026_film)"
    }
   },
   {
@@ -132,17 +191,17 @@
     "adventure film"
    ],
    "budget": 150000000,
-   "gross": 237200000,
+   "gross": 587100000,
    "wikipedia": "The Hunger Games: Sunrise on the Reaping",
    "critics": {
     "metacritic": "55/100 from 43 critics",
-    "rotten_tomatoes": "68%",
+    "rotten_tomatoes": "66%",
     "consensus": "A prequel that benefits greatly from spotlighting some of The Hunger Games' most beloved characters, Sunrise on the Reaping retreads familiar territory but sturdily enough for the odds to remain in this franchise's favor.",
-    "overview": "They’ll appreciate this movie for not lying to them.\" In a negative review, Brandon Yu of The New York Times wrote, \"[It] manages to be both bloated and limited. There is a cloistered feeling to its vision of both the games and the wider dystopian world."
+    "overview": "Joseph Zada received praise for his lead performance as Haymitch Abernathy. They’ll appreciate this movie for not lying to them.\" In a negative review, Brandon Yu of The New York Times wrote, \"[It] manages to be both bloated and limited."
    },
    "scale": "Blockbuster",
-   "verdict": "Modest",
-   "multiple": 1.58,
+   "verdict": "Hit",
+   "multiple": 3.91,
    "people": [
     "Joseph Zada",
     "Mckenna Grace"
@@ -161,7 +220,7 @@
     "Nathan Fielder"
    ],
    "cast": [
-    "Elizabeth Holmes",
+    "Amanda Seyfried",
     "Nathan Fielder",
     "Christopher Abbott"
    ],
@@ -181,19 +240,19 @@
     "documentary film"
    ],
    "budget": 7000000,
-   "gross": 105000000,
+   "gross": 137200000,
    "wikipedia": "You Can See Everything",
    "critics": {
-    "metacritic": "97/100 from 52 critics",
-    "rotten_tomatoes": "97%",
+    "metacritic": "97/100 from 53 critics",
+    "rotten_tomatoes": "96%",
     "consensus": "Nathan Fielder's ironclad commitment to the bit is pushed to its limit in You Can See Everything, an inscrutable Rorschach test of Elizabeth Holmes's psyche that's as absorbing as it is haunting.",
-    "overview": "PostTrak audiences gave the film a 98% positive score, with 91% rating it a \"definite recommend\". Manohla Dargis of The New York Times praised the film, writing, \"Few movies speak as uncannily to the pathos and destabilizing confusions of the present moment\"."
+    "overview": "PostTrak audiences gave the film a 98% positive score, with 91% rating it a \"definite recommend\". After it was released, You Can See Everything was briefly the highest-rated feature film in Letterboxd history."
    },
    "scale": "Indie / low budget",
    "verdict": "Hit",
-   "multiple": 15.0,
+   "multiple": 19.6,
    "people": [
-    "Christopher Abbott",
+    "Amanda Seyfried",
     "Nathan Fielder"
    ],
    "sources": {
@@ -202,67 +261,66 @@
    }
   },
   {
-   "qid": "Q136650058",
-   "title": "Ebenezer",
-   "release": "2026-11-12",
+   "qid": "Q136410908",
+   "title": "Bad Day",
+   "release": "2026-12-11",
    "director": [
-    "Ti West"
+    "Jake Szymanski"
    ],
    "cast": [
-    "Johnny Depp",
-    "Andrea Riseborough",
-    "Tramell Tillman",
-    "Ian McKellen",
-    "Rupert Grint",
-    "Daisy Ridley"
+    "Cameron Diaz",
+    "Ed O'Neill",
+    "Danielle Brooks",
+    "Rhenzy Feliz",
+    "Sam Richardson",
+    "Ben Schwartz"
    ],
    "producers": [],
    "language": [
     "English"
    ],
    "countries": [
-    "United Kingdom",
     "United States"
    ],
    "genres": [
-    "fantasy film",
-    "Christmas film"
+    "action comedy film"
    ],
-   "budget": 38000000,
-   "gross": 79600000,
-   "wikipedia": "Ebenezer (2026 film)",
+   "budget": null,
+   "gross": null,
+   "wikipedia": "Bad Day (2026 film)",
    "critics": {
-    "rotten_tomatoes": "55%",
-    "metacritic": "46/100 from 38 critics",
-    "consensus": "Decking its halls with evocative production design while Johnny Depp is filled with the 'bah humbug!' spirit, Ebenezer doesn't scrooge Dickens' classic tale up but plays things too safe to stand out amongst its long line of remakes.",
-    "overview": "Peter Bradshaw, in a review for The Guardian, gave the film 3 out of 5 stars, calling it a \"perfectly serviceable, faithful adaptation... as Scrooge himself, Depp is pretty good.\" Brandon Wu of The New York Times called the film bland and said of Depp's performance, \"at his worst, Depp appears as if he is in a Scrooge costume in a Christmas-season ad campaign for Verizon."
+    "rotten_tomatoes": "34%",
+    "metacritic": "33/100 from 10 critics"
    },
-   "scale": "Mid-budget",
+   "scale": "",
    "verdict": "Too early",
-   "multiple": 2.09,
+   "multiple": null,
    "people": [
-    "Ian McKellen"
+    "Cameron Diaz"
    ],
    "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q136650058",
-    "wikipedia": "https://en.wikipedia.org/wiki/Ebenezer_(2026_film)"
+    "wikidata": "https://www.wikidata.org/wiki/Q136410908",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bad_Day_(2026_film)"
    }
   },
   {
-   "qid": "Q124359083",
-   "title": "Animals",
-   "release": "2026-10-09",
-   "director": [],
+   "qid": "Q129998561",
+   "title": "The Man with the Bag",
+   "release": "2026-12-02",
+   "director": [
+    "Adam Shankman"
+   ],
    "cast": [
-    "Gillian Anderson",
-    "Kerry Washington",
-    "Steven Yeun",
-    "Luis Gerardo Méndez",
-    "Adriana Paz"
+    "Arnold Schwarzenegger",
+    "Alan Ritchson",
+    "Awkwafina",
+    "Michael Cyril Creighton",
+    "Liza Koshy",
+    "Kyle Mooney"
    ],
    "producers": [
-    "Matt Damon",
-    "Brad Weston"
+    "Lawrence Grey",
+    "Alan Ritchson"
    ],
    "language": [
     "English"
@@ -271,26 +329,63 @@
     "United States"
    ],
    "genres": [
-    "thriller film",
-    "crime thriller film"
+    "action comedy film",
+    "Christmas film"
    ],
    "budget": null,
    "gross": null,
-   "wikipedia": "Animals (2026 film)",
+   "wikipedia": "The Man with the Bag (film)",
    "critics": {
-    "metacritic": "33/100 from 21 critics",
-    "rotten_tomatoes": "30%",
-    "overview": "Archived from the original on October 5, 2026."
+    "rotten_tomatoes": "24%",
+    "metacritic": "36/100 from 14 critics",
+    "overview": "Josh Bate of Screen Rant found the film more enjoyable. While conceding it wouldn't become a Christmas classic, Bate said it was worth a watch."
    },
    "scale": "",
    "verdict": "No figures yet",
    "multiple": null,
    "people": [
-    "Ben Affleck"
+    "Alan Ritchson"
    ],
    "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q124359083",
-    "wikipedia": "https://en.wikipedia.org/wiki/Animals_(2026_film)"
+    "wikidata": "https://www.wikidata.org/wiki/Q129998561",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Man_with_the_Bag_(film)"
+   }
+  },
+  {
+   "qid": "Q141967110",
+   "title": "In a Holidaze",
+   "release": "2026-12-02",
+   "director": [
+    "Tiffany Paulsen"
+   ],
+   "cast": [
+    "Maddie Ziegler",
+    "Rob Lowe",
+    "Graham Phillips"
+   ],
+   "producers": [],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Christmas film"
+   ],
+   "budget": null,
+   "gross": null,
+   "wikipedia": "In a Holidaze",
+   "critics": {},
+   "scale": "",
+   "verdict": "No figures yet",
+   "multiple": null,
+   "people": [
+    "Rob Lowe"
+   ],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q141967110",
+    "wikipedia": "https://en.wikipedia.org/wiki/In_a_Holidaze"
    }
   },
   {
@@ -333,6 +428,280 @@
    }
   },
   {
+   "qid": "Q141189422",
+   "title": "Guarding Stars",
+   "release": "2026-11-18",
+   "director": [
+    "Elizabeth Allen Rosenbaum"
+   ],
+   "cast": [
+    "Leighton Meester",
+    "Jared Padalecki",
+    "Walker Hayes",
+    "Noah LaLonde",
+    "Andie MacDowell",
+    "Siobhan Williams"
+   ],
+   "producers": [
+    "Gina Matthews",
+    "Jared Padalecki",
+    "Genevieve Padalecki"
+   ],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Christmas film",
+    "romantic comedy film"
+   ],
+   "budget": null,
+   "gross": null,
+   "wikipedia": "Guarding Stars",
+   "critics": {
+    "rotten_tomatoes": "89%",
+    "metacritic": "55/100 from 4 critics"
+   },
+   "scale": "",
+   "verdict": "No figures yet",
+   "multiple": null,
+   "people": [
+    "Leighton Meester"
+   ],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q141189422",
+    "wikipedia": "https://en.wikipedia.org/wiki/Guarding_Stars"
+   }
+  },
+  {
+   "qid": "Q141727664",
+   "title": "Confession",
+   "release": "2026-10-15",
+   "director": [
+    "Václav Marhoul"
+   ],
+   "cast": [
+    "Rob Lowe",
+    "James Franco",
+    "Jennifer Jason Leigh",
+    "Nick Nolte",
+    "Brad Dourif",
+    "Kodi Smit-McPhee"
+   ],
+   "producers": [],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [],
+   "budget": null,
+   "gross": null,
+   "wikipedia": "Confession (2026 film)",
+   "critics": {
+    "overview": "\"'Confession' Review: Rob Lowe and James Franco Add Some Spark to Václav Marhoul's Deliberately Paced, Sluggishly Talky Drama\". \"'Confession' Review: Rob Lowe and James Franco in a Ben Shapiro-Scripted, Stalinist Russia-Set Drama That's Terminally Tedious\"."
+   },
+   "scale": "",
+   "verdict": "No figures yet",
+   "multiple": null,
+   "people": [
+    "Rob Lowe"
+   ],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q141727664",
+    "wikipedia": "https://en.wikipedia.org/wiki/Confession_(2026_film)"
+   }
+  },
+  {
+   "qid": "Q130345436",
+   "title": "Street Fighter",
+   "release": "2026-10-12",
+   "director": [
+    "Kitao Sakurai"
+   ],
+   "cast": [
+    "Andrew Koji",
+    "Noah Centineo",
+    "Callina Liang",
+    "Cody Rhodes",
+    "Orville Peck"
+   ],
+   "producers": [],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "science fiction action film",
+    "martial arts film"
+   ],
+   "budget": 82000000,
+   "gross": 103000000,
+   "wikipedia": "Street Fighter (2026 film)",
+   "critics": {
+    "metacritic": "43/100 from 28 critics",
+    "rotten_tomatoes": "42%",
+    "consensus": "The latest iteration of Street Fighter has plenty of affection for its source material and doesn't lack for dizzying style, but its incoherent storytelling and juvenile humor make for a disappointing regression among video game adaptations.",
+    "overview": "It received a 65% definite recommend for children under 12. The audience was 30% Latino and Hispanic, 29% Caucasian, 21% Black, 14% Asian American and 6% Native American or Other."
+   },
+   "scale": "Big studio",
+   "verdict": "Weak",
+   "multiple": 1.26,
+   "people": [
+    "Jason Momoa"
+   ],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q130345436",
+    "wikipedia": "https://en.wikipedia.org/wiki/Street_Fighter_(2026_film)"
+   }
+  },
+  {
+   "qid": "Q131872896",
+   "title": "Matchbox: The Movie",
+   "release": "2026-10-05",
+   "director": [
+    "Sam Hargrave"
+   ],
+   "cast": [
+    "John Cena",
+    "Jessica Biel",
+    "Sam Richardson",
+    "Arturo Castro",
+    "Teyonah Parris",
+    "Randeep Hooda"
+   ],
+   "producers": [
+    "David Ellison",
+    "Dana Goldberg",
+    "Don Granger",
+    "Robbie Brenner"
+   ],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "action comedy film"
+   ],
+   "budget": null,
+   "gross": null,
+   "wikipedia": "Matchbox: The Movie",
+   "critics": {
+    "metacritic": "34/100 from 12 critics",
+    "rotten_tomatoes": "30%",
+    "overview": "You can help by adding missing information. Matchbox: The Movie ranked first on Apple TV viewing chart in the United States within the first 24 hours of its release, surpassing Mayday and F1, and ranked in the top 10 in 23 countries."
+   },
+   "scale": "",
+   "verdict": "No figures yet",
+   "multiple": null,
+   "people": [
+    "Jessica Biel"
+   ],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q131872896",
+    "wikipedia": "https://en.wikipedia.org/wiki/Matchbox:_The_Movie"
+   }
+  },
+  {
+   "qid": "Q136706560",
+   "title": "Behemoth!",
+   "release": "2026-10-02",
+   "director": [
+    "Tony Gilroy"
+   ],
+   "cast": [
+    "Will Arnett",
+    "Eva Victor",
+    "Olivia Wilde",
+    "Matthew Lillard",
+    "Alexa Swinton"
+   ],
+   "producers": [
+    "Tony Gilroy",
+    "Sanne Wohlenberg",
+    "John Gilroy"
+   ],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "drama film"
+   ],
+   "budget": 36000000,
+   "gross": 9000000,
+   "wikipedia": "Behemoth!",
+   "critics": {
+    "metacritic": "71/100 from 48 critics",
+    "rotten_tomatoes": "79%",
+    "consensus": "As much a tribute to Hollywood musicians as it is a reverie for lost love, Behemoth! doesn't quite reach a thunderous crescendo due to its passive protagonist, but is swept along by a commanding, innovative musical score.",
+    "overview": "The website’s consensus reads: \"As much a tribute to Hollywood musicians as it is a reverie for lost love, Behemoth! TheWrap's Zachary Lee declared the film \"a love letter not just to film music, but to the complicated and passionate musicians who bring it to life\"."
+   },
+   "scale": "Mid-budget",
+   "verdict": "Weak",
+   "multiple": 0.25,
+   "people": [
+    "Pedro Pascal"
+   ],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q136706560",
+    "wikipedia": "https://en.wikipedia.org/wiki/Behemoth!"
+   }
+  },
+  {
+   "qid": "Q140930829",
+   "title": "Run Hide Fight: Infidels",
+   "release": "2026-09-16",
+   "director": [
+    "Kyle Rankin"
+   ],
+   "cast": [
+    "Jonathan Majors",
+    "Jason Gray-Stanford",
+    "Erin Davie"
+   ],
+   "producers": [
+    "Ben Shapiro",
+    "Dallas Sonnier"
+   ],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "action film",
+    "thriller film"
+   ],
+   "budget": 5000000,
+   "gross": null,
+   "wikipedia": "Run Hide Fight: Infidels",
+   "critics": {
+    "rotten_tomatoes": "27%",
+    "overview": "The 128-minute feature, which took me three tries to finish, plays like a PragerU student film.\" In a review by Joseph Holmes for Religion Unplugged, he wrote: \"the movie routinely shows more contempt for Western progressives than its Islamist villains. The filmmakers spend lengthy time allowing the Islamists to murder, humiliate and torture American progressives in ways that often feel gleeful."
+   },
+   "scale": "Indie / low budget",
+   "verdict": "No figures yet",
+   "multiple": null,
+   "people": [
+    "Jonathan Majors"
+   ],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q140930829",
+    "wikipedia": "https://en.wikipedia.org/wiki/Run_Hide_Fight:_Infidels"
+   }
+  },
+  {
    "qid": "Q141430687",
    "title": "The Last Kiss",
    "release": "2026-09-15",
@@ -369,6 +738,102 @@
    }
   },
   {
+   "qid": "Q136428318",
+   "title": "Love of Your Life",
+   "release": "2026-09-13",
+   "director": [
+    "Rachel Morrison"
+   ],
+   "cast": [
+    "Margaret Qualley",
+    "Patrick Schwarzenegger",
+    "Aaron Pierre",
+    "Gabriel Basso",
+    "Catherine Keener",
+    "Tamara Lawrance"
+   ],
+   "producers": [
+    "Ryan Gosling",
+    "Jessie Henderson"
+   ],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "romantic drama film"
+   ],
+   "budget": null,
+   "gross": null,
+   "wikipedia": "Love of Your Life (film)",
+   "critics": {
+    "metacritic": "62/100 from 14 critics",
+    "rotten_tomatoes": "79% from 58 reviews",
+    "consensus": "A winsome travelogue enlivened by Margaret Qualley's terrific performance, Love of Your Life is an attractive drama that finds the grace notes in heartbreak."
+   },
+   "scale": "",
+   "verdict": "No figures yet",
+   "multiple": null,
+   "people": [
+    "Ryan Gosling"
+   ],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q136428318",
+    "wikipedia": "https://en.wikipedia.org/wiki/Love_of_Your_Life_(film)"
+   }
+  },
+  {
+   "qid": "Q133809675",
+   "title": "Runner",
+   "release": "2026-09-10",
+   "director": [
+    "Scott Waugh"
+   ],
+   "cast": [
+    "Alan Ritchson",
+    "Owen Wilson",
+    "Rodrigo Santoro",
+    "Leila George",
+    "Adriana Barraza",
+    "Sullivan Stapleton"
+   ],
+   "producers": [
+    "Todd Garner"
+   ],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "action film",
+    "action comedy film",
+    "thriller film"
+   ],
+   "budget": 35000000,
+   "gross": 19000000,
+   "wikipedia": "Runner (2026 American film)",
+   "critics": {
+    "rotten_tomatoes": "79%",
+    "metacritic": "55/100 from 15 critics",
+    "consensus": "Fast and gleefully over-the-top, Runner makes the most of Alan Ritchson and Owen Wilson's winning chemistry to deliver crowd-pleasing action and humor with plenty of heart.",
+    "overview": "^ D'Alessandro, Anthony (September 9, 2026). Archived from the original on September 10, 2026."
+   },
+   "scale": "Mid-budget",
+   "verdict": "Weak",
+   "multiple": 0.54,
+   "people": [
+    "Alan Ritchson"
+   ],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q133809675",
+    "wikipedia": "https://en.wikipedia.org/wiki/Runner_(2026_American_film)"
+   }
+  },
+  {
    "qid": "Q133273688",
    "title": "Primetime",
    "release": "2026-09-05",
@@ -400,67 +865,23 @@
     "crime thriller film"
    ],
    "budget": 14500000,
-   "gross": 64200000,
+   "gross": 65500000,
    "wikipedia": "Primetime (film)",
    "critics": {
     "metacritic": "68/100 from 54 critics",
-    "rotten_tomatoes": "86%",
+    "rotten_tomatoes": "87%",
     "consensus": "Turning the camera's scrutinizing eye back onto To Catch a Predator's journalistic legacy, Primetime interrogates the slippery boundary between justice and lurid spectacle with crackling style and an outstanding Robert Pattinson.",
     "overview": "Robert Pattinson received widespread acclaim from critics for his performance. Manohla Dargis for The New York Times praised Skyler Gisondo and Alex Winter, writing that they added \"emotion\" and \"push the movie into depths it doesn’t remain in\" but otherwise felt that Primetime \"looks good and moves well, and the dark, saturated colors and visual grittiness add some fine Expressionistic texture."
    },
    "scale": "Indie / low budget",
    "verdict": "Hit",
-   "multiple": 4.43,
+   "multiple": 4.52,
    "people": [
     "Robert Pattinson"
    ],
    "sources": {
     "wikidata": "https://www.wikidata.org/wiki/Q133273688",
     "wikipedia": "https://en.wikipedia.org/wiki/Primetime_(film)"
-   }
-  },
-  {
-   "qid": "Q135454893",
-   "title": "The Liberation",
-   "release": "2026-09-04",
-   "director": [
-    "Guy Nattiv"
-   ],
-   "cast": [
-    "Carrie Coon",
-    "Bella Ramsey",
-    "Odessa Young",
-    "Lily James",
-    "Siobhan Williams"
-   ],
-   "producers": [],
-   "language": [
-    "English"
-   ],
-   "countries": [
-    "United Kingdom",
-    "United States"
-   ],
-   "genres": [
-    "thriller film",
-    "drama film",
-    "mystery film"
-   ],
-   "budget": null,
-   "gross": null,
-   "wikipedia": "The Liberation (film)",
-   "critics": {
-    "rotten_tomatoes": "83%"
-   },
-   "scale": "",
-   "verdict": "No figures yet",
-   "multiple": null,
-   "people": [
-    "Bella Ramsey"
-   ],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q135454893",
-    "wikipedia": "https://en.wikipedia.org/wiki/The_Liberation_(film)"
    }
   },
   {
@@ -490,16 +911,17 @@
     "biographical film",
     "drama film"
    ],
-   "budget": 263660,
-   "gross": 263660,
+   "budget": 4000000,
+   "gross": 4000000,
    "wikipedia": "Elsinore (film)",
    "critics": {
-    "rotten_tomatoes": "87%",
-    "metacritic": "73/100 from 32 critics",
+    "rotten_tomatoes": "85%",
+    "metacritic": "74/100 from 39 critics",
+    "consensus": "A stirring tribute to Ian Charleson's commitment to his craft that affords Andrew Scott one of his most affecting roles yet, Elsinore is at its most powerful when it lets its star's dignified and shattering performance speak for itself.",
     "overview": "Initial reviews following the film's Telluride and TIFF premieres broadly and unanimously praised Scott's \"role of a lifetime\" performance as Charleson. The film itself was also praised as affecting and moving."
    },
    "scale": "Indie / low budget",
-   "verdict": "Grossed $264k",
+   "verdict": "Grossed $4.0M",
    "multiple": 1.0,
    "people": [
     "Johnny Flynn"
@@ -507,162 +929,6 @@
    "sources": {
     "wikidata": "https://www.wikidata.org/wiki/Q137722359",
     "wikipedia": "https://en.wikipedia.org/wiki/Elsinore_(film)"
-   }
-  },
-  {
-   "qid": "Q132560837",
-   "title": "The Wrong Girls",
-   "release": "2026-08-14",
-   "director": [
-    "Dylan Meyer"
-   ],
-   "cast": [
-    "Alia Shawkat",
-    "LaKeith Stanfield",
-    "Zack Fox",
-    "Tony Hale",
-    "Kumail Nanjiani",
-    "Kristen Stewart"
-   ],
-   "producers": [
-    "Seth Rogen",
-    "Evan Goldberg"
-   ],
-   "language": [
-    "English"
-   ],
-   "countries": [
-    "United States"
-   ],
-   "genres": [
-    "stoner film",
-    "comedy film"
-   ],
-   "budget": null,
-   "gross": 887116,
-   "wikipedia": "The Wrong Girls",
-   "critics": {
-    "rotten_tomatoes": "61%",
-    "metacritic": "59/100 from 20 critics",
-    "consensus": "Proudly stupid and surprisingly sweet, The Wrong Girls coasts on Kristen Stewart and Alia Shawkat's chemistry, even as its barrage of stoner gags produces more genial laughs than truly memorable ones.",
-    "overview": "Archived from the original on August 15, 2026."
-   },
-   "scale": "",
-   "verdict": "Grossed $887k",
-   "multiple": null,
-   "people": [
-    "Kristen Stewart"
-   ],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q132560837",
-    "wikipedia": "https://en.wikipedia.org/wiki/The_Wrong_Girls"
-   }
-  },
-  {
-   "qid": "Q124804916",
-   "title": "The End of Oak Street",
-   "release": "2026-08-09",
-   "director": [
-    "David Robert Mitchell"
-   ],
-   "cast": [
-    "Anne Hathaway",
-    "Ewan McGregor",
-    "Maisy Stella",
-    "Christian Convery",
-    "Jordan Alexa Davis",
-    "P.J. Byrne"
-   ],
-   "producers": [
-    "J. J. Abrams",
-    "David Robert Mitchell",
-    "Matt Jackson",
-    "Tommy Harper"
-   ],
-   "language": [
-    "English"
-   ],
-   "countries": [
-    "United States",
-    "Australia",
-    "Canada"
-   ],
-   "genres": [
-    "science fiction film",
-    "survival film"
-   ],
-   "budget": 80000000,
-   "gross": 122000000,
-   "wikipedia": "The End of Oak Street",
-   "critics": {
-    "rotten_tomatoes": "86%",
-    "metacritic": "69/100 from 52 critics",
-    "consensus": "Tapping into the primal pleasures of the classic creature feature, The End of Oak Street is pulpy good fun carried off with a light touch and a sharp bite.",
-    "overview": "Due to its high production and marketing costs, Variety estimated the film would lose Warner Bros. Zachary Lee of RogerEbert.com awarded The End of Oak Street four out of four, praising its combination of family drama, apocalyptic imagery, and dinosaur horror."
-   },
-   "scale": "Big studio",
-   "verdict": "Modest",
-   "multiple": 1.52,
-   "people": [
-    "Anne Hathaway"
-   ],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q124804916",
-    "wikipedia": "https://en.wikipedia.org/wiki/The_End_of_Oak_Street"
-   }
-  },
-  {
-   "qid": "Q113244935",
-   "title": "Spider-Man: Brand New Day",
-   "release": "2026-07-29",
-   "director": [
-    "Destin Daniel Cretton"
-   ],
-   "cast": [
-    "Tom Holland",
-    "Zendaya",
-    "Jacob Batalon",
-    "Liza Colón-Zayas",
-    "Jon Bernthal"
-   ],
-   "producers": [
-    "Kevin Feige",
-    "Amy Pascal",
-    "Avi Arad",
-    "Rachel O'Connor"
-   ],
-   "language": [
-    "English"
-   ],
-   "countries": [
-    "United States",
-    "United Kingdom",
-    "Canada",
-    "Germany"
-   ],
-   "genres": [
-    "adventure film",
-    "fantasy film",
-    "action film"
-   ],
-   "budget": 225000000,
-   "gross": 2524000000,
-   "wikipedia": "Spider-Man: Brand New Day",
-   "critics": {
-    "rotten_tomatoes": "90%",
-    "metacritic": "66/100 from 56 critics",
-    "consensus": "Spinning a web of spectacular set pieces together with mature emotional stakes and Tom Holland's soulful performance, Brand New Day is a promising reset that portends Spidey will remain sticky on the big screen for years to come.",
-    "overview": "In its second weekend, it remained the top film in most of its 67 markets. Tom Holland (pictured in July 2026) received praise for his performance."
-   },
-   "scale": "Blockbuster",
-   "verdict": "Hit",
-   "multiple": 11.22,
-   "people": [
-    "Florence Pugh"
-   ],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q113244935",
-    "wikipedia": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
    }
   },
   {
@@ -680,14 +946,18 @@
    ],
    "producers": [],
    "language": [],
-   "countries": [],
+   "countries": [
+    "Denmark",
+    "Sweden",
+    "Greece"
+   ],
    "genres": [],
    "budget": null,
    "gross": null,
    "wikipedia": "Brave New Love",
    "critics": {},
    "scale": "",
-   "verdict": "Upcoming",
+   "verdict": "Too early",
    "multiple": null,
    "people": [],
    "sources": {
@@ -696,18 +966,110 @@
    }
   },
   {
-   "qid": "Q130345436",
-   "title": "Street Fighter",
-   "release": "2026-10-12",
+   "qid": "Q136108814",
+   "title": "Violent Night 2",
+   "release": "2026-12-03",
    "director": [
-    "Kitao Sakurai"
+    "Tommy Wirkola"
    ],
    "cast": [
-    "Andrew Koji",
-    "Noah Centineo",
-    "Callina Liang",
-    "Cody Rhodes",
-    "Orville Peck"
+    "Daniela Melchior",
+    "Kristen Bell",
+    "Jared Harris",
+    "Joe Pantoliano",
+    "Maxwell Jacob Friedman"
+   ],
+   "producers": [
+    "Kelly McCormick",
+    "David Leitch"
+   ],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "action comedy film",
+    "Christmas film"
+   ],
+   "budget": 25000000,
+   "gross": 25400000,
+   "wikipedia": "Violent Night 2",
+   "critics": {
+    "rotten_tomatoes": "42%",
+    "metacritic": "45/100 from 24 critics",
+    "consensus": "The milk and cookies left out for Santa have already gone stale in Violent Night 2, which ups the carnage and cloying humor to diminishing returns.",
+    "overview": "Jesse Hassenger of The Guardian gave the film 2/5 stars and criticized the film's running time and the \"impotently edgy\" violence. Archived from the original on December 7, 2026."
+   },
+   "scale": "Mid-budget",
+   "verdict": "Too early",
+   "multiple": 1.02,
+   "people": [],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q136108814",
+    "wikipedia": "https://en.wikipedia.org/wiki/Violent_Night_2"
+   }
+  },
+  {
+   "qid": "Q131144618",
+   "title": "Zero A.D.: The Birth of Christ",
+   "release": "2026-12-01",
+   "director": [
+    "Alejandro Monteverde"
+   ],
+   "cast": [
+    "Deva Cassel",
+    "Jamie Ward",
+    "Sam Worthington",
+    "Ben Mendelsohn",
+    "Gael García Bernal",
+    "Jim Caviezel"
+   ],
+   "producers": [
+    "Eduardo Verástegui"
+   ],
+   "language": [],
+   "countries": [
+    "United States",
+    "Morocco",
+    "Italy",
+    "Mexico"
+   ],
+   "genres": [
+    "drama film",
+    "epic film",
+    "Bible film"
+   ],
+   "budget": 17500000,
+   "gross": 23900000,
+   "wikipedia": "Zero A.D.: The Birth of Christ",
+   "critics": {
+    "rotten_tomatoes": "43%",
+    "metacritic": "30/100",
+    "overview": "In the United States and Canada, Zero A.D. Advance sales were boosted by Angel Studios' Pay It Forward program, which allows fans to buy tickets for people who cannot afford them."
+   },
+   "scale": "Mid-budget",
+   "verdict": "Weak",
+   "multiple": 1.37,
+   "people": [],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q131144618",
+    "wikipedia": "https://en.wikipedia.org/wiki/Zero_A.D.:_The_Birth_of_Christ"
+   }
+  },
+  {
+   "qid": "Q136656975",
+   "title": "Painter",
+   "release": "2027-01-15",
+   "director": [],
+   "cast": [
+    "Amber Midthunder",
+    "Walton Goggins",
+    "Florian Munteanu",
+    "Daniel Bernhardt",
+    "Ving Rhames",
+    "Claes Bang"
    ],
    "producers": [],
    "language": [
@@ -717,25 +1079,66 @@
     "United States"
    ],
    "genres": [
-    "science fiction action film",
-    "martial arts film"
+    "action film"
    ],
-   "budget": 82000000,
-   "gross": 102500000,
-   "wikipedia": "Street Fighter (2026 film)",
-   "critics": {
-    "metacritic": "43/100 from 28 critics",
-    "rotten_tomatoes": "42%",
-    "consensus": "The latest iteration of Street Fighter has plenty of affection for its source material and doesn't lack for dizzying style, but its incoherent storytelling and juvenile humor make for a disappointing regression among video game adaptations.",
-    "overview": "It received a 65% definite recommend for children under 12. The audience was 30% Latino and Hispanic, 29% Caucasian, 21% Black, 14% Asian American and 6% Native American or Other."
-   },
-   "scale": "Big studio",
-   "verdict": "Weak",
-   "multiple": 1.25,
+   "budget": null,
+   "gross": null,
+   "wikipedia": "Painter (2027 film)",
+   "critics": {},
+   "scale": "",
+   "verdict": "Upcoming",
+   "multiple": null,
    "people": [],
    "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q130345436",
-    "wikipedia": "https://en.wikipedia.org/wiki/Street_Fighter_(2026_film)"
+    "wikidata": "https://www.wikidata.org/wiki/Q136656975",
+    "wikipedia": "https://en.wikipedia.org/wiki/Painter_(2027_film)"
+   }
+  },
+  {
+   "qid": "Q134236545",
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "release": "2026-11-25",
+   "director": [
+    "David Fincher"
+   ],
+   "cast": [
+    "Brad Pitt",
+    "Scott Caan",
+    "Elizabeth Debicki",
+    "Yahya Abdul-Mateen II",
+    "Carla Gugino",
+    "Holt McCallany"
+   ],
+   "producers": [
+    "Quentin Tarantino"
+   ],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States",
+    "United Kingdom"
+   ],
+   "genres": [
+    "comedy drama",
+    "crime drama film"
+   ],
+   "budget": null,
+   "gross": 9900000,
+   "wikipedia": "The Further Mis-Adventures of Cliff Booth",
+   "critics": {
+    "rotten_tomatoes": "77%",
+    "metacritic": "68/100 from 51 critics",
+    "consensus": "A shaggy dog story with a sharp bite, these Further Mis-Adventures marry Quentin Tarantino's zigzagging storytelling with David Fincher's laser-like precision to deliver a raucous vehicle for Brad Pitt to flex his legendary star power.",
+    "overview": "Peter Bradshaw of The Guardian gave the film 4/5 stars and said the film worked due to Pitt's performance which was \"endlessly watchable and entertaining\". Owen Gleiberman of Variety praised the film saying it \"gives you a highly pleasurable, shaggy heat-of-the-moment buzz\"."
+   },
+   "scale": "",
+   "verdict": "Grossed $9.9M",
+   "multiple": null,
+   "people": [],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q134236545",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
    }
   },
   {
@@ -759,14 +1162,13 @@
     "English"
    ],
    "countries": [
-    "Ireland",
     "United States"
    ],
    "genres": [
     "supernatural horror film"
    ],
    "budget": 18000000,
-   "gross": 122100000,
+   "gross": 123500000,
    "wikipedia": "Other Mommy",
    "critics": {
     "metacritic": "39/100 from 16 critics",
@@ -776,11 +1178,107 @@
    },
    "scale": "Mid-budget",
    "verdict": "Hit",
-   "multiple": 6.78,
+   "multiple": 6.86,
    "people": [],
    "sources": {
     "wikidata": "https://www.wikidata.org/wiki/Q134588273",
     "wikipedia": "https://en.wikipedia.org/wiki/Other_Mommy"
+   }
+  },
+  {
+   "qid": "Q134876629",
+   "title": "Whalefall",
+   "release": "2026-10-05",
+   "director": [
+    "Brian Duffield"
+   ],
+   "cast": [
+    "Austin Abrams",
+    "Josh Brolin",
+    "Elisabeth Shue",
+    "John Ortiz",
+    "Jane Levy",
+    "Emily Rudd"
+   ],
+   "producers": [
+    "Brian Grazer",
+    "Ron Howard",
+    "Brian Duffield"
+   ],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "survival film",
+    "thriller film"
+   ],
+   "budget": 60000000,
+   "gross": 40000000,
+   "wikipedia": "Whalefall (film)",
+   "critics": {
+    "metacritic": "59/100 from 38 critics",
+    "rotten_tomatoes": "75%",
+    "consensus": "Unforgettably visceral whenever it isn't getting mired in flashbacks, Whalefall's freaky concept requires suspension of disbelief that is rewarded with some of the most unusual set pieces the survival thriller genre has to offer.",
+    "overview": "Zachary Lee of RogerEbert.com gave Whalefall three and a half stars out of four, and praised it for its claustrophobic suspense, imaginative visual spectacle, and exploration of grief and spirituality. Baughan noted that Abrams carries much of the film through its increasingly outlandish developments, while the story's emotional core elevates it beyond its high-concept premise."
+   },
+   "scale": "Big studio",
+   "verdict": "Weak",
+   "multiple": 0.67,
+   "people": [],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q134876629",
+    "wikipedia": "https://en.wikipedia.org/wiki/Whalefall_(film)"
+   }
+  },
+  {
+   "qid": "Q131523413",
+   "title": "Verity",
+   "release": "2026-10-01",
+   "director": [
+    "Michael Showalter"
+   ],
+   "cast": [
+    "Anne Hathaway",
+    "Josh Hartnett",
+    "Ismaël Cruz Córdova",
+    "Irina Dvorovenko"
+   ],
+   "producers": [
+    "Nick Antosca",
+    "Stacey Sher",
+    "Michael Showalter",
+    "Anne Hathaway"
+   ],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "crime film",
+    "drama film",
+    "mystery film"
+   ],
+   "budget": 40000000,
+   "gross": 182000000,
+   "wikipedia": "Verity (film)",
+   "critics": {
+    "metacritic": "44/100 from 35 critics",
+    "rotten_tomatoes": "31%",
+    "consensus": "Possessing all the ingredients for a guilty pleasure, Verity leans more towards guilty than pleasurable due to plot twists that are more deflating than intriguing.",
+    "overview": "Ivan-Zadeh highlighted Johnson's return to the sensual thriller style associated with Fifty Shades of Grey, as well as Showalter's ability to balance the film's darker subject matter with a playful, self-aware tone. She also praised the performances and described the film as a \"wild and fun ride\", while criticizing its excessive twists and lengthy reveal."
+   },
+   "scale": "Mid-budget",
+   "verdict": "Hit",
+   "multiple": 4.55,
+   "people": [],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q131523413",
+    "wikipedia": "https://en.wikipedia.org/wiki/Verity_(film)"
    }
   },
   {
@@ -791,12 +1289,12 @@
     "Janus Metz Pedersen"
    ],
    "cast": [
-    "Jacob Tremblay",
     "Russell Crowe",
     "Shailene Woodley",
+    "Jacob Tremblay",
     "Annabelle Wallis",
     "Alexander Ludwig",
-    "Steven Ogg"
+    "Marc Menchaca"
    ],
    "producers": [],
    "language": [
@@ -858,51 +1356,6 @@
    }
   },
   {
-   "qid": "Q136428318",
-   "title": "Love of Your Life",
-   "release": "2026-09-13",
-   "director": [
-    "Rachel Morrison"
-   ],
-   "cast": [
-    "Margaret Qualley",
-    "Patrick Schwarzenegger",
-    "Aaron Pierre",
-    "Gabriel Basso",
-    "Catherine Keener",
-    "Tamara Lawrance"
-   ],
-   "producers": [
-    "Ryan Gosling",
-    "Jessie Henderson"
-   ],
-   "language": [
-    "English"
-   ],
-   "countries": [
-    "United States"
-   ],
-   "genres": [
-    "romantic drama film"
-   ],
-   "budget": null,
-   "gross": null,
-   "wikipedia": "Love of Your Life (film)",
-   "critics": {
-    "metacritic": "62/100 from 14 critics",
-    "rotten_tomatoes": "79% from 58 reviews",
-    "consensus": "A winsome travelogue enlivened by Margaret Qualley's terrific performance, Love of Your Life is an attractive drama that finds the grace notes in heartbreak."
-   },
-   "scale": "",
-   "verdict": "No figures yet",
-   "multiple": null,
-   "people": [],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q136428318",
-    "wikipedia": "https://en.wikipedia.org/wiki/Love_of_Your_Life_(film)"
-   }
-  },
-  {
    "qid": "Q137380437",
    "title": "Babies",
    "release": "2026-09-12",
@@ -940,6 +1393,42 @@
    "sources": {
     "wikidata": "https://www.wikidata.org/wiki/Q137380437",
     "wikipedia": "https://en.wikipedia.org/wiki/Babies_(2026_film)"
+   }
+  },
+  {
+   "qid": "Q141162720",
+   "title": "The Surgeon",
+   "release": "2026-09-12",
+   "director": [
+    "Roshan Sethi"
+   ],
+   "cast": [
+    "Michelle Yeoh"
+   ],
+   "producers": [],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "action thriller"
+   ],
+   "budget": null,
+   "gross": null,
+   "wikipedia": "The Surgeon (film)",
+   "critics": {
+    "rotten_tomatoes": "100%",
+    "metacritic": "74/100 from 5 critics"
+   },
+   "scale": "",
+   "verdict": "No figures yet",
+   "multiple": null,
+   "people": [],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q141162720",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Surgeon_(film)"
    }
   },
   {
@@ -986,55 +1475,6 @@
    }
   },
   {
-   "qid": "Q124743667",
-   "title": "Mayday",
-   "release": "2026-09-04",
-   "director": [
-    "Jonathan Goldstein",
-    "John Francis Daley"
-   ],
-   "cast": [
-    "Ryan Reynolds",
-    "Kenneth Branagh",
-    "Maria Bakalova",
-    "Marcin Dorociński",
-    "Lovell Adams-Gray",
-    "Clark Johnson"
-   ],
-   "producers": [
-    "David Ellison",
-    "Don Granger",
-    "Ryan Reynolds"
-   ],
-   "language": [
-    "English"
-   ],
-   "countries": [
-    "United States"
-   ],
-   "genres": [
-    "action-adventure film",
-    "action comedy film"
-   ],
-   "budget": null,
-   "gross": null,
-   "wikipedia": "Mayday (2026 film)",
-   "critics": {
-    "metacritic": "60/100 from 24 critics",
-    "rotten_tomatoes": "83%",
-    "consensus": "A spirited adventure that gets a lot of mileage from clever quips and Kenneth Branagh's extremely amusing performance, Mayday thaws Cold War tensions with good-natured aplomb.",
-    "overview": "Archived from the original on October 3, 2026."
-   },
-   "scale": "",
-   "verdict": "No figures yet",
-   "multiple": null,
-   "people": [],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q124743667",
-    "wikipedia": "https://en.wikipedia.org/wiki/Mayday_(2026_film)"
-   }
-  },
-  {
    "qid": "Q136391219",
    "title": "Ink",
    "release": "2026-09-02",
@@ -1063,18 +1503,18 @@
     "biographical film",
     "drama film"
    ],
-   "budget": null,
-   "gross": null,
+   "budget": 651683,
+   "gross": 651683,
    "wikipedia": "Ink (2026 film)",
    "critics": {
-    "metacritic": "78/100 from 21 critics",
-    "rotten_tomatoes": "73%",
+    "metacritic": "71/100 from 36 critics",
+    "rotten_tomatoes": "72%",
     "consensus": "Capturing the amoral thrill of",
     "overview": "In a positive review David Rooney of The Hollywood Reporter described the film as \"a rise-and-fall story, played with aggressive self-determination but not monomaniacal monstrousness by O’Connell\", praising the film's nature in reporting \"a chronicle of the degradation of what passes for news reporting\". Award Date of ceremony Category Recipient(s) Result Ref."
    },
-   "scale": "",
-   "verdict": "No figures yet",
-   "multiple": null,
+   "scale": "Indie / low budget",
+   "verdict": "Grossed $652k",
+   "multiple": 1.0,
    "people": [],
    "sources": {
     "wikidata": "https://www.wikidata.org/wiki/Q136391219",
@@ -1118,7 +1558,7 @@
     "metacritic": "44/100 from 41 critics",
     "rotten_tomatoes": "35%",
     "consensus": "Nostalgic and inert, Practical Magic 2 has charms thanks to Sandra Bullock and Nicole Kidman's sisterly rapport, but its mechanical plotting is a whole lot of toil that's not worth the trouble.",
-    "overview": "Despite its moderate production and marketing costs, Variety wrongly estimated the film would lose Warner Bros. Nikki Gemmell of The Australian gave it a three-out-of-five review and wrote, \"Fans will still be fans."
+    "overview": "Despite its moderate production and marketing costs, Variety wrongly estimated the film would lose Warner Bros. The film ranked first in HBO Max's most-watched filmlist worldwide."
    },
    "scale": "Big studio",
    "verdict": "Weak",
@@ -1179,128 +1619,49 @@
    }
   },
   {
-   "qid": "Q135285630",
-   "title": "Spa Weekend",
-   "release": "2026-08-21",
+   "qid": "Q123367920",
+   "title": "The Legend of Zelda",
+   "release": "2027-04-28",
    "director": [
-    "Jon Lucas",
-    "Scott Moore"
+    "Wes Ball"
    ],
    "cast": [
-    "Isla Fisher",
-    "Leslie Mann",
-    "Anna Faris",
-    "Michelle Buteau",
-    "Adam Demos"
+    "Bo Bragason",
+    "Benjamin Evan Ainsworth",
+    "Dichen Lachman",
+    "Sam Neill",
+    "Uli Latukefu",
+    "Simon Helberg"
    ],
    "producers": [
-    "Suzanne Todd"
+    "Shigeru Miyamoto",
+    "Avi Arad",
+    "Joe Hartwick Jr.",
+    "Wes Ball"
    ],
    "language": [
     "English"
    ],
    "countries": [
-    "United States"
+    "United States",
+    "Japan"
    ],
    "genres": [
-    "comedy film"
+    "action film",
+    "adventure film",
+    "fantasy film"
    ],
-   "budget": 20000000,
-   "gross": 13800000,
-   "wikipedia": "Spa Weekend",
-   "critics": {
-    "metacritic": "33/100 from 17 critics",
-    "rotten_tomatoes": "29%",
-    "consensus": "Saddling a terrific cast with meager material, Spa Weekend never relaxes as it stacks hijinks upon hijinks without unlocking how to make all the antics particularly funny.",
-    "overview": "^ D'Alessandro, Anthony (August 23, 2026). Retrieved August 23, 2026.{{cite web}}: CS1 maint: url-status (link)"
-   },
-   "scale": "Mid-budget",
-   "verdict": "Weak",
-   "multiple": 0.69,
-   "people": [],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q135285630",
-    "wikipedia": "https://en.wikipedia.org/wiki/Spa_Weekend"
-   }
-  },
-  {
-   "qid": "Q135906833",
-   "title": "One Night Only",
-   "release": "2026-08-07",
-   "director": [
-    "Will Gluck"
-   ],
-   "cast": [
-    "Monica Barbaro",
-    "Callum Turner",
-    "Molly Ringwald",
-    "LeVar Burton",
-    "Maya Hawke",
-    "Julia Fox"
-   ],
-   "producers": [],
-   "language": [
-    "English"
-   ],
-   "countries": [
-    "United States"
-   ],
-   "genres": [
-    "romantic comedy film",
-    "science fiction"
-   ],
-   "budget": 25000000,
-   "gross": 25200000,
-   "wikipedia": "One Night Only (2026 film)",
-   "critics": {
-    "metacritic": "42/100 from 36 critics",
-    "rotten_tomatoes": "44%",
-    "consensus": "Hampered by a high-concept premise that's full of red flags, One Night Only has charming moments thanks to its appealing stars but keeps killing the mood with world-building that prompts more questions than the script is willing to answer.",
-    "overview": "It opened to… Less than Jackass: Best and Last. Some critics wrote that the film's premise of a dystopia ruled by conservative capitalists was interesting and relevant to current events in the United States, but found that the implementation was nonsensical and distracting."
-   },
-   "scale": "Mid-budget",
-   "verdict": "Weak",
-   "multiple": 1.01,
-   "people": [],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q135906833",
-    "wikipedia": "https://en.wikipedia.org/wiki/One_Night_Only_(2026_film)"
-   }
-  },
-  {
-   "qid": "Q140472786",
-   "title": "I Is Another",
-   "release": "2026-08-07",
-   "director": [
-    "Felix Randau"
-   ],
-   "cast": [
-    "Claes Bang",
-    "Valerie Pachner",
-    "Markus Meyer",
-    "Susanne Wuest"
-   ],
-   "producers": [
-    "Veit Heiduschka"
-   ],
-   "language": [
-    "German"
-   ],
-   "countries": [
-    "Germany",
-    "Austria"
-   ],
-   "genres": [],
    "budget": null,
    "gross": null,
-   "wikipedia": "",
+   "wikipedia": "The Legend of Zelda (film)",
    "critics": {},
    "scale": "",
-   "verdict": "No figures yet",
+   "verdict": "Upcoming",
    "multiple": null,
    "people": [],
    "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q140472786"
+    "wikidata": "https://www.wikidata.org/wiki/Q123367920",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)"
    }
   }
  ]
