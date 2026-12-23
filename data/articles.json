@@ -1,5 +1,17 @@
 [
   {
+    "path": "articles/2026-12-23-20-00-avengers-doomsday.md",
+    "title": "Avengers: Doomsday hits $1 billion in six days, but isn't in profit yet",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-23 20:00",
+    "celebrity": "Avengers: Doomsday",
+    "skip_reason": "publish gate rule 4: already published as '10 Highest Paid Actors in Game of Thrones and 10 Highest Paid Marvel Actors in 2026 and the Paycheque You Will Not Believe Hollywood Agreed To' (WordPress #5383): same source en.wikipedia.org/wiki/avengers:_doomsday",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
     "path": "articles/2026-12-23-20-00-the-legend-of-zelda.md",
     "title": "Legend of Zelda movie trailer: Sam Neill's last role and an April date",
     "status": "skipped",
@@ -7,6 +19,18 @@
     "batch": "2026-12-23 20:00",
     "celebrity": "The Legend of Zelda",
     "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: '- 28 April 2027: France, Belgium, South Korea, Taiwan and others.'",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-23-16-00-anne-hathaway.md",
+    "title": "Anne Hathaway baby bump claims debunked as Verity streams",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-23 16:00",
+    "celebrity": "Anne Hathaway",
+    "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: '- The claims followed her August premiere appearance for The End of Oa'",
     "image": "",
     "description": "",
     "categories": []
