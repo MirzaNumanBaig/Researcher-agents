@@ -5,7 +5,7 @@ seo_title: "Dakota Johnson Aspen: Double Date and a Family Day Out"
 seo_description: "Dakota Johnson Aspen trip: a Saturday double date with Machine Gun Kelly, then Monday with Goldie Hawn and Kate Hudson. See who she was with."
 focus_keyword: "Dakota Johnson Aspen"
 permalink: "dakota-johnson-aspen"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-23 07:00"
 celebrity: "Dakota Johnson"
@@ -22,7 +22,13 @@ sources:
 outlets_n: 3
 image: "images/2026-12-23-07-00-dakota-johnson.webp"
 image_alt: "Dakota Johnson: Dakota Johnson on the Green Carpet at the 2025 Zurich Film Festival."
-image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_07.jpg\" rel=\"noopener\">Quejaytee</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_07.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_02.jpg\" rel=\"noopener\">Quejaytee</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_02.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5836
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-23-07-00-dakota-johnson-768x432.webp"
+wp_id: 5837
+wp_link: "https://moduscarry.com/dakota-johnson-aspen/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
