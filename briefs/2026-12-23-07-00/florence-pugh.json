@@ -31,12 +31,38 @@
         {
           "source": "Ireland's Classic Hits Radio",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HejVsbjVQOWU5c2dEUll2LXlWUC1IVG5ZLUNjYkpPSlN2SlZCMEJRX0tHYmRxYlN6ZDhBdXVoQVhaU2pLc0MzUjYtVkFicVppbzcySDFneWNtQlh1dHBDTHdfMnBuS2dUSWUyU0RJRTRHU0xSR3FaSTU0dVpqUQ?oc=5",
-          "article_url": "",
-          "image": ""
+          "article_url": "https://www.classichits.ie/news/showbiz/florence-pugh-box-office-history/",
+          "image": "https://www.classichits.ie/wp-content/uploads/2026/12/Headline-Resize-9-1.png"
         }
       ],
-      "image": "",
-      "image_source": ""
+      "image": "https://www.classichits.ie/wp-content/uploads/2026/12/Headline-Resize-9-1.png",
+      "image_source": "https://www.classichits.ie/news/showbiz/florence-pugh-box-office-history/"
     }
-  ]
+  ],
+  "google_trends": {
+    "searches": [
+      "florence pugh"
+    ],
+    "countries": [
+      "Denmark"
+    ],
+    "approx_searches": 100,
+    "headlines": [
+      {
+        "title": "“Oh, They Hate Each Other!” Florence Pugh on Playing Anya Taylor-Joy’s Sister-In-Law in ‘Dune: Part Three’",
+        "url": "https://creepycatalog.com/oh-they-hate-each-other-florence-pugh-on-playing-anya-taylor-joys-sister-in-law-in-dune-part-three/",
+        "source": "Creepy Catalog"
+      },
+      {
+        "title": "Hathaway: “Not a single day off in three and a half years”. And Zendaya: “I’ll disappear”. FOMO is spreading amongst the stars",
+        "url": "https://www.repubblica.it/en/entertainment/2026/12/21/news/hathaway_not_a_single_day_off_in_three_and_a_half_years_and_zendaya_i_ll_disappear_fomo_is_spreading_amongst_the_sta-425808890/",
+        "source": "la Repubblica"
+      },
+      {
+        "title": "Florence Pugh, Zendaya & the fantastic 7 stars who defined Hollywood’s 2026 B.O. success",
+        "url": "https://timesofindia.indiatimes.com/etimes/trending/florence-pugh-zendaya-the-other-fantastic-5-stars-who-defined-hollywoods-2026-b-o-success/articleshow/136916948.cms",
+        "source": "The Times of India"
+      }
+    ]
+  }
 }
