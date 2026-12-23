@@ -5,7 +5,7 @@ seo_title: "Legend of Zelda Movie Trailer: Cast, Neill Tribute, Dates"
 seo_description: "The Legend of Zelda movie trailer is out. See the new cast, Shigeru Miyamoto's tribute to Sam Neill and when it opens in Australia."
 focus_keyword: "Legend of Zelda movie trailer"
 permalink: "legend-of-zelda-movie-trailer"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-23 20:00"
 celebrity: "The Legend of Zelda"
@@ -25,6 +25,7 @@ sources:
   - "https://pk.ign.com/the-legend-of-zelda-movie-live-action/265723/the-legend-of-zelda-movie-trailer-all-the-characters-enemies-and-locations-from-the-games-we-spotted"
   - "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)"
 outlets_n: 49
+skip_reason: "publish gate rule 6: a figure or quote has no source link in its paragraph: '- 28 April 2027: France, Belgium, South Korea, Taiwan and others.'"
 ---
 
 **Quick summary**
@@ -43,6 +44,7 @@ The first Legend of Zelda movie trailer arrived during a Nintendo Direct, and it
 [WCTI](https://wcti12.com/news/entertainment/the-legend-of-zelda-trailer-brings-beloved-video-game-series-to-life) describes Impa as Link's caretaker and Beedle as a travelling salesman. The director is [Wes Ball](https://en.wikipedia.org/wiki/Wes_Ball), who made Kingdom of the Planet of the Apes.
 
 <!-- photo: Dichen Lachman -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Dichen_Lachman_%283757139982%29.jpg/1920px-Dichen_Lachman_%283757139982%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Dichen Lachman" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Dichen Lachman. Photo: <a href="https://www.flickr.com/people/22007612@N05" rel="noopener">Gage Skidmore from Peoria, AZ, United States of America</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Dichen_Lachman_(3757139982).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 Deadline also lists the writers: Derek Connolly is credited with the story and T.S. Nowlin with the screenplay. Nintendo and Sony co-finance the film, and Sony distributes it.
 

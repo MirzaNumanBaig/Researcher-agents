@@ -40,8 +40,9 @@ image_alt: "Chris Hemsworth: Chris Hemsworth at a Q&A for Crime 101 in Los Angel
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Kevin Paul</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 embed_checked: 1
 updates: 4
-update_pending: 1
 updated_at: 2026-12-23T11:08:12Z
+update_pending: 0
+seo_synced: 1
 ---
 
 **Quick summary**
@@ -68,6 +69,7 @@ Vollrath told EW that Case's daughter "keeps him going" and that Hemsworth makes
 Prime Video's official synopsis, quoted by [UPI](https://www.upi.com/Entertainment_News/Movies/2026/12/22/subversion-chris-hemsworth-prime-video/1901797959868/), says that "with enemies closing in on all sides" Case "must push his skills to the limit in a lethal underwater game of cat and mouse, fighting not just for his name, but for his family".
 
 <!-- photo: Chris Hemsworth -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/5340/7400860530_fa58324517_b.jpg" alt="Chris Hemsworth" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Hemsworth. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/7400860530" rel="noopener">Openverse</a></figcaption></figure>
 
 ## Why Hemsworth wanted something grounded
 
