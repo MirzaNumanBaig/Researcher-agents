@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1805,
+      "count": 1806,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -39,7 +39,7 @@
     {
       "id": 32,
       "name": "Fashion",
-      "count": 149,
+      "count": 150,
       "link": "https://moduscarry.com/category/fashion/"
     },
     {
@@ -101,7 +101,7 @@
     {
       "id": 274,
       "name": "Fashion",
-      "count": 157,
+      "count": 158,
       "link": "https://moduscarry.com/tag/fashion/"
     },
     {
@@ -381,16 +381,16 @@
       "link": "https://moduscarry.com/tag/kai-widdrington/"
     },
     {
+      "id": 107,
+      "name": "Jacob Elordi",
+      "count": 40,
+      "link": "https://moduscarry.com/tag/jacob-elordi/"
+    },
+    {
       "id": 453,
       "name": "Bob Dylan",
       "count": 40,
       "link": "https://moduscarry.com/tag/bob-dylan/"
-    },
-    {
-      "id": 107,
-      "name": "Jacob Elordi",
-      "count": 39,
-      "link": "https://moduscarry.com/tag/jacob-elordi/"
     },
     {
       "id": 452,
@@ -694,6 +694,18 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Dakota Johnson in Aspen: Double Date, Then Goldie Hawn and Kate Hudson",
+      "link": "https://moduscarry.com/dakota-johnson-aspen/",
+      "categories": [
+        31,
+        32
+      ],
+      "tags": [
+        274,
+        107
+      ]
+    },
     {
       "title": "Chris Hemsworth’s Subversion first look: sub thriller on 3 Feb",
       "link": "https://moduscarry.com/chris-hemsworth-subversion/",
@@ -1949,19 +1961,6 @@
       ],
       "tags": [
         331
-      ]
-    },
-    {
-      "title": "Delta Goodrem lands Strictly’s first 40 with 79 out of 80",
-      "link": "https://moduscarry.com/delta-goodrem-first-40/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        104,
-        106,
-        105
       ]
     }
   ]
