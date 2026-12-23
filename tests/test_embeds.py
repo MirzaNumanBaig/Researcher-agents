@@ -103,3 +103,13 @@ class UpdateCapTests(unittest.TestCase):
         import pending_briefs as pb
         self.assertFalse(pb.update_cap_reached('updates: 9', {"max_per_article": 0}))
         self.assertTrue(pb.update_cap_reached('updates: 3', {"max_per_article": 3}))
+
+
+class LatestPhotoTests(unittest.TestCase):
+    def test_featured_photo_is_the_newest(self):
+        import generate_images as g
+        ph = lambda page, date, w=1600: {"page": page, "date": date, "width": w, "file": page}
+        pool = [ph("old", "1985"), ph("new", "2025-09-25"), ph("mid", "2020-02-19"), ph("undated", "", 700)]
+        self.assertEqual(g.pick_latest(pool, [], "")["page"], "new")
+        self.assertEqual(g.pick_latest(pool, ["new"], "")["page"], "new")  # used before, still newest
+        self.assertEqual(g.pick_latest([ph("old", "1985"), ph("undated", "", 700)], [], "")["page"], "undated")  # unknown date beats a 1985 photo

@@ -88,7 +88,8 @@ def pick(name, sheet, ban, used, profile=None, featured=None):
     one too). Owner 2026-12-22: body pictures show the article's people, never a random place. Pool first (Commons + Openverse, face-checked),
     then the person's own Commons file and Commons files that name them."""
     photos = [p for p in (sheet.get(name) or {}).get("photos") or [] if p.get("file") not in ban and p.get("page") not in used]
-    photos.sort(key=lambda p: not fits(p))  # a photo whose face fits the 3:2 frame comes first (stable: pool order otherwise)
+    import generate_images
+    photos.sort(key=lambda p: (-generate_images.recency(p), not fits(p)))  # owner 2026-12-23: latest photos first; then a face that fits the 3:2 frame
     if not photos:
         photos = [p for p in person_photos(name, profile) if p.get("file") not in ban and p.get("page") not in used]
     for p in photos:

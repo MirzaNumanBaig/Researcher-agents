@@ -304,6 +304,24 @@ def _topic_words(title, name=""):
     return [w for w in re.findall(r"[a-z0-9]{4,}", (title or "").lower()) if w not in skip]
 
 
+def recency(p, now_year=None):
+    """Sort value for how recent a photo is: its year; an undated photo (Flickr gives none) counts as 10 years old, so it beats truly old ones."""
+    now_year = now_year or datetime.now(timezone.utc).year
+    y = (p.get("date") or "")[:4]
+    return int(y) if y.isdigit() else now_year - 10
+
+
+def pick_latest(photos, used, title=""):
+    """Owner 2026-12-23: the featured image is the celebrity's LATEST photo. Newest year first; within that year an unused photo first, then one
+    that matches the headline. A photo already used elsewhere is still taken when nothing newer exists (the latest face beats a fresh old one)."""
+    photos = [p for p in photos or [] if p.get("page")]
+    if not photos:
+        return None
+    used, words = set(used), _topic_words(title)
+    hay = lambda p: f"{p.get('file', '')} {p.get('description', '')} {p.get('category', '')}".lower()
+    return max(photos, key=lambda p: (recency(p), (p.get("date") or ""), p["page"] not in used, sum(1 for w in words if w in hay(p)), -photos.index(p)))
+
+
 def pick_photo(photos, used, title="", reuse=False):
     """The photo for this article. Unused photos first: the best-ranked one, unless the headline matches another better (premiere, Cannes, the film's name).
     When every photo of the person is used: None (so the caller can use something else), or with reuse=True the LEAST recently used one."""
@@ -471,7 +489,12 @@ def real_photo(front):
             ban = set()
         pool = [p for p in entry.get("photos") or [] if p.get("file") not in ban]
         big = [p for p in pool if (p.get("width") or 0) >= 1200]  # owner 2026-12-20: featured source at least 1200 px wide when the person has one
-        photo = pick_photo(big, used_photo_pages(), field(front, "title"), reuse) or pick_photo(pool, used_photo_pages(), field(front, "title"), reuse)
+        photo = pick_latest(pool, used_photo_pages(), field(front, "title"))  # the newest photo of the person
+        if photo and (photo.get("width") or 0) < 1200:  # owner 2026-12-20: at least 1200 px when a photo of the same year has it
+            same_year = [p for p in big if recency(p) == recency(photo)]
+            photo = pick_latest(same_year, used_photo_pages(), field(front, "title")) or photo
+        if not reuse and photo and photo["page"] in used_photo_pages():
+            photo = pick_photo(pool, used_photo_pages(), field(front, "title"), False) or photo
         if not photo:
             return None  # this person has no free photo at all (or reuse is off and every one is used)
         req = urllib.request.Request(photo.get("thumb") or photo["url"], headers={"User-Agent": "Researcher-agents/1.0 (news site photo credits; https://github.com/MirzaNumanBaig/Researcher-agents)"})
