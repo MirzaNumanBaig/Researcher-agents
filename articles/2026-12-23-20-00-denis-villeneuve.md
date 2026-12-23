@@ -5,7 +5,7 @@ seo_title: "Dune Part Three IMAX: How Villeneuve Shot the Finale"
 seo_description: "Dune Part Three IMAX film cameras, a new cinematographer and a sandworm heist: what Denis Villeneuve changed, and how the finale is faring."
 focus_keyword: "Dune Part Three IMAX"
 permalink: "dune-part-three-imax"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-23 20:00"
 celebrity: "Denis Villeneuve"
@@ -21,6 +21,10 @@ sources:
   - "https://www.motionpictures.org/2026/03/denis-villeneuve-on-filming-dune-part-three-as-a-more-tense-more-muscular-imax-film/"
   - "https://en.wikipedia.org/wiki/Dune:_Part_Three"
 outlets_n: 2
+image: "images/2026-12-23-20-00-denis-villeneuve.webp"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+skip_reason: "publish gate rule 6: a figure or quote has no source link in its paragraph: '- Its Rotten Tomatoes score is 78%, with 67/100 on Metacritic, per the'"
 ---
 
 **Quick summary**
@@ -41,10 +45,11 @@ The desert stayed digital. "I like the brutality of the digital IMAX," he said, 
 There was a crew change too. Linus Sandgren, known for Saltburn, replaced Greig Fraser, who shot the first two films, according to the same report.
 
 <!-- photo: Denis Villeneuve -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Denis_Villeneuve_2017_crop.jpg/1920px-Denis_Villeneuve_2017_crop.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Denis Villeneuve" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Denis Villeneuve. Photo: Gage Skidmore, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## A loose take on Dune: Messiah
 
-The Guardian describes the film as Villeneuve's "free adaptation" of Frank Herbert's Dune: Messiah. It says the script, written with Brian K Vaughan, also draws on Children of Dune and the filmmakers' own touchstones.
+[The Guardian](https://www.theguardian.com/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers) describes the film as Villeneuve's "free adaptation" of Frank Herbert's Dune: Messiah. It says the script, written with Brian K Vaughan, also draws on Children of Dune and the filmmakers' own touchstones.
 
 [The Guardian](https://www.theguardian.com/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers) points to one invention: [Rebecca Ferguson](https://en.wikipedia.org/wiki/Rebecca_Ferguson)'s Lady Jessica, who isn't in Herbert's sequel, appears in an opening scene. The paper reads it as a way to bring Ferguson back and to signal this isn't a strict adaptation.
 
@@ -60,7 +65,7 @@ Critics are kinder. The page records a 78% Rotten Tomatoes score and 67/100 on M
 
 France is a bright spot. On 16 December, its opening day there, the film sold 225,874 seats on 750 screens, [per the same page](https://en.wikipedia.org/wiki/Dune:_Part_Three), which describes it as Villeneuve's best Paris opening to date.
 
-Note that outlets differ on dates: the Motion Picture Association report gives a 18 December opening, while the Wikipedia data lists 2 December. Check local cinema listings.
+Note that outlets differ on dates: the [Motion Picture Association](https://www.motionpictures.org/2026/03/denis-villeneuve-on-filming-dune-part-three-as-a-more-tense-more-muscular-imax-film/) report gives a 18 December opening, while the Wikipedia data lists 2 December. Check local cinema listings.
 
 ## What happens next
 

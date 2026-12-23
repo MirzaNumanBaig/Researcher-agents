@@ -1,9 +1,9 @@
-# Publish report 2026-12-23 13:32 UTC
+# Publish report 2026-12-23 15:10 UTC
 
-Published 0, rejected 2.
+Published 1, rejected 1.
 
 ## Published
+- David Walliams and Little Britain: Independent Column Resurfaces (WordPress #5839)
 
 ## Rejected
-- Ian McKellen whispered 'You are Aragorn' to Jamie Dornan on day one: rule 6, a figure or quote has no source link in its paragraph: '- Dornan, 44, plays a young Aragorn. McKellen, 87, returns as Gandalf.'
-- Cliff Booth Netflix Debut: 7pm AEDT Start for Brad Pitt Film: rule 6, a figure or quote has no source link in its paragraph: '- Sydney and Melbourne viewers can expect it around 7:00 PM AEDT, and '
+- Dune: Part Three: Villeneuve's IMAX film gamble and the box office: rule 6, a figure or quote has no source link in its paragraph: '- Its Rotten Tomatoes score is 78%, with 67/100 on Metacritic, per the'
