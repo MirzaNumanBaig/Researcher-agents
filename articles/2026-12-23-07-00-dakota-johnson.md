@@ -21,8 +21,8 @@ sources:
   - "https://en.wikipedia.org/wiki/Verity_(film)"
 outlets_n: 3
 image: "images/2026-12-23-07-00-dakota-johnson.webp"
-image_alt: "Dakota Johnson: Dakota Johnson on the Green Carpet at the 2025 Zurich Film Festival."
-image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_02.jpg\" rel=\"noopener\">Quejaytee</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_02.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+image_alt: "Dakota Johnson: Dakota Johnson at the 59th Karlovy Vary International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:59th_Karlovy_Vary_International_Film_Festival,_Dakota_Johnson_02.jpg\" rel=\"noopener\">Jan Ber\u00e1nek</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:59th_Karlovy_Vary_International_Film_Festival,_Dakota_Johnson_02.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 ---
 
 **Quick summary**

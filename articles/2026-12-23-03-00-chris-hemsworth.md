@@ -37,8 +37,9 @@ wp_link: "https://moduscarry.com/chris-hemsworth-subversion/"
 wp_synced: publish
 embed_checked: 1
 updates: 3
-update_pending: 1
+update_pending: 0
 updated_at: 2026-12-23T01:04:35Z
+seo_synced: 1
 ---
 
 **Quick summary**

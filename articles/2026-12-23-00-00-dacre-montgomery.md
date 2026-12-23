@@ -40,8 +40,9 @@ wp_synced: publish
 embed: [{"kind": "instagram", "url": "https://www.instagram.com/p/DhPRKKrGZxd/", "who": "Liv Pollock"}, {"kind": "instagram", "url": "https://www.instagram.com/p/DhPOvdPknwg/", "who": "Vogue Australia"}, {"kind": "instagram", "url": "https://www.instagram.com/p/CliXc5hydl5/", "who": "LIV POLLOCK"}]
 embed_checked: 1
 updates: 7
-update_pending: 1
+update_pending: 0
 updated_at: 2026-12-23T01:07:40Z
+seo_synced: 1
 ---
 
 **Quick summary**
