@@ -5,7 +5,7 @@ seo_title: "Doomsday Post-Credits Scene: Marvel Backs Down on Fans"
 seo_description: "The Doomsday post-credits scene was locked to Infinity Vision screens until Marvel reversed course. Here is what happened and what the film has earned."
 focus_keyword: "Doomsday post-credits scene"
 permalink: "doomsday-post-credits-scene"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-25 03:00"
 celebrity: "Avengers: Doomsday"
@@ -20,6 +20,7 @@ sources:
   - "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted"
   - "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
 outlets_n: 2
+skip_reason: "publish gate rule 6: 1 independent source(s) (minimum 2)"
 ---
 
 **Quick summary**
@@ -41,6 +42,7 @@ The timing made it worse. Booking opened in July, but Disney confirmed the limit
 Crown City Cinemas, an independent venue in upstate New York, filled the gap itself with cardboard cut-outs and a makeshift set, The Guardian notes.
 
 <!-- photo: Chris Hemsworth -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/8/86/Chris_Hemsworth_-_Crime_101.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Chris Hemsworth" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Hemsworth. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## What Infinity Vision actually is
 
