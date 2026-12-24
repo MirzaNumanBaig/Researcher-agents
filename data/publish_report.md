@@ -1,9 +1,9 @@
-# Publish report 2026-12-24 11:11 UTC
+# Publish report 2026-12-24 17:06 UTC
 
-Published 0, rejected 2.
+Published 1, rejected 1.
 
 ## Published
+- Russell Brand's Pablo Diablo firm served strike-off notice (WordPress #5841)
 
 ## Rejected
-- Avengers: Doomsday breaks India records as Joe Russo defends it: rule 6, a figure or quote has no source link in its paragraph: 'Across the country, Doomsday had grossed an estimated INR499.6 crore ('
-- Pedro Pascal still lives in his 2020 Airbnb, he tells NYT podcast: rule 6, a figure or quote has no source link in its paragraph: '- He made the comment on The New York Times podcast The Interview on 2'
+- Paul McCartney names John, George and Linda for Christmas dinner: rule 6, a figure or quote has no source link in its paragraph: '- The answers were published on 24 December 2026 as part of a festive '

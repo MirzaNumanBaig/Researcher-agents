@@ -5,7 +5,7 @@ seo_title: "Paul McCartney Christmas dinner: the three guests he picked"
 seo_description: "Paul McCartney Christmas dinner guests revealed: John, George and Linda, plus the nut roast he insists on carving. Read his answer and what he said next."
 focus_keyword: "Paul McCartney Christmas dinner"
 permalink: "paul-mccartney-christmas-dinner"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-25 03:00"
 celebrity: "Paul McCartney"
@@ -21,6 +21,10 @@ sources:
   - "https://faroutmagazine.co.uk/paul-mccartney-plots-dream-christmas-dinner-invite-list/"
   - "https://ultimateclassicrock.com/paul-mccartney-chirstmas-dinner-companions/"
 outlets_n: 5
+image: "images/2026-12-25-03-00-paul-mccartney.webp"
+image_alt: "Paul McCartney: Paul McCartney"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/40438341@N04/4713286870\" rel=\"noopener\">oliver.gill</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/40438341@N04/4713286870\" rel=\"noopener\">Flickr</a> (cropped)"
+skip_reason: "publish gate rule 6: a figure or quote has no source link in its paragraph: '- The answers were published on 24 December 2026 as part of a festive '"
 ---
 
 **Quick summary**
@@ -41,6 +45,7 @@ The question asked him to pick any three people, past or present. McCartney firs
 That explains why [Ringo Starr](https://en.wikipedia.org/wiki/Ringo_Starr), the only other surviving Beatle, isn't named. John Lennon was shot in 1980 aged 40, and [George Harrison](https://en.wikipedia.org/wiki/George_Harrison) died of cancer in 2001 aged 58, according to Guitar Player. [Linda McCartney](https://en.wikipedia.org/wiki/Linda_McCartney), his wife of nearly 30 years, died of breast cancer in 1998 aged 56.
 
 <!-- photo: Paul McCartney -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Paul_McCartney_with_Linda_McCartney_-_Wings_-_1976.jpg/1920px-Paul_McCartney_with_Linda_McCartney_-_Wings_-_1976.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Paul McCartney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Paul McCartney. Photo: <a href="http://www.jimsummariaphoto.com/" rel="noopener">Jim Summaria</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Paul_McCartney_with_Linda_McCartney_-_Wings_-_1976.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The detail that surprised some readers is how he'd run the day. [Ultimate Classic Rock](https://ultimateclassicrock.com/paul-mccartney-chirstmas-dinner-companions/) quotes him describing roast potatoes, cranberry sauce, Brussels sprouts, parsnips and roast vegetables, with "a nut roast, or a Linda McCartney roast, actually, which I insist on carving". He called it "the dad's job", like being the barbecue man.
 
@@ -69,6 +74,7 @@ No new release date came with the Christmas answers. The only forward-looking li
 For earlier coverage, see our report on [McCartney's remarks about his mother's death and John Lennon](https://moduscarry.com/paul-mccartney-interview/), the confirmed [Wings half-speed vinyl reissues](https://moduscarry.com/paul-mccartney-wings-reissues/), and more from [our music desk](https://moduscarry.com/category/music/).
 
 <!-- photo: Paul McCartney -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Paul_McCartney_with_Linda_McCartney_-_Wings_-_1976_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Paul McCartney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Paul McCartney. Photo: <a href="http://www.jimsummariaphoto.com/" rel="noopener">Jim Summaria</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Paul_McCartney_with_Linda_McCartney_-_Wings_-_1976_(cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## Sources
 
