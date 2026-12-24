@@ -1,5 +1,28 @@
 [
   {
+    "path": "articles/2026-12-25-03-00-anne-hathaway.md",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-25 03:00",
+    "celebrity": "Anne Hathaway",
+    "skip_reason": "no readable source text",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-25-03-00-avengers-doomsday.md",
+    "title": "Avengers: Doomsday post-credits scene now at all screenings",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-25 03:00",
+    "celebrity": "Avengers: Doomsday",
+    "skip_reason": "publish gate rule 6: 1 independent source(s) (minimum 2)",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
     "path": "articles/2026-12-25-03-00-paul-mccartney.md",
     "title": "Paul McCartney names John, George and Linda for Christmas dinner",
     "status": "skipped",
