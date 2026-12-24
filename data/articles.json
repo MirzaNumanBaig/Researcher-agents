@@ -23,6 +23,18 @@
     "categories": []
   },
   {
+    "path": "articles/2026-12-25-03-00-kristen-stewart.md",
+    "title": "Kristen Stewart's Twilight films head to Chinese cinemas in January",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-25 03:00",
+    "celebrity": "Kristen Stewart",
+    "skip_reason": "publish gate rule 6: 1 independent source(s) (minimum 2)",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
     "path": "articles/2026-12-25-03-00-paul-mccartney.md",
     "title": "Paul McCartney names John, George and Linda for Christmas dinner",
     "status": "skipped",
@@ -30,6 +42,17 @@
     "batch": "2026-12-25 03:00",
     "celebrity": "Paul McCartney",
     "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: '- The answers were published on 24 December 2026 as part of a festive '",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-25-03-00-robert-pattinson.md",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-25 03:00",
+    "celebrity": "Robert Pattinson",
+    "skip_reason": "no readable source text",
     "image": "",
     "description": "",
     "categories": []
