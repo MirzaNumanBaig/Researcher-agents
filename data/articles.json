@@ -1,5 +1,37 @@
 [
   {
+    "path": "articles/2026-12-25-03-00-paul-mccartney.md",
+    "title": "Paul McCartney names John, George and Linda for Christmas dinner",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-25 03:00",
+    "celebrity": "Paul McCartney",
+    "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: '- The answers were published on 24 December 2026 as part of a festive '",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-25-03-00-russell-brand.md",
+    "title": "Russell Brand's Pablo Diablo firm served strike-off notice",
+    "description": "Russell Brand's production company faces closure after Companies House issued a strike-off notice over a missing filing, reports say.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-25 03:00",
+    "celebrity": "Russell Brand",
+    "wp_link": "https://moduscarry.com/russell-brand-pablo-diablo/",
+    "wp_id": 5841,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-25-03-00-russell-brand-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "News"
+    ],
+    "slug": "russell-brand-pablo-diablo"
+  },
+  {
     "path": "articles/2026-12-24-18-00-avengers-doomsday.md",
     "title": "Avengers: Doomsday breaks India records as Joe Russo defends it",
     "status": "skipped",
