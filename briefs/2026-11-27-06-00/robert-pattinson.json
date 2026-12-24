@@ -121,9 +121,51 @@
       ],
       "image": "https://images.vs-static.com/BV0zF8RLGpDSvGaG93CX8jZIYKg=/0x41:960x581/750x0/James_Bond_Watches_1_5a37ac2a84/James_Bond_Watches_1_5a37ac2a84.jpeg",
       "image_source": "https://www.voguescandinavia.com/articles/robert-pattinson-james-bond-watch"
+    },
+    {
+      "title": "Robert Pattinson Is the Next James Bond: Denis Villeneuve Finds Star for His 007 Movie",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11Y2Z3YVpmVEM2dTBrNGs1bG5QUmczZFZFc2dyaVdtS2NJRVV3STR6Ri01dGV4cEtjOWVvaGtxdUJmNkY5MVI0LURhcW4waVBpSXc?oc=5",
+      "published": "2026-11-26T14:46:35+00:00",
+      "outlets": [
+        {
+          "source": "IMDb",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11Y2Z3YVpmVEM2dTBrNGs1bG5QUmczZFZFc2dyaVdtS2NJRVV3STR6Ri01dGV4cEtjOWVvaGtxdUJmNkY5MVI0LURhcW4waVBpSXc?oc=5",
+          "article_url": "https://www.imdb.com/it/news/ni66113670/",
+          "image": ""
+        }
+      ],
+      "image": "",
+      "image_source": ""
     }
   ],
   "film_facts": [
+    {
+      "title": "Dune: Part Three",
+      "release": "2026-12-02",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Jason Momoa",
+        "Robert Pattinson",
+        "Anya Taylor-Joy"
+      ],
+      "budget_usd": 250000000,
+      "box_office_usd": 203700000,
+      "scope": "Blockbuster",
+      "verdict": "Weak",
+      "gross_vs_budget": 0.81,
+      "rotten_tomatoes": "78%",
+      "metacritic": "67/100 from 60 critics",
+      "critics_consensus": "A sobering spectacle that cuts like a crysknife, Dune: Part Three follows through on Frank Herbert's subversion of the hero's journey with a contemplative conclusion that still makes room for awe-inspiring set pieces.",
+      "critics_overview": "On December 16, 2026, its opening day in France, it sold 225,874 seats (including 95,592 seats in previews) on 750 screens throughout the country. This was Denis Villeneuve's best Paris opening (to date) on initial screenings (4,960 admissions over 32 film prints).",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q124714245",
+        "wikipedia": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+      }
+    },
     {
       "title": "The Take",
       "release": "2027-01-15",
@@ -165,11 +207,11 @@
         "Skyler Gisondo"
       ],
       "budget_usd": 14500000,
-      "box_office_usd": 64200000,
+      "box_office_usd": 65500000,
       "scope": "Indie / low budget",
       "verdict": "Hit",
-      "gross_vs_budget": 4.43,
-      "rotten_tomatoes": "86%",
+      "gross_vs_budget": 4.52,
+      "rotten_tomatoes": "87%",
       "metacritic": "68/100 from 54 critics",
       "critics_consensus": "Turning the camera's scrutinizing eye back onto To Catch a Predator's journalistic legacy, Primetime interrogates the slippery boundary between justice and lurid spectacle with crackling style and an outstanding Robert Pattinson.",
       "critics_overview": "Robert Pattinson received widespread acclaim from critics for his performance. Manohla Dargis for The New York Times praised Skyler Gisondo and Alex Winter, writing that they added \"emotion\" and \"push the movie into depths it doesn’t remain in\" but otherwise felt that Primetime \"looks good and moves well, and the dark, saturated colors and visual grittiness add some fine Expressionistic texture.",
@@ -178,5 +220,31 @@
         "wikipedia": "https://en.wikipedia.org/wiki/Primetime_(film)"
       }
     }
-  ]
+  ],
+  "google_trends": {
+    "searches": [
+      "robert pattinson"
+    ],
+    "countries": [
+      "UK"
+    ],
+    "approx_searches": 1000,
+    "headlines": [
+      {
+        "title": "Robert Pattinson will be 'a rock star James Bond', director says",
+        "url": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo",
+        "source": "BBC"
+      },
+      {
+        "title": "Denis Villeneuve Explains Why Robert Pattinson Was His James Bond Pick After Collaborating on ‘Dune’: “He Is Willing to Take Risks”",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-james-bond-dune-1236781578/",
+        "source": "The Hollywood Reporter"
+      },
+      {
+        "title": "James Bond director explains why Robert Pattinson was cast as 007",
+        "url": "https://www.independent.co.uk/arts-entertainment/films/news/dune-3-robert-pattinson-james-bond-denis-villeneuve-b3107452.html",
+        "source": "The Independent"
+      }
+    ]
+  }
 }
