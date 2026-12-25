@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-26",
-   "time": "2026-11-26T02:31:34+00:00",
-   "batch": "2026-11-26 12:00",
-   "celebrity": "Ryan Reynolds",
-   "article": "2026-11-26-12-00-ryan-reynolds.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 16,
-   "output_tokens": 5495,
-   "cache_read_tokens": 305870,
-   "cache_write_tokens": 31634,
-   "turns": 13,
-   "seconds": 38,
-   "cost_usd": 0.2123
-  },
-  {
-   "date": "2026-11-26",
    "time": "2026-11-26T02:33:35+00:00",
    "batch": "2026-11-26 12:00",
    "celebrity": "Sam Rockwell",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 27,
    "cost_usd": 0.1743
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T17:15:02+00:00",
+   "batch": "2026-12-25 08:00",
+   "celebrity": "Michelle Yeoh",
+   "article": "2026-12-25-08-00-michelle-yeoh.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 10,
+   "output_tokens": 3761,
+   "cache_read_tokens": 159034,
+   "cache_write_tokens": 27181,
+   "turns": 5,
+   "seconds": 35,
+   "cost_usd": 0.1767
   }
  ]
 }
