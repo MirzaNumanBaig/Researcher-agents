@@ -32,9 +32,11 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-25-15-00-da
 image: "images/2026-12-25-15-00-dakota-johnson.webp"
 image_alt: "Dakota Johnson: Dakota Johnson on the Green Carpet at the 2025 Zurich Film Festival."
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_03.jpg\" rel=\"noopener\">Quejaytee</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_03.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
-update_pending: 1
 updates: 1
 updated_at: 2026-12-25T15:59:10Z
+update_pending: 0
+embed_checked: 1
+seo_synced: 1
 ---
 
 **Quick summary**
@@ -59,6 +61,7 @@ According to Page Six, the couple will split Christmas between California and Co
 The outlets differ on one detail. Page Six says the pair will see "their respective families". Mandatory says the trip from California to Colorado is to spend time with the actress's family. The sources do not settle it.
 
 <!-- photo: Dakota Johnson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/59th_Karlovy_Vary_International_Film_Festival%2C_Dakota_Johnson_02.jpg/1920px-59th_Karlovy_Vary_International_Film_Festival%2C_Dakota_Johnson_02.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Dakota Johnson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Dakota Johnson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Janbery" rel="noopener">Jan Beránek</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:59th_Karlovy_Vary_International_Film_Festival,_Dakota_Johnson_02.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## Casie and the first meeting
 
