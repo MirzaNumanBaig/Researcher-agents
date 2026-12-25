@@ -32,16 +32,16 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-25-15-00-da
 image: "images/2026-12-25-15-00-dakota-johnson.webp"
 image_alt: "Dakota Johnson: Dakota Johnson on the Green Carpet at the 2025 Zurich Film Festival."
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_03.jpg\" rel=\"noopener\">Quejaytee</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_03.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
-updates: 6
-updated_at: 2026-12-25T22:33:18Z
-update_pending: 0
+updates: 7
+updated_at: 2026-12-25T23:25:44Z
+update_pending: 1
 embed_checked: 1
 
 
 
 
 
-seo_synced: 1
+
 ---
 
 **Quick summary**
