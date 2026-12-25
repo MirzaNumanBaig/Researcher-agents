@@ -1,5 +1,17 @@
 [
   {
+    "path": "articles/2026-12-25-21-00-chris-hemsworth.md",
+    "title": "Chris Hemsworth",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-25 21:00",
+    "celebrity": "Chris Hemsworth",
+    "skip_reason": "no readable source text",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
     "path": "articles/2026-12-25-18-00-dakota-johnson.md",
     "title": "Dakota Johnson in Aspen as Verity Reaches Streaming on 23 December",
     "description": "Dakota Johnson was seen in a black shearling coat in Aspen as thriller Verity hit streaming, after earning nearly US$182 million on a US$40 million budget.",
@@ -74,7 +86,7 @@
     "path": "articles/2026-12-25-08-00-michelle-yeoh.md",
     "title": "Michelle Yeoh joins The Wandering Earth 3 in new teaser",
     "description": "A new teaser for The Wandering Earth 3 introduces Michelle Yeoh in a United Earth Government role, ahead of its 6 February 2027 release.",
-    "status": "rewrite",
+    "status": "approved",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2026-12-25 08:00",
@@ -82,13 +94,33 @@
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: '- Part Two is expected in 2028, as the story is split across two films'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "rewrite_note": "",
     "image": "",
     "categories": [
       "Movies",
       "Actors"
     ],
     "slug": "michelle-yeoh-wandering-earth-3"
+  },
+  {
+    "path": "articles/2026-12-25-08-00-sydney-sweeney.md",
+    "title": "Sydney Sweeney's Novig ad questioned at New York council hearing",
+    "description": "A New York councillor asked Novig whether Sydney Sweeney's 65 million-view ad was meant to draw young men into gambling. Here is what was said.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-25 08:00",
+    "celebrity": "Sydney Sweeney",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: '- Maloney said the \"Just Sports\" ad reached 65 million Instagram views'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "News"
+    ],
+    "slug": "sydney-sweeney-novig-ad"
   },
   {
     "path": "articles/2026-12-25-08-00-tommy-wirkola.md",
