@@ -1,6 +1,6 @@
 """Print the article queue as JSON (for the GitHub Actions matrix): briefs in the latest batches with no article yet, then updates for live posts.
 
-config.json: spare_articles (default 1: written articles kept ready beyond the next slot's, so a refused or failed one is replaced at once),
+config.json: article_batches_back (6 since Dec 25: about the last 18 hours of collected stories, every tracked celebrity, so a slot never depends on one person), spare_articles (default 1: written articles kept ready beyond the next slot's, so a refused or failed one is replaced at once),
 article_batches_back (default 2), max_articles_per_run (default 8), max_new_per_run (default 3: new articles per run, strongest
 stories first, never more than gate.daily_cap minus posts already made today), wp_default_status (default "pending"),
 min_outlets (default 2: a story needs this many different outlets before it is written; `single_source_ok` lists outlets allowed alone),
