@@ -51,6 +51,18 @@
     "slug": "dakota-johnson-mgk"
   },
   {
+    "path": "articles/2026-12-25-15-00-robert-pattinson.md",
+    "title": "Robert Pattinson named 007 in 2026, and his next film is out 15 January",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-25 15:00",
+    "celebrity": "Robert Pattinson",
+    "skip_reason": "publish gate rule 4: already published as 'Judi Dench Backs Robert Pattinson as the New James Bond' (WordPress #3674): same focus keyword 'robert pattinson james bond'",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
     "path": "articles/2026-12-25-08-00-chris-hemsworth.md",
     "title": "Chris Hemsworth's Dancing With the Stars past surprises Marvel pals",
     "status": "skipped",
@@ -106,7 +118,7 @@
     "path": "articles/2026-12-25-08-00-sydney-sweeney.md",
     "title": "Sydney Sweeney's Novig ad questioned at New York council hearing",
     "description": "A New York councillor asked Novig whether Sydney Sweeney's 65 million-view ad was meant to draw young men into gambling. Here is what was said.",
-    "status": "rewrite",
+    "status": "approved",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2026-12-25 08:00",
@@ -114,7 +126,7 @@
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: '- Maloney said the \"Just Sports\" ad reached 65 million Instagram views'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "rewrite_note": "",
     "image": "",
     "categories": [
       "Celebrities",
