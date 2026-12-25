@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson James Bond: the 2026 reveal and what's next"
 seo_description: "Robert Pattinson James Bond was the year's biggest casting story. See the box office, reviews and the 15 January release that follows."
 focus_keyword: "Robert Pattinson James Bond"
 permalink: "robert-pattinson-james-bond-year"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-25 15:00"
 celebrity: "Robert Pattinson"
@@ -23,6 +23,10 @@ sources:
   - "https://en.wikipedia.org/wiki/The_Take_(2027_film)"
   - "https://en.wikipedia.org/wiki/Primetime_(film)"
 outlets_n: 2
+image: "images/2026-12-25-15-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson attends the \"Primetime\" Screening during the 83rd Venice International Film Festival at Sala Grande on September 05, 2026 in Venice, Italy"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival.jpg\" rel=\"noopener\">Colleen Sturtevant</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+skip_reason: "publish gate rule 4: already published as 'Judi Dench Backs Robert Pattinson as the New James Bond' (WordPress #3674): same focus keyword 'robert pattinson james bond'"
 ---
 
 **Quick summary**
@@ -43,6 +47,7 @@ The [Standard report](https://www.standard.co.uk/showbiz/celebrity-news/david-at
 What the paper does show is how the news ranked. Of everything in entertainment this year, it put Pattinson at the top of its headline.
 
 <!-- photo: Robert Pattinson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/Robert_Pattinson_Venice_Film_Festival_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Robert Pattinson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Robert Pattinson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Colleen_Sturtevant" rel="noopener">Colleen Sturtevant</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival_(cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 For more on the casting, see our earlier piece on [Denis Villeneuve's view of Pattinson's Bond](https://moduscarry.com/robert-pattinson-james-bond-villeneuve-3/) and our full [Robert Pattinson coverage](https://moduscarry.com/tag/robert-pattinson/).
 
@@ -55,6 +60,7 @@ In December came Dune: Part Three, directed by [Denis Villeneuve](https://modusc
 The two results point in different directions. The small film has already out-earned its budget several times over. The big one is still catching up.
 
 <!-- photo: Robert Pattinson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Lance_Oppenheim_2026_portrait_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Robert Pattinson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Robert Pattinson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Colleen_Sturtevant" rel="noopener">Colleen Sturtevant</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Lance_Oppenheim_2026_portrait_(3x4_cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Primetime came from
 

@@ -5,7 +5,7 @@ seo_title: "Sydney Sweeney Novig ad: NY council grills 65M-view campaign"
 seo_description: "The Sydney Sweeney Novig ad drew 65 million Instagram views and tough questions at a New York council hearing. See what Novig said in reply."
 focus_keyword: "Sydney Sweeney Novig ad"
 permalink: "sydney-sweeney-novig-ad"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-12-25 08:00"
 celebrity: "Sydney Sweeney"
@@ -40,6 +40,7 @@ Maloney, a Manhattan Democrat, put the questions to Warrington at a Council Comm
 Her direct question, as [Yahoo quoted it](https://www.yahoo.com/entertainment/celebrity/articles/sydney-sweeney-65-million-view-200000882.html): "Was the intent to recruit young men into trading and create a new audience of gambling?"
 
 <!-- photo: Sydney Sweeney -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sydney_Sweeney_2019_by_Glenn_Francis.jpg/1280px-Sydney_Sweeney_2019_by_Glenn_Francis.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Sydney Sweeney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Sydney Sweeney. Photo: <a href="https://commons.wikimedia.org/wiki/User:Toglenn" rel="noopener">Toglenn</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Sydney_Sweeney_2019_by_Glenn_Francis.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## 65 million views against 8 million
 
@@ -60,6 +61,7 @@ According to [IBTimes](https://www.ibtimes.co.uk/sydney-sweeney-novig-adverts-ga
 The same report says Novig chief executive Jacob Fortinsky said Sweeney helped shape the campaign's visuals and messaging, and that the company supports women's sport. It also records criticism from athletes. Indiana Fever guard Sophie Cunningham called the campaign "kinda weird", and Australian swimmer Ariarne Titmus criticised the sexualisation of women's bodies in sport.
 
 <!-- photo: Sydney Sweeney -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Sydney_Sweeney_at_Berlinale_2023.jpg/1280px-Sydney_Sweeney_at_Berlinale_2023.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Sydney Sweeney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Sydney Sweeney. Photo: <a href="https://www.wikidata.org/wiki/Q110906093" rel="noopener">Elena Ternovaja</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Sydney_Sweeney_at_Berlinale_2023.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## What happens next
 
