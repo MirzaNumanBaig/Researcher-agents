@@ -1,9 +1,8 @@
-# Publish report 2026-12-25 19:42 UTC
+# Publish report 2026-12-25 20:38 UTC
 
-Published 0, rejected 2.
+Published 0, rejected 1.
 
 ## Published
 
 ## Rejected
-- Florence Pugh on Finn Cole: 'I don't want to be a secret': rule 6, a figure or quote has no source link in its paragraph: '- Cole's latest film, In the Shadows, premiered at that festival in Oc'
-- Sydney Sweeney's Novig ad questioned at New York council hearing: rule 8, the 19:00 UTC slot already has its post; retried in the next slot
+- Sydney Sweeney's Novig ad questioned at New York council hearing: rule 0, could not read the site or the log (URLError: <urlopen error [Errno 101] Network is unreachable>); nothing published
