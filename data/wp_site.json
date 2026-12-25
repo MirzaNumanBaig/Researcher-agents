@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1810,
+      "count": 1811,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -45,7 +45,7 @@
     {
       "id": 29,
       "name": "Movies",
-      "count": 1081,
+      "count": 1082,
       "link": "https://moduscarry.com/category/movies/"
     },
     {
@@ -185,7 +185,7 @@
     {
       "id": 53,
       "name": "Nicole Kidman",
-      "count": 73,
+      "count": 74,
       "link": "https://moduscarry.com/tag/nicole-kidman/"
     },
     {
@@ -465,6 +465,12 @@
       "link": "https://moduscarry.com/tag/james-blunt/"
     },
     {
+      "id": 176,
+      "name": "Jim Carrey",
+      "count": 26,
+      "link": "https://moduscarry.com/tag/jim-carrey/"
+    },
+    {
       "id": 466,
       "name": "Druski",
       "count": 26,
@@ -475,12 +481,6 @@
       "name": "Elizabeth Debicki",
       "count": 26,
       "link": "https://moduscarry.com/tag/elizabeth-debicki/"
-    },
-    {
-      "id": 176,
-      "name": "Jim Carrey",
-      "count": 25,
-      "link": "https://moduscarry.com/tag/jim-carrey/"
     },
     {
       "id": 415,
@@ -694,6 +694,18 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Jim Carrey on Tommy Lee Jones: ‘I cannot sanction your buffoonery’",
+      "link": "https://moduscarry.com/jim-carrey-tommy-lee-jones/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        176,
+        53
+      ]
+    },
     {
       "title": "Dakota Johnson and MGK Plan First Christmas Together, Report Says",
       "link": "https://moduscarry.com/dakota-johnson-mgk/",
@@ -1950,15 +1962,6 @@
         77,
         1100
       ]
-    },
-    {
-      "title": "12 Highest Paid Korean Actors in 2026 and the One Whose Fee for a Single Episode Will Shock You",
-      "link": "https://moduscarry.com/highest-paid-korean-actors/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": []
     }
   ]
 }
