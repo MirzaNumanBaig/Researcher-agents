@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-26",
-   "time": "2026-11-26T02:08:45+00:00",
-   "batch": "2026-11-26 12:00",
-   "celebrity": "Joseph Zada",
-   "article": "2026-11-26-12-00-joseph-zada.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 1208,
-   "cache_read_tokens": 151051,
-   "cache_write_tokens": 21197,
-   "turns": 8,
-   "seconds": 13,
-   "cost_usd": 0.1123
-  },
-  {
-   "date": "2026-11-26",
    "time": "2026-11-26T02:11:38+00:00",
    "batch": "2026-11-26 12:00",
    "celebrity": "Katy Perry",
@@ -23999,6 +23983,22 @@
    "turns": 1,
    "seconds": 3,
    "cost_usd": 0.0263
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T15:07:58+00:00",
+   "batch": "2026-12-25 18:00",
+   "celebrity": "Dakota Johnson",
+   "article": "2026-12-25-18-00-dakota-johnson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 2,
+   "output_tokens": 203,
+   "cache_read_tokens": 38213,
+   "cache_write_tokens": 0,
+   "turns": 1,
+   "seconds": 2,
+   "cost_usd": 0.0079
   }
  ]
 }
