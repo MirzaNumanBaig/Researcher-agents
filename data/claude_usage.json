@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-26",
-   "time": "2026-11-26T02:45:27+00:00",
-   "batch": "2026-11-25 22:00",
-   "celebrity": "Scarlett Johansson",
-   "article": "2026-11-25-22-00-scarlett-johansson.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 1080,
-   "cache_read_tokens": 83162,
-   "cache_write_tokens": 24324,
-   "turns": 6,
-   "seconds": 9,
-   "cost_usd": 0.1166
-  },
-  {
-   "date": "2026-11-26",
    "time": "2026-11-26T02:47:40+00:00",
    "batch": "2026-11-25 10:00",
    "celebrity": "Bug Hall",
@@ -23999,6 +23983,22 @@
    "turns": 1,
    "seconds": 3,
    "cost_usd": 0.0098
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T17:42:30+00:00",
+   "batch": "2026-12-25 18:00",
+   "celebrity": "Dakota Johnson",
+   "article": "2026-12-25-18-00-dakota-johnson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 2,
+   "output_tokens": 356,
+   "cache_read_tokens": 38274,
+   "cache_write_tokens": 0,
+   "turns": 1,
+   "seconds": 3,
+   "cost_usd": 0.0094
   }
  ]
 }
