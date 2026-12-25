@@ -54,21 +54,41 @@
     "path": "articles/2026-12-25-08-00-jim-carrey.md",
     "title": "Jim Carrey on Tommy Lee Jones: 'I cannot sanction your buffoonery'",
     "description": "Jim Carrey's Batman Forever story about a tense restaurant meeting with Tommy Lee Jones is back in the news, with the line fans still quote.",
-    "status": "rewrite",
+    "status": "sent",
     "wp_status": "publish",
-    "wp_synced": "",
+    "wp_synced": "publish",
     "batch": "2026-12-25 08:00",
     "celebrity": "Jim Carrey",
-    "wp_link": "",
-    "wp_id": null,
+    "wp_link": "https://moduscarry.com/jim-carrey-tommy-lee-jones/",
+    "wp_id": 5849,
     "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: '- Carrey says Jones told him, \"I cannot sanction your buffoonery\", the'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
-    "image": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-25-08-00-jim-carrey-768x432.webp",
     "categories": [
       "Celebrities",
       "Movies"
     ],
     "slug": "jim-carrey-tommy-lee-jones"
+  },
+  {
+    "path": "articles/2026-12-25-08-00-michelle-yeoh.md",
+    "title": "Michelle Yeoh joins The Wandering Earth 3 in new teaser",
+    "description": "A new teaser for The Wandering Earth 3 introduces Michelle Yeoh in a United Earth Government role, ahead of its 6 February 2027 release.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-25 08:00",
+    "celebrity": "Michelle Yeoh",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: '- Part Two is expected in 2028, as the story is split across two films'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Actors"
+    ],
+    "slug": "michelle-yeoh-wandering-earth-3"
   },
   {
     "path": "articles/2026-12-25-08-00-tommy-wirkola.md",
@@ -78,6 +98,18 @@
     "batch": "2026-12-25 08:00",
     "celebrity": "Tommy Wirkola",
     "skip_reason": "publish gate rule 9: 0 picture(s) in the body besides the featured image (minimum 1): no credited free photo or official embed found",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-25-08-00-violent-night-2.md",
+    "title": "Violent Night 2: MJF arrived on set with tacks in his back",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-25 08:00",
+    "celebrity": "Violent Night 2",
+    "skip_reason": "publish gate rule 4: already published as 'Tommy Wirkola Puts Santa on the Naughty List in Violent Night 2' (WordPress #4626): same focus keyword 'violent night 2'",
     "image": "",
     "description": "",
     "categories": []
