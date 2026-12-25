@@ -115,8 +115,8 @@ def main():
 
     for f in sorted((ROOT / "articles").glob("*.md"), reverse=True):
         if re.search(r"^status: ?rewrite\s*$", front_of(f.read_text()), re.M):
-            for batch_dir in (p for p in (ROOT / "briefs").glob("*") if p.is_dir()):
-                brief = batch_dir / (f.stem[len(batch_dir.name) + 1:] + ".json")
+            for batch_dir in (p for root in ("briefs-merged", "briefs") for p in (ROOT / root).glob("*") if p.is_dir()):
+                brief = batch_dir / (f.stem[len(batch_dir.name) + 1:] + ".json")  # a merged brief (several people, one event) first
                 if f.stem.startswith(batch_dir.name + "-") and brief.exists():
                     add(batch_dir, brief, f"articles/{f.name}")
                     break

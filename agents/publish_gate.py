@@ -107,6 +107,12 @@ def link_named_sources(body):
         if hits:  # the outlet named first in the paragraph
             _, _, name, hit = min(hits, key=lambda x: x[:2])
             new = para[:hit.start()] + f"[{name}]({names[name]})" + para[hit.end():]
+        else:  # "according to the same report": the writer's own attribution points at the nearest source linked before this paragraph
+            same = re.search(r"\b(the same (?:report|outlet|article|story|source|piece|interview|entry|page))\b", para, re.I)
+            before = body[:body.find(para)] if body.find(para) >= 0 else ""
+            prev = [u for u in re.findall(r"\]\((https?://[^)\s]+)\)", before) if domain(u) not in REFERENCE and "moduscarry.com" not in u]
+            if same and prev:
+                new = para[:same.start(1)] + f"[{same.group(1)}]({prev[-1]})" + para[same.end(1):]
         if new != para:
             end = m.start() if (m := SOURCES_HEAD.search(body)) else len(body)
             i = body.find(para)
@@ -158,7 +164,7 @@ def story(title, names, celebrity="", slug="", focus="", sources=()):
     ent = names.find(title, [celebrity])
     ent_tokens = {t for e in ent for t in tokens(e)}
     return {"title": plain(title), "tokens": tokens(title) | tokens(focus), "ent": ent, "ent_tokens": ent_tokens, "slug": slug or "",
-            "focus": (focus or "").strip().lower(), "sources": {norm_url(s) for s in sources if norm_url(s)}}
+            "focus": (focus or "").strip().lower(), "sources": {norm_url(s) for s in sources if norm_url(s) and domain(s) not in REFERENCE}}  # a Wikipedia page is background, not the story
 
 
 def same_story(a, b, use_slug=True, min_event=2):
@@ -258,7 +264,8 @@ class Gate:
         self.log_stories = []  # headline comparison only for the recent entries (keeps the check fast)
         for e in log:
             for u in e.get("sources", []):
-                self.log_sources.setdefault(norm_url(u), e)
+                if domain(u) not in REFERENCE:  # background pages (Wikipedia, IMDb) are shared by many different stories
+                    self.log_sources.setdefault(norm_url(u), e)
             if str(e.get("time", "")) >= recent:
                 self.log_stories.append((e, story(e.get("title", ""), self.names, e.get("entity", ""), e.get("slug", ""), e.get("focus", ""))))
         self.run = []  # stories accepted in this run (rule 1)
@@ -273,6 +280,7 @@ class Gate:
             return f"only {words} words of content (minimum {self.g['min_words']})"
         domains = {domain(s) for s in post["sources"] if domain(s)}
         domains -= REFERENCE | {"news.google.com"}
+        domains = {d.split(".")[0] for d in domains}  # one outlet's country editions (aol.com, aol.co.uk) count once
         if len(domains) < self.g["min_sources"]:
             return f"{len(domains)} independent source(s) (minimum {self.g['min_sources']})"
         text = body_text(post["body"])

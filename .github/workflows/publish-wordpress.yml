@@ -54,7 +54,7 @@ jobs:
         run: |
           git config user.name "researcher-bot"
           git config user.email "researcher-bot@users.noreply.github.com"
-          git add articles; git add data/published.json data/publish_report.md 2>/dev/null || true
+          git add articles; git add data/published.json data/publish_report.md data/fix_tries.json 2>/dev/null || true
           [ -f data/wp_sync.json ] && git add data/wp_sync.json || true
           git diff --cached --quiet || { git commit -m "Update article WordPress status" && bash scripts/push_retry.sh; }
       - name: Refresh the dashboard

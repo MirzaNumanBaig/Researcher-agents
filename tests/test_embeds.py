@@ -113,3 +113,24 @@ class LatestPhotoTests(unittest.TestCase):
         self.assertEqual(g.pick_latest(pool, [], "")["page"], "new")
         self.assertEqual(g.pick_latest(pool, ["new"], "")["page"], "new")  # used before, still newest
         self.assertEqual(g.pick_latest([ph("old", "1985"), ph("undated", "", 700)], [], "")["page"], "undated")  # unknown date beats a 1985 photo
+
+
+class GateRepairTests(unittest.TestCase):
+    def test_same_report_gets_the_previous_source_link(self):
+        body = "- Lead [The Guardian](https://g.test/a) says so.\n- She was 43, according to the same report.\n"
+        out = publish_gate.link_named_sources(body)
+        self.assertIn("[the same report](https://g.test/a)", out)
+        self.assertEqual(publish_gate.unlinked_facts(out), [])
+
+    def test_wikipedia_is_not_a_shared_story_source(self):
+        names = publish_gate.Names({})
+        st = publish_gate.story("Avengers hits $1 billion", names, sources=["https://en.wikipedia.org/wiki/Avengers:_Doomsday", "https://v.test/x"])
+        self.assertEqual(st["sources"], {"v.test/x"})
+
+
+class OutletEditionTests(unittest.TestCase):
+    def test_country_editions_of_one_outlet_count_once(self):
+        g = publish_gate.Gate.__new__(publish_gate.Gate)
+        g.g = {**publish_gate.DEFAULTS, "min_words": 0}
+        post = {"body": "word " * 10, "sources": ["https://www.aol.com/articles/x", "https://www.aol.co.uk/articles/x"]}
+        self.assertIn("1 independent source", g.thin(post) or "")
