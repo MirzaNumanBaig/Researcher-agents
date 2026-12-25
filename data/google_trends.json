@@ -1,32 +1,57 @@
 {
- "updated": "2026-12-25T19:33:50+00:00",
+ "updated": "2026-12-25T22:28:52+00:00",
  "terms": [
   {
-   "term": "football scores",
+   "term": "lakers vs 76ers",
+   "countries": [
+    "Australia",
+    "UK"
+   ],
+   "traffic": 5000,
+   "news": [
+    {
+     "title": "Sixers vs. Lakers score, live updates: LeBron James heads back to L.A., Luka Dončić to miss Christmas showdown",
+     "url": "https://sports.yahoo.com/nba/live/sixers-vs-lakers-live-updates-injury-news-highlights-christmas-210000663.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Philadelphia 76ers vs. Los Angeles Lakers Live NBA Updates, Scores and Highlights",
+     "url": "https://bleacherreport.com/liveblogs/25548842-philadelphia-76ers-vs-los-angeles-lakers-live-nba-updates-scores-and-highlights",
+     "source": "Bleacher Report"
+    },
+    {
+     "title": "LeBron returns to L.A. to spend Christmas with son Bronny in Sixers-Lakers",
+     "url": "https://www.thescore.com/nba/news/3692554/le-bron-returns-to-l-a-to-spend-christmas-with-son-bronny-in-sixers-lakers",
+     "source": "theScore"
+    }
+   ]
+  },
+  {
+   "term": "russian drone finland",
    "countries": [
     "Australia"
    ],
    "traffic": 2000,
    "news": [
     {
-     "title": "Texans snap 3-game skid on Stroud's late TD toss to ex-Buckeyes buddy Harrison",
-     "url": "https://www.espn.com/nfl/story/_/id/50877980/texans-snap-3-game-skid-stroud-late-td-toss-harrison",
-     "source": "ESPN"
+     "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
+     "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/",
+     "source": "Reuters"
     },
     {
-     "title": "Eagles' fourth-quarter collapse stole Saints' Christmas cheer",
-     "url": "https://sports.yahoo.com/nfl/articles/eagles-fourth-quarter-collapse-stole-185704024.html",
-     "source": "Yahoo Sports"
+     "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
+     "url": "https://www.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl",
+     "source": "CNN"
     },
     {
-     "title": "After Texans’ first win over Eagles, Vikings are the last team Houston hasn’t beaten",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-texans-first-win-over-eagles-vikings-are-the-last-team-houston-hasnt-beaten",
-     "source": "NBC Sports"
+     "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+     "url": "https://www.bbc.com/news/articles/cw200m0pekdro",
+     "source": "BBC"
     }
    ]
   },
   {
-   "term": "kong harald",
+   "term": "dronning sonja",
    "countries": [
     "Norway"
    ],
@@ -50,343 +75,156 @@
    ]
   },
   {
-   "term": "missil",
-   "countries": [
-    "Norway",
-    "Denmark"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "– Russisk missil kan være et varselskudd",
-     "url": "https://www.adressa.no/nyheter/innenriks/i/EbwA9G/stoere-vi-staar-i-en-alvorlig-sikkerhetssituasjon",
-     "source": "adressa.no"
-    },
-    {
-     "title": "Flygende objekt kom inn i finsk luftrom – ble skutt ned",
-     "url": "https://www.tv2.no/nyheter/flygende-objekt-kom-inn-i-finsk-luftrom-ble-skutt-ned/19562633/",
-     "source": "TV 2"
-    },
-    {
-     "title": "Støre: Vi står i en alvorlig sikkerhetssituasjon",
-     "url": "https://www.rbnett.no/nyheter/norgeogverden/n/mM1jj1/stoere-vi-staar-i-en-alvorlig-sikkerhetssituasjon",
-     "source": "rbnett.no"
-    }
-   ]
-  },
-  {
-   "term": "tv2 nord",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "56 indbrud blev anmeldt juleaftensdag",
-     "url": "https://www.dr.dk/nyheder/indland/56-indbrud-blev-anmeldt-juleaftensdag",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Vejret 2. juledag kan blive historisk",
-     "url": "https://www.tv2nord.dk/kort-nyt/aalborg/vejret-2-juledag-kan-blive-historisk-b40f7",
-     "source": "TV2 Nord"
-    },
-    {
-     "title": "»Indbrudstyvene vil meget gerne arbejde i mørke«: Her er politiets råd til at holde tyvene ude",
-     "url": "https://politiken.dk/danmark/art11112255/Her-er-politiets-r%C3%A5d-til-at-holde-tyvene-ude",
-     "source": "Politiken"
-    }
-   ]
-  },
-  {
-   "term": "grænsekontrol",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Tyskland ændrer grænsekontrollen: Sådan påvirker det dig",
-     "url": "https://www.tvsyd.dk/sydslesvig/tyskland-aendrer-graensekontrollen-sadan-pavirker-det-dig-6443c",
-     "source": "tvSyd"
-    },
-    {
-     "title": "Tyskland lemper grænsekontrol i januar",
-     "url": "https://www.kolding-netavis.dk/tyskland-lemper-graensekontrol-i-januar/",
-     "source": "Kolding Netavis"
-    }
-   ]
-  },
-  {
-   "term": "pj 2.1 covid variant australia",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
-     "source": "The Guardian"
-    },
-    {
-     "title": "New COVID variant 'a little more transmissable'",
-     "url": "https://www.abc.net.au/news/2026-12-24/summer-covid-uptick-new-variant-warnings/107535336",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-    },
-    {
-     "title": "Sydney’s Christmas COVID surge driven by new variant",
-     "url": "https://www.smh.com.au/national/nsw/sydney-s-christmas-covid-surge-driven-by-new-variant-20261224-p61oo9.html",
-     "source": "SMH.com.au"
-    }
-   ]
-  },
-  {
-   "term": "nfl",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Playoff-clinching scenarios for Week 16 of 2026 NFL season",
-     "url": "https://www.nfl.com/news/playoff-clinching-scenarios-for-week-16-of-2026-nfl-season",
-     "source": "NFL.com"
-    },
-    {
-     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
-     "source": "NBC Sports"
-    },
-    {
-     "title": "NFL teams to clinch playoff spot: Updated 2026 playoff bracket with Broncos, Bears able to clinch in Week 16",
-     "url": "https://www.sportingnews.com/au/nfl/news/nfl-teams-clinch-playoff-spot-updated-2026-playoff-bracket-week-16/61716833bfc284e143b2c93b",
-     "source": "Sporting News AU"
-    }
-   ]
-  },
-  {
-   "term": "nba",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
-     "url": "https://www.espn.com.au/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion",
-     "source": "ESPN"
-    },
-    {
-     "title": "10 numbers to know for NBA on Christmas Day 2026",
-     "url": "https://www.nba.com/news/10-numbers-to-know-for-nba-on-christmas-day-2026",
-     "source": "NBA.com"
-    },
-    {
-     "title": "NBA's Christmas Day slate: Expert picks for Knicks vs. Spurs, Lakers vs. 76ers and more",
-     "url": "https://www.cbssports.com/nba/news/nba-christmas-day-2026-expert-picks-predictions/",
-     "source": "CBS Sports"
-    }
-   ]
-  },
-  {
-   "term": "the beast the chase",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Emmerdale star Dominic Brunt written out of scene after last-minute new job",
-     "url": "https://www.digitalspy.com/soaps/emmerdale/a74774923/emmerdale-actor-paddy-kirk-dominic-brunt-panto/",
-     "source": "Digital Spy"
-    },
-    {
-     "title": "The Chase star replaced in panto by Emmerdale actor",
-     "url": "https://www.bbc.co.uk/news/articles/c6wy4y34pkyzo",
-     "source": "BBC"
-    },
-    {
-     "title": "The Chase star Mark Labbett's health update after being rushed to intensive care",
-     "url": "https://www.dailystar.co.uk/showbiz/chase-star-mark-labbetts-health-38012590",
-     "source": "Daily Star"
-    }
-   ]
-  },
-  {
-   "term": "winter storm warning",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Winter Storm Warnings: Up to 24 Inches of Snow and 90 MPH Gusts on Saturday",
-     "url": "https://www.autoblog.com/news/winter-storm-warnings-up-to-24-inches-of-snow-and-90-mph-gusts-on-saturday",
-     "source": "Autoblog"
-    },
-    {
-     "title": "Oregon to see more rain, mountain snow this Christmas",
-     "url": "https://www.opb.org/article/2026/12/23/oregon-forecast-rain-snow-christmas/",
-     "source": "Oregon Public Broadcasting - OPB"
-    },
-    {
-     "title": "2 storms could complicate your Christmas travel around Portland",
-     "url": "https://www.kgw.com/article/travel/storms-christmas-travel-portland-rain-snow/283-b3fc9132-87d5-4e7b-9d26-9b30ba7e273c",
-     "source": "KGW"
-    }
-   ]
-  },
-  {
-   "term": "sam thompson",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "EXCLUSIVE: Sam Thompson leans on girlfriend Talitha Balinska as he undergoes SECOND vocal surgery",
-     "url": "https://www.digitalspy.com/tv/reality-tv/a74753972/sam-thompson-girlfriend-talitha-balinska-second-vocal-surgery/",
-     "source": "Digital Spy"
-    },
-    {
-     "title": "Sam Thompson has second vocal cord op before Christmas: ‘I can’t talk for like three weeks’",
-     "url": "https://www.thepinknews.com/2026/12/24/sam-thompson-vocal-cord-surgery/",
-     "source": "PinkNews"
-    },
-    {
-     "title": "Sam Thompson reveals he’s set to undergo surgery just DAYS before Christmas - and months after cyst removal",
-     "url": "https://www.thesun.co.uk/tvandshowbiz/41476466/sam-thompson-surgery-christmas/",
-     "source": "The Sun"
-    }
-   ]
-  },
-  {
-   "term": "aj odudu",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Celebrity Big Brother gets disappointing return update",
-     "url": "https://www.digitalspy.com/tv/reality-tv/a74784355/celebrity-big-brother-return-update/",
-     "source": "Digital Spy"
-    },
-    {
-     "title": "Future of Celebrity Big Brother CONFIRMED after civilian series ratings boom and AJ Odudu jungle triumph",
-     "url": "https://www.thesun.co.uk/tv/41492738/big-brother-future-aj-odudu-will-best/",
-     "source": "The Sun"
-    },
-    {
-     "title": "Future of hit ITV show ‘confirmed’ as hosts pursue different jobs",
-     "url": "https://www.dissmercury.co.uk/news/national/uk-today/26845084.celebrity-big-brother-expected-not-return-2028/",
-     "source": "Diss Mercury"
-    }
-   ]
-  },
-  {
-   "term": "world juniors",
+   "term": "green bay packers standings",
    "countries": [
     "Canada"
    ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance",
+     "url": "https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa",
+     "source": "ESPN"
+    },
+    {
+     "title": "Micah Parsons, who hopes to ruin the Bears' Christmas, shows up dressed like the Grinch",
+     "url": "https://www.foxnews.com/outkick-sports/micah-parsons-hopes-ruin-bears-christmas-shows-dressed-like-grinch",
+     "source": "Fox News"
+    },
+    {
+     "title": "Packers’ Parsons arrives dressed as the Grinch for Christmas Day game vs. Bears",
+     "url": "https://www.sportsnet.ca/nfl/video/packers-parsons-arrives-dressed-as-the-grinch-for-christmas-day-game-vs-bears/",
+     "source": "Sportsnet.ca"
+    }
+   ]
+  },
+  {
+   "term": "broncos vs bills",
+   "countries": [
+    "Australia"
+   ],
    "traffic": 1000,
    "news": [
     {
-     "title": "2027 World Junior Championship predictions",
-     "url": "https://www.nhl.com/news/2027-world-junior-championship-nhl-staff-predictions",
-     "source": "NHL.com"
-    },
-    {
-     "title": "IIHF World Junior Championship 2027: Exhibition Roundup",
-     "url": "https://www.iihf.com/news-press-releases/iihf-world-junior-championship-2027-exhibition-roundup",
-     "source": "IIHF"
-    },
-    {
-     "title": "The world juniors start Saturday. Here’s what to know and how to watch",
-     "url": "https://www.theglobeandmail.com/sports/hockey/article-world-juniors-hockey-schedule-2027/",
-     "source": "The Globe and Mail"
-    }
-   ]
-  },
-  {
-   "term": "bears vs packers",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Packers vs. Bears | How to watch, stream & listen | Week 16",
-     "url": "https://www.packers.com/news/packers-vs-bears-how-to-watch-stream-listen-week-16-2026",
-     "source": "Green Bay Packers – packers.com"
-    },
-    {
-     "title": "Packers-Bears game today: What to know about Green Bay Packers, Chicago Bears matchup at Soldier Field on Christmas Day",
-     "url": "https://abc7chicago.com/post/packers-bears-game-today-what-know-green-bay-chicago-matchup-soldier-field-christmas-day/20195409/",
-     "source": "ABC7 Chicago"
-    },
-    {
-     "title": "Can Packers avoid another embarrassing loss to Bears at Soldier Field?",
-     "url": "https://www.espn.com.au/nfl/story/_/id/50861731/packers-bears-soldier-field-loss-nfc-north-playoffs",
+     "title": "Sources: Broncos' Alex Singleton has ankle procedure, targets playoff return",
+     "url": "https://www.espn.com.au/nfl/story/_/id/50874973/sources-broncos-alex-singleton-ankle-playoffs",
      "source": "ESPN"
+    },
+    {
+     "title": "Broncos linebacker Singleton undergoes ankle clean-up procedure, likely out until the playoffs",
+     "url": "https://www.9news.com/article/sports/nfl/denver-broncos/denver-broncos-alex-singleton-ankle-surgery-recovery-playoff-timeline/73-f40ff38c-f4c0-4ba1-8594-d5972bae2bd7",
+     "source": "9News"
+    },
+    {
+     "title": "Broncos OT Mike McGlinchey is questionable",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-ot-mike-mcglinchey-is-questionable",
+     "source": "NBC Sports"
     }
    ]
   },
   {
-   "term": "stock market today",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
-     "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-     "source": "CNBC"
-    },
-    {
-     "title": "Investors feel holiday cheer, lifting stocks. But how long will the good times last?",
-     "url": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/",
-     "source": "CBS News"
-    },
-    {
-     "title": "S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends",
-     "source": "Bloomberg.com"
-    }
-   ]
-  },
-  {
-   "term": "celtics vs heat",
+   "term": "star wars kotor remake",
    "countries": [
     "UK"
    ],
-   "traffic": 500,
+   "traffic": 1000,
    "news": [
     {
-     "title": "Miami Heat vs Boston Celtics Prediction, Picks & Odds | NBA Friday",
-     "url": "https://www.sportsgambler.com/betting-tips/basketball/miami-heat-vs-boston-celtics-prediction-odds-6014369/",
-     "source": "Sportsgambler"
+     "title": "Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more",
+     "url": "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok",
+     "source": "Game File | Stephen Totilo"
     },
     {
-     "title": "Miami Heat vs. Boston Celtics Live NBA Updates, Scores and Highlights",
-     "url": "https://bleacherreport.com/liveblogs/25548838-miami-heat-vs-boston-celtics-live-nba-updates-scores-and-highlights",
-     "source": "Bleacher Report"
+     "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+     "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+     "source": "PC Gamer"
     },
     {
-     "title": "Giannis Antetokounmpo Aims To Silence Doubters On Christmas Day",
-     "url": "https://sports.yahoo.com/nba/articles/giannis-antetokounmpo-aims-silence-doubters-182600946.html",
-     "source": "Yahoo Sports"
+     "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
+     "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
+     "source": "Eurogamer.net"
+    }
+   ]
+  },
+  {
+   "term": "david jason",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "David Jason shares iconic Only Fools and Horses moment he thinks would get cut today",
+     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/david-jason-only-fools-and-horses-bbc-cut-scene-b3106211.html",
+     "source": "The Independent"
+    },
+    {
+     "title": "'Eastbourne gave me the most fantastic welcome' - David Jason thanks local florist for 'beautiful' flowers",
+     "url": "https://www.sussexexpress.co.uk/news/people/eastbourne-gave-me-the-most-fantastic-welcome-david-jason-thanks-local-florist-for-beautiful-flowers-9526302",
+     "source": "SussexWorld"
+    },
+    {
+     "title": "Sir David Jason hits back at social media trolls and shows why Ronnie Barker dubbed him the 'Guvnor'",
+     "url": "https://www.mirror.co.uk/3am/celebrity-news/david-jason-comeback-allegations-fools-37996900",
+     "source": "The Mirror"
+    }
+   ]
+  },
+  {
+   "term": "inbetweeners",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "The Inbetweeners star confirms return for new Netflix movie",
+     "url": "https://www.digitalspy.com/movies/a74746776/the-inbetweeners-movie-greg-davies-return-netflix/",
+     "source": "Digital Spy"
+    },
+    {
+     "title": "Greg Davies to return as Mr Gilbert in new Inbetweeners movie on Netflix",
+     "url": "https://www.independent.co.uk/arts-entertainment/films/news/greg-davies-the-inbetweeners-movie-netflix-mr-gilbert-b3105554.html",
+     "source": "The Independent"
+    },
+    {
+     "title": "Shropshire’s Greg Davies confirms return for new Inbetweeners movie",
+     "url": "https://www.shropshirestar.com/news/shropshire-comedy-legend-and-taskmaster-host-greg-davies-confirms-return-for-new-inbetweeners-movie-9526059",
+     "source": "Shropshire Star"
     }
    ]
   },
   {
    "term": "cliff booth",
    "countries": [
+    "Norway",
+    "Denmark"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "How Mixologist Lonnie Finley Trained Brad Pitt To Be A Seasoned Barkeep",
+     "url": "https://deadline.com/2026/12/cliff-booth-cocktails-brad-pitt-david-fincher-quentin-tarantino-1237258504/",
+     "source": "Deadline"
+    },
+    {
+     "title": "All the Tiki Cocktails Cliff Booth Makes in ‘The Further Mis-Adventures of Cliff Booth’",
+     "url": "https://vincemancini.substack.com/p/tiki-cocktails-from-cliff-booth",
+     "source": "Substack"
+    },
+    {
+     "title": "Forsvarer brutal barnedrapsscene i «The Further Mis-Adventures of Cliff Booth»",
+     "url": "https://www.vg.no/rampelys/i/GPaOkJ/forsvarer-brutal-barnedrapsscene-i-the-further-mis-adventures-of-cliff-booth",
+     "source": "VG"
+    }
+   ]
+  },
+  {
+   "term": "once upon a time in hollywood",
+   "countries": [
     "Norway"
    ],
-   "traffic": 500,
+   "traffic": 1000,
    "news": [
     {
      "title": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
@@ -402,6 +240,198 @@
      "title": "Which real people are in the Cliff Booth movie? James Stacy, Sam Wanamaker and who they were",
      "url": "https://www.nacionale.com/en/articles/which-real-people-are-in-the-cliff-booth-movie-james-stacy-sam-wanamaker",
      "source": "Nacionale"
+    }
+   ]
+  },
+  {
+   "term": "chicago bears standings",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Bears center Jones replaces Bradbury, makes first NFL start",
+     "url": "https://www.espn.com/nfl/story/_/id/50879280/bears-center-jones-replaces-bradbury-makes-first-nfl-start",
+     "source": "ESPN"
+    },
+    {
+     "title": "Logan Jones Gets Week 16 Start on Christmas vs. Packers",
+     "url": "https://www.bleachernation.com/bears/2026/12/25/logan-jones-starts/",
+     "source": "Bleacher Nation"
+    },
+    {
+     "title": "Chicago Bears bench center Garrett Bradbury for Christmas game",
+     "url": "https://www.nbcchicago.com/news/local/chicago-bears-bench-center-garrett-bradbury-for-christmas-game/4032964/",
+     "source": "NBC 5 Chicago"
+    }
+   ]
+  },
+  {
+   "term": "russell crowe",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Russell Crowe reveals $100 million loss",
+     "url": "https://www.news.com.au/entertainment/movies/lord-of-the-rings-25th-anniversary-legends-behind-trilogy-that-still-stacks-up-today/image-gallery/5d894afe94eb51abc3a90f742135355b",
+     "source": "News.com.au"
+    },
+    {
+     "title": "'It's littered with scares': Why The Lord of the Rings: The Fellowship of the Ring is really a horror masterpiece",
+     "url": "https://www.bbc.com/culture/article/20261217-why-the-lord-of-the-rings-the-fellowship-of-the-ring-is-really-a-horror-masterpiece",
+     "source": "BBC"
+    },
+    {
+     "title": "25 Years Ago, The Most Important Fantasy Epic Of All Time Changed Pop Culture Forever",
+     "url": "https://www.inverse.com/entertainment/the-fellowship-of-the-ring-25-year-anniversary",
+     "source": "Inverse"
+    }
+   ]
+  },
+  {
+   "term": "virgin australia",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "’Check before you leave home’: Virgin’s plea to Aussie flyers as Jetstar makes changes",
+     "url": "https://www.couriermail.com.au/news/national/virgin-australia-warns-aussies-not-to-bring-oversized-luggage-on-board-as-jetstar-prepares-baggage-shakeup/news-story/9580069355129d44dd71a639fe616ead",
+     "source": "The Courier Mail"
+    },
+    {
+     "title": "Airline expected to launch new 'value-based' domestic flights in 2027",
+     "url": "https://www.abc.net.au/news/2026-12-24/vietjet-plans-to-launch-australian-airline/107532178",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "VietJet Australia’s first plane arrives to take on Qantas and Virgin",
+     "url": "https://www.afr.com/companies/transport/vietjet-australia-s-first-plane-arrives-to-take-on-qantas-and-virgin-20261224-p61om9",
+     "source": "AFR"
+    }
+   ]
+  },
+  {
+   "term": "tour de ski 2026",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Tour de Ski 2026/27: Program og sendeskjema",
+     "url": "https://www.vg.no/sport/i/3B6Qp0/tour-de-ski-2026-2027-program",
+     "source": "VG"
+    },
+    {
+     "title": "Sport, Langrenn | Iversen til Tour de Ski - disse går for Norge",
+     "url": "https://www.t-a.no/iversen-til-tour-de-ski-disse-gar-for-norge/s/80-116-74452",
+     "source": "Trønder-Avisa"
+    },
+    {
+     "title": "Svenskene slår alarm: – En livsfarlig kombinasjon",
+     "url": "https://www.langrenn.com/langrenn-allround/svenskene-slar-alarm-en-livsfarlig-kombinasjon/",
+     "source": "Langrenn.com"
+    }
+   ]
+  },
+  {
+   "term": "sensor",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Insta360 X6 360 Action Camera Review (Tested)",
+     "url": "https://www.treelinereview.com/gearreviews/insta360-x6-action-camera-review",
+     "source": "Treeline Review"
+    },
+    {
+     "title": "Insta360 X5 Boasts Dual Sensors and Triple AI Chips That Deliver Sharp 8K 360 Video, Gets $110 Price Cut",
+     "url": "https://www.techeblog.com/insta360-x5-360-degree-camera-specs-review-unboxing-2026/",
+     "source": "TechEBlog -"
+    },
+    {
+     "title": "Guosheng Quantum Ranks Second Worldwide In Diamond Quantum Sensor Patents",
+     "url": "https://quantumzeitgeist.com/guosheng-quantum-diamond-sensor-patents/",
+     "source": "Quantum Zeitgeist"
+    }
+   ]
+  },
+  {
+   "term": "hugh grant",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "‘Four Weddings and a Funeral’: how a quaint rom-com almost killed Hugh Grant",
+     "url": "https://faroutmagazine.co.uk/four-weddings-and-a-funeral-how-a-quaint-rom-com-almost-killed-hugh-grant/",
+     "source": "Far Out Magazine"
+    },
+    {
+     "title": "Who is in the Love Actually cast? Who played whom, and what the stars are doing now",
+     "url": "https://www.nacionale.com/en/articles/love-actually-cast-who-played-who-where-are-they-now",
+     "source": "Nacionale"
+    },
+    {
+     "title": "Where Love Actually cast are now - from gift shop owner to bankruptcy and even supermarket Xmas adverts",
+     "url": "https://www.the-sun.com/lifestyle/17467487/love-actually-cast-where-are-they-now/",
+     "source": "The Sun"
+    }
+   ]
+  },
+  {
+   "term": "kæreste",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "\"Landmand\"-Maia viser ny kæreste frem: Mit største ønske blev opfyldt",
+     "url": "https://www.alt.dk/reality/se-billedet-maia-korsgaard-viser-ny-kaereste-frem-efter-landmand-soeger-kaerlighed/5872485",
+     "source": "Alt.dk"
+    },
+    {
+     "title": "\"Landmand\"-Maia viser kæresten frem: - Jeg fik mit største ønske opfyldt",
+     "url": "https://www.seoghoer.dk/reality/landmand-maia-viser-kaeresten-frem-jeg-fik-mit-stoerste-oenske-opfyldt",
+     "source": "SE og HØR"
+    },
+    {
+     "title": "“Landmand”-Maia har taget stort skridt med kæresten",
+     "url": "https://www.alt.dk/underholdning/maia-korsgaard-fra-landmand-soeger-kaerlighed-er-flyttet-sammen-med-kaeresten/5872571",
+     "source": "Alt.dk"
+    }
+   ]
+  },
+  {
+   "term": "jude bellingham",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "'Jude Bellingham walked into my restaurant and showed his true colours'",
+     "url": "https://www.express.co.uk/sport/football/2275976/Jude-Bellingham-restaurant-Real-Madrid",
+     "source": "Daily Express"
+    },
+    {
+     "title": "'Jude Bellingham walked into my restaurant and showed his true colours'",
+     "url": "https://www.aol.co.uk/articles/jude-bellingham-walked-restaurant-showed-081500000.html",
+     "source": "AOL.co.uk"
+    },
+    {
+     "title": "Giga-kontrakt på vej",
+     "url": "https://www.tipsbladet.dk/nyhed/la-liga/giga-kontrakt-paa-vej",
+     "source": "Tipsbladet.dk"
     }
    ]
   },
@@ -425,501 +455,171 @@
    ]
   },
   {
-   "term": "hund",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Hundesteuer 2027: Steuersätze bleiben unverändert – keine neuen Bescheide und Hundesteuermarken",
-     "url": "https://www.osterode.de/portal/meldungen/hundesteuer-2027-steuersaetze-bleiben-unveraendert-keine-neuen-bescheide-und-hundesteuermarken-912008445-21351.html?rubrik=912000001",
-     "source": "Stadt Osterode am Harz"
-    },
-    {
-     "title": "Auf vier Pfoten ins neue Jahr: Was ändert sich 2027 für Hundehalter?",
-     "url": "https://businessportal24.com/de/press-release/auf-vier-pfoten-ins-neue-jahr-was-andert-sich-2027-fur-hundehalter",
-     "source": "businessportal24"
-    },
-    {
-     "title": "Teurere Zeiten für Hundehalter",
-     "url": "https://www.ovb-heimatzeitungen.de/rosenheimer-land-ii/2026/12/18/teurere-zeiten-fuer-hundehalter.ovb",
-     "source": "OVB Heimatzeitungen |"
-    }
-   ]
-  },
-  {
-   "term": "patrick dorgu",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Medie: Juventus forhører sig på Dorgu",
-     "url": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/medie-juventus-forhoerer-sig-paa-dorgu/11394474",
-     "source": "Ekstra Bladet"
-    },
-    {
-     "title": "Transfer til storklub? ‘Dorgu er perfekt’",
-     "url": "https://www.tipsbladet.dk/nyhed/premier-league/transfer-til-storklub-dorgu-er-perfekt",
-     "source": "Tipsbladet.dk"
-    },
-    {
-     "title": "Patrick Dorgu meldes på vej væk fra Manchester United",
-     "url": "https://www.plbold.dk/nyhed/patrick-dorgu-i-kaempe-chokskifte-2/",
-     "source": "PLBOLD"
-    }
-   ]
-  },
-  {
-   "term": "pjerrot",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Pjerrot Kurt Flemming er død",
-     "url": "https://www.seoghoer.dk/nyheder/pjerrot-kurt-flemming-er-doed",
-     "source": "SE og HØR"
-    },
-    {
-     "title": "Datter oplyser: Han er død",
-     "url": "https://www.nyheder.dk/indland/datter-oplyser-han-er-dod/2567876",
-     "source": "Nyheder.dk"
-    },
-    {
-     "title": "LIGE NU: Kendt dansker er død",
-     "url": "https://presse-fotos.dk/lige-nu-enormt-kendt-dansker-er-doed/",
-     "source": "Presse-fotos.dk"
-    }
-   ]
-  },
-  {
-   "term": "heat vs celtics",
+   "term": "professor severus snape",
    "countries": [
     "Canada"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "How To Watch Miami Heat Vs. Boston Celtics, Lineups, Injury Updates, Betting Lines",
-     "url": "https://ca.sports.yahoo.com/news/watch-miami-heat-vs-boston-193005874.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "NBA Christmas Best Bets for Heat vs Celtics, 76ers vs Lakers, More",
-     "url": "https://www.actionnetwork.com/nba/nba-christmas-day-best-bets-for-knicks-vs-spurs-celtics-vs-heat-more-december-25",
-     "source": "Action Network"
-    },
-    {
-     "title": "Celtics Put 10-Game Win Streak on the Line vs. Giannis, Heat on Christmas: 3 Keys, Injury Report, Prediction",
-     "url": "https://www.si.com/nba/celtics/onsi/celtics-put-10-game-win-streak-on-the-line-vs-giannis-heat-on-christmas-3-keys-injury-report-prediction-01maq007xj0h",
-     "source": "Sports Illustrated"
-    }
-   ]
-  },
-  {
-   "term": "amazon",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Police recover $400K in stolen cargo after suspect drives off with trailer from Amazon warehouse in Rialto",
-     "url": "https://abc7.com/post/police-recover-400k-stolen-cargo-suspect-drives-off-trailer-amazon-warehouse-rialto/20193885/",
-     "source": "ABC7 Los Angeles"
-    },
-    {
-     "title": "Stolen Amazon trailer spotted on Southern California freeway",
-     "url": "https://ktla.com/news/california/stolen-amazon-trailer-57-freeway-brea/",
-     "source": "KTLA"
-    },
-    {
-     "title": "Amazon trailer carrying $400K in goods stolen from Rialto warehouse",
-     "url": "https://www.nbclosangeles.com/news/local/amazon-trailer-stolen-rialto/3986209/",
-     "source": "NBC Los Angeles"
-    }
-   ]
-  },
-  {
-   "term": "news today",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Australia's housing crisis pushes would-be home owners overseas",
-     "url": "https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-    },
-    {
-     "title": "‘Saw it coming’: Rich Aussies flee",
-     "url": "https://www.news.com.au/finance/real-estate/buying/taxed-out-of-australia-why-desperate-aussies-are-fleeing-to-bali/news-story/e6a7f7becf7e39edb4452faada0e9a0d",
-     "source": "News.com.au"
-    },
-    {
-     "title": "Shock salary behind 37yo’s mortgage hell",
-     "url": "https://www.news.com.au/finance/culture/australian-culture/cold-hard-cash-18-million-hell-makes-aussie-family-give-up-on-home-dream/news-story/dfa33de86ffb3b322fce7cac12b0450e",
-     "source": "News.com.au"
-    }
-   ]
-  },
-  {
-   "term": "nba scores",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Starting 5: Boston's 10 straight headlines action-packed 15-game night",
-     "url": "https://www.nba.com/news/starting-5-december-24-2026",
-     "source": "NBA.com"
-    },
-    {
-     "title": "Celtics make late push to force overtime, win their 10th in a row",
-     "url": "https://www.bostonglobe.com/2026/12/23/sports/celtics-trail-blazers-td-garden/",
-     "source": "The Boston Globe"
-    },
-    {
-     "title": "Celtics 107-104 Trail Blazers (Dec 23, 2026) Game Recap",
-     "url": "https://www.espn.com/nba/recap/_/gameId/401910175",
-     "source": "ESPN"
-    }
-   ]
-  },
-  {
-   "term": "dermot oleary",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Dermot O’Leary steps out with rarely-seen son at £599-a-ticket Lapland UK",
-     "url": "https://www.thesun.co.uk/tvandshowbiz/41479803/this-morning-dermot-o-leary-son-lapland-uk/",
-     "source": "The Sun"
-    },
-    {
-     "title": "Masked Singer judge recognised Christmas special contestant ‘straight away’",
-     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/masked-singer-christmas-special-dermot-oleary-b3107970.html",
-     "source": "The Independent"
-    },
-    {
-     "title": "Masked Singer Christmas special winner replaces Maya Jama as show panellist in new ITV shake-up",
-     "url": "https://www.thesun.co.uk/tv/41491581/masked-singer-winner-joins-maya-jama/",
-     "source": "The Sun"
-    }
-   ]
-  },
-  {
-   "term": "denzel washington",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Netflix’s Denzel Washington Remake Officially Cancelled",
-     "url": "https://collider.com/netflix-man-on-fire-season-2-cancelled/",
+     "title": "‘Harry Potter’s Alan Rickman Replacement Snape Gets Official Verdict From Critics",
+     "url": "https://collider.com/harry-potter-series-snape-paapa-essiedu-reaction/",
      "source": "Collider"
     },
     {
-     "title": "Netflix Cancels Its Reimagining of Denzel Washington's Hit Action Thriller After Just 7 Episodes",
-     "url": "https://www.cbr.com/netflix-cancels-man-on-fire/",
-     "source": "Comic Book Resources"
+     "title": "Harry Potter reboot: Paapa Essiedu's Snape exit rumours go viral – what we know",
+     "url": "https://gulfnews.com/entertainment/harry-potter-reboot-paapa-essiedus-snape-exit-rumours-go-viral-what-we-know-1.500795949",
+     "source": "Gulf News"
     },
     {
-     "title": "Man on Fire reportedly canceled, Top 10 run and all",
-     "url": "https://digg.com/entertainment/0umn9ld2",
-     "source": "Digg"
+     "title": "How Paapa Essiedu, the new Snape of 'Harry Potter,' is making HBO series his own",
+     "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/25/harry-potter-severus-snape-paapa-essiedu-hbo-show-racism/93199321007/",
+     "source": "USA Today"
     }
    ]
   },
   {
-   "term": "tour de ski 2026",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Tour de Ski 2026/27: Program og sendeskjema",
-     "url": "https://www.vg.no/sport/i/3B6Qp0/tour-de-ski-2026-2027-program",
-     "source": "VG"
-    },
-    {
-     "title": "Sport, Langrenn | Iversen til Tour de Ski - disse går for Norge",
-     "url": "https://www.t-a.no/iversen-til-tour-de-ski-disse-gar-for-norge/s/80-116-74452",
-     "source": "Trønder-Avisa"
-    },
-    {
-     "title": "Svenskene slår alarm: – En livsfarlig kombinasjon",
-     "url": "https://www.langrenn.com/langrenn-allround/svenskene-slar-alarm-en-livsfarlig-kombinasjon/",
-     "source": "Langrenn.com"
-    }
-   ]
-  },
-  {
-   "term": "børs",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Flatt på Oslo Børs– oljeaksjer tynger",
-     "url": "https://www.dn.no/bors/oslo-bors/liten-nedgang-pa-oslo-bors-kjendistung-aksje-raser/2-1-2092930",
-     "source": "Dagens Næringsliv | DN"
-    },
-    {
-     "title": "Frontline falt for tredje dag på rad",
-     "url": "https://e24.no/boers-og-finans/i/0v4jeB/oppgang-paa-oslo-boers",
-     "source": "E24"
-    },
-    {
-     "title": "Analytiker spår Oslo Børs ned",
-     "url": "https://www.finansavisen.no/finans/2026/12/15/8403540/analytiker-spar-oslo-bors-ned",
-     "source": "Finansavisen"
-    }
-   ]
-  },
-  {
-   "term": "niklas landin",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Landins børn overbeviste ham om at deltage i underholdningsprogram: - Meget anderledes fra at stå på en håndboldbane",
-     "url": "https://www.tv2nord.dk/aalborg/niklas-born-overbeviste-ham-om-at-deltage-i-underholdningsprogram-meget-anderledes-fra-at-sta-pa-en-handboldbane-4dc3e",
-     "source": "TV2 Nord"
-    },
-    {
-     "title": "Én ting ved Stormester frustrerede Niklas Landin",
-     "url": "https://hbold.dk/en-ting-ved-stormester-frustrerede-niklas-landin/",
-     "source": "Hbold"
-    },
-    {
-     "title": "Niklas Landin har brugt hele karrieren på at være bedst – nu øver han sig i noget helt andet",
-     "url": "https://livsstil.tv2.dk/2026-11-23-niklas-landin-har-brugt-hele-karrieren-paa-at-vaere-bedst-nu-oever-han-sig-i-noget-helt-andet",
-     "source": "livsstil.tv2.dk"
-    }
-   ]
-  },
-  {
-   "term": "tesla",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
-     "url": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/",
-     "source": "24/7 Wall St."
-    },
-    {
-     "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
-     "url": "https://www.aol.com/articles/gm-beat-tesla-stock-two-164246000.html",
-     "source": "AOL.com"
-    },
-    {
-     "title": "GM is on track to outperform Tesla for a second straight year, a first since its 2010 IPO.",
-     "url": "https://pluang.com/en/news-feed/gm-diperkirakan-mengungguli-tesla-dua-tahun-berturut-turut",
-     "source": "Pluang"
-    }
-   ]
-  },
-  {
-   "term": "jumanji",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Box Office: 'Doomsday' Ties With 'Brand New Day' As Fastest To $500M",
-     "url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
-     "source": "Deadline"
-    },
-    {
-     "title": "Christmas Eve Box Office: 'Avengers: Doomsday' Leads Over 'Jumanji 3'",
-     "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
-     "source": "Variety"
-    },
-    {
-     "title": "Weekend Preview: DOOMSDAY to Rule Christmas as JUMANJI: OPEN WORLD Rises",
-     "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/",
-     "source": "Boxoffice Pro"
-    }
-   ]
-  },
-  {
-   "term": "micah parsons",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance",
-     "url": "https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa",
-     "source": "ESPN"
-    },
-    {
-     "title": "Micah Parsons, who hopes to ruin the Bears' Christmas, shows up dressed like the Grinch",
-     "url": "https://www.foxnews.com/outkick-sports/micah-parsons-hopes-ruin-bears-christmas-shows-dressed-like-grinch",
-     "source": "Fox News"
-    },
-    {
-     "title": "Packers’ Parsons arrives dressed as the Grinch for Christmas Day game vs. Bears",
-     "url": "https://www.sportsnet.ca/nfl/video/packers-parsons-arrives-dressed-as-the-grinch-for-christmas-day-game-vs-bears/",
-     "source": "Sportsnet.ca"
-    }
-   ]
-  },
-  {
-   "term": "mr irrelevant",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker",
-     "url": "https://www.espn.com/nfl/story/_/id/50869839/mr-irrelevant-new-york-giants-movie",
-     "source": "ESPN"
-    },
-    {
-     "title": "‘Mr. Irrelevant’ Review: The Last One Picked",
-     "url": "https://www.nytimes.com/2026/12/24/movies/mr-irrelevant-review.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "What to watch: 'Mr. Irrelevant,' 'The Debut' top stellar week for new films",
-     "url": "https://www.mercurynews.com/2026/12/23/what-to-watch-mr-irrelevant-debut-top-stellar-week-for-new-films/",
-     "source": "The Mercury News"
-    }
-   ]
-  },
-  {
-   "term": "rome odunze",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Green Bay Packers linebacker Micah Parsons leads charge for 7-yard loss on Swift",
-     "url": "https://www.nfl.com/videos/micah-parsons-leads-charge-for-7-yard-loss-on-swift",
-     "source": "NFL.com"
-    },
-    {
-     "title": "Lions forge into first-place tie in NFC North, complete season sweep of Vikings",
-     "url": "https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush",
-     "source": "ESPN"
-    },
-    {
-     "title": "NFL roundup: Gibbs sparks Lions over Vikings; Rams eliminate Cowboys from playoff race",
-     "url": "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-sunday-football-scores",
-     "source": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "allegra bambi haines",
+   "term": "liz hurley",
    "countries": [
     "Australia"
    ],
-   "traffic": 100,
+   "traffic": 200,
    "news": [
     {
-     "title": "The Chase announces tragic death of 'beloved member' of ITV show 'family'",
-     "url": "https://www.express.co.uk/showbiz/tv-radio/2276986/chase-announces-tragic-death-beloved-member-family",
-     "source": "Daily Express"
+     "title": "Elizabeth Hurley sparks backlash for posing in nothing but a Christmas stocking in ‘weird’ tribute to her ‘daddy’",
+     "url": "https://pagesix.com/2026/12/25/celebrity-news/elizabeth-hurley-sparks-backlash-for-posing-in-nothing-but-a-christmas-stocking-in-weird-tribute-to-her-daddy/",
+     "source": "Page Six"
     },
     {
-     "title": "The Chase ended its Christmas episode with an emotional tribute to one of its beloved team members after they tragically died.💔\n\nViewers watching the episode saw a memorial message appear on screen after the closing credits ended.\n\nIt stated: \"In memory of Allegra Bambi Haines a beloved member of the Chase family.\"\n\nAllegra, lovingly known as Bambi, died on 9 November aged 45.\n\nShe had started out as a runner at ITV and worked as a celebrity booker, later establishing London-based talent agency The Booking Project in 2024.\n\nBeyond booking celebrities for The Chase specials, she worked on The Celebrity Traitors, First Dates, and Celebrity Sex Pod amongst countless others.\n\nOutside television, Allegra also established UK trans+ charity Not A Phase.\n\nNearly two weeks after Allegra died, close friend and Big Brother winner Kate Lawler shared a tribute on Instagram.\n\nKate admitted she had recently received the \"worst phone call of her life\" when the news arrived.\n\nShe said: \"I know her soul",
-     "url": "https://www.facebook.com/ManchesterEveningNews/photos/the-chase-ended-its-christmas-episode-with-an-emotional-tribute-to-one-of-its-be/1710451877783837/",
-     "source": "Facebook"
+     "title": "Elizabeth Hurley Posts Nearly Nude Photo Wearing Nothing But Christmas Stocking",
+     "url": "https://www.tmz.com/2026/12/25/elizabeth-hurley-nude-christmas-photo/",
+     "source": "TMZ"
     },
     {
-     "title": "ITV The Chase pays emotional tribute as 'beloved member' of team dies",
-     "url": "https://www.dailystar.co.uk/tv/itv-chase-pays-emotional-tribute-38011745",
-     "source": "Daily Star"
+     "title": "Liz Hurley poses totally naked and covers up with just a Christmas stocking in steamy new snap",
+     "url": "https://www.thesun.co.uk/tvandshowbiz/41503768/liz-hurley-poses-naked-christmas-stocking/",
+     "source": "The Sun"
     }
    ]
   },
   {
-   "term": "princess eugenie",
+   "term": "clarence munyai",
    "countries": [
-    "UK"
+    "Australia"
    ],
-   "traffic": 100,
+   "traffic": 200,
    "news": [
     {
-     "title": "Princess Beatrice and Princess Eugenie Skip Royal Christmas at Sandringham amid Eugenie’s Plans to Leave the U.K.",
-     "url": "https://people.com/princess-beatrice-princess-eugenie-skip-christmas-royal-family-12398060",
-     "source": "People.com"
+     "title": "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
+     "url": "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
-     "title": "Princesses Beatrice and Eugenie notably absent at Sandringham as they skip royal Christmas",
-     "url": "https://www.express.co.uk/news/royal/2276095/princesses-beatrice-eugenie-christmas-royals",
-     "source": "Daily Express"
+     "title": "Clarence Munyai, South Africa’s 200m record holder, dies aged 28",
+     "url": "https://www.theguardian.com/sport/2026/dec/25/clarence-munyai-south-africa-200m-record-holder-dies-aged-28",
+     "source": "The Guardian"
     },
     {
-     "title": "Princess Beatrice and Eugenie skip Christmas with royals after parents' scandal",
-     "url": "https://www.mirror.co.uk/news/royals/princess-beatrice-eugenie-skip-christmas-37999769",
-     "source": "The Mirror"
+     "title": "‘Devastating’: Athletics record holder dead at age 28",
+     "url": "https://www.heraldsun.com.au/sport/olympics/devastating-athletics-record-holder-dead-at-age-28/news-story/b3f30627b6083ff897769282a412eab1",
+     "source": "Herald Sun"
     }
    ]
   },
   {
-   "term": "piers morgan home alone 2",
+   "term": "julia roberts",
    "countries": [
     "UK"
    ],
-   "traffic": 100,
+   "traffic": 200,
    "news": [
     {
-     "title": "Piers Morgan joke resurfaces months after 'Home Alone' actor's death",
-     "url": "https://www.thenews.com.pk/latest/1429051-piers-morgan-joke-resurfaces-months-after-home-alone-actors-death",
-     "source": "The News International"
+     "title": "Lily Collins says Julia Roberts delayed family vacation to help her with a ‘Mirror Mirror’ scene",
+     "url": "https://ew.com/lily-collins-says-julia-roberts-delayed-vacation-to-help-her-with-scene-12408095",
+     "source": "Entertainment Weekly"
     },
     {
-     "title": "Piers Morgan Denies Home Alone 2 Pigeon Lady Comparison on X",
-     "url": "https://gadget.qoo10.co.id/en/news/piers-morgan-denies-home-alone-2-pigeon-lady-comparison/",
-     "source": "gadget.qoo10.co.id"
+     "title": "Lily Collins Reveals Why Julia Roberts Delayed a Family Vacation for ‘Mirror Mirror’",
+     "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/lily-collins-reveals-why-julia-164520333.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Lily Collins recalls how Julia Roberts delayed a trip to help her on 'Mirror Mirror'",
+     "url": "https://www.newsbreak.com/enstarz-561564/5087718633959-lily-collins-recalls-how-julia-roberts-delayed-a-trip-to-help-her-on-mirror-mirror",
+     "source": "NewsBreak: Local News & Alerts"
     }
    ]
   },
   {
-   "term": "is boxing day a bank holiday",
+   "term": "aliens",
    "countries": [
     "UK"
    ],
-   "traffic": 100,
+   "traffic": 200,
    "news": [
     {
-     "title": "Is 28th December a Bank Holiday? All you need to know",
-     "url": "https://www.independent.co.uk/bulletin/news/is-december-28th-bank-holiday-uk-2026-b3108166.html",
-     "source": "The Independent"
+     "title": "Lance Henriksen Pitched Using Bill Paxton’s Hand in 1986’s ‘Aliens’ Before Take Two Went Wrong",
+     "url": "https://creepycatalog.com/lance-henriksen-pitched-using-bill-paxtons-hand-in-1986s-aliens-before-take-two-went-wrong/",
+     "source": "Creepy Catalog"
     },
     {
-     "title": "UK Bank Holidays and School Holidays 2027",
-     "url": "https://whichschooladvisor.com/uk/school-news/uk-bank-holidays-and-school-holidays-2027",
-     "source": "WhichSchoolAdvisor"
+     "title": "Lance Henriksen Used Bill Paxton for Aliens Knife Trick",
+     "url": "https://beritajejaring.co.id/en/henriksen-paxton-aliens-knife-trick",
+     "source": "BeritaJejaring.co.id"
     },
     {
-     "title": "UK Bank Holidays Disrupt Payments and Shape 2027 Calendar",
-     "url": "https://cwibc.co.id/en/uk-bank-holidays-payment-calendar",
-     "source": "cwibc.co.id"
+     "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+     "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o",
+     "source": "BBC"
+    }
+   ]
+  },
+  {
+   "term": "nfl standings",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Updated 2026-27 NFL Playoffs Bracket Picture and Standings After Jared Goff, Lions Clinch Berth",
+     "url": "https://bleacherreport.com/articles/25546046-updated-2026-27-nfl-playoffs-bracket-picture-and-standings-after-jared-goff-lions-clinch-berth",
+     "source": "Bleacher Report"
+    },
+    {
+     "title": "High-Stakes Seeding Math: Why 11–3 Still Sits at the No. 5 Seed",
+     "url": "https://roundtable.io/sports/nfl/lions/players/high-stakes-seeding-math-why-11-3-still-sits-at-the-no-5-seed",
+     "source": "roundtable.io"
+    },
+    {
+     "title": "Lions clinch playoff spot ahead of MNF",
+     "url": "https://www.detroitlions.com/news/lions-clinch-playoff-spot-ahead-of-mnf",
+     "source": "Detroit Lions"
+    }
+   ]
+  },
+  {
+   "term": "nick frost",
+   "countries": [
+    "Norway",
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Why Rubeus Hagrid From HBO's Harry Potter Looks So Familiar",
+     "url": "https://www.tvline.com/2339338/rubeus-hagrid-harry-potter-hbo-series-actor-nick-frost/",
+     "source": "TVLine"
+    },
+    {
+     "title": "Nick Frost, 54, Lost 90kg Before Playing Hagrid – Here's The Simple Rule That Keeps Him Consistent",
+     "url": "https://www.menshealth.com/uk/weight-loss/a74705973/nick-frost-90kg-weight-loss/",
+     "source": "Men's Health"
+    },
+    {
+     "title": "Nick Frost: Hagrid, Shaun of the Dead and Hot Fuzz",
+     "url": "https://adigitalboom.com/culture/nick-frost/",
+     "source": "Digital Boom"
     }
    ]
   },
@@ -928,7 +628,7 @@
    "countries": [
     "Norway"
    ],
-   "traffic": 100,
+   "traffic": 200,
    "news": [
     {
      "title": "Eirik Jensen: –⁠ Det er ting som ikke er kommet frem",
@@ -948,50 +648,338 @@
    ]
   },
   {
-   "term": "once upon a time in hollywood",
+   "term": "børs",
    "countries": [
     "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Flatt på Oslo Børs– oljeaksjer tynger",
+     "url": "https://www.dn.no/bors/oslo-bors/liten-nedgang-pa-oslo-bors-rederiaksje-krakker/2-1-2092930",
+     "source": "Dagens Næringsliv | DN"
+    },
+    {
+     "title": "Frontline falt for tredje dag på rad",
+     "url": "https://e24.no/boers-og-finans/i/0v4jeB/oppgang-paa-oslo-boers",
+     "source": "E24"
+    },
+    {
+     "title": "Analytiker spår Oslo Børs ned",
+     "url": "https://www.finansavisen.no/finans/2026/12/15/8403540/analytiker-spar-oslo-bors-ned",
+     "source": "Finansavisen"
+    }
+   ]
+  },
+  {
+   "term": "emily in paris",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Emily in Paris’ Lucas Bravo Says He ‘Felt Pressure’ to Get Final Kiss Scene Right (Exclusive)",
+     "url": "https://people.com/emily-in-paris-lucas-bravo-final-kiss-scene-exclusive-12413425",
+     "source": "People.com"
+    },
+    {
+     "title": "Lucas Bravo Opens Up About Feeling 'Betrayed' After Breakup Following 2 Celebrity Romances",
+     "url": "https://www.justjared.com/2026/12/24/lucas-bravo-opens-up-feeling-betrayed-breakup/",
+     "source": "Just Jared"
+    },
+    {
+     "title": "‘Emily in Paris’ Season 6: Why Gabriel Appears in Only 4 Episodes of the Netflix Series",
+     "url": "https://parade.com/celebrities/emily-in-paris-season-6-gabriel-lucas-bravo-absence",
+     "source": "Parade Magazine"
+    }
+   ]
+  },
+  {
+   "term": "drew brees",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "NFL Christmas games have a family connection: Meet father-son announcers Ian and Noah Eagle",
+     "url": "https://www.cleveland.com/news/2026/12/nfl-christmas-games-have-a-family-connection-meet-father-son-announcers-ian-and-noah-eagle.html",
+     "source": "Cleveland.com"
+    },
+    {
+     "title": "What Ian Eagle Unknowingly Taught Son Noah About Being a Great Broadcaster (Exclusive)",
+     "url": "https://people.com/what-ian-eagle-unknowingly-taught-son-noah-about-being-a-great-broadcaster-exclusive-12411140",
+     "source": "People.com"
+    },
+    {
+     "title": "Payton Jokes About Brees Calling Broncos Bills Christmas Game",
+     "url": "https://cwibc.co.id/en/payton-brees-broncos-bills-christmas",
+     "source": "cwibc.co.id"
+    }
+   ]
+  },
+  {
+   "term": "ryan clark",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Ryan Clark blasts one big element of Eagles’ Jalen Hurts blood clot drama",
+     "url": "https://nypost.com/2026/12/24/sports/ryan-clark-blasts-one-element-of-eagles-jalen-hurts-blood-clot-drama/",
+     "source": "New York Post"
+    },
+    {
+     "title": "‘The Man Is Hiding’ — Stephen A. Smith Takes Issue With Eagles GM Howie Roseman’s ‘Egregious’ Handling of Jalen Hurts’ Health Scare",
+     "url": "https://www.aol.com/articles/man-hiding-stephen-smith-takes-054105000.html",
+     "source": "AOL.com"
+    },
+    {
+     "title": "Jalen Hurts Update: When Will Eagles QB Return?",
+     "url": "https://sports.yahoo.com/nfl/articles/jalen-hurts-eagles-qb-return-011901228.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "term": "easter 2027",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Minnesota lawmakers settle dispute over naming religious holiday breaks",
+     "url": "https://www.startribune.com/minnesota-lawmakers-revise-calender-easter-omission-backlash-bishop-robert-barron/601950070",
+     "source": "Star Tribune"
+    },
+    {
+     "title": "Lawmakers change legislative break names after pushback",
+     "url": "https://kstp.com/kstp-news/top-news/lawmakers-change-legislative-break-names-after-pushback/",
+     "source": "5 EYEWITNESS NEWS"
+    },
+    {
+     "title": "Watch Minnesota Democrats face backlash for omitting Easter from holiday calendar - FNC",
+     "url": "https://www.fox.com/watch/clip/6410002151112/minnesota-democrats-face-backlash-for-omitting-easter-from-holiday-calendar",
+     "source": "FOX One"
+    }
+   ]
+  },
+  {
+   "term": "hailee steinfeld",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Josh Allen's Wife Hailee Steinfeld Gets Personal in Christmas Message From Buffalo as They Celebrate a Big Year",
+     "url": "https://www.si.com/onsi/athlete-lifestyle/josh-allen-wife-hailee-steinfeld-personal-christmas-message-from-buffalo",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "Hailee Steinfeld Reveals “Small Joy” She’s Received Since Becoming a Mom to Her, Josh Allen’s Baby Girl",
+     "url": "https://www.eonline.com/ca/news/1439052/hailee-steinfeld-reveals-her-josh-allens-baby-girl-is-giggling-in-update",
+     "source": "E! News"
+    },
+    {
+     "title": "Hailee Steinfeld and Josh Allen Welcome Baby Girl",
+     "url": "https://thechenabtimes.com/2026/12/24/hailee-steinfeld-and-josh-allen-welcome-baby-girl/",
+     "source": "The Chenab Times"
+    }
+   ]
+  },
+  {
+   "term": "hilary swank",
+   "countries": [
+    "Australia"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Netflix Officially Says Goodbye to Quentin Tarantino’s Very R-Rated Crime Masterpiece 'One Upon a Time in Hollywood'",
-     "url": "https://collider.com/quentin-tarantino-once-upon-a-time-in-hollywood-leaving-netflix-january-2027/",
-     "source": "Collider"
+     "title": "Hilary Swank Gives Birth at 52",
+     "url": "https://www.tmz.com/2026/12/25/hilary-swank-gives-birth/",
+     "source": "TMZ"
     },
     {
-     "title": "Quentin Tarantino’s Most Iconic Movie Is About to Disappear From Streaming",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/quentin-tarantino-most-iconic-movie-134516734.html",
-     "source": "Yahoo"
+     "title": "Pregnant Hilary Swank, 52, shares rare photo of twins celebrating Christmas as she announces birth of baby No. 3",
+     "url": "https://pagesix.com/2026/12/25/celebrity-news/pregnant-hilary-swank-52-shares-rare-photo-of-twins-celebrating-christmas-ahead-of-baby-no-3s-arrival/",
+     "source": "Page Six"
     },
     {
-     "title": "Netflix Officially Says Goodbye to Quentin Tarantino’s Very R-Rated Crime Masterpiece 'One Upon a Time in Hollywood'",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/netflix-officially-says-goodbye-quentin-052812006.html",
+     "title": "Hilary Swank Shares Rare Photo of Twins as She Prepares to Welcome Baby No. 3",
+     "url": "https://www.imdb.com/news/ni66167522/?ref_=nwc_art_perm",
+     "source": "IMDb"
+    }
+   ]
+  },
+  {
+   "term": "camilla",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Grown-up Prince George towers over siblings",
+     "url": "https://www.news.com.au/entertainment/celebrity-life/royals/queen-camilla-skips-christmas-service-at-the-last-minute-due-to-flu/news-story/ff8e2c954f3643bef90d91c61a224804",
+     "source": "News.com.au"
+    },
+    {
+     "title": "Prince George is nearly as tall as Prince William as he, Charlotte and Louis steal the show at Christmas day walkabout",
+     "url": "https://www.hellomagazine.com/royalty/942962/prince-george-charlotte-louis-steal-the-show-christmas-day-walkabout/",
+     "source": "HELLO!"
+    },
+    {
+     "title": "Prince George Is Nearly as Tall as Prince William as He Joins Royal Family for Christmas at Sandringham",
+     "url": "https://www.instyle.com/prince-george-princess-charlotte-prince-louis-christmas-2026-12378916",
+     "source": "InStyle"
+    }
+   ]
+  },
+  {
+   "term": "guenther steiner",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Oscar Piastri should leave McLaren for Audi in 2028, says Guenther Steiner",
+     "url": "https://au.motorsport.com/f1/news/oscar-piastri-should-leave-mclaren-for-audi-in-2028-says-steiner-calling-lando-norris-the-chosen-one/10884294/",
+     "source": "Motorsport.com"
+    },
+    {
+     "title": "Piastri told where to go after McLaren as Verstappen drops Christmas bombshell | F1 Today",
+     "url": "https://sports.yahoo.com/f1/articles/piastri-told-where-mclaren-verstappen-194500435.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Steiner: Piastri should leave McLaren for Audi in 2028",
+     "url": "https://blog.f1livepulse.com/oscar-piastri-audi-2028-steiner",
+     "source": "Formula Live Pulse"
+    }
+   ]
+  },
+  {
+   "term": "penguins",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Hurricanes host Penguins looking to get back on track",
+     "url": "https://www.cbssports.com/nhl/news/hurricanes-host-penguins-looking-to-get-back-on-track/",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "Penguins with a BIG TEST against the defending champs in Carolina!",
+     "url": "https://www.12newsnow.com/video/sports/locked-on/lo-pittsburgh/penguins-show/penguins-with-a-big-test-against-the-defending-champs-in-carolina/535-25e3957b-5b44-4190-a7f6-2eb45719292c",
+     "source": "12newsnow.com"
+    },
+    {
+     "title": "Watch Carolina Hurricanes vs Pittsburgh Penguins",
+     "url": "https://www.fubo.tv/welcome/matches/30d2c2e2-4264-41bf-b2aa-4ce9eb477555",
+     "source": "Fubo"
+    }
+   ]
+  },
+  {
+   "term": "martin brundle lewis hamilton ferrari",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Martin Brundle: Lewis Hamilton has been “a one-man show in Team Lewis” at Ferrari",
+     "url": "https://www.motorsport.com/f1/news/martin-brundle-lewis-hamilton-has-been-a-one-man-show-in-team-lewis-at-ferrari/10884780/",
+     "source": "Motorsport.com"
+    },
+    {
+     "title": "Brundle explains Hamilton's challenges at Ferrari",
+     "url": "https://karlobag.eu/en/sports/martin-brundle-on-hamilton-at-ferrari-why-he-lacked-the-trusted-inner-circle-tha-xguyu/",
+     "source": "KarloBag.eu"
+    },
+    {
+     "title": "Benedetto Vigna leaves key question unanswered over Lewis Hamilton’s Ferrari future",
+     "url": "https://scuderiafans.com/benedetto-vigna-leaves-key-question-unanswered-over-lewis-hamiltons-ferrari-future/",
+     "source": "Scuderia Fans"
+    }
+   ]
+  },
+  {
+   "term": "giannis antetokounmpo",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "How Giannis and Bam’s communication, trust has powered the Heat’s rise in the East - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7884184/2026/12/25/heat-giannis-antetokounmpo-bam-adebayo-communication/",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Heat's Bam Adebayo Opens Up on Working Through Initial Struggles Playing with Giannis",
+     "url": "https://bleacherreport.com/articles/25548864-heats-bam-adebayo-opens-working-through-initial-struggles-playing-giannis",
+     "source": "Bleacher Report"
+    },
+    {
+     "title": "We’re grown men,” Adebayo said. “He wants to be coached. He’s a coachable player, and I feel like he wants people to tell him to do the righ",
+     "url": "https://uk.sports.yahoo.com/news/grown-men-adebayo-said-wants-140136754.html",
      "source": "Yahoo"
     }
    ]
   },
   {
-   "term": "året med kongefamilien",
+   "term": "kong charles",
    "countries": [
     "Norway"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Kong Haakon om dronning Mette-Marit: Var redd for å miste henne",
-     "url": "https://www.nrk.no/artikkel/kong-haakon-om-dronning-mette-marit-var-redd-for-a-miste-henne-1536009",
-     "source": "NRK"
-    },
-    {
-     "title": "«Året med kongefamilien»: –⁠ Som å se «Grevinnen og hovmesteren»",
-     "url": "https://www.vg.no/nyheter/i/dJm9KB/kongehusekspertene-om-aaret-med-kongefamilien-same-procedure",
+     "title": "Kong Charles med klar KI-advarsel i juletalen",
+     "url": "https://www.vg.no/nyheter/i/Xo6QPm/kong-charles-advarer-mot-kunstig-intelligens",
      "source": "VG"
     },
     {
-     "title": "Bildet jeg sitter igjen med",
-     "url": "https://www.adressa.no/debatt/i/dJmaJo/den-nye-kongen-har-noe-aa-svare-for",
-     "source": "adressa.no"
+     "title": "– La tro, håp og kjærlighet være vår ledestjerne",
+     "url": "https://verdinytt.no/la-tro-hap-og-kjarlighet-vare-var-ledestjerne/19.6726",
+     "source": "Verdinytt"
+    },
+    {
+     "title": "Kong Charles' juletale: Kommer med advarsel",
+     "url": "https://www.tv2.no/underholdning/kong-charles-juletale-kommer-med-advarsel/19565016/",
+     "source": "TV 2"
+    }
+   ]
+  },
+  {
+   "term": "ingrid alexandra",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Slottet ber om 1,5 millioner i året til kronprinsessen",
+     "url": "https://www.vg.no/rampelys/i/pMpbxW/hoffet-ber-om-32-3-millioner-i-apanasje",
+     "source": "VG"
+    },
+    {
+     "title": "Vil at kronprinsesse Ingrid Alexandra skal få apanasje",
+     "url": "https://www.aftenposten.no/norge/i/0v4k7G/slik-vil-kongehuset-fordele-apanasjen-vil-at-kronprinsesse-ingrid-alexandra-faar-apanasje",
+     "source": "Aftenposten"
+    },
+    {
+     "title": "VG: Slottet ber om 1,5 millioner i apanasje til kronprinsessen",
+     "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b28f02a0d7d148c496e9420",
+     "source": "TV 2"
     }
    ]
   },
@@ -1013,153 +1001,129 @@
      "source": "Aftenposten"
     },
     {
-     "title": "Over 2000 uten strøm på Sjusjøen",
-     "url": "https://www.nrk.no/artikkel/over-2000-uten-strom-pa-sjusjoen-1536938",
-     "source": "NRK"
+     "title": "Strømbrudd, Gausdal | Anette og Anthony fikk en mørk start på hytteferien",
+     "url": "https://www.gd.no/anette-og-anthony-fikk-en-mork-start-pa-hytteferien/s/80-18-97512",
+     "source": "Gudbrandsdølen Dagningen"
     }
    ]
   },
   {
-   "term": "ambulanse",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Hentet av ambulanse etter fall: – Livsfarlig å gå ute nå",
-     "url": "https://www.innherred.no/nyheter/n/lMzj0A/hentet-av-ambulanse-etter-fall-livsfarlig-aa-gaa-ute-naa",
-     "source": "innherred.no"
-    },
-    {
-     "title": "Falt i terrengparken - hentet av ambulanse",
-     "url": "https://www.opp.no/nyheter/n/bkzr1l/falt-i-terrengparken-hentet-av-ambulanse",
-     "source": "opp.no"
-    },
-    {
-     "title": "Lier, Ulykke | Ambulanse i trafikkulykke: Kø på E18",
-     "url": "https://www.dt.no/ambulanse-i-trafikkulykke-ko-pa-e18/s/30-57-28435",
-     "source": "Drammens Tidende"
-    }
-   ]
-  },
-  {
-   "term": "kong charles",
+   "term": "dronning",
    "countries": [
     "Denmark"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Dronning Camilla misser julegudstjeneste på grund af sygdom",
-     "url": "https://www.dr.dk/nyheder/seneste/dronning-camilla-misser-julegudstjeneste-paa-grund-af-sygdom",
+     "title": "Arm i arm med mormor: Dronning Mette-Marits mor var med kongefamilien til julegudstjeneste",
+     "url": "https://www.billedbladet.dk/kongelige/norge/arm-i-arm-med-mormor-dronning-mette-marits-mor-var-med-kongefamilien-til",
+     "source": "BILLED-BLADET"
+    },
+    {
+     "title": "Dronning Sonja om kong Harald: 'Livsgnisten forsvandt'",
+     "url": "https://www.dr.dk/nyheder/udland/dronning-sonja-om-kong-harald-livsgnisten-forsvandt",
      "source": "dr.dk"
     },
     {
-     "title": "Sydkorea undersøger muligt datalæk med brug af AI",
-     "url": "https://nyheder.tv2.dk/live/kort-nyt/sydkorea-undersoeger-muligt-datalaek-med-brug-af-ai?entry=7e42c503-a6bf-41a5-a5a4-2d21f146aef8",
-     "source": "tv2.dk"
-    },
-    {
-     "title": "Kong Charles fulgtes med prins Williams familie: Trist årsag bag dronning Camillas fravær",
-     "url": "https://www.billedbladet.dk/kongelige/storbritannien/kong-charles-fulgtes-med-prins-williams-familie-trist-aarsag-bag-dronning",
-     "source": "BILLED-BLADET"
+     "title": "Dronning Sonja sætter ord på tabet: Livsgnisten forsvandt",
+     "url": "https://ekstrabladet.dk/underholdning/kongelige/udenlandskekongelige/dronning-sonja-saetter-ord-paa-tabet-livsgnisten-forsvandt/11394405",
+     "source": "Ekstra Bladet"
     }
    ]
   },
   {
-   "term": "mikal bridges",
+   "term": "mallorca",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Armes Mallorca: Fast 20.000 Haushalte beziehen vergünstigten Strom",
+     "url": "https://www.mallorcamagazin.com/nachrichten/lokales/2026/12/25/161673/armes-mallorca-fast-20000-haushalte-beziehen-vergunstigten-strom.html",
+     "source": "Mallorca Magazin"
+    },
+    {
+     "title": "Anstieg der \"Energiearmut\" auf Mallorca",
+     "url": "https://www.mallorca-services.es/anstieg-der-energiearmut-auf-mallorca/",
+     "source": "mallorca-services.es"
+    },
+    {
+     "title": "Rekord auf Mallorca: So viele Haushalte brauchen Hilfe bei der Stromrechnung",
+     "url": "https://www.mallorcamagazin.com/nachrichten/wirtschaft/2026/12/25/161641/rekord-auf-mallorca-viele-haushalte-brauchen-hilfe-bei-der-stromrechnung.html",
+     "source": "Mallorca Magazin"
+    }
+   ]
+  },
+  {
+   "term": "jonah coleman",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "3-Team NBA Trade Proposal Sends Mikal Bridges To Clippers In Six-Player Deal",
-     "url": "https://ca.sports.yahoo.com/news/3-team-nba-trade-proposal-133158501.html",
-     "source": "Yahoo"
+     "title": "Omarion Hampton Week 16 Preview vs. the Dolphins",
+     "url": "https://sportssd.iheart.com/content/2026-12-25-omarion-hampton-week-16-preview-vs-the-dolphins/",
+     "source": "San Diego Sports 760"
     },
     {
-     "title": "Hart calls for Knicks to reflect as team falls to .500",
-     "url": "https://www.tsn.ca/nba/article/hart-calls-for-knicks-to-reflect-as-team-falls-to-500-n1-50871633/",
-     "source": "TSN"
+     "title": "Week 16 Preview: Jags' Lawrence, Lions' Williams lead holiday gifts | Rotoworld Football Show (FULL)",
+     "url": "https://bvmsports.com/2026/12/23/week-16-preview-jags-lawrence-lions-williams-lead-holiday-gifts-rotoworld-football-show-full/",
+     "source": "BVM Sports"
     },
     {
-     "title": "Knicks Insider Refutes 'Inaccurate' OG Anunoby Rumor Attributed to Him",
-     "url": "https://bleacherreport.com/articles/25548759-knicks-insider-refutes-inaccurate-og-anunoby-rumor-attributed-him",
-     "source": "Bleacher Report"
+     "title": "Hampton Holds Fantasy Edge Over Coleman in Week 16",
+     "url": "https://cwibc.co.id/en/hampton-coleman-week-sixteen-fantasy",
+     "source": "cwibc.co.id"
     }
    ]
   },
   {
-   "term": "harry potter series cast",
+   "term": "neemias queta",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "The New ‘Harry Potter’ Trio Prepares to Stupefy Us All",
-     "url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-actors-interview-tv-series-dominic-mclaughlin-1236778255/",
-     "source": "The Hollywood Reporter"
+     "title": "Neemias Queta posts double-double Wednesday against Trail Blazers",
+     "url": "https://www.fantasypros.com/nba/news/628940/neemias-queta-posts-double-double-wednesday-against-trail-blazers.php",
+     "source": "FantasyPros"
     },
     {
-     "title": "See Daniel Radcliffe, Emma Watson and More Harry Potter Stars Then & Now",
-     "url": "https://www.eonline.com/ca/news/1438916/harry-potter-stars-then-now-daniel-radcliffe-emma-watson-more",
-     "source": "E! News"
+     "title": "Celtics center’s unexpected skill creates new possibilities for Boston",
+     "url": "https://www.masslive.com/celtics/2026/12/celtics-centers-unexpected-skill-creates-new-possibilities-for-boston.html",
+     "source": "MassLive"
     },
     {
-     "title": "'Harry Potter' TV Show Cast & Character Guide, Including the Star Exiting Ahead of Season 2",
-     "url": "https://www.justjared.com/2026/12/25/harry-potter-tv-show-cast-guide-season-2-exit/",
-     "source": "Just Jared"
+     "title": "Neemias Queta slams home the alley-oop",
+     "url": "https://www.nba.com/watch/video/neemias-queta-slams-home-the-alley-oop-10",
+     "source": "NBA.com"
     }
    ]
   },
   {
-   "term": "jonnu smith",
+   "term": "davion mitchell",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Inside the Locker Room: Hear what the Packers said about 28-7 win over Miami",
-     "url": "https://packerswire.usatoday.com/story/sports/nfl/packers/2026/12/20/inside-the-locker-room-hear-what-the-packers-said-about-28-7-win-over-miami/93326436007/",
-     "source": "Packers Wire"
+     "title": "Davion Mitchell dishes out nine assists vs. Bulls",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/davion-mitchell-dishes-out-nine-assists-vs-bulls",
+     "source": "NBC Sports"
     },
     {
-     "title": "Dolphins Packers Football",
-     "url": "https://www.bdtonline.com/sports/national_sports/dolphins-packers-football/image_c732746d-837e-5e33-8627-710646eef38b.html",
-     "source": "Bluefield Daily Telegraph"
+     "title": "Davion Mitchell Splash Sports NBA Picks Today, 12/23: QuickPicks Projections + More",
+     "url": "https://www.fantasyalarm.com/articles/nba/splash-sports/splash-sports-nba-picks-today-12-23-quickpicks-projections-more/200391",
+     "source": "Fantasy Alarm"
     },
     {
-     "title": "Coming off strong game, Packers’ offense knows what to expect from Dolphins’ defense",
-     "url": "https://www.packers.com/news/coming-off-strong-game-packers-offense-knows-what-to-expect-from-dolphins-defense-dec-17-2026",
-     "source": "Green Bay Packers – packers.com"
-    }
-   ]
-  },
-  {
-   "term": "wemby",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Meet ‘Park Wemby,' the Wembanyama lookalike drawing attention on social media",
-     "url": "https://sports.yahoo.com/nba/articles/meet-park-wemby-wembanyama-lookalike-180500347.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Park Wemby Draws Spurs Fans With Wembanyama Resemblance",
-     "url": "https://www.limapagi.id/en/park-wemby-spurs-fans",
-     "source": "Limapagi"
-    },
-    {
-     "title": "Park Wemby Draws Spurs Fans With Wembanyama Resemblance",
-     "url": "https://bsinews.id/en/park-wemby-spurs-viral-appearance",
-     "source": "bsinews.id"
+     "title": "Davion Mitchell News: Extends impressive assist streak",
+     "url": "https://www.rotowire.com/basketball/headlines/davion-mitchell-news-extends-impressive-assist-streak-545421",
+     "source": "RotoWire"
     }
    ]
   }
