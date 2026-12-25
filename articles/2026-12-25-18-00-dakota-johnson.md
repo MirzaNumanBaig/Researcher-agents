@@ -5,7 +5,7 @@ seo_title: "Dakota Johnson Verity: Aspen Coat Look as Thriller Streams"
 seo_description: "Dakota Johnson Verity hit streaming on 23 December. See the Aspen shearling coat look and how the thriller earned nearly US$182 million. Read on."
 focus_keyword: "Dakota Johnson Verity"
 permalink: "dakota-johnson-verity"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-25 18:00"
 celebrity: "Dakota Johnson"
@@ -20,6 +20,15 @@ sources:
   - "https://www.aol.com/articles/dakota-johnson-stuns-chic-coat-043012000.html"
   - "https://www.aol.co.uk/articles/dakota-johnson-stuns-chic-coat-043012000.html"
 outlets_n: 3
+image: "images/2026-12-25-18-00-dakota-johnson.webp"
+image_alt: "Dakota Johnson: Dakota Johnson on the Green Carpet at the 2025 Zurich Film Festival."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_08.jpg\" rel=\"noopener\">Quejaytee</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_08.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5842
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-25-18-00-dakota-johnson-768x432.webp"
+wp_id: 5843
+wp_link: "https://moduscarry.com/dakota-johnson-verity/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
@@ -40,6 +49,7 @@ Johnson, 37, wore a black shearling coat with jeans and black boots, [according 
 Aspen is a familiar spot for her. Earlier coverage on this site followed [Dakota Johnson in Aspen on a double date, then with Goldie Hawn and Kate Hudson](https://moduscarry.com/dakota-johnson-aspen/). For more outfit stories, see our [Fashion](https://moduscarry.com/category/fashion/) section.
 
 <!-- photo: Dakota Johnson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/59th_Karlovy_Vary_International_Film_Festival%2C_Dakota_Johnson_02.jpg/1920px-59th_Karlovy_Vary_International_Film_Festival%2C_Dakota_Johnson_02.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Dakota Johnson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Dakota Johnson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Janbery" rel="noopener">Jan Beránek</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:59th_Karlovy_Vary_International_Film_Festival,_Dakota_Johnson_02.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The coat is the easy part. The numbers behind her new film are the harder one to ignore.
 
@@ -58,6 +68,7 @@ We have no figures here on streaming viewership, and the sources do not give any
 Lowen then finds what appear to be Verity's autobiographical notes. They contain disturbing confessions about Verity's husband Jeremy, played by [Josh Hartnett](https://en.wikipedia.org/wiki/Josh_Hartnett). Lowen struggles to tell fiction from reality, in the summary's words, and manipulation from attraction.
 
 <!-- photo: Dakota Johnson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_02.jpg/1920px-Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Dakota Johnson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Dakota Johnson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Quejaytee" rel="noopener">Quejaytee</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_02.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## A busy December for Johnson
 
