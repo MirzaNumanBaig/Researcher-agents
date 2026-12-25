@@ -1,8 +1,9 @@
-# Publish report 2026-12-25 11:08 UTC
+# Publish report 2026-12-25 15:55 UTC
 
-Published 1, rejected 0.
+Published 1, rejected 1.
 
 ## Published
-- Dakota Johnson in Aspen as Verity Reaches Streaming on 23 December (WordPress #5843)
+- Dakota Johnson and MGK Plan First Christmas Together, Report Says (WordPress #5846)
 
 ## Rejected
+- Chris Hemsworth's Dancing With the Stars past surprises Marvel pals: rule 6, a figure or quote has no source link in its paragraph: 'Critics are less warm. Wikipedia records a Rotten Tomatoes score of 39'
