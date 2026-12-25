@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-26",
-   "time": "2026-11-26T02:47:40+00:00",
-   "batch": "2026-11-25 10:00",
-   "celebrity": "Bug Hall",
-   "article": "2026-11-25-10-00-bug-hall.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 1018,
-   "cache_read_tokens": 140857,
-   "cache_write_tokens": 33618,
-   "turns": 7,
-   "seconds": 9,
-   "cost_usd": 0.1589
-  },
-  {
-   "date": "2026-11-26",
    "time": "2026-11-26T02:49:21+00:00",
    "batch": "2026-11-24 14:00",
    "celebrity": "Jacob Elordi",
@@ -23999,6 +23983,22 @@
    "turns": 1,
    "seconds": 3,
    "cost_usd": 0.0094
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T17:44:30+00:00",
+   "batch": "2026-12-25 08:00",
+   "celebrity": "Sydney Sweeney",
+   "article": "2026-12-25-08-00-sydney-sweeney.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 8,
+   "output_tokens": 3810,
+   "cache_read_tokens": 125919,
+   "cache_write_tokens": 27376,
+   "turns": 4,
+   "seconds": 28,
+   "cost_usd": 0.1638
   }
  ]
 }
