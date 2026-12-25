@@ -5,7 +5,7 @@ seo_title: "Sydney Sweeney Novig ad: NY council grills 65M-view campaign"
 seo_description: "The Sydney Sweeney Novig ad drew 65 million Instagram views and tough questions at a New York council hearing. See what Novig said in reply."
 focus_keyword: "Sydney Sweeney Novig ad"
 permalink: "sydney-sweeney-novig-ad"
-status: pending
+status: rewrite
 wp_status: publish
 batch: "2026-12-25 08:00"
 celebrity: "Sydney Sweeney"
@@ -20,6 +20,7 @@ sources:
   - "https://www.yahoo.com/entertainment/celebrity/articles/sydney-sweeney-65-million-view-200000882.html"
   - "https://www.ibtimes.co.uk/sydney-sweeney-novig-adverts-gambling-scrutiny-1840190"
 outlets_n: 3
+rewrite_note: "The publisher refused this article: a figure or quote has no source link in its paragraph: '- Maloney said the \"Just Sports\" ad reached 65 million Instagram views'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states."
 ---
 
 **Quick summary**
@@ -51,7 +52,7 @@ Maloney wasn't persuaded. She said the nude ad had 65 million views on Instagram
 
 ## Which date is right?
 
-The two outlets differ. Yahoo, republishing a Mandatory item, places the hearing on 21 December. IBTimes, published on 22 December, says 14 December. Neither links an official transcript, so this article doesn't settle it. The questions and the view counts are the same in both accounts.
+The two outlets differ. [Yahoo](https://www.yahoo.com/entertainment/celebrity/articles/sydney-sweeney-65-million-view-200000882.html), republishing a Mandatory item, places the hearing on 21 December. IBTimes, published on 22 December, says 14 December. Neither links an official transcript, so this article doesn't settle it. The questions and the view counts are the same in both accounts.
 
 ## Age limits and Sweeney's role
 
@@ -60,6 +61,7 @@ According to [IBTimes](https://www.ibtimes.co.uk/sydney-sweeney-novig-adverts-ga
 The same report says Novig chief executive Jacob Fortinsky said Sweeney helped shape the campaign's visuals and messaging. It also records criticism from athletes, including Indiana Fever guard Sophie Cunningham, who called the ad "kinda weird", and swimmer Ariarne Titmus, who objected to the sexualisation of women's sport. Sweeney appeared to respond by sharing images of female athletes from ESPN's Body Issue.
 
 <!-- photo: Sydney Sweeney -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sydney_Sweeney_2019_by_Glenn_Francis.jpg/1280px-Sydney_Sweeney_2019_by_Glenn_Francis.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Sydney Sweeney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Sydney Sweeney. Photo: <a href="https://commons.wikimedia.org/wiki/User:Toglenn" rel="noopener">Toglenn</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Sydney_Sweeney_2019_by_Glenn_Francis.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## What happens next
 
