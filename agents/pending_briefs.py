@@ -17,7 +17,7 @@ Update: a live post (status sent, published) written from a brief with N outlets
 import json
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import cluster_stories
@@ -173,7 +173,17 @@ def main():
         fresh.append((strength(merged), item(batch_dir, path, article, merged)))
         seen.add(article)
     # owner 2026-12-20: at most gate.daily_cap (8) new posts a day, the biggest stories first; minor ones wait or fold into a live post
-    fresh.sort(key=lambda x: x[0], reverse=True)
+    # owner 2026-12-25: "do not rely on a single one": a person with a new post in the last 48 hours comes after everyone else, and one run
+    # never writes two new posts about the same person
+    cutoff = (datetime.now(timezone.utc) - timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M")
+    recent = {str(e.get("entity", "")).lower() for e in log if str(e.get("time", "")) >= cutoff}
+    fresh.sort(key=lambda x: (x[1]["celebrity"].lower() not in recent, x[0]), reverse=True)
+    picked, varied = set(), []
+    for x in fresh:
+        if x[1]["celebrity"].lower() not in picked:
+            picked.add(x[1]["celebrity"].lower())
+            varied.append(x)
+    fresh = varied + [x for x in fresh if x not in varied]
     g = {**gate.DEFAULTS, **cfg.get("gate", {})}
     room = max(0, g["daily_cap"] - published_today(log))
     take = min(room, cfg.get("max_new_per_run", 3))

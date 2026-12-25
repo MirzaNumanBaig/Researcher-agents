@@ -250,3 +250,17 @@ class PublishUpdateTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class VarietyTests(unittest.TestCase):
+    def test_person_posted_recently_comes_after_others(self):
+        from datetime import datetime
+        cfg = {"article_batches_back": 2, "max_new_per_run": 2, "gate": {"daily_cap": 8}}
+        b = {"2026-12-06-07-00/big.json": brief("2026-12-06 07:00", ["A", "B", "C", "D"], "Big Star"),
+             "2026-12-06-07-00/small.json": brief("2026-12-06 07:00", ["A", "B"], "Small Star")}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = workspace(tmp, cfg, b, {})
+            self.assertEqual([x["celebrity"] for x in queue(root)][0], "Big Star")
+            now = datetime.utcnow().strftime("%Y-%m-%dT%H:%M:00Z")
+            (root / "data" / "published.json").write_text(json.dumps({"posts": [{"slug": "s", "title": "Other news", "entity": "Big Star", "time": now}]}))
+            self.assertEqual([x["celebrity"] for x in queue(root)][0], "Small Star")
