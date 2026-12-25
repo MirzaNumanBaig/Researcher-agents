@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-26",
-   "time": "2026-11-26T02:22:39+00:00",
-   "batch": "2026-11-26 12:00",
-   "celebrity": "Rebel Wilson",
-   "article": "2026-11-26-12-00-rebel-wilson.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 10,
-   "output_tokens": 1300,
-   "cache_read_tokens": 153522,
-   "cache_write_tokens": 23309,
-   "turns": 7,
-   "seconds": 11,
-   "cost_usd": 0.1218
-  },
-  {
-   "date": "2026-11-26",
    "time": "2026-11-26T02:25:57+00:00",
    "batch": "2026-11-26 12:00",
    "celebrity": "Robert Pattinson",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 26,
    "cost_usd": 0.1448
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T17:05:35+00:00",
+   "batch": "2026-12-25 15:00",
+   "celebrity": "Dakota Johnson",
+   "article": "2026-12-25-15-00-dakota-johnson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 486,
+   "cache_read_tokens": 104018,
+   "cache_write_tokens": 31936,
+   "turns": 3,
+   "seconds": 5,
+   "cost_usd": 0.1457
   }
  ]
 }
