@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-26",
-   "time": "2026-11-26T10:31:52+00:00",
-   "batch": "2026-11-26 21:00",
-   "celebrity": "Cate Blanchett",
-   "article": "2026-11-26-21-00-cate-blanchett.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3826,
-   "cache_read_tokens": 120393,
-   "cache_write_tokens": 26806,
-   "turns": 7,
-   "seconds": 29,
-   "cost_usd": 0.1577
-  },
-  {
-   "date": "2026-11-26",
    "time": "2026-11-26T10:33:14+00:00",
    "batch": "2026-11-26 21:00",
    "celebrity": "Chris Hemsworth",
@@ -23999,6 +23983,22 @@
    "turns": 1,
    "seconds": 2,
    "cost_usd": 0.0078
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T22:38:10+00:00",
+   "batch": "2026-12-25 08:00",
+   "celebrity": "Florence Pugh",
+   "article": "2026-12-25-08-00-florence-pugh.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4406,
+   "cache_read_tokens": 52826,
+   "cache_write_tokens": 29627,
+   "turns": 2,
+   "seconds": 23,
+   "cost_usd": 0.1699
   }
  ]
 }
