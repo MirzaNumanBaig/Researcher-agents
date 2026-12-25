@@ -77,22 +77,14 @@
   {
     "path": "articles/2026-12-25-08-00-florence-pugh.md",
     "title": "Florence Pugh on Finn Cole: 'I don't want to be a secret'",
-    "description": "Florence Pugh explains to Vanity Fair why her relationship with Finn Cole stays low-key, and Harper's Bazaar maps the timeline so far.",
-    "status": "rewrite",
+    "status": "skipped",
     "wp_status": "publish",
-    "wp_synced": "",
     "batch": "2026-12-25 08:00",
     "celebrity": "Florence Pugh",
-    "wp_link": "",
-    "wp_id": null,
-    "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: '- Cole's latest film, In the Shadows, premiered at that festival in Oc'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "skip_reason": "publish gate rule 6: 1 independent source(s) (minimum 2)",
     "image": "",
-    "categories": [
-      "Celebrities",
-      "Actors"
-    ],
-    "slug": "florence-pugh-finn-cole"
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-12-25-08-00-jim-carrey.md",
