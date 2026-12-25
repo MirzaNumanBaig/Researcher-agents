@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1808,
+      "count": 1809,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -45,7 +45,7 @@
     {
       "id": 29,
       "name": "Movies",
-      "count": 1080,
+      "count": 1081,
       "link": "https://moduscarry.com/category/movies/"
     },
     {
@@ -95,13 +95,13 @@
     {
       "id": 70,
       "name": "Netflix",
-      "count": 242,
+      "count": 243,
       "link": "https://moduscarry.com/tag/netflix/"
     },
     {
       "id": 274,
       "name": "Fashion",
-      "count": 158,
+      "count": 159,
       "link": "https://moduscarry.com/tag/fashion/"
     },
     {
@@ -694,6 +694,20 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Dakota Johnson in Aspen as Verity Reaches Streaming on 23 December",
+      "link": "https://moduscarry.com/dakota-johnson-verity/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        742,
+        274,
+        70,
+        865
+      ]
+    },
     {
       "title": "Russell Brand’s Pablo Diablo firm served strike-off notice",
       "link": "https://moduscarry.com/russell-brand-pablo-diablo/",
@@ -1946,20 +1960,6 @@
         218,
         62,
         53
-      ]
-    },
-    {
-      "title": "Lacey Turner pulls out of Strictly semi-final after injury",
-      "link": "https://moduscarry.com/lacey-turner-strictly-exit/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        39,
-        104,
-        106,
-        105
       ]
     }
   ]
