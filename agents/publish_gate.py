@@ -280,6 +280,7 @@ class Gate:
             return f"only {words} words of content (minimum {self.g['min_words']})"
         domains = {domain(s) for s in post["sources"] if domain(s)}
         domains -= REFERENCE | {"news.google.com"}
+        domains = {d.split(".")[0] for d in domains}  # one outlet's country editions (aol.com, aol.co.uk) count once
         if len(domains) < self.g["min_sources"]:
             return f"{len(domains)} independent source(s) (minimum {self.g['min_sources']})"
         text = body_text(post["body"])
