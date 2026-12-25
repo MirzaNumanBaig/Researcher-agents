@@ -28,16 +28,16 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-25-18-00-da
 wp_id: 5843
 wp_link: "https://moduscarry.com/dakota-johnson-verity/"
 wp_synced: publish
-update_pending: 0
-updates: 6
-updated_at: 2026-12-25T17:08:18Z
+update_pending: 1
+updates: 7
+updated_at: 2026-12-25T17:21:21Z
 embed_checked: 1
 
 
 
 
 
-seo_synced: 1
+
 ---
 
 **Quick summary**
