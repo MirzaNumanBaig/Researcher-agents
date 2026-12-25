@@ -5,7 +5,7 @@ seo_title: "Dakota Johnson MGK: Their First Christmas, Reportedly"
 seo_description: "Dakota Johnson MGK holiday plans reportedly span California, Colorado and a tropical New Year trip. Here is how the romance got here."
 focus_keyword: "Dakota Johnson MGK"
 permalink: "dakota-johnson-mgk"
-status: pending
+status: sent
 wp_status: publish
 batch: "2026-12-25 15:00"
 celebrity: "Dakota Johnson"
@@ -20,6 +20,15 @@ sources:
   - "https://pagesix.com/2026/12/24/celebrity-news/how-dakota-johnson-and-mgk-are-set-to-celebrate-their-first-holiday-as-a-couple/"
   - "https://www.aol.com/articles/dakota-johnson-mgk-set-celebrate-022417000.html"
 outlets_n: 3
+image: "images/2026-12-25-15-00-dakota-johnson.webp"
+image_alt: "Dakota Johnson: Dakota Johnson on the Green Carpet at the 2025 Zurich Film Festival."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_03.jpg\" rel=\"noopener\">Quejaytee</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_03.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5845
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-25-15-00-dakota-johnson-768x432.webp"
+wp_id: 5846
+wp_link: "https://moduscarry.com/dakota-johnson-mgk/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
@@ -37,11 +46,12 @@ Neither star has spoken publicly about the plans. The report leans on a source c
 
 According to [Page Six](https://pagesix.com/2026/12/24/celebrity-news/how-dakota-johnson-and-mgk-are-set-to-celebrate-their-first-holiday-as-a-couple/), the couple will split Christmas between California and Colorado so each can be with their own family. The musician, 36, is reportedly hoping to bring Johnson into a Christmas morning tradition with his 17-year-old daughter, Casie.
 
-Page Six, citing People, says he has spent Christmas morning with Casie every year. She is his child with ex Emma Cannon. Johnson, 37, has reportedly already met the teenager, who is said to find the actress kind and easy to talk to.
+[Page Six](https://pagesix.com/2026/12/24/celebrity-news/how-dakota-johnson-and-mgk-are-set-to-celebrate-their-first-holiday-as-a-couple/), citing People, says he has spent Christmas morning with Casie every year. She is his child with ex Emma Cannon. Johnson, 37, has reportedly already met the teenager, who is said to find the actress kind and easy to talk to.
 
 That is the family side. The travel plans come next.
 
 <!-- photo: Dakota Johnson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/59th_Karlovy_Vary_International_Film_Festival%2C_Dakota_Johnson_02.jpg/1920px-59th_Karlovy_Vary_International_Film_Festival%2C_Dakota_Johnson_02.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Dakota Johnson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Dakota Johnson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Janbery" rel="noopener">Jan Beránek</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:59th_Karlovy_Vary_International_Film_Festival,_Dakota_Johnson_02.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## A tropical New Year, reportedly
 
