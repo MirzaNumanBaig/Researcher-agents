@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-25T09:52:15+00:00",
+ "updated": "2026-12-25T10:32:13+00:00",
  "terms": [
-  {
-   "term": "apple",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 5000,
-   "news": [
-    {
-     "title": "Apple issues urgent iPhone update to stop ‘extremely sophisticated attack’",
-     "url": "https://www.independent.co.uk/tech/security/iphone-update-apple-security-openai-ai-b3108184.html",
-     "source": "The Independent"
-    },
-    {
-     "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-     "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-     "source": "The Hacker News"
-    },
-    {
-     "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
-     "url": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/",
-     "source": "Reuters"
-    }
-   ]
-  },
-  {
-   "term": "været",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 5000,
-   "news": [
-    {
-     "title": "Grønn jul i nord: – Vi har fått sånn søring-vinter",
-     "url": "https://www.nrk.no/artikkel/gronn-jul-i-nord-vi-har-fatt-sann-soring-vinter-1536768",
-     "source": "NRK"
-    },
-    {
-     "title": "Hvor går grensa for hvit jul denne julaften?",
-     "url": "https://www.gauldalsposten.no/nyheter/n/JnEy47/hvor-gaar-grensa-for-hvit-jul-denne-julaften",
-     "source": "gauldalsposten.no"
-    },
-    {
-     "title": "Dette kan bli romjulas fineste dag",
-     "url": "https://www.agderposten.no/nyheter/n/Vx13vd/slik-tror-de-vaeret-i-jula-blir",
-     "source": "agderposten.no"
-    }
-   ]
-  },
   {
    "term": "canada banks",
    "countries": [
@@ -62,14 +14,14 @@
      "source": "CBC"
     },
     {
+     "title": "Are cashless businesses going out of style? What experts think",
+     "url": "https://www.thestar.com/business/cashless-businesses-need-to-rethink-payment-model-amid-ai-enabled-cyberattacks-experts-say/article_39712109-0f02-4c72-ab06-bf4de4fb0260.html",
+     "source": "Toronto Star"
+    },
+    {
      "title": "Bank of Canada says cash withdrawals ‘over and above regular holiday demand’",
      "url": "https://globalnews.ca/news/12205141/canada-bank-withdrawal-advice/",
      "source": "Global News"
-    },
-    {
-     "title": "Emergency Management Minister urges the public to prepare for disruptions",
-     "url": "https://www.theglobeandmail.com/canada/article-emergency-management-minister-urges-public-prepare-disruptions/",
-     "source": "The Globe and Mail"
     }
    ]
   },
@@ -122,6 +74,54 @@
    ]
   },
   {
+   "term": "queen camilla",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Queen misses annual Christmas Day service to recover from flu",
+     "url": "https://www.telegraph.co.uk/royal-family/2026/12/25/king-royal-family-christmas-day-church-speech/",
+     "source": "The Telegraph"
+    },
+    {
+     "title": "Queen Camilla 'recovering from seasonal flu virus'",
+     "url": "https://news.sky.com/video/queen-camilla-recovering-from-seasonal-flu-virus-13627365",
+     "source": "Sky News"
+    },
+    {
+     "title": "Royal Family live: Queen misses church service through illness as fans gather to greet Firm at Christmas",
+     "url": "https://www.mirror.co.uk/news/royals/royal-family-christmas-live-sandringham-38012149",
+     "source": "The Mirror"
+    }
+   ]
+  },
+  {
+   "term": "dark matter",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Quiet TV Show Cancellations By Streamers In 2026: 'XO, Kitty' & More",
+     "url": "https://deadline.com/lists/streaming-series-quiet-cancelations-trend-explained-2026/",
+     "source": "Deadline"
+    },
+    {
+     "title": "Star City, Sugar Among 4 TV Shows Canceled At Apple TV (Report)",
+     "url": "https://www.tvline.com/2356337/star-city-sugar-canceled-apple-tv-brothers-dark-matter/",
+     "source": "TVLine"
+    },
+    {
+     "title": "Apple TV’s Cult Classic Sci-Fi Masterpiece Officially Cancelled After 2 Seasons",
+     "url": "https://collider.com/apple-tv-dark-matter-season-3-cancelled/",
+     "source": "Collider"
+    }
+   ]
+  },
+  {
    "term": "finansavisen",
    "countries": [
     "Norway"
@@ -134,38 +134,14 @@
      "source": "Finansavisen"
     },
     {
-     "title": "Varsler kollaps: – Dårlig nytt for Oslo Børs",
-     "url": "https://www.finansavisen.no/samfunn/2026/12/25/8406039/varsler-kollaps-darlig-nytt-for-oslo-bors",
+     "title": "Lappet sammen etter Ukrainske angrep: Nå åpner Russland igjen",
+     "url": "https://www.finansavisen.no/samfunn/2026/12/25/8406281/lappet-sammen-etter-ukrainske-angrep-na-apner-russland-igjen",
      "source": "Finansavisen"
     },
     {
-     "title": "Pål Ringholm: – Vi ødelegger vår egen fremtid, og knapt noen bryr seg",
-     "url": "https://www.finansavisen.no/a/8405962",
-     "source": "Finansavisen"
-    }
-   ]
-  },
-  {
-   "term": "kraftig snøstorm",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Over 44 pluss i sør – snøstormer og tornadoer i nord",
-     "url": "https://www.nrk.no/artikkel/over-44-pluss-i-sor-snostormer-og-tornadoer-i-nord-1536920",
-     "source": "NRK"
-    },
-    {
-     "title": "Julestorm i USA: Beboere må evakuere",
-     "url": "https://www.tv2.no/nyheter/julestorm-i-usa-beboere-ma-evakuere/19564347/",
-     "source": "TV 2"
-    },
-    {
-     "title": "Dødelig julestorm herjer USA: Fem døde",
-     "url": "https://www.nettavisen.no/nyheter/dodelig-julestorm-herjer-usa-fem-dode/s/80-95-365611",
-     "source": "Nettavisen"
+     "title": "Russland: Massivt angrep mot Krym-broen",
+     "url": "https://www.vg.no/nyheter/i/3B6o3P/russland-nye-angrep-mot-krym-broen",
+     "source": "VG"
     }
    ]
   },
@@ -177,19 +153,19 @@
    "traffic": 2000,
    "news": [
     {
-     "title": "Virgin owners’ £2bn plan for broadband rival to BT’s Openreach blocked",
-     "url": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
-     "source": "The Guardian"
+     "title": "Sker klokken 23.00 i Tivoli: 'Slabam - nu skal vi have fest!' | Samfund | Nyheder",
+     "url": "https://www.bt.dk/samfund/sker-klokken-2300-i-tivoli-slabam-nu-skal-vi-have-fest?gaa_at=eafs&gaa_n=AWgc1eM_uajZpUZvLTMya3VhwucJMYwK8i629_Rtvq7laTsiBlE1-HcjnJV4&gaa_ts=6b2e4733&gaa_sig=AE4IL8ERsrbx2hyp_8Xj9uxEI040O-xmrGxSZ48_YMqwBsyufHcCD3oEebsTnzfH6G59TrrR_1llwcgOK4_eTw%3D%3D",
+     "source": "B.T."
     },
     {
-     "title": "UK antitrust regulator blocks Nexfibre's takeover of rival Netomnia",
-     "url": "https://www.reuters.com/legal/litigation/uk-competition-watchdog-blocks-nexfibres-takeover-netomnia-owner-2026-12-14/",
-     "source": "Reuters"
+     "title": "Tivoli byder på julefrokost, fyrværkeri og tre nytårskoncerter",
+     "url": "https://www.avisen.dk/tivoli-byder-paa-julefrokost-fyrvaerkeri-og-tre-nyta_846203.aspx",
+     "source": "Avisen.dk"
     },
     {
-     "title": "Dissenting view in Nexfibre/Netomnia merger block could impact potential appeal",
-     "url": "https://globalcompetitionreview.com/article/dissenting-view-in-nexfibrenetomnia-merger-block-could-impact-potential-appeal",
-     "source": "Global Competition Review"
+     "title": "Ekspert guider: Sådan får du det flotteste fyrværkeri nytårsaften",
+     "url": "https://migogkbh.dk/saadan-faar-du-det-flotteste-fyrvaerkeri-nytaarsaften/",
+     "source": "MigogKBH"
     }
    ]
   },
@@ -218,50 +194,74 @@
    ]
   },
   {
-   "term": "apple tv shows cancelled",
+   "term": "ole gunnar solskjær",
    "countries": [
-    "Canada"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Quiet TV Show Cancellations By Streamers In 2026: 'XO, Kitty' & More",
-     "url": "https://deadline.com/lists/streaming-series-quiet-cancelations-trend-explained-2026/",
-     "source": "Deadline"
-    },
-    {
-     "title": "Star City, Sugar Among 4 TV Shows Canceled At Apple TV (Report)",
-     "url": "https://www.tvline.com/2356337/star-city-sugar-canceled-apple-tv-brothers-dark-matter/",
-     "source": "TVLine"
-    },
-    {
-     "title": "Apple TV’s Cult Classic Sci-Fi Masterpiece Officially Cancelled After 2 Seasons",
-     "url": "https://collider.com/apple-tv-dark-matter-season-3-cancelled/",
-     "source": "Collider"
-    }
-   ]
-  },
-  {
-   "term": "cain dingle",
-   "countries": [
-    "UK"
+    "Norway"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "What time is Emmerdale on? 5 spoilers for Cain's Christmas Day episode",
-     "url": "https://www.digitalspy.com/soaps/emmerdale/a74785711/emmerdale-spoilers-cain-christmas-day-episode/",
-     "source": "Digital Spy"
+     "title": "Ole Gunnar Solskjær trekkes fram: – Kan ikke ta feil",
+     "url": "https://www.nettavisen.no/sport/ole-gunnar-solskjar-trekkes-fram-kan-ikke-ta-feil/s/80-95-362701",
+     "source": "Nettavisen"
     },
     {
-     "title": "Emmerdale confirms car crash death in Christmas Day horror",
-     "url": "https://metro.co.uk/2026/12/25/emmerdale-confirms-car-crash-death-christmas-day-horror-29862010/",
-     "source": "Metro.co.uk"
+     "title": "Fotball, Eliteserien | Meldte med Solskjær før han tok RBK-jobben",
+     "url": "https://www.tk.no/meldte-med-solskjar-for-han-tok-rbk-jobben/s/80-51-77209",
+     "source": "Tidens Krav"
     },
     {
-     "title": "Emmerdale: A fight for survival this Christmas",
-     "url": "https://www.rte.ie/entertainment/2026/1223/1603356-emmerdale-a-fight-for-survival-this-christmas/",
-     "source": "RTE.ie"
+     "title": "Adressa: Tom Cleverley enig med RBK",
+     "url": "https://www.vg.no/sport/i/AR3JBE/rbk-koblede-cleverley-leder-ikke-plymouth-i-dag",
+     "source": "VG"
+    }
+   ]
+  },
+  {
+   "term": "sylvi listhaug",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "«Det er bare tull»",
+     "url": "https://www.vg.no/nyheter/i/Pvyyzb/listhaug-om-hvorfor-frp-er-stoerst",
+     "source": "VG"
+    },
+    {
+     "title": "(+) Patetisk kyrkjeframlegg?",
+     "url": "https://www.dagogtid.no/ordskifte/patetisk-kyrkjeframlegg/710233",
+     "source": "Dag og Tid"
+    },
+    {
+     "title": "Vi vil ta vare på kirken – og gi folk større valgfrihet",
+     "url": "https://www.avisa-st.no/debatt/o/Wmqdbd/vi-vil-ta-vare-paa-kirken-og-gi-folk-stoerre-valgfrihet",
+     "source": "avisa-st.no"
+    }
+   ]
+  },
+  {
+   "term": "cyberangreb",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Bølge af cyberangreb får analoge aktier til at stikke af",
+     "url": "https://www.dr.dk/nyheder/penge/boelge-af-cyberangreb-faar-analoge-aktier-til-stikke-af",
+     "source": "dr.dk"
+    },
+    {
+     "title": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
+     "url": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
+     "source": "dr.dk"
+    },
+    {
+     "title": "Hackere havde adgang til T. Hansens servere i fem uger",
+     "url": "https://nyheder.tv2.dk/live/tech/2026-10-07-cyberangreb-i-danmark/hackere-havde-adgang-til-t-hansens-servere-i-fem-uger?entry=7ba9aaf9-cdae-4548-8dc7-b0d8e5b2d45e",
+     "source": "tv2.dk"
     }
    ]
   },
@@ -290,122 +290,117 @@
    ]
   },
   {
-   "term": "nick frost",
+   "term": "coach",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Cowboys' Jerry Jones laments 'bum rap' about spending on coaches",
+     "url": "https://www.espn.com/nfl/story/_/id/50874641/cowboys-jerry-jones-laments-bum-rap-coach-spending",
+     "source": "ESPN"
+    },
+    {
+     "title": "‘Stop Talking,’ ‘I Will Not Let Jerry Jones Ruin My Christmas’ — Cowboys Reporters Push Back as Jerry Jones Says He Gets a ‘Bum Rap’ For Being Cheap",
+     "url": "https://sports.yahoo.com/nfl/articles/stop-talking-not-let-jerry-082951316.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Jerry Jones defends his willingness to pay coaches, while also floating a performance-based system",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-defends-his-willingness-to-pay-coaches-while-also-floating-a-performance-based-system",
+     "source": "NBC Sports"
+    }
+   ]
+  },
+  {
+   "term": "cliff booth movie",
    "countries": [
     "Australia"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Why Rubeus Hagrid From HBO's Harry Potter Looks So Familiar",
-     "url": "https://www.tvline.com/2339338/rubeus-hagrid-harry-potter-hbo-series-actor-nick-frost/",
-     "source": "TVLine"
+     "title": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
+     "url": "https://www.theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film",
+     "source": "The Guardian"
     },
     {
-     "title": "Nick Frost went from restaurant jobs to cult comedy fame and Hollywood films. Here's how Simon Pegg change",
-     "url": "https://m.economictimes.com/news/international/world-news/nick-frost-went-from-restaurant-jobs-to-cult-comedy-fame-and-hollywood-films-heres-how-simon-pegg-changed-his-career-led-him-to-hagrid/articleshow/136921524.cms",
-     "source": "The Economic Times"
+     "title": "‘Cliff Booth’ Star JB Tadena Breaks Down the Fiery Ending and The Meaningful Moment That Was Cut",
+     "url": "https://www.hollywoodreporter.com/movies/movie-features/cliff-booth-star-jb-tadena-ending-1236780445/",
+     "source": "The Hollywood Reporter"
     },
     {
-     "title": "Nick Frost Takes on Hagrid in HBO Harry Potter Series",
-     "url": "https://cwibc.co.id/en/nick-frost-hagrid-hbo-harry-potter",
-     "source": "cwibc.co.id"
+     "title": "Brad Pitt’s New Quentin Tarantino Sequel Officially Arrives on Netflix in 24 Hours",
+     "url": "https://collider.com/brad-pitt-the-further-mis-adventures-of-cliff-booth-netflix-streaming-release-date-december-2026/",
+     "source": "Collider"
     }
    ]
   },
   {
-   "term": "ukrainian marine corps",
+   "term": "is this morning live on christmas day",
    "countries": [
     "UK"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Built to Jam Drone Communications, Destroyed by Ukrainian Drones—Russia Loses Rare $10 Million Zhitel",
-     "url": "https://united24media.com/war-in-ukraine/built-to-jam-drone-communications-destroyed-by-ukrainian-drones-russia-loses-rare-10-million-zhitel-25534",
-     "source": "UNITED24 Media"
+     "title": "This Morning confirms special guests – with a Taskmaster favourite – for its 2026 Christmas special",
+     "url": "https://www.digitalspy.com/tv/a74781112/this-morning-special-guests-2026-christmas-special/",
+     "source": "Digital Spy"
     },
     {
-     "title": "Ukrainian marines destroy Tobol EW station in Crimea and deploy NRK kamikaze units on Dnipro left bank",
-     "url": "https://www.ukrinform.net/rubric-ato/4198699-ukrainian-marines-destroy-tobol-electronic-warfare-station-in-crimea-and-deploy-nrk-kamikaze-units-on-dnipro-left-bank.html",
-     "source": "Ukrinform"
+     "title": "This Morning chaos as unwanted guest hijacks ITV studio ahead of Christmas special",
+     "url": "https://www.dailystar.co.uk/tv/morning-chaos-unwanted-guest-hijacks-38008160",
+     "source": "Daily Star"
     },
     {
-     "title": "Ukrainian Drone Unit Destroys Russian ‘Tobol’ System in Crimea, Strikes Drone Operators Across Dnipro",
-     "url": "https://www.kyivpost.com/post/93890",
-     "source": "Kyiv Post"
+     "title": "This Morning",
+     "url": "https://www.tvguide.co.uk/schedule/8a0786e4-84bf-504f-a967-2c4f61bd1558/this-morning",
+     "source": "TVGuide.co.uk"
     }
    ]
   },
   {
-   "term": "liverpool transfer news",
+   "term": "kings speech",
    "countries": [
     "UK"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Liverpool working on first major January signing as new update revealed",
-     "url": "https://www.liverpoolfc.com/news/liverpool-working-on-first-major-january-signing-as-new-update-revealed",
-     "source": "Liverpool FC"
+     "title": "Why the King's Christmas message is coming from Highgrove this year",
+     "url": "https://www.bbc.co.uk/news/articles/c3x22ller1dno",
+     "source": "BBC"
     },
     {
-     "title": "Liverpool accelerate huge £59m January transfer as FSG green light double sale",
-     "url": "https://www.teamtalk.com/liverpool/lamine-camara-latest-deal-on-fsg-green-light-double-sale",
-     "source": "TEAMtalk"
+     "title": "Details of King Charles's Christmas broadcast revealed - as he offers rare glimpse into his private home",
+     "url": "https://news.sky.com/story/details-of-king-charless-christmas-broadcast-revealed-as-he-offers-rare-glimpse-into-his-private-home-13627115",
+     "source": "Sky News"
     },
     {
-     "title": "Lamine Camara expert view: “He could slot perfectly into Iraola’s system”",
-     "url": "https://www.thisisanfield.com/2026/12/lamine-camara-expert-view-he-could-slot-perfectly-into-iraolas-system/",
-     "source": "This Is Anfield"
+     "title": "King Charles brings intimate feel to first Christmas message filmed at Highgrove",
+     "url": "https://www.thetimes.com/uk/royal-family/article/king-charles-christmas-highgrove-jtmmm083l",
+     "source": "The Times"
     }
    ]
   },
   {
-   "term": "sylvi listhaug",
+   "term": "karsten warholm",
    "countries": [
     "Norway"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "«Det er bare tull»",
-     "url": "https://www.vg.no/nyheter/i/Pvyyzb/listhaug-om-hvorfor-frp-er-stoerst",
+     "title": "Warholm dropper mesterskap: –⁠ Må prioritere hardere",
+     "url": "https://www.vg.no/sport/i/qORwqw/warholm-dropper-innendoerssesongen-maa-prioritere-hardere",
      "source": "VG"
     },
     {
-     "title": "(+) Patetisk kyrkjeframlegg?",
-     "url": "https://www.dagogtid.no/ordskifte/patetisk-kyrkjeframlegg/710233",
-     "source": "Dag og Tid"
-    },
-    {
-     "title": "Vi vil ta vare på kirken – og gi folk større valgfrihet",
-     "url": "https://www.avisa-st.no/debatt/o/Wmqdbd/vi-vil-ta-vare-paa-kirken-og-gi-folk-stoerre-valgfrihet",
-     "source": "avisa-st.no"
-    }
-   ]
-  },
-  {
-   "term": "cyberangreb",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Bølge af cyberangreb får analoge aktier til at stikke af",
-     "url": "https://www.dr.dk/nyheder/penge/boelge-af-cyberangreb-faar-analoge-aktier-til-stikke-af",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
-     "url": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Hackere havde adgang til T. Hansens servere i fem uger",
-     "url": "https://nyheder.tv2.dk/live/tech/2026-10-07-cyberangreb-i-danmark/hackere-havde-adgang-til-t-hansens-servere-i-fem-uger?entry=7ba9aaf9-cdae-4548-8dc7-b0d8e5b2d45e",
-     "source": "tv2.dk"
+     "title": "Deler Warholm-detaljer: - Vi driver hverandre",
+     "url": "https://www.dagbladet.no/sport/deler-warholm-detaljer-vi-driver-hverandre/85587980",
+     "source": "Dagbladet"
     }
    ]
   },
@@ -417,19 +412,19 @@
    "traffic": 500,
    "news": [
     {
-     "title": "Monsterskifte på vej?",
-     "url": "https://www.tipsbladet.dk/nyhed/la-liga/monsterskifte-paa-vej",
+     "title": "Transfer til storklub? ‘Dorgu er perfekt’",
+     "url": "https://www.tipsbladet.dk/nyhed/generelle/transfer-til-storklub-dorgu-er-perfekt",
      "source": "Tipsbladet.dk"
     },
     {
-     "title": "Sky: Vinicius spøger på ny i Arsenal",
-     "url": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/sky-vinicius-spoeger-paa-ny-i-arsenal/11393927",
-     "source": "Ekstra Bladet"
+     "title": "Avis: Dorgu på blokken i Roma",
+     "url": "https://bold.dk/fodbold/stillinger/italien-serie-a/nyheder/avis-dorgu-pa-blokken-i-roma",
+     "source": "Bold"
     },
     {
-     "title": "Sky: Vinicius spøger på ny i Arsenal",
-     "url": "https://bold.dk/fodbold/stillinger/premier-league/nyheder/sky-vinicius-spoger-pa-ny-i-arsenal",
-     "source": "Bold"
+     "title": "Vild transfermelding om Patrick Dorgu ryster Manchester United",
+     "url": "https://www.plbold.dk/nyhed/vild-transfermelding-om-patrick-dorgu-ryster-manchester-united/",
+     "source": "PLBOLD"
     }
    ]
   },
@@ -446,14 +441,14 @@
      "source": "Forbes"
     },
     {
-     "title": "Harry Potter Director Mark Mylod Tells Adaptation Skeptics to Watch an Episode",
-     "url": "https://www.dukagjini.com/en/2026/12/harry-potter-director-mark-mylod-tells-adaptation-skeptics-watch-episode/",
-     "source": "dukagjini.com"
+     "title": "HBO's Harry Potter Premiere Has a Scene the Movies Never Showed Us",
+     "url": "https://www.ign.com/articles/harry-potter-hbo-series-recap-review-episodes-1-2",
+     "source": "IGN"
     },
     {
-     "title": "Why J.K. Rowling OK'd A Harry Potter Reboot 15 Years After Deathly Hallows",
-     "url": "https://screenrant.com/harry-potter-hbo-show-reboot-explained/",
-     "source": "ScreenRant"
+     "title": "Harry Potter fans in Bridgnorth share excitement over new TV series",
+     "url": "https://www.bbc.com/news/articles/cm8xxpr7edxwo",
+     "source": "BBC"
     }
    ]
   },
@@ -466,134 +461,234 @@
    "news": [
     {
      "title": "Han har forsket i, hvordan vi undgår hjerteproblemer. Én trend vil han på det kraftigste fraråde i det nye år: »Den slår folk ihjel«",
-     "url": "https://www.berlingske.dk/vores-liv/han-har-forsket-i-hvordan-vi-undgaar-hjerteproblemer-en-trend-vil-han-paa-det-kraftigste-fraraade-i-det-nye-aar-den-slaar-folk-ihjel?gaa_at=eafs&gaa_n=AWgc1eNncNIR7qgFySd2xVvOjOh5hAhaITF8tUALUX7lkLsAYaUrvhsi_j4r&gaa_ts=6b2e404b&gaa_sig=lZwQeL6kVtlZRP_duVjUmvxEtrkhFXKH4puw0KvAej3DrhkExRnrccXUYJP_TWp5dLlZWTRSGxq1r-04-hkMQQ%3D%3D",
+     "url": "https://www.berlingske.dk/vores-liv/han-har-forsket-i-hvordan-vi-undgaar-hjerteproblemer-en-trend-vil-han-paa-det-kraftigste-fraraade-i-det-nye-aar-den-slaar-folk-ihjel?gaa_at=eafs&gaa_n=AWgc1eO4U5h2bpdgGSr4zuteLUhB0MGpcQe6OW-7W2-trNAmcc8eKW7PD_wM&gaa_ts=6b2e49b1&gaa_sig=VqWCQa3gRE5HobScbo1Q1OTqu5A1k0YKylQLDiLuVlZcd9Zgr_bGspJyc3aj6OEx-cbonKzfrMApMN3DRSx6-A%3D%3D",
      "source": "Berlingske"
     },
     {
-     "title": "Politisk liveblog – følg med her | Politik | Samfund",
-     "url": "https://www.berlingske.dk/politik/politisk-liveblog--foelg-med-her-75?gaa_at=eafs&gaa_n=AWgc1eN3y2Oo7jqdtag7OTdltLo1yAYObMwgzSO7RVoLiE1HSSHLCIaOvSC2&gaa_ts=6b2e404b&gaa_sig=qQphmeSicckmtSGnHNBM51GvaibnDQwCVrMBuUSmn5t5wlMg5O3ySSFeRHZjjR2QTI4nj6Jh8jVaFBHvmOozeg%3D%3D",
-     "source": "Berlingske"
+     "title": "Med far på arbejde",
+     "url": "https://www.weekendavisen.dk/kultur/med-far-paa-arbejde?gaa_at=eafs&gaa_n=AWgc1eMZOIqyl_RJeA0q3jUcFtL8nAYkYZ66S8CYyRsoP21VppHJE3_8u9bZ&gaa_ts=6b2e4733&gaa_sig=_MyLU3UOo4eYWNWgGXznnYy6wlbfBhdstvfuSkwo2ZguII4KjUCdxwsZJ6fRFQ7AFjNP0aMtq_tvqKkCRjI24Q%3D%3D",
+     "source": "Weekendavisen"
     },
     {
-     "title": "Mange danskere føler sig fremmedgjort i deres eget hjemland",
-     "url": "https://politiken.dk/debat/debatindlaeg/art11103678/Mange-danskere-f%C3%B8ler-sig-fremmedgjort-i-deres-eget-hjemland",
-     "source": "Politiken"
+     "title": "Fem stjerner: De største psykopater er ofte fremragende selskab. Lige indtil de ikke længere er",
+     "url": "https://www.berlingske.dk/skaerm/fem-stjernerde-stoerste-psykopater-er-ofte-fremragende-selskab-lige-indtil-de-ikke-laengere-er?gaa_at=eafs&gaa_n=AWgc1eOYB8HX51YZ5eZbAUd2yxCawhcewWPA3gfK-EfD5mM-91EHC9ylawRD&gaa_ts=6b2e4733&gaa_sig=5rJf4kPaNQt0Wit66_G0DYW00vVnmXVel0kAO9e4ku3-2yQDk2r8pDwwtnjR6bBnkTx2Aj0g4mBL9h4AM3pgCw%3D%3D",
+     "source": "Berlingske"
     }
    ]
   },
   {
-   "term": "bel powley",
-   "countries": [
-    "Australia",
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Who Plays Petunia Dursley In HBO's Harry Potter TV Series?",
-     "url": "https://www.slashfilm.com/2353096/petunia-dursley-harry-potter-hbo-tv-series-actor-bel-powley/",
-     "source": "SlashFilm"
-    },
-    {
-     "title": "HBO’s Harry Potter Is Already Breaking Its Biggest Promise to Fans With Aunt Petunia",
-     "url": "https://www.comingsoon.net/tv/features/2250575-hbos-harry-potter-is-already-breaking-its-biggest-promise-to-fans-with-aunt-petunia",
-     "source": "ComingSoon.net"
-    }
-   ]
-  },
-  {
-   "term": "harry potter series cast",
+   "term": "jason manford",
    "countries": [
     "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "The New ‘Harry Potter’ Trio Prepares to Stupefy Us All",
-     "url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-actors-interview-tv-series-dominic-mclaughlin-1236778255/",
-     "source": "The Hollywood Reporter"
+     "title": "Jason Manford: A Manford All Seasons",
+     "url": "https://newspaper.dailymail.com/tv-guide/tv/481959/jason-manford-a-manford-all-seasons",
+     "source": "Daily Mail"
     },
     {
-     "title": "See the New Harry Potter Cast Side-by-Side with the Original Movie Stars at Their First Premieres",
-     "url": "https://people.com/see-harry-potter-tv-film-cast-side-by-side-first-premiere-12390632",
-     "source": "People.com"
+     "title": "Jason Manford: A Manford All Seasons on Sky One: full details and when it's on",
+     "url": "https://www.tvguide.co.uk/schedule/fe279673-3bf0-5393-893a-f693ea799862/jason-manford-a-manford-all-seasons",
+     "source": "TVGuide.co.uk"
     },
     {
-     "title": "‘Harry Potter’ series cast guide: Meet Arabella Stanton, Dominic McLaughlin, and more",
-     "url": "https://decider.com/2026/12/25/hbo-harry-potter-series-cast-guide/",
-     "source": "Decider"
+     "title": "Jason Manford Puts Manchester Audience at Ease",
+     "url": "https://cwibc.co.id/en/jason-manford-manchester-comedy-show",
+     "source": "cwibc.co.id"
     }
    ]
   },
   {
-   "term": "harry potter hbo reviews",
+   "term": "thomas brodie-sangster",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "See the child stars of Elf and Love Actually 23 years later — from marrying Elon Musk’s ex-wife to becoming an Ivy League doctor",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/see-child-stars-elf-love-143000611.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Love Actually fans only just realizing the star who played Sam is married to Elon Musk's wife",
+     "url": "https://www.irishstar.com/culture/entertainment/lova-actually-actor-elon-musk-38011881",
+     "source": "Irish Star"
+    },
+    {
+     "title": "Love Actually fans are just realizing that the actor who played Sam is married to Elon Musk's ex",
+     "url": "https://www.themirror.com/entertainment/celebrity-news/love-actually-actor-elon-musk-2142425",
+     "source": "The Mirror US - News, Sports, Celebrities and Showbiz"
+    }
+   ]
+  },
+  {
+   "term": "brad pitt",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "10 new and classic movies and TV shows to stream this holiday weekend",
+     "url": "https://www.bostonglobe.com/2026/12/24/arts/movies-tv-streaming-christmas-weekend/",
+     "source": "The Boston Globe"
+    },
+    {
+     "title": "What To Watch Christmas Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+     "url": "https://www.forbes.com/sites/erikkain/2026/12/24/what-to-watch-christmas-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
+     "source": "Forbes"
+    },
+    {
+     "title": "Here’s Everything You Can Watch Over the Holiday Break",
+     "url": "https://www.today.com/video/holiday-entertainment-roundup-what-to-watch-during-the-break-275836485672",
+     "source": "TODAY.com"
+    }
+   ]
+  },
+  {
+   "term": "liam neeson",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Liam Neeson Says The Only Way A 'Taken 4' Movie Actually Happens Is If Maggie Grace's Kimberly's Own Children Get Taken",
+     "url": "https://thedirect.com/article/liam-neeson-taken-4-maggie-grace-kimberly",
+     "source": "The Direct"
+    },
+    {
+     "title": "Licensable video: Liam Neeson thinks the Taken franchise is exhausted",
+     "url": "https://www.reutersconnect.com/item/liam-neeson-thinks-the-taken-franchise-is-exhausted/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTk1MjU",
+     "source": "Reuters Connect"
+    },
+    {
+     "title": "Liam Neeson: Taken 4 Won't Happen Because The Storyline Is Exhausted",
+     "url": "https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/",
+     "source": "Variety"
+    }
+   ]
+  },
+  {
+   "term": "parramatta eels",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Rival swoops on Eels young gun; four clubs secure rising stars - Around the Grounds",
+     "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/rival-swoops-on-eels-young-gun/18xka6ihcv3u11cbsg2mmbafo",
+     "source": "Fox Sports"
+    },
+    {
+     "title": "‘Irate’ NRL club reports rival, feud erupts",
+     "url": "https://www.news.com.au/sport/nrl/irate-newcastle-knights-report-rival-to-nrl-integrity-unit-as-feud-erupts/news-story/852ec85e170e56d5edc361eb89f234ff",
+     "source": "News.com.au"
+    },
+    {
+     "title": "Knights' 'all-time' Best spray as Roosters close in on $1m star",
+     "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/nrl-live-transfer-updates-and-latest-signing-news/vio46mxkt23o1oix9t4wjz067",
+     "source": "Fox Sports"
+    }
+   ]
+  },
+  {
+   "term": "aerial operations over united kingdom",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Harry Potter belongs to a world we no longer live in. Why is it back? | Jason Okundaye",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/24/harry-potter-hbo-jk-rowling-world-gender-politics",
-     "source": "The Guardian"
+     "title": "Drone restrictions introduced at over 150 UK defence sites",
+     "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o",
+     "source": "BBC"
     },
     {
-     "title": "The new Harry Potter just doesn’t have the magic of the films",
-     "url": "https://www.telegraph.co.uk/tv/0/harry-potter-and-the-philosophers-stone-hbo-max-review/",
-     "source": "The Telegraph"
-    },
-    {
-     "title": "Will Harry Potter fans who turned on JK Rowling boycott TV show?",
-     "url": "https://www.thetimes.com/culture/tv-radio/article/harry-potter-jk-rowling-hbo-tv-series-j8rchrcg6",
+     "title": "Troops given permission to shoot down drones near military sites",
+     "url": "https://www.thetimes.com/uk/defence/article/troops-given-permission-shoot-down-drones-military-sites-v2bkprvkv",
      "source": "The Times"
+    },
+    {
+     "title": "Soldiers allowed to shoot down any drone near bases for first time",
+     "url": "https://www.telegraph.co.uk/news/2026/12/24/soldiers-allowed-to-shoot-down-drones-near-bases-first-time/",
+     "source": "The Telegraph"
     }
    ]
   },
   {
-   "term": "what time is eastenders on christmas day",
+   "term": "dermot o'leary",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "15 huge EastEnders spoilers for next week (26 December – 1 January)",
-     "url": "https://www.digitalspy.com/soaps/eastenders/a74758385/eastenders-spoilers-max-linda-lauren-new-year/",
-     "source": "Digital Spy"
+     "title": "Dermot O’Leary steps out with rarely-seen son at £599-a-ticket Lapland UK",
+     "url": "https://www.thesun.co.uk/tvandshowbiz/41479803/this-morning-dermot-o-leary-son-lapland-uk/",
+     "source": "The Sun"
     },
     {
-     "title": "Max 'dead' after Zoe shocker as EastEnders spoilers reveal what happens on Christmas Day",
-     "url": "https://metro.co.uk/2026/12/24/max-dead-zoe-shocker-eastenders-spoilers-reveal-happens-christmas-day-29861652/",
-     "source": "Metro.co.uk"
+     "title": "Masked Singer judge recognised Christmas special contestant ‘straight away’",
+     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/masked-singer-christmas-special-dermot-oleary-b3107970.html",
+     "source": "The Independent"
     },
     {
-     "title": "EastEnders 2026 recap ahead of Christmas: Max Branning's lies and Linda Carter sadness",
-     "url": "https://www.radiotimes.com/tv/soaps/eastenders/eastenders-2026-recap-max-branning-linda-carter-explained-newsupdate/",
-     "source": "Radio Times"
+     "title": "Masked Singer Christmas special winner replaces Maya Jama as show panellist in new ITV shake-up",
+     "url": "https://www.thesun.co.uk/tv/41491581/masked-singer-winner-joins-maya-jama/",
+     "source": "The Sun"
     }
    ]
   },
   {
-   "term": "cat deeley",
+   "term": "alberto núñez feijóo",
    "countries": [
-    "UK"
+    "Norway"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "ITV viewers slam This Morning hosts for 'pretending' in festive episode",
-     "url": "https://www.dailystar.co.uk/tv/itv-viewers-slam-morning-hosts-38010220",
-     "source": "Daily Star"
+     "title": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
+     "url": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html",
+     "source": "EL PAÍS"
     },
     {
-     "title": "This Morning viewers fume 'why bother' as they slam 'total tosh' episode",
-     "url": "https://www.mirror.co.uk/tv/tv-news/morning-viewers-fume-why-bother-38010133",
-     "source": "The Mirror"
+     "title": "'El abrazo' de Juan Genovés: la imagen de un país que necesita(ba) reconciliarse",
+     "url": "https://www.rtve.es/noticias/20261225/el-abrazo-juan-genoves-simbolismo-pintura/17374216.shtml",
+     "source": "RTVE.es"
     },
     {
-     "title": "ITV viewers issue complaint as Cat Deeley and Ben Shephard host pre-recorded This Morning",
-     "url": "https://www.walesonline.co.uk/lifestyle/tv/itv-viewers-fume-just-honest-35101133",
-     "source": "Wales Online"
+     "title": "Mañueco reafirma el compromiso de Castilla y León con el diálogo y la concordia para una España unida y fuerte",
+     "url": "https://www.diariodeleon.es/castilla-y-leon/261225/2107153/manueco-reafirma-compromiso-cyl-dialogo-concordia-espana-unida-fuerte.html",
+     "source": "Diario de León"
+    }
+   ]
+  },
+  {
+   "term": "kriminalitet",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Tatt igjen: – Lav terskel for alvorlig kriminalitet",
+     "url": "https://www.agderposten.no/nyheter/n/GPQmPQ/tatt-for-19-nye-lovbrudd-lav-terskel-for-alvorlig-kriminalitet",
+     "source": "agderposten.no"
+    },
+    {
+     "title": "Raser mot ledelsens plan: – Kan ikke øke belastningen på et fengsel som allerede har utfordringer",
+     "url": "https://www.ringblad.no/raser-mot-ledelsens-plan-kan-ikke-oke-belastningen-pa-et-fengsel-som-allerede-har-utfordringer/s/80-45-53851",
+     "source": "Ringerikes Blad"
+    },
+    {
+     "title": "Her er det fullt: Vurderer å la innsatte dele celle for å få plass til flere",
+     "url": "https://www.ringblad.no/her-er-det-fullt-vurderer-a-la-innsatte-dele-celle-for-a-fa-plass-til-flere/s/80-45-52300",
+     "source": "Ringerikes Blad"
     }
    ]
   },
@@ -605,38 +700,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Musk blasts House Democrat as ‘traitor to the United States’ over Starlink probe",
-     "url": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
-     "source": "The Hill"
+     "title": "Russians assault Ukrainian positions and injure three civilians with FPV drone",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069318/",
+     "source": "Українська правда"
     },
     {
-     "title": "Elon Musk Accuses Ukraine of Deliberately Violating Starlink Terms, Calls US Lawmaker a ‘Traitor’",
-     "url": "https://www.kyivpost.com/post/93912",
-     "source": "Kyiv Post"
+     "title": "Residential building in Ukrainian city of Kherson hit by Russian strike despite Christmas ceasefire",
+     "url": "https://apnews.com/video/residential-building-in-ukrainian-city-of-kherson-hit-by-russian-strike-despite-christmas-ceasefire-5c12a7061e4142098e69cd9ec98a2965",
+     "source": "AP News"
     },
     {
-     "title": "Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia",
-     "url": "https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia",
-     "source": "CNN"
-    }
-   ]
-  },
-  {
-   "term": "karsten warholm",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Warholm dropper mesterskap: –⁠ Må prioritere hardere",
-     "url": "https://www.vg.no/sport/i/qORwqw/warholm-dropper-innendoerssesongen-maa-prioritere-hardere",
-     "source": "VG"
-    },
-    {
-     "title": "Deler Warholm-detaljer: - Vi driver hverandre",
-     "url": "https://www.dagbladet.no/sport/deler-warholm-detaljer-vi-driver-hverandre/85587980",
-     "source": "Dagbladet"
+     "title": "Russia Continues Attacks on Ukraine During Christmas Truce. Dead and Injured Reported",
+     "url": "https://reform.news/en/russia-continues-attacks-on-ukraine-during-christmas-truce-dead-and-injured-reported/",
+     "source": "REFORM.news"
     }
    ]
   },
@@ -648,67 +724,43 @@
    "traffic": 200,
    "news": [
     {
+     "title": "Så du lysglimtet over Trondheim på julaften?",
+     "url": "https://www.adressa.no/nyheter/i/KLpAv7/saa-du-lysglimtet-over-trondheim-paa-julaften",
+     "source": "adressa.no"
+    },
+    {
      "title": "Familien trodde det var en vanlig forkjølelse. Legene ba dem ikke søke opp sykdommen",
      "url": "https://www.adressa.no/magasin/i/xJ3jWp/1622-dager",
      "source": "adressa.no"
     },
     {
-     "title": "– Det er ganske ubehagelig når jeg ikke hører fra ham på en stund",
-     "url": "https://www.adressa.no/nyheter/trondelag/i/PvydyR/hjem-til-julefred-tilbake-til-krigen",
+     "title": "Mann pågrepet etter at politiet kontrollerte bil på E6",
+     "url": "https://www.adressa.no/nyheter/trondelag/i/aGWoME/kontrollerte-bil-paa-e6-viste-seg-aa-vaere-stjaalet",
      "source": "adressa.no"
-    },
-    {
-     "title": "(+) Har feiret jul alene i flere år: – Det er vanskelig",
-     "url": "https://www.fvn.no/magasin/i/JnJAn6/jul-alene-vanskelig-aa-feire-naar-familien-er-i-fare",
-     "source": "fvn.no"
     }
    ]
   },
   {
-   "term": "brann",
+   "term": "cuba",
    "countries": [
-    "Norway"
+    "Denmark"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "I 2026 var Brann virkelig Brann igjen. Nesten litt for mye.",
-     "url": "https://www.bt.no/sport/ballspark/i/R1yK5J/cupfinale-eliteserie-og-europa-spill-slik-var-brann-aaret-2026",
-     "source": "Bergens Tidende"
+     "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
+     "source": "The New York Times"
     },
     {
-     "title": "Brann, Politi | Brann på adresse i Bodø - mann pågrepet",
-     "url": "https://www.an.no/brann-pa-adresse-i-bodo-mann-pagrepet/s/80-4-93659",
-     "source": "Avisa Nordland"
+     "title": "Trump downplays immediate Cuba operation",
+     "url": "https://www.politico.com/news/2026/12/22/trump-downplays-immediate-cuba-operation-01225535",
+     "source": "Politico"
     },
     {
-     "title": "Brann-sjefen: – I 2028 er vi en gullkandidat",
-     "url": "https://www.ba.no/brann-sjef-christian-kalvenes-i-2028-er-vi-gullkandidat/s/80-8-157944",
-     "source": "Bergensavisen"
-    }
-   ]
-  },
-  {
-   "term": "se og hør",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Mistet datteren (11): - Hjertene våre er knust",
-     "url": "https://www.seher.no/kjendis/mistet-datteren-11-hjertene-vare-er-knust/85591067",
-     "source": "Seoghør.no"
-    },
-    {
-     "title": "Ane og Ole Hovden fikk spesielt julebesøk i 1981",
-     "url": "https://www.dolen.no/foritida/n/Br3Beg/ane-og-ole-hovden-fikk-spesielt-julebesoek-i-1981",
-     "source": "dolen.no"
-    },
-    {
-     "title": "Her helsar Haakon på presten etter si første julegudsteneste som konge",
-     "url": "https://www.nrk.no/artikkel/her-helsar-haakon-pa-presten-etter-si-forste-julegudsteneste-som-konge-1536922",
-     "source": "NRK"
+     "title": "Watch: Why talk of US military action against Cuba is growing",
+     "url": "https://www.bbc.com/news/videos/ckedd9l0edl9o",
+     "source": "BBC"
     }
    ]
   },
@@ -721,7 +773,7 @@
    "news": [
     {
      "title": "Her kan du handle i juledagene | Dagligvarer | Penge",
-     "url": "https://www.bt.dk/dagligvarer/her-kan-du-handle-i-juledagene?gaa_at=eafs&gaa_n=AWgc1eP8MfBPJQnYxfWpFTAKtBBIZWutzm36q1eJsOzMSsd-AYOnj8q9LnyQ&gaa_ts=6b2e3dbc&gaa_sig=cXPJcwHh-tHpfpRkDnLIcamvVBdeoDpIxON-W2ycxsBAH69gLK3zzlVtQfMyxlJnMG_Pz7gkdjrlKEEOHvO69g%3D%3D",
+     "url": "https://www.bt.dk/dagligvarer/her-kan-du-handle-i-juledagene?gaa_at=eafs&gaa_n=AWgc1eMd5Yh0mWpXIKWGcJidzsbiAiZtJ9vox_RNZ5Nf6oXiPm12GWnME_SB&gaa_ts=6b2e49b1&gaa_sig=HYwWdXDLRpVUkBrMn3smkcqgIrtfZj2rhO0Nm0Lv1sZshp4qjR2pSkqtyc1Qvx-NpPfUEzg5PG095oF8KBzpDQ%3D%3D",
      "source": "B.T."
     },
     {
@@ -774,7 +826,7 @@
     },
     {
      "title": "Løsgænger med kryptisk melding: Nyt parti på vej? | Politik | Nyheder",
-     "url": "https://www.bt.dk/politik/loesgaenger-med-kryptisk-melding-nyt-parti-paa-vej?gaa_at=eafs&gaa_n=AWgc1eOo9iBWAD2ydze3mTa_tj7yi2De-BaCv_ow4M_FBnxjpEAAAxPJlw6U&gaa_ts=6b2e3ea4&gaa_sig=ktEpOsrW4wx2V5PT3YpuvHr3q7SWy9Y1yJgUzjrGfdfR43u0DDsEgD0oE2-N0Yk4Cp7nN6ygy7kl7sMp5cV_eg%3D%3D",
+     "url": "https://www.bt.dk/politik/loesgaenger-med-kryptisk-melding-nyt-parti-paa-vej?gaa_at=eafs&gaa_n=AWgc1eNRYPa_pbrTlNY7X90O_mWGwbvicoiR6SR8B6WuyN5tPecfxqacOnTv&gaa_ts=6b2e49b1&gaa_sig=bGdGWjT8YKG2UgEdMMYIisziSGfQYkaO1k98ncvQfDj9M9Dxjutrda9PgEPLHZ20NpnM-rMM6TqeyI-EORUqOw%3D%3D",
      "source": "B.T."
     }
    ]
@@ -787,19 +839,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Cummins, Hazlewood, Murphy in Australia XI for Boxing Day Test",
-     "url": "https://www.cricinfo.com/story/pat-cummins-josh-hazlewood-todd-murphy-in-australia-xi-for-boxing-day-test-1568269",
+     "title": "Asa Tribe ruled out of South Africa tour after eye operation",
+     "url": "https://www.cricinfo.com/story/sa-vs-eng-2nd-test-asa-tribe-ruled-out-of-south-africa-tour-after-eye-operation-1568299",
      "source": "Cricinfo"
     },
     {
-     "title": "Murphy, Weatherald recalled amid four Boxing Day changes",
-     "url": "https://www.cricket.com.au/news/4627966/pat-cummins-australia-xi-boxing-day-test-mcg-konstas-weatherald-renshaw-starc-injuries-melbourne-new-zealand-tom-latham",
-     "source": "cricket.com.au"
+     "title": "South Africa v England: Asa Tribe misses training and doubtful for second Test",
+     "url": "https://www.bbc.com/sport/cricket/articles/ck0eenxq137jo",
+     "source": "BBC"
     },
     {
-     "title": "Australia make four changes for Boxing Day Test, with Pat Cummins back as captain",
-     "url": "https://www.theguardian.com/sport/2026/dec/25/australia-make-four-changes-for-boxing-day-test-with-pat-cummins-back-as-captain",
-     "source": "The Guardian"
+     "title": "Asa Tribe ruled out of rest of series after undergoing eye surgery",
+     "url": "https://www.thetimes.com/sport/cricket/article/asa-tribe-ruled-out-second-test-after-illness-outbreak-in-england-camp-rsw502dp7",
+     "source": "The Times"
     }
    ]
   },
@@ -828,266 +880,194 @@
    ]
   },
   {
-   "term": "christmas tree",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news",
-     "url": "https://montreal.citynews.ca/2026/12/24/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced-and-other-mideast-news/",
-     "source": "CityNews Montreal"
-    },
-    {
-     "title": "Workers rebuild large Christmas tree in Beirut torched during protests by Hezbollah supporters",
-     "url": "https://ca.news.yahoo.com/workers-rebuild-large-christmas-tree-150955387.html",
-     "source": "Yahoo News Canada"
-    },
-    {
-     "title": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
-     "url": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff",
-     "source": "Fox News"
-    }
-   ]
-  },
-  {
-   "term": "keke wyatt",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Keke Wyatt Announces Death of 4-Year-Old Son on Day Before Christmas Eve",
-     "url": "https://people.com/keke-wyatt-announces-death-of-4-year-old-son-day-before-christmas-eve-12414080",
-     "source": "People.com"
-    },
-    {
-     "title": "#TSRAngelz: Roommates, we are sending our deepest condolences to #KekeWyatt and her family following the news of her son’s passing. ____________________________________ On Thursday, she shared an official statement announcing the passing",
-     "url": "https://www.instagram.com/p/DhWNQYsgUre/",
-     "source": "Instagram"
-    },
-    {
-     "title": "Keke Wyatt's Son Ke'Zyah Dies at 4 After Living With Trisomy 13",
-     "url": "https://www.complex.com/music/a/will-lavin/keke-wyatt-son-kezyah-dies-trisomy-13",
-     "source": "Complex"
-    }
-   ]
-  },
-  {
-   "term": "liam neeson",
+   "term": "jk rowling",
    "countries": [
     "Australia"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Liam Neeson Says The Only Way A 'Taken 4' Movie Actually Happens Is If Maggie Grace's Kimberly's Own Children Get Taken",
-     "url": "https://thedirect.com/article/liam-neeson-taken-4-maggie-grace-kimberly",
-     "source": "The Direct"
+     "title": "What 'celebrified transphobia' has to do with the Harry Potter reboot",
+     "url": "https://www.abc.net.au/news/2026-12-25/the-long-road-to-rebooting-harry-potter/107527768",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
-     "title": "Licensable video: Liam Neeson thinks the Taken franchise is exhausted",
-     "url": "https://www.reutersconnect.com/item/liam-neeson-thinks-the-taken-franchise-is-exhausted/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTk1MjU",
-     "source": "Reuters Connect"
+     "title": "First impressions of the new Harry Potter show",
+     "url": "https://www.couriermail.com.au/entertainment/television/the-new-harry-potter-tv-show-has-landed-here-are-our-initial-impressions/news-story/bcfcddf1fcaced8ccfc44b593745ad4a",
+     "source": "The Courier Mail"
     },
     {
-     "title": "Liam Neeson: Taken 4 Won't Happen Because The Storyline Is Exhausted",
-     "url": "https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/",
-     "source": "Variety"
+     "title": "They loved Harry Potter as kids. Today, the magic is more complicated",
+     "url": "https://www.smh.com.au/culture/tv-and-radio/harry-potter-hbo-series-jk-rowling-controversy-fans-reaction-20261223-p61hyd.html",
+     "source": "SMH.com.au"
     }
    ]
   },
   {
-   "term": "parramatta eels",
+   "term": "bill nighy",
    "countries": [
     "Australia"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Rival swoops on Eels young gun; four clubs secure rising stars - Around the Grounds",
-     "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/rival-swoops-on-eels-young-gun/18xka6ihcv3u11cbsg2mmbafo",
-     "source": "Fox Sports"
+     "title": "Who is in the Love Actually cast? Who played whom, and what the stars are doing now",
+     "url": "https://www.nacionale.com/en/articles/love-actually-cast-who-played-who-where-are-they-now",
+     "source": "Nacionale"
     },
     {
-     "title": "‘Irate’ NRL club reports rival, feud erupts",
-     "url": "https://www.news.com.au/sport/nrl/irate-newcastle-knights-report-rival-to-nrl-integrity-unit-as-feud-erupts/news-story/852ec85e170e56d5edc361eb89f234ff",
-     "source": "News.com.au"
+     "title": "Where Love Actually cast are now - from gift shop owner to bankruptcy and even supermarket Xmas adverts",
+     "url": "https://www.the-sun.com/lifestyle/17467487/love-actually-cast-where-are-they-now/",
+     "source": "The Sun"
     },
     {
-     "title": "Knights' 'all-time' Best spray as Roosters close in on $1m star",
-     "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/nrl-live-transfer-updates-and-latest-signing-news/vio46mxkt23o1oix9t4wjz067",
-     "source": "Fox Sports"
+     "title": "15 Love Actually Cast Members And Where They Are Now",
+     "url": "https://www.thepinknews.com/2026/12/20/love-actually-cast-now/",
+     "source": "PinkNews"
     }
    ]
   },
   {
-   "term": "cliff booth movie",
+   "term": "aaron ramsey",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
-     "url": "https://www.theguardian.com/books/2026/dec/24/the-adventures-of-cliff-booth-by-quentin-tarantino-review-spot-the-differences-from-the-film",
+     "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+     "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
      "source": "The Guardian"
     },
     {
-     "title": "‘Cliff Booth’ Star JB Tadena Breaks Down the Fiery Ending and The Meaningful Moment That Was Cut",
-     "url": "https://www.hollywoodreporter.com/movies/movie-features/cliff-booth-star-jb-tadena-ending-1236780445/",
-     "source": "The Hollywood Reporter"
-    },
-    {
-     "title": "The Further Mis-Adventures of Cliff Booth: the ‘AI’ wagon shot is different on Netflix",
-     "url": "https://www.imdb.com/news/ni66166032/?ref_=nmnw_art_perm",
-     "source": "IMDb"
-    }
-   ]
-  },
-  {
-   "term": "what time does the boxing day test start",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Boxing Day cricket schedule 2026: Complete list of matches on Dec 26, timings, TV channels & live streaming",
-     "url": "https://sports.yahoo.com/cricket/articles/boxing-day-cricket-schedule-2026-074337494.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "The 2026 Festivus holding page: The Boxing Day Tests",
-     "url": "https://www.kingcricket.co.uk/the-2026-festivus-holding-page-the-boxing-day-tests/2026/12/23/",
-     "source": "King Cricket"
-    },
-    {
-     "title": "'Trying to replicate 2024' - MCG curator hopes for five-day thriller after two-day disaster",
-     "url": "https://www.cricinfo.com/story/trying-to-replicate-2024-mcg-curator-hopes-for-five-day-thriller-after-two-day-disaster-1567979",
-     "source": "Cricinfo"
-    }
-   ]
-  },
-  {
-   "term": "die hard streaming",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Christopher Nolan Settles the Debate: Is ‘Die Hard’ a Christmas Movie? (Exclusive)",
-     "url": "https://people.com/christopher-nolan-settles-debate-is-die-hard-a-christmas-movie-exclusive-12404707",
-     "source": "People.com"
-    },
-    {
-     "title": "R-Rated Bruce Willis Action Movie’s 1,236% Viewership Increase Happens At The Perfect Time",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/r-rated-bruce-willis-action-181518049.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Exclusive | Meet the Die Hard fans that visit Nakatomi Plaza on Christmas Eve",
-     "url": "https://nypost.com/2026/12/24/us-news/die-hard-fans-visit-las-nakatomi-plaza-on-christmas-eve/",
-     "source": "New York Post"
-    }
-   ]
-  },
-  {
-   "term": "petrol station open near me",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Warning issued to drivers filling up at Morrisons, Asda or Tesco this week",
-     "url": "https://www.express.co.uk/life-style/cars/2276818/warning-issued-drivers-filling-morrisons",
-     "source": "Daily Express"
-    },
-    {
-     "title": "Best places to fill up on petrol before your drive home for Christmas",
-     "url": "https://www.salisburyjournal.co.uk/news/26845421.best-places-fill-drive-home-christmas/",
-     "source": "Salisbury Journal"
-    },
-    {
-     "title": "Drivers urged to put five items in their car before Friday",
-     "url": "https://www.aol.co.uk/articles/drivers-urged-put-five-items-114300000.html",
-     "source": "AOL.co.uk"
-    }
-   ]
-  },
-  {
-   "term": "manchester city news",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Maresca: Haaland will be rested",
-     "url": "https://www.mancity.com/news/mens/newcastle-v-man-city-enzo-maresca-on-erling-haaland-and-elliot-anderson-63933622",
-     "source": "Manchester City FC"
-    },
-    {
-     "title": "Premier League latest LIVE: Transfers, team news and match previews",
-     "url": "https://www.bbc.co.uk/sport/football/live/cky88xe4gx0xt",
+     "title": "Louis Carey to remain interim Bristol City boss",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cqgkk7565zm8o",
      "source": "BBC"
     },
     {
-     "title": "Erling Haaland issues fitness update amid Man City injury concern",
-     "url": "https://www.standard.co.uk/sport/football/man-city-injury-news-haaland-update-b1310174.html",
-     "source": "London Evening Standard"
+     "title": "A message to supporters",
+     "url": "https://www.bcfc.co.uk/city-men-news/a-message-to-supporters/",
+     "source": "Bristol City FC"
     }
    ]
   },
   {
-   "term": "romerikes blad",
+   "term": "cutremur",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Cutremur în zona seismică Vrancea, în dimineața de Crăciun. Ce magnitudine a avut seismul",
+     "url": "https://protv.md/international/cutremur-in-zona-seismica-vrancea-in-dimineata-de-craciun-ce-magnitudine-a-avut-seismul---2774981.html",
+     "source": "PRO TV Chișinău"
+    },
+    {
+     "title": "Un cutremur slab, cu magnitudinea 3,1, s-a produs la prânz, în zona Făgăraş-Câmpulung-Vâlcea",
+     "url": "https://www.radiomures.ro/stiri/un-cutremur-slab-cu-magnitudinea-31-s-a-produs-la-pranz-in-zona-fagaras-campulung-valcea.html",
+     "source": "Radio Romania Targu Mures"
+    },
+    {
+     "title": "Cutremur în România, miercuri la prânz. Ce magnitudine a avut seismul?",
+     "url": "https://newsweek.ro/actualitate/cutremur-in-romania-miercuri-la-pranz-ce-magnitudine-a-avut-seismul",
+     "source": "Newsweek România"
+    }
+   ]
+  },
+  {
+   "term": "boeing 737",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Qantas rival touches down in Aus",
+     "url": "https://www.news.com.au/travel/travel-updates/vietjet-lands-first-plane-in-brisbane-as-new-domestic-carrier-eyes-2027-launch-to-rival-qantas/news-story/82fc17d2e1504465809ac932f2f99d9e",
+     "source": "News.com.au"
+    },
+    {
+     "title": "New Aussie airline gets first aircraft for Christmas",
+     "url": "https://www.news24.com.au/news/australia/santa-bringing-australias-newest-airline-cherrie-aviation-new-boeing-737-to-brisbane-for-christmas-eve/news-story/bddac6ef29e0418ace3862ad6eaeeb3c",
+     "source": "News24"
+    },
+    {
+     "title": "VietJet set to launch domestic flights next year",
+     "url": "https://www.nine.com.au/australia-news/videos/viet-jet-set-to-launch-domestic-flights-next-year/cmy15l8o200240hqfm6rr0zis",
+     "source": "Nine.com.au"
+    }
+   ]
+  },
+  {
+   "term": "ps5 games",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "All PS Plus Games Available Now",
+     "url": "https://www.pushsquare.com/guides/ps-plus-games",
+     "source": "Push Square"
+    },
+    {
+     "title": "PlayStation Plus drops three games worth $105 just in time for Christmas",
+     "url": "https://www.gamingbible.com/news/platform/playstation/ps-plus-marvel-lego-lord-of-the-rings-christmas-982649-20261222",
+     "source": "GAMINGbible"
+    },
+    {
+     "title": "Free Lord Of The Rings Game Arrives On PlayStation Plus Next Week",
+     "url": "https://opencritic.com/news/41805/free-lord-of-the-rings-game-arrives-on-playstation-plus-next-week",
+     "source": "OpenCritic"
+    }
+   ]
+  },
+  {
+   "term": "manchester united fc",
    "countries": [
     "Norway"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Bot, Parkering | Fikk parkeringskrav på over 27.000: – Folk trodde det var KI",
-     "url": "https://www.rb.no/althareth-17-fikk-p-bot-pa-27-000-folk-trodde-det-var-ki/s/80-43-153044",
-     "source": "Romerikes Blad"
+     "title": "Man Utd bottom of the Premier League at Christmas: A reverse Leicester where bad decisions made the impossible possible",
+     "url": "https://www.skysports.com/football/news/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
+     "source": "Sky Sports"
     },
     {
-     "title": "Lørenskog, MittLørenskog | – Jeg frykter at mange gir opp",
-     "url": "https://www.rb.no/snart-600-dager-siden-frode-klaget-pa-parketten-saken-er-fortsatt-ikke-lost/s/80-43-149561",
-     "source": "Romerikes Blad"
+     "title": "Mauricio Pochettino gives latest thoughts on Manchester United's survival chances",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-gives-latest-thoughts-35100052",
+     "source": "Manchester Evening News"
     },
     {
-     "title": "Vipps beklagar trøbbel på julaftan",
-     "url": "https://www.nrk.no/artikkel/vipps-beklagar-trobbel-pa-julaftan-1536924",
-     "source": "NRK"
+     "title": "Arsenal Analysed: How we managed to beat Man Utd",
+     "url": "https://www.arsenal.com/feature/arsenal-analysed-how-we-managed-to-beat-man-utd-aIqmF4O2PT3z",
+     "source": "Arsenal.com"
     }
    ]
   },
   {
-   "term": "cuba",
+   "term": "boxing day",
    "countries": [
-    "Denmark"
+    "Norway"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
-     "source": "The New York Times"
+     "title": "Full list of bank holidays in Wales with 'early' Easter for 2027",
+     "url": "https://uk.news.yahoo.com/full-list-bank-holidays-wales-070000940.html",
+     "source": "Yahoo News UK"
     },
     {
-     "title": "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial",
-     "url": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/the-guardian-view-on-us-threats-to-havana-trump-wants-an-easy-win-cubans-are-likely-to-lose-either-way",
-     "source": "The Guardian"
+     "title": "Bank holidays 2026: which UK payment methods work on 28 December",
+     "url": "https://www.netz-trends.de/uk/bank-holiday-payments-28-december-2026/",
+     "source": "Netz Trends"
     },
     {
-     "title": "Watch: Why talk of US military action against Cuba is growing",
-     "url": "https://www.bbc.com/news/videos/ckedd9l0edl9o",
-     "source": "BBC"
+     "title": "UK Bank Holidays and School Holidays 2027",
+     "url": "https://whichschooladvisor.com/uk/guides/uk-bank-holidays-and-school-holidays-2027",
+     "source": "WhichSchoolAdvisor"
     }
    ]
   },
@@ -1102,6 +1082,54 @@
      "title": "Efter 20 års jordkørsel skal Esromgaard undersøge jorden for forurening",
      "url": "https://www.netavisen.nu/efter-20-aars-jordkoersel-skal-esromgaard-undersoege-jorden-for-forurening/",
      "source": "netavisen.nu"
+    }
+   ]
+  },
+  {
+   "term": "news today",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Sasquatch meets Psycho Mike: Mystery Wrestling likes to keep the audience guessing",
+     "url": "https://ca.finance.yahoo.com/news/sasquatch-meets-psycho-mike-mystery-090007779.html",
+     "source": "Yahoo! Finance Canada"
+    },
+    {
+     "title": "Gatineau’s Mystery Wrestling takes on the world",
+     "url": "https://www.thecanadianpressnews.ca/gatineau-s-mystery-wrestling-takes-on-the-world/video_9d9d8c29-c515-5859-84a8-804f4460bb32.html",
+     "source": "thecanadianpressnews.ca"
+    },
+    {
+     "title": "Gatineau’s Mystery Wrestling takes on the world",
+     "url": "https://ca.news.yahoo.com/gatineau-mystery-wrestling-takes-world-090005689.html",
+     "source": "Yahoo News Canada"
+    }
+   ]
+  },
+  {
+   "term": "football scores",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "NFL Week 16 picks: Upset and score predictions, matchup breakdowns for every game",
+     "url": "https://www.nfl.com/news/nfl-picks-week-16-2026-nfl-season",
+     "source": "NFL.com"
+    },
+    {
+     "title": "NFL Week 16 latest intel, buzz questions, news, fantasy tips: What we're hearing",
+     "url": "https://www.espn.com/nfl/story/_/id/50858076/week-16-buzz-predictions-coaching-graziano-fowler-2026",
+     "source": "ESPN"
+    },
+    {
+     "title": "Prisco's Week 16 NFL picks: Bears, Bills and Seahawks all win close games on Christmas",
+     "url": "https://www.cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
+     "source": "CBS Sports"
     }
    ]
   },
@@ -1123,9 +1151,9 @@
      "source": "The Globe and Mail"
     },
     {
-     "title": "Kevin Durant Gives Fan Game-Worn Nike Shoes After Brand Terminated Rockets' Star's Lifetime Contract",
-     "url": "https://bleacherreport.com/articles/25548650-kevin-durant-gives-fan-game-worn-nike-shoes-after-brand-terminated-rockets-stars-lifetime-contract",
-     "source": "Bleacher Report"
+     "title": "LeBron James says 'nothing is changing with Nike and me' after Kevin Durant fallout",
+     "url": "https://sports.yahoo.com/nba/breaking-news/article/lebron-james-says-nothing-is-changing-with-nike-and-me-after-kevin-durant-fallout-025320211.html",
+     "source": "Yahoo Sports"
     }
    ]
   },
