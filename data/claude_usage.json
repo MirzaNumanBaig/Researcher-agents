@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-26",
-   "time": "2026-11-26T02:54:29+00:00",
-   "batch": "2026-11-22 12:00",
-   "celebrity": "The Hunger Games: Sunrise on the Reaping",
-   "article": "2026-11-22-12-00-the-hunger-games-sunrise-on-the-reaping.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3818,
-   "cache_read_tokens": 120830,
-   "cache_write_tokens": 26838,
-   "turns": 7,
-   "seconds": 26,
-   "cost_usd": 0.1579
-  },
-  {
-   "date": "2026-11-26",
    "time": "2026-11-26T02:56:38+00:00",
    "batch": "2026-11-21 11:00",
    "celebrity": "The Hunger Games: Sunrise on the Reaping",
@@ -23999,6 +23983,22 @@
    "turns": 1,
    "seconds": 4,
    "cost_usd": 0.0112
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T19:39:23+00:00",
+   "batch": "2026-12-25 18:00",
+   "celebrity": "Dakota Johnson",
+   "article": "2026-12-25-18-00-dakota-johnson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 2,
+   "output_tokens": 292,
+   "cache_read_tokens": 38272,
+   "cache_write_tokens": 0,
+   "turns": 1,
+   "seconds": 3,
+   "cost_usd": 0.0088
   }
  ]
 }
