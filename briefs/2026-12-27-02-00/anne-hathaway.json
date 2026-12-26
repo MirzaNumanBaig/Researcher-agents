@@ -1,0 +1,49 @@
+{
+  "batch": "2026-12-27 02:00",
+  "celebrity": "Anne Hathaway",
+  "stories": [
+    {
+      "title": "Anne Hathaway",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kWDMzY3lVRkN4TDluZzZfeGpuMG5YTmVUUlFkb0U0bk5zSUxSYzhsZHRoYXFRRy1wQzk1NS1aNXNyLTVYNFFuR1E1ZlpsZms5bWVBaHVmWGN4RGJ4SGctMGh3?oc=5",
+      "published": "2026-12-26T09:37:56+00:00",
+      "outlets": [
+        {
+          "source": "IMDb",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kWDMzY3lVRkN4TDluZzZfeGpuMG5YTmVUUlFkb0U0bk5zSUxSYzhsZHRoYXFRRy1wQzk1NS1aNXNyLTVYNFFuR1E1ZlpsZms5bWVBaHVmWGN4RGJ4SGctMGh3?oc=5",
+          "article_url": "https://www.imdb.com/fr/media/rm1249946368/nm0004266",
+          "image": ""
+        }
+      ],
+      "image": "",
+      "image_source": ""
+    }
+  ],
+  "film_facts": [
+    {
+      "title": "Verity",
+      "release": "2026-10-01",
+      "director": [
+        "Michael Showalter"
+      ],
+      "cast": [
+        "Anne Hathaway",
+        "Josh Hartnett",
+        "Ismaël Cruz Córdova",
+        "Irina Dvorovenko"
+      ],
+      "budget_usd": 40000000,
+      "box_office_usd": 182000000,
+      "scope": "Mid-budget",
+      "verdict": "Hit",
+      "gross_vs_budget": 4.55,
+      "rotten_tomatoes": "31%",
+      "metacritic": "44/100 from 35 critics",
+      "critics_consensus": "Possessing all the ingredients for a guilty pleasure, Verity leans more towards guilty than pleasurable due to plot twists that are more deflating than intriguing.",
+      "critics_overview": "Ivan-Zadeh highlighted Johnson's return to the sensual thriller style associated with Fifty Shades of Grey, as well as Showalter's ability to balance the film's darker subject matter with a playful, self-aware tone. She also praised the performances and described the film as a \"wild and fun ride\", while criticizing its excessive twists and lengthy reveal.",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q131523413",
+        "wikipedia": "https://en.wikipedia.org/wiki/Verity_(film)"
+      }
+    }
+  ]
+}
