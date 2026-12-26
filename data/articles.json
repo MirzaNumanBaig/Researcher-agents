@@ -3,7 +3,7 @@
     "path": "articles/2026-12-26-09-00-hunter-schafer.md",
     "title": "Hunter Schafer and Kim Petras dance with Arca at new LA club",
     "description": "Hunter Schafer was photographed with Kim Petras and Arca at Studio in West Hollywood on 17 December, weeks after her Elle cover story.",
-    "status": "pending",
+    "status": "approved",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2026-12-26 09:00",
@@ -35,7 +35,7 @@
     "path": "articles/2026-12-26-09-00-margot-robbie.md",
     "title": "Margot Robbie Bond casting tip: an unverified rumour",
     "description": "An anonymous tip links Margot Robbie to the next James Bond film opposite Robert Pattinson. Neither she nor Amazon MGM has confirmed anything.",
-    "status": "pending",
+    "status": "rewrite",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2026-12-26 09:00",
@@ -43,7 +43,7 @@
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
-    "rewrite_note": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'The wording matters. \"Villain/female lead\" does not name a character, '. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
     "image": "",
     "categories": [
       "Celebrities",
@@ -70,6 +70,26 @@
       "TV & Dramas"
     ],
     "slug": "rance-howard-andy-griffith-show"
+  },
+  {
+    "path": "articles/2026-12-26-02-00-avengers-doomsday.md",
+    "title": "Avengers: Doomsday backlash: Russos call it a 'kids' movie'",
+    "description": "Joe and Anthony Russo say Marvel films are 'kids' movies', and fans point to Joe Russo's earlier 'most adult' claim about Avengers: Doomsday.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-26 02:00",
+    "celebrity": "Avengers: Doomsday",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'Marvel said Stewart appears as Charles Xavier in the film, and Marvel '. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Movies",
+      "News"
+    ],
+    "slug": "avengers-doomsday-backlash"
   },
   {
     "path": "articles/2026-12-25-21-00-chris-hemsworth.md",
