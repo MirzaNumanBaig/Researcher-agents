@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-26",
-   "time": "2026-11-26T10:57:34+00:00",
-   "batch": "2026-11-26 21:00",
-   "celebrity": "Nicole Kidman",
-   "article": "2026-11-26-21-00-nicole-kidman.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 14,
-   "output_tokens": 4606,
-   "cache_read_tokens": 213739,
-   "cache_write_tokens": 32397,
-   "turns": 11,
-   "seconds": 44,
-   "cost_usd": 0.21
-  },
-  {
-   "date": "2026-11-26",
    "time": "2026-11-26T10:58:41+00:00",
    "batch": "2026-11-26 21:00",
    "celebrity": "Other Mommy",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 25,
    "cost_usd": 0.1445
+  },
+  {
+   "date": "2026-12-26",
+   "time": "2026-12-26T16:02:35+00:00",
+   "batch": "2026-12-26 02:00",
+   "celebrity": "Daniel Craig",
+   "article": "2026-12-26-02-00-daniel-craig.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 989,
+   "cache_read_tokens": 81584,
+   "cache_write_tokens": 20907,
+   "turns": 3,
+   "seconds": 9,
+   "cost_usd": 0.1032
   }
  ]
 }
