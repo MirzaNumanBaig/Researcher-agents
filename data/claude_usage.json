@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-26",
-   "time": "2026-11-26T10:43:04+00:00",
-   "batch": "2026-11-26 21:00",
-   "celebrity": "Inde Navarrette",
-   "article": "2026-11-26-21-00-inde-navarrette.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 1454,
-   "cache_read_tokens": 204783,
-   "cache_write_tokens": 27783,
-   "turns": 9,
-   "seconds": 15,
-   "cost_usd": 0.1463
-  },
-  {
-   "date": "2026-11-26",
    "time": "2026-11-26T10:46:07+00:00",
    "batch": "2026-11-26 21:00",
    "celebrity": "Johnny Depp",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 25,
    "cost_usd": 0.1535
+  },
+  {
+   "date": "2026-12-26",
+   "time": "2026-12-26T13:09:44+00:00",
+   "batch": "2026-12-26 09:00",
+   "celebrity": "Hunter Schafer",
+   "article": "2026-12-26-09-00-hunter-schafer.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4772,
+   "cache_read_tokens": 53443,
+   "cache_write_tokens": 30457,
+   "turns": 2,
+   "seconds": 29,
+   "cost_usd": 0.177
   }
  ]
 }
