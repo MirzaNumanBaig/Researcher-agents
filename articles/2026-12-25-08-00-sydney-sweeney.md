@@ -5,7 +5,7 @@ seo_title: "Sydney Sweeney Novig ad: NY council grills 65M-view campaign"
 seo_description: "The Sydney Sweeney Novig ad drew 65 million Instagram views and tough questions at a New York council hearing. See what Novig said in reply."
 focus_keyword: "Sydney Sweeney Novig ad"
 permalink: "sydney-sweeney-novig-ad"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-25 08:00"
 celebrity: "Sydney Sweeney"
@@ -20,6 +20,10 @@ sources:
   - "https://www.yahoo.com/entertainment/celebrity/articles/sydney-sweeney-65-million-view-200000882.html"
   - "https://www.ibtimes.co.uk/sydney-sweeney-novig-adverts-gambling-scrutiny-1840190"
 outlets_n: 3
+wp_id: 5852
+wp_link: "https://moduscarry.com/?p=5852"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**
