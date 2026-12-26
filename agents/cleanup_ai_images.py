@@ -70,7 +70,10 @@ def main():
                     "url_to": r["redirect_to"], "header_code": 301}
             print(r["wp_id"], path, "->", r["redirect_to"])
             if a.apply:
-                print("  ", call("POST", base, body))
+                code, out = call("POST", base, body)
+                print("  ", code, out if code != 403 else "403 Access Denied (server firewall, not WordPress)")
+                if code >= 400:
+                    sys.exit(f"Redirect refused with HTTP {code}: stopping, nothing deleted")
         return
     if a.mode == "delete":
         done = 0
