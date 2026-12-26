@@ -1,6 +1,6 @@
 {
-  "batch": "2026-11-26 21:00",
-  "celebrity": "Amanda Seyfried",
+  "batch": "2026-11-27 06:00",
+  "celebrity": "Seth Rogen",
   "stories": [
     {
       "title": "You Can See Everything — How did Nathan Fielder do that? [2026 HIGHLIGHTS]",
@@ -332,29 +332,30 @@
   ],
   "film_facts": [
     {
-      "title": "You Can See Everything",
-      "release": "2026-09-06",
+      "title": "Babies",
+      "release": "2026-09-12",
       "director": [
-        "Lance Oppenheim",
-        "Nathan Fielder"
+        "Lauren Miller"
       ],
       "cast": [
-        "Amanda Seyfried",
-        "Nathan Fielder",
-        "Christopher Abbott"
+        "Anna Kendrick",
+        "Seth Rogen",
+        "Issa Rae",
+        "Dan Stevens",
+        "Zach Cherry"
       ],
-      "budget_usd": 7000000,
-      "box_office_usd": 137200000,
-      "scope": "Indie / low budget",
-      "verdict": "Hit",
-      "gross_vs_budget": 19.6,
-      "rotten_tomatoes": "96%",
-      "metacritic": "97/100 from 53 critics",
-      "critics_consensus": "Nathan Fielder's ironclad commitment to the bit is pushed to its limit in You Can See Everything, an inscrutable Rorschach test of Elizabeth Holmes's psyche that's as absorbing as it is haunting.",
-      "critics_overview": "PostTrak audiences gave the film a 98% positive score, with 91% rating it a \"definite recommend\". After it was released, You Can See Everything was briefly the highest-rated feature film in Letterboxd history.",
+      "budget_usd": null,
+      "box_office_usd": null,
+      "scope": "",
+      "verdict": "No figures yet",
+      "gross_vs_budget": null,
+      "rotten_tomatoes": "88%",
+      "metacritic": null,
+      "critics_consensus": null,
+      "critics_overview": null,
       "sources": {
-        "wikidata": "https://www.wikidata.org/wiki/Q141336617",
-        "wikipedia": "https://en.wikipedia.org/wiki/You_Can_See_Everything"
+        "wikidata": "https://www.wikidata.org/wiki/Q137380437",
+        "wikipedia": "https://en.wikipedia.org/wiki/Babies_(2026_film)"
       }
     }
   ]
