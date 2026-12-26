@@ -1,9 +1,9 @@
 [
   {
     "path": "articles/2026-12-26-09-00-hunter-schafer.md",
-    "title": "Hunter Schafer dances with Kim Petras and Arca in West Hollywood",
+    "title": "Hunter Schafer and Kim Petras dance with Arca at new LA club",
     "description": "Hunter Schafer was photographed with Kim Petras and Arca at Studio in West Hollywood on 17 December, weeks after her Elle cover story.",
-    "status": "rewrite",
+    "status": "pending",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2026-12-26 09:00",
@@ -11,7 +11,7 @@
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'The timeline, then, is short. The Elle story ran in October, the hotel'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "rewrite_note": "",
     "image": "",
     "categories": [
       "Celebrities",
@@ -30,6 +30,26 @@
     "image": "",
     "description": "",
     "categories": []
+  },
+  {
+    "path": "articles/2026-12-26-09-00-margot-robbie.md",
+    "title": "Margot Robbie Bond casting tip: an unverified rumour",
+    "description": "An anonymous tip links Margot Robbie to the next James Bond film opposite Robert Pattinson. Neither she nor Amazon MGM has confirmed anything.",
+    "status": "pending",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-26 09:00",
+    "celebrity": "Margot Robbie",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Movies"
+    ],
+    "slug": "margot-robbie-bond-casting"
   },
   {
     "path": "articles/2026-12-26-09-00-ron-howard.md",
