@@ -1,5 +1,25 @@
 [
   {
+    "path": "articles/2026-12-26-09-00-hunter-schafer.md",
+    "title": "Hunter Schafer dances with Kim Petras and Arca in West Hollywood",
+    "description": "Hunter Schafer was photographed with Kim Petras and Arca at Studio in West Hollywood on 17 December, weeks after her Elle cover story.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-26 09:00",
+    "celebrity": "Hunter Schafer",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'The timeline, then, is short. The Elle story ran in October, the hotel'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Music"
+    ],
+    "slug": "hunter-schafer-kim-petras"
+  },
+  {
     "path": "articles/2026-12-26-09-00-johnny-flynn.md",
     "title": "Johnny Flynn's Lucius Malfoy arrives early in HBO's Harry Potter",
     "status": "skipped",
@@ -10,6 +30,26 @@
     "image": "",
     "description": "",
     "categories": []
+  },
+  {
+    "path": "articles/2026-12-26-09-00-ron-howard.md",
+    "title": "Ron Howard's Father Rance Appeared in Four Andy Griffith Show Episodes",
+    "description": "Rance Howard played four different roles on The Andy Griffith Show and helped shape Ron Howard's Opie, according to TVLine.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-26 09:00",
+    "celebrity": "Ron Howard",
+    "wp_link": "https://moduscarry.com/rance-howard-andy-griffith-show/",
+    "wp_id": 5854,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-26-09-00-ron-howard-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "TV & Dramas"
+    ],
+    "slug": "rance-howard-andy-griffith-show"
   },
   {
     "path": "articles/2026-12-25-21-00-chris-hemsworth.md",
