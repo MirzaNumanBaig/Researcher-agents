@@ -30,6 +30,8 @@ def due(entry):
         return True  # Commons gave this person (almost) nothing and Openverse has not been searched yet
     if entry.get("status") == "ok":
         return False
+    if entry.get("yv") != commons_photos.YEAR_HUBS:
+        return True  # "no free photo" found before year folders ("Name by year") were read: search again now
     try:
         return (datetime.now(timezone.utc) - datetime.fromisoformat(entry["checked"])).days >= RECHECK_DAYS
     except (KeyError, ValueError):
@@ -85,6 +87,7 @@ def main(argv=None):
             print(f"throttled at {name}: {e}; the next run continues", flush=True)
             break
         entry["checked"] = datetime.now(timezone.utc).isoformat()
+        entry["yv"] = commons_photos.YEAR_HUBS
         sheet[name] = entry
         done += 1
         top = entry["photos"][0] if entry["photos"] else None

@@ -250,3 +250,23 @@ class ImageStepWithAiOff(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class YearHubTests(unittest.TestCase):
+    def test_by_year_folder_is_opened_one_level(self):
+        from unittest import mock
+        replies = {"Sydney Sweeney": ["Sydney Sweeney by year", "American Eagle"],
+                   "Sydney Sweeney by year": ["Sydney Sweeney in 2024", "Sydney Sweeney in 2026"]}
+
+        def fake(base, **kw):
+            names = replies.get(kw["cmtitle"].split(":", 1)[1], [])
+            return {"query": {"categorymembers": [{"title": "Category:" + n} for n in names]}}
+        with mock.patch.object(cp, "api", fake):
+            self.assertEqual(cp.sub_categories("Sydney Sweeney", "Sydney Sweeney"), ["Sydney Sweeney in 2026", "Sydney Sweeney in 2024"])
+
+    def test_no_free_photo_from_before_is_searched_again(self):
+        import character_sheet
+        old = {"status": "no_free_photo", "v": cp.VERSION, "ov": character_sheet.openverse_photos.VERSION, "photos": [{"source": "openverse"}] * 9,
+               "checked": "2026-12-22T11:44:44+00:00"}
+        self.assertTrue(character_sheet.due(old))
+        self.assertFalse(character_sheet.due({**old, "yv": cp.YEAR_HUBS}))
