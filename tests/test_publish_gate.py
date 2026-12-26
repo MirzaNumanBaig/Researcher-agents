@@ -125,9 +125,19 @@ class GateRules(unittest.TestCase):
         self.assertTrue(gate().can_publish(admits).ok)  # the Sources list does not count as content, a long body still passes
 
     def test_rule7_daily_cap(self):
-        site = FakeSite([wp_post(i, f"Unrelated headline number {i}", f"unrelated-{i}") for i in range(15)])
+        today = NOW.strftime("%Y-%m-%dT10:00:00")
+        site = FakeSite([{**wp_post(i, f"Unrelated headline number {i}", f"unrelated-{i}"), "date_gmt": today} for i in range(15)])
         d = gate(site).can_publish(post("Kylie Minogue open to a stadium tour", "kylie-stadium"))
         self.assertEqual((d.ok, d.rule, d.permanent), (False, 7, False), d.reason)
+
+    def test_rule7_counts_by_utc_day_not_the_sites_time_zone(self):
+        # Dec 26: last night's midnight-PKT post (19:11 UTC the day before) was counted, so the 5th slot of the day was refused
+        yesterday = (NOW - g.timedelta(days=1)).strftime("%Y-%m-%dT19:11:00")
+        today = NOW.strftime("%Y-%m-%dT10:00:00")
+        posts = [{**wp_post(1, "Last night's midnight slot post", "last-night"), "date_gmt": yesterday}]
+        posts += [{**wp_post(i, f"Unrelated headline number {i}", f"unrelated-{i}"), "date_gmt": today} for i in range(2, 6)]
+        d = gate(FakeSite(posts), daily_cap=5).can_publish(post("Kylie Minogue open to a stadium tour", "kylie-stadium"))
+        self.assertTrue(d.ok, d.reason)
 
     def test_rule0_fails_closed_when_the_site_is_down(self):
         d = gate(FakeSite(down=True)).can_publish(post("Kylie Minogue open to a stadium tour", "kylie-stadium"))
