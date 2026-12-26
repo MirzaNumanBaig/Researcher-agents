@@ -1,8 +1,9 @@
-# Publish report 2026-12-26 10:37 UTC
+# Publish report 2026-12-26 11:08 UTC
 
-Published 0, rejected 1.
+Published 1, rejected 1.
 
 ## Published
+- Sydney Sweeney's Novig ad questioned at New York council hearing (WordPress #5852)
 
 ## Rejected
-- Sydney Sweeney's Novig ad questioned at New York council hearing: rule 8, outside the posting slots [11, 13, 15, 17, 19] UTC (now 10:00 UTC); retried in the next slot
+- Johnny Flynn's Lucius Malfoy arrives early in HBO's Harry Potter: rule 9, 0 picture(s) in the body besides the featured image (minimum 1): no credited free photo or official embed found
