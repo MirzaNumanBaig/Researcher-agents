@@ -19,7 +19,7 @@ gap_items:
 sources:
   - "https://www.aol.com/articles/dakota-johnson-stuns-chic-coat-043012000.html"
   - "https://www.aol.co.uk/articles/dakota-johnson-stuns-chic-coat-043012000.html"
-outlets_n: 3
+outlets_n: 4
 image: "images/2026-12-25-18-00-dakota-johnson.webp"
 image_alt: "Dakota Johnson: Dakota Johnson on the Green Carpet at the 2025 Zurich Film Festival."
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_08.jpg\" rel=\"noopener\">Quejaytee</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Dakota_Johnson_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_08.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
@@ -28,9 +28,9 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-25-18-00-da
 wp_id: 5843
 wp_link: "https://moduscarry.com/dakota-johnson-verity/"
 wp_synced: publish
-update_pending: 0
-updates: 12
-updated_at: 2026-12-25T23:27:47Z
+update_pending: 1
+updates: 13
+updated_at: 2026-12-26T02:49:33Z
 embed_checked: 1
 
 
@@ -43,7 +43,7 @@ embed_checked: 1
 
 
 
-seo_synced: 1
+
 ---
 
 **Quick summary**
