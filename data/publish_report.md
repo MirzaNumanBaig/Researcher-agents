@@ -1,9 +1,9 @@
-# Publish report 2026-12-26 11:08 UTC
+# Publish report 2026-12-26 13:10 UTC
 
 Published 1, rejected 1.
 
 ## Published
-- Sydney Sweeney's Novig ad questioned at New York council hearing (WordPress #5852)
+- Ron Howard's Father Rance Appeared in Four Andy Griffith Show Episodes (WordPress #5854)
 
 ## Rejected
-- Johnny Flynn's Lucius Malfoy arrives early in HBO's Harry Potter: rule 9, 0 picture(s) in the body besides the featured image (minimum 1): no credited free photo or official embed found
+- Hunter Schafer dances with Kim Petras and Arca in West Hollywood: rule 6, a figure or quote has no source link in its paragraph: 'The timeline, then, is short. The Elle story ran in October, the hotel'

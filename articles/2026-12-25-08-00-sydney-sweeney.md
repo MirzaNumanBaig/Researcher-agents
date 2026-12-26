@@ -24,6 +24,7 @@ wp_id: 5852
 wp_link: "https://moduscarry.com/?p=5852"
 wp_synced: pending
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
