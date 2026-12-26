@@ -5,7 +5,7 @@ seo_title: "Hunter Schafer Kim Petras Night Out Goes Viral"
 seo_description: "Hunter Schafer Kim Petras and Arca danced at a new West Hollywood club on 17 December, and the photos went viral. See who else was there."
 focus_keyword: "Hunter Schafer Kim Petras"
 permalink: "hunter-schafer-kim-petras"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-12-26 09:00"
 celebrity: "Hunter Schafer"
@@ -19,6 +19,9 @@ sources:
   - "https://uinterview.com/news/hunter-schafer-parties-with-fellow-trans-stars-kim-petras-arca-at-hollywood-hotspot-after-opening-up-about-gender-affirming-bottom-surgery/"
   - "https://www.newsbreak.com/uinterview-314663526/5091209854410-hunter-schafer-parties-with-fellow-trans-stars-kim-petras-arca-at-hollywood-hotspot-after-opening-up-about-gender-affirming-bottom-surgery"
 outlets_n: 3
+image: "images/2026-12-26-09-00-hunter-schafer.webp"
+image_alt: "Hunter Schafer: Hunter Schafer at NYCC 2026 for Blade Runner 2099"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Hunter_Schafer_at_NYCC_for_Blade_Runner_2099.jpg\" rel=\"noopener\">Mandilea16</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Hunter_Schafer_at_NYCC_for_Blade_Runner_2099.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 ---
 
 **Quick summary**
@@ -35,6 +38,7 @@ Hunter Schafer and Kim Petras were joined by Arca on the dance floor at Studio, 
 [Kim Petras](https://en.wikipedia.org/wiki/Kim_Petras) is 34 and Arca is 37. The Euphoria star is 27. All three were photographed at the 150-person club, which sits inside a hotel run by [Ian Schrager](https://en.wikipedia.org/wiki/Ian_Schrager), the Studio 54 co-founder, [uInterview reported](https://uinterview.com/news/hunter-schafer-parties-with-fellow-trans-stars-kim-petras-arca-at-hollywood-hotspot-after-opening-up-about-gender-affirming-bottom-surgery/).
 
 <!-- photo: Hunter Schafer -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Hunter_Schafer-64870.jpg/1920px-Hunter_Schafer-64870.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Hunter Schafer" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Hunter Schafer. Photo: <a href="https://www.wikidata.org/wiki/Q640" rel="noopener">Harald Krichel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Hunter_Schafer-64870.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The images were taken by digital artist Sam Klegerman and posted to X on the Saturday. Fans called it "trans girl power", and one commenter labelled the trio the "trans holy trinity", per the [same report](https://uinterview.com/news/hunter-schafer-parties-with-fellow-trans-stars-kim-petras-arca-at-hollywood-hotspot-after-opening-up-about-gender-affirming-bottom-surgery/).
 
@@ -53,6 +57,7 @@ Arca is a Grammy-nominated producer whose album Kick I earned a nod for Best Dan
 Schafer first revealed her gender-affirming surgery in an Elle cover story in October, calling it "amazing", [uInterview reports](https://uinterview.com/news/hunter-schafer-parties-with-fellow-trans-stars-kim-petras-arca-at-hollywood-hotspot-after-opening-up-about-gender-affirming-bottom-surgery/). She has described the recovery as "gnarly" but the procedure as a "major life improvement", and said she only wishes she had done it sooner.
 
 <!-- photo: Hunter Schafer -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Hunter_Schafer-64930.jpg/1920px-Hunter_Schafer-64930.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Hunter Schafer" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Hunter Schafer. Photo: <a href="https://www.wikidata.org/wiki/Q640" rel="noopener">Harald Krichel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Hunter_Schafer-64930.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 Petras has backed her publicly. The "Unholy" singer called it "so brave of her to speak on this", adding that Schafer's openness exposes "the gross ways in which trans women get fetishized", according to the [same outlet](https://uinterview.com/news/hunter-schafer-parties-with-fellow-trans-stars-kim-petras-arca-at-hollywood-hotspot-after-opening-up-about-gender-affirming-bottom-surgery/).
 

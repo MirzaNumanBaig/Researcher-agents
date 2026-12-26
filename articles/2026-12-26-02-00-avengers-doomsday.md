@@ -5,7 +5,7 @@ seo_title: "Avengers Doomsday backlash: Russos' 'kids' movie' remark"
 seo_description: "The Avengers Doomsday backlash grows after the Russos call Marvel films kids' movies. See what they said, the numbers and who is missing."
 focus_keyword: "Avengers Doomsday backlash"
 permalink: "avengers-doomsday-backlash"
-status: pending
+status: rewrite
 wp_status: publish
 batch: "2026-12-26 02:00"
 celebrity: "Avengers: Doomsday"
@@ -24,6 +24,7 @@ sources:
   - "https://abcnews.com/GMA/Culture/hollywood-mourns-patrick-stewart-after-death-86/story?id=137685272"
   - "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
 outlets_n: 4
+rewrite_note: "The publisher refused this article: a figure or quote has no source link in its paragraph: 'Marvel said Stewart appears as Charles Xavier in the film, and Marvel '. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states."
 ---
 
 **Quick summary**
@@ -42,6 +43,7 @@ In the interview published on 23 December, [Joe Russo said](https://www.indy100.
 Then came the contrast. In a Vanity Fair interview published on 14 December, the day of the world premiere, he described the film as ["far and away the most intense Marvel film"](https://www.indy100.com/showbiz/avengers-doomsday-kids-movies) and "far and away the most adult". Indy100 says that conversation took place in mid-October.
 
 <!-- photo: Chris Hemsworth -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/8/86/Chris_Hemsworth_-_Crime_101.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Chris Hemsworth" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Hemsworth. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 [Euronews](https://www.euronews.com/2026/12/25/avengers-doomsday-backlash-directors-defend-kids-movies-making-marvel-fans-angry) was blunter, calling the "kids' movies" argument poor and noting that the brothers' earlier Captain America and Avengers films dealt with brainwashing, killings and half the universe disappearing. Its own review called the film "slop". It also reported that a post-credits scene was added to all screenings this week after an outcry about it being offered only in some.
 
@@ -62,6 +64,7 @@ The cast is huge, yet [Business Upturn](https://businessupturn.com/entertainment
 [Jeremy Renner](https://en.wikipedia.org/wiki/Jeremy_Renner) said at Comic Con Liverpool that Marvel never contacted him, and [Natalie Portman](https://en.wikipedia.org/wiki/Natalie_Portman) confirmed in a December television interview that she is not in the film. Several original X-Men are also out, including [Halle Berry](https://en.wikipedia.org/wiki/Halle_Berry), [Famke Janssen](https://en.wikipedia.org/wiki/Famke_Janssen), [Anna Paquin](https://en.wikipedia.org/wiki/Anna_Paquin) and [Shawn Ashmore](https://en.wikipedia.org/wiki/Shawn_Ashmore). [Chris Pratt](https://en.wikipedia.org/wiki/Chris_Pratt) and [Evangeline Lilly](https://en.wikipedia.org/wiki/Evangeline_Lilly) are not in the announced lineup either, according to Business Upturn, which says Marvel has not explained most of these exclusions.
 
 <!-- photo: Chris Hemsworth -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/5340/7400860530_fa58324517_b.jpg" alt="Chris Hemsworth" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Hemsworth. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/7400860530" rel="noopener">Openverse</a></figcaption></figure>
 
 For the stars who are there, our earlier coverage of [Chris Hemsworth as Thor stepping up as Avengers leader](https://moduscarry.com/chris-hemsworth-thor-doomsday-2/) covers his role, and more is in our [Movies](https://moduscarry.com/category/movies/) section.
 
