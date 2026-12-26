@@ -1,9 +1,9 @@
-# Publish report 2026-12-26 17:10 UTC
+# Publish report 2026-12-26 19:08 UTC
 
-Published 1, rejected 1.
+Published 0, rejected 2.
 
 ## Published
-- Margot Robbie Bond role tip: unverified, no studio comment (WordPress #5858)
 
 ## Rejected
-- Jason Statham: Beekeeper 2 on 15 January, Dogfight at Netflix: rule 8, the 17:00 UTC slot already has its post; retried in the next slot
+- Russell Brand's company faces strike-off over missed filing: rule 6, 1 independent source(s) (minimum 2)
+- Jason Statham: Beekeeper 2 on 15 January, Dogfight at Netflix: rule 7, 5 posts already created today (cap 5)
