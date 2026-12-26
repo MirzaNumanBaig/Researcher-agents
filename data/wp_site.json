@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1813,
+      "count": 1814,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -45,7 +45,7 @@
     {
       "id": 29,
       "name": "Movies",
-      "count": 1083,
+      "count": 1084,
       "link": "https://moduscarry.com/category/movies/"
     },
     {
@@ -101,25 +101,25 @@
     {
       "id": 274,
       "name": "Fashion",
-      "count": 159,
+      "count": 160,
       "link": "https://moduscarry.com/tag/fashion/"
     },
     {
       "id": 383,
       "name": "Robert Pattinson",
-      "count": 156,
+      "count": 157,
       "link": "https://moduscarry.com/tag/robert-pattinson/"
     },
     {
       "id": 108,
       "name": "James Bond",
-      "count": 147,
+      "count": 148,
       "link": "https://moduscarry.com/tag/james-bond/"
     },
     {
       "id": 111,
       "name": "Denis Villeneuve",
-      "count": 123,
+      "count": 124,
       "link": "https://moduscarry.com/tag/denis-villeneuve/"
     },
     {
@@ -299,7 +299,7 @@
     {
       "id": 81,
       "name": "Margot Robbie",
-      "count": 49,
+      "count": 50,
       "link": "https://moduscarry.com/tag/margot-robbie/"
     },
     {
@@ -694,6 +694,21 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Margot Robbie Bond role tip: unverified, no studio comment",
+      "link": "https://moduscarry.com/margot-robbie-bond-casting/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        111,
+        274,
+        108,
+        81,
+        383
+      ]
+    },
     {
       "title": "Hunter Schafer and Kim Petras dance with Arca at new LA club",
       "link": "https://moduscarry.com/hunter-schafer-kim-petras/",
@@ -1943,17 +1958,6 @@
       ],
       "tags": [
         1069
-      ]
-    },
-    {
-      "title": "Laura Gallacher Rejects Claim She Is Russell Brand’s Mouthpiece",
-      "link": "https://moduscarry.com/laura-gallacher-mouthpiece/",
-      "categories": [
-        31,
-        27
-      ],
-      "tags": [
-        441
       ]
     }
   ]
