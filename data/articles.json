@@ -1,5 +1,25 @@
 [
   {
+    "path": "articles/2026-12-27-02-00-rebel-wilson.md",
+    "title": "Rebel Wilson shares first Christmas photo as a mother of two",
+    "description": "Rebel Wilson posted a red tartan Christmas photo with Ramona Agruma and daughters Royce and Rose, joking about Mariah Carey's royalties.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-27 02:00",
+    "celebrity": "Rebel Wilson",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'DeGeneres kept the message short: \"Merry Christmas.\" The outlets say t'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Actors"
+    ],
+    "slug": "rebel-wilson-christmas-photo"
+  },
+  {
     "path": "articles/2026-12-26-09-00-hunter-schafer.md",
     "title": "Hunter Schafer and Kim Petras dance with Arca at new LA club",
     "description": "Hunter Schafer was photographed with Kim Petras and Arca at Studio in West Hollywood on 17 December, weeks after her Elle cover story.",
@@ -85,23 +105,15 @@
   },
   {
     "path": "articles/2026-12-26-02-00-daniel-craig.md",
-    "title": "Daniel Craig Bond films: the best order to watch them",
-    "description": "A viewing guide to the Daniel Craig Bond films, from Casino Royale to No Time To Die, and why the order matters for 007's story.",
-    "status": "rewrite",
-    "wp_status": "publish",
-    "wp_synced": "",
+    "title": "Daniel Craig",
+    "status": "skipped",
+    "wp_status": "draft",
     "batch": "2026-12-26 02:00",
     "celebrity": "Daniel Craig",
-    "wp_link": "",
-    "wp_id": null,
-    "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: 1 independent source(s) (minimum 2). Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "skip_reason": "Only one source (an old Yahoo viewing guide), no brief stories or link menu supplied; cannot meet the 2-independent-source minimum or the freshness rule without inventing facts",
     "image": "",
-    "categories": [
-      "Movies",
-      "Actors"
-    ],
-    "slug": "daniel-craig-bond-films-order"
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-12-25-21-00-chris-hemsworth.md",
