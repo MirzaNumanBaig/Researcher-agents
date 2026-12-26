@@ -1,8 +1,8 @@
-# Publish report 2026-12-25 23:28 UTC
+# Publish report 2026-12-26 01:17 UTC
 
 Published 0, rejected 1.
 
 ## Published
 
 ## Rejected
-- Sydney Sweeney's Novig ad questioned at New York council hearing: rule 0, could not read the site or the log (URLError: <urlopen error [Errno 101] Network is unreachable>); nothing published
+- Sydney Sweeney's Novig ad questioned at New York council hearing: rule 8, outside the posting slots [11, 13, 15, 17, 19] UTC (now 1:00 UTC); retried in the next slot
