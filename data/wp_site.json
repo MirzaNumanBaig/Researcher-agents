@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1811,
+      "count": 1812,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -69,7 +69,7 @@
     {
       "id": 28,
       "name": "TV & Dramas",
-      "count": 342,
+      "count": 343,
       "link": "https://moduscarry.com/category/tv-dramas/"
     },
     {
@@ -657,6 +657,12 @@
       "link": "https://moduscarry.com/tag/renate-reinsve/"
     },
     {
+      "id": 246,
+      "name": "Family Ties",
+      "count": 12,
+      "link": "https://moduscarry.com/tag/family-ties/"
+    },
+    {
       "id": 361,
       "name": "Olivia Colman",
       "count": 12,
@@ -675,12 +681,6 @@
       "link": "https://moduscarry.com/tag/carrie-anne-moss/"
     },
     {
-      "id": 246,
-      "name": "Family Ties",
-      "count": 11,
-      "link": "https://moduscarry.com/tag/family-ties/"
-    },
-    {
       "id": 280,
       "name": "Denzel Washington",
       "count": 11,
@@ -694,6 +694,18 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Ron Howard’s Father Rance Appeared in Four Andy Griffith Show Episodes",
+      "link": "https://moduscarry.com/rance-howard-andy-griffith-show/",
+      "categories": [
+        31,
+        28
+      ],
+      "tags": [
+        246,
+        160
+      ]
+    },
     {
       "title": "Michelle Yeoh joins The Wandering Earth 3 in new teaser",
       "link": "https://moduscarry.com/michelle-yeoh-wandering-earth-3/",
@@ -1942,21 +1954,6 @@
         111,
         108,
         383
-      ]
-    },
-    {
-      "title": "Only 1 of the 20 Highest Paid Actors 2025 Cracked US$48 Million, and the Name Above Tom Cruise Will Make You Look Twice",
-      "link": "https://moduscarry.com/highest-paid-actors-2025/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        658,
-        362,
-        280,
-        500,
-        810
       ]
     }
   ]
