@@ -5,7 +5,7 @@ seo_title: "Hunter Schafer Kim Petras Night Out Goes Viral"
 seo_description: "Hunter Schafer Kim Petras and Arca danced at a new West Hollywood club on 17 December, and the photos went viral. See who else was there."
 focus_keyword: "Hunter Schafer Kim Petras"
 permalink: "hunter-schafer-kim-petras"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-26 09:00"
 celebrity: "Hunter Schafer"
@@ -22,6 +22,12 @@ outlets_n: 3
 image: "images/2026-12-26-09-00-hunter-schafer.webp"
 image_alt: "Hunter Schafer: Hunter Schafer at NYCC 2026 for Blade Runner 2099"
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Hunter_Schafer_at_NYCC_for_Blade_Runner_2099.jpg\" rel=\"noopener\">Mandilea16</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Hunter_Schafer_at_NYCC_for_Blade_Runner_2099.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 5855
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-26-09-00-hunter-schafer-768x432.webp"
+wp_id: 5856
+wp_link: "https://moduscarry.com/hunter-schafer-kim-petras/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
