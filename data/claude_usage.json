@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-26",
-   "time": "2026-11-26T20:10:50+00:00",
-   "batch": "2026-11-27 06:00",
-   "celebrity": "Cate Blanchett",
-   "article": "2026-11-27-06-00-cate-blanchett.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3681,
-   "cache_read_tokens": 125086,
-   "cache_write_tokens": 29317,
-   "turns": 7,
-   "seconds": 24,
-   "cost_usd": 0.1667
-  },
-  {
-   "date": "2026-11-26",
    "time": "2026-11-26T20:14:53+00:00",
    "batch": "2026-11-27 06:00",
    "celebrity": "Chris Hemsworth",
@@ -23999,6 +23983,22 @@
    "turns": 1,
    "seconds": 5,
    "cost_usd": 0.0298
+  },
+  {
+   "date": "2026-12-27",
+   "time": "2026-12-27T14:17:36+00:00",
+   "batch": "2026-12-27 06:00",
+   "celebrity": "Callum Turner",
+   "article": "2026-12-27-06-00-callum-turner.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4853,
+   "cache_read_tokens": 47826,
+   "cache_write_tokens": 25137,
+   "turns": 2,
+   "seconds": 26,
+   "cost_usd": 0.1555
   }
  ]
 }
