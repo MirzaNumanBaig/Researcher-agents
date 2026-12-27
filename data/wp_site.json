@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1814,
+      "count": 1815,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -63,7 +63,7 @@
     {
       "id": 27,
       "name": "News",
-      "count": 135,
+      "count": 136,
       "link": "https://moduscarry.com/category/news/"
     },
     {
@@ -459,6 +459,12 @@
       "link": "https://moduscarry.com/tag/martin-short/"
     },
     {
+      "id": 466,
+      "name": "Druski",
+      "count": 27,
+      "link": "https://moduscarry.com/tag/druski/"
+    },
+    {
       "id": 472,
       "name": "James Blunt",
       "count": 27,
@@ -469,12 +475,6 @@
       "name": "Jim Carrey",
       "count": 26,
       "link": "https://moduscarry.com/tag/jim-carrey/"
-    },
-    {
-      "id": 466,
-      "name": "Druski",
-      "count": 26,
-      "link": "https://moduscarry.com/tag/druski/"
     },
     {
       "id": 519,
@@ -615,6 +615,12 @@
       "link": "https://moduscarry.com/tag/wrexham/"
     },
     {
+      "id": 548,
+      "name": "Jason Sudeikis",
+      "count": 15,
+      "link": "https://moduscarry.com/tag/jason-sudeikis/"
+    },
+    {
       "id": 130,
       "name": "Troye Sivan",
       "count": 14,
@@ -631,12 +637,6 @@
       "name": "Taboo",
       "count": 14,
       "link": "https://moduscarry.com/tag/taboo/"
-    },
-    {
-      "id": 548,
-      "name": "Jason Sudeikis",
-      "count": 14,
-      "link": "https://moduscarry.com/tag/jason-sudeikis/"
     },
     {
       "id": 167,
@@ -694,6 +694,18 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Druski Coulda Been Records: The Rock’s Blunt Moment Goes Viral",
+      "link": "https://moduscarry.com/druski-coulda-been-records/",
+      "categories": [
+        31,
+        27
+      ],
+      "tags": [
+        466,
+        548
+      ]
+    },
     {
       "title": "Jason Statham: Beekeeper 2 on 15 January, Dogfight at Netflix",
       "link": "https://moduscarry.com/jason-statham-beekeeper-2/",
@@ -1944,20 +1956,6 @@
         196,
         518,
         1035
-      ]
-    },
-    {
-      "title": "13 Highest Paid Actors in Commercials in 2026 and the Dior Deal You Never Knew Broke a Record",
-      "link": "https://moduscarry.com/highest-paid-actors-in-commercials/",
-      "categories": [
-        31
-      ],
-      "tags": [
-        658,
-        478,
-        349,
-        53,
-        383
       ]
     }
   ]
