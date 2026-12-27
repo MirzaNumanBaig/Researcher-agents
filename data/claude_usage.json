@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-26",
-   "time": "2026-11-26T20:08:24+00:00",
-   "batch": "2026-11-27 06:00",
-   "celebrity": "Callum Turner",
-   "article": "2026-11-27-06-00-callum-turner.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 1891,
-   "cache_read_tokens": 197613,
-   "cache_write_tokens": 25073,
-   "turns": 9,
-   "seconds": 17,
-   "cost_usd": 0.1391
-  },
-  {
-   "date": "2026-11-26",
    "time": "2026-11-26T20:10:50+00:00",
    "batch": "2026-11-27 06:00",
    "celebrity": "Cate Blanchett",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 28,
    "cost_usd": 0.1946
+  },
+  {
+   "date": "2026-12-27",
+   "time": "2026-12-27T14:16:37+00:00",
+   "batch": "2026-12-27 06:00",
+   "celebrity": "Druski",
+   "article": "2026-12-27-06-00-druski.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 2,
+   "output_tokens": 545,
+   "cache_read_tokens": 41120,
+   "cache_write_tokens": 4386,
+   "turns": 1,
+   "seconds": 5,
+   "cost_usd": 0.0298
   }
  ]
 }
