@@ -55,12 +55,40 @@
         {
           "source": "Yahoo Lifestyle Canada",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJT2o4T2VFa21OemlVLVkwM3dyVTBwd1VBaVFRTVk4a2RndjN3MHN2cFRfZHpKdEY0OEpGQUVaUnUxTlBSUERza2M5UUJkMndLMEUwZ0FUNlVzUVNTaXg4RHpLNmV3RWhPYjNvMmJvcVBHTTc4MkVfbExEckxIaE0?oc=5",
-          "article_url": "",
-          "image": ""
+          "article_url": "https://ca.style.yahoo.com/chris-hemsworth-stays-calm-while-153619877.html",
+          "image": "https://s.yimg.com/lo/mysterio/api/7fb9dd968224c2015164dc365eff9db5112d1a55a96528e7ff15f7dc34ca4f7d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fok_magazine_ca_677%2F05317ff1c4ba6e5ea04db6e41a33a9f9.png"
         }
       ],
-      "image": "",
-      "image_source": ""
+      "image": "https://s.yimg.com/lo/mysterio/api/7fb9dd968224c2015164dc365eff9db5112d1a55a96528e7ff15f7dc34ca4f7d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fok_magazine_ca_677%2F05317ff1c4ba6e5ea04db6e41a33a9f9.png",
+      "image_source": "https://ca.style.yahoo.com/chris-hemsworth-stays-calm-while-153619877.html"
+    }
+  ],
+  "film_facts": [
+    {
+      "title": "Avengers: Doomsday",
+      "release": "2026-12-14",
+      "director": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "cast": [
+        "Chris Hemsworth",
+        "Sebastian Stan",
+        "Paul Rudd"
+      ],
+      "budget_usd": 400000000,
+      "box_office_usd": 1080000000,
+      "scope": "Blockbuster",
+      "verdict": "Too early",
+      "gross_vs_budget": 2.7,
+      "rotten_tomatoes": "39%",
+      "metacritic": "38/100 from 58 critics",
+      "critics_consensus": "While Robert Downey Jr. cuts a fittingly menacing figure as Doctor Doom, this apocalyptic Avengers entry buckles under the weight of trying to reassemble an MCU that's become too cluttered for its own good.",
+      "critics_overview": "It was the top film in all territories, with 28 having the highest opening weekend ever and 17 more having the second-highest opening weekend ever. Several other territories had the second-highest opening day ever.",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q113244839",
+        "wikipedia": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+      }
     }
   ]
 }
