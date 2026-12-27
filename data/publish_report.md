@@ -1,11 +1,9 @@
-# Publish report 2026-12-27 15:18 UTC
+# Publish report 2026-12-27 17:19 UTC
 
-Published 1, rejected 3.
+Published 0, rejected 2.
 
 ## Published
-- Mckenna Grace and Mason Thames: breakup rumours unconfirmed (WordPress #5866)
 
 ## Rejected
-- Daniel Craig's Layer Cake lands on Tubi free from 1 January: rule 6, a figure or quote has no source link in its paragraph: 'In his Entertainment Tonight interview, Vaughn said he never pitched t'
-- Jacob Elordi's name iced on Kris Jenner's gingerbread house: rule 6, a figure or quote has no source link in its paragraph: '- Kris's late mother Mary Jo "MJ" Shannon, who died aged 91 in July, h'
-- Michael Johnston gets starstruck beside Brendan Fraser on Mummy set: rule 6, 1 independent source(s) (minimum 2)
+- Vince Vaughn explains why no Daniel Craig Wedding Crashers sequel: rule 6, 1 independent source(s) (minimum 2)
+- Jamie Dornan told Robert Pattinson he should have played Christian Grey: rule 6, a figure or quote has no source link in its paragraph: 'Looking back 13 years on, he said, he was "a bit bamboozled by it".'

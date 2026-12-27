@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Christian Grey: Dornan's Dinner Dig"
 seo_description: "Jamie Dornan says he asked Robert Pattinson why he didn't play Christian Grey instead. Here's what he said and what Pattinson has next."
 focus_keyword: "Robert Pattinson Christian Grey"
 permalink: "robert-pattinson-christian-grey"
-status: pending
+status: rewrite
 wp_status: publish
 batch: "2026-12-27 09:00"
 celebrity: "Robert Pattinson"
@@ -24,6 +24,10 @@ sources:
   - "https://en.wikipedia.org/wiki/Dune:_Part_Three"
   - "https://en.wikipedia.org/wiki/Primetime_(film)"
 outlets_n: 3
+image: "images/2026-12-27-09-00-robert-pattinson.webp"
+image_alt: "Robert Pattinson: Robert Pattinson attends the \"Primetime\" Screening during the 83rd Venice International Film Festival at Sala Grande on September 05, 2026 in Venice, Italy"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival.jpg\" rel=\"noopener\">Colleen Sturtevant</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+rewrite_note: "The publisher refused this article: a figure or quote has no source link in its paragraph: 'Looking back 13 years on, he said, he was \"a bit bamboozled by it\".'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states."
 ---
 
 **Quick summary**
@@ -42,6 +46,7 @@ Speaking on the show My Life in Movies, Dornan recalled the meal after wrapping 
 Then came the joke. Dornan said it was "worth sparing a thought for Rob at the moment, who's obviously struggling in his career", a gag aimed at Pattinson's recent casting as [James Bond](https://en.wikipedia.org/wiki/James_Bond), as [PinkNews](https://www.thepinknews.com/2026/12/27/jamie-dornan-robert-pattinson-2026/) points out.
 
 <!-- photo: Robert Pattinson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/Robert_Pattinson_Venice_Film_Festival_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Robert Pattinson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Robert Pattinson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Colleen_Sturtevant" rel="noopener">Colleen Sturtevant</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival_(cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## Why Pattinson and Christian Grey are linked
 
