@@ -46,21 +46,35 @@
       ],
       "image": "https://pimg.mk.co.kr/news/cms/202611/27/news-p.v1.20261127.d743cbc7b61a454bab4068abd5138f00_R.jpg",
       "image_source": "https://www.mk.co.kr/en/hot-issues/12220164"
-    },
+    }
+  ],
+  "film_facts": [
     {
-      "title": "Florence Pugh gets ahead in race to be Robert Pattinson's Bond girl",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOGRqTHhrYTRGbGZWLXVKc0U3RHFsWUN2MWhYNTJxc0U3bFMzRHVzbjZEZENXN2JlSG4xMzEtRWJCenRsUkFOLXFFQm5wR21RSmFrekpaN0hJSWhHelZlR2pCalZ0ZUZISWd4TVVJVmdEd2Y3SllkZTFkN3dSZHd6VWZlcEN0azhrRDZQMkxkbU9OZVJ3djhCR0NIMDZzVWlf?oc=5",
-      "published": "2026-11-26T22:30:00+00:00",
-      "outlets": [
-        {
-          "source": "Geo News",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOGRqTHhrYTRGbGZWLXVKc0U3RHFsWUN2MWhYNTJxc0U3bFMzRHVzbjZEZENXN2JlSG4xMzEtRWJCenRsUkFOLXFFQm5wR21RSmFrekpaN0hJSWhHelZlR2pCalZ0ZUZISWd4TVVJVmdEd2Y3SllkZTFkN3dSZHd6VWZlcEN0azhrRDZQMkxkbU9OZVJ3djhCR0NIMDZzVWlf?oc=5",
-          "article_url": "https://www.geo.tv/latest/692803-florence-pugh-gets-ahead-in-race-to-be-robert-pattinsons-bond-girl",
-          "image": "https://www.geo.tv/assets/uploads/updates/2026-11-27/692803_032816_updates.jpg"
-        }
+      "title": "Dune: Part Three",
+      "release": "2026-12-02",
+      "director": [
+        "Denis Villeneuve"
       ],
-      "image": "https://www.geo.tv/assets/uploads/updates/2026-11-27/692803_032816_updates.jpg",
-      "image_source": "https://www.geo.tv/latest/692803-florence-pugh-gets-ahead-in-race-to-be-robert-pattinsons-bond-girl"
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Jason Momoa",
+        "Robert Pattinson",
+        "Anya Taylor-Joy"
+      ],
+      "budget_usd": 250000000,
+      "box_office_usd": 203700000,
+      "scope": "Blockbuster",
+      "verdict": "Weak",
+      "gross_vs_budget": 0.81,
+      "rotten_tomatoes": "78%",
+      "metacritic": "67/100 from 60 critics",
+      "critics_consensus": "A sobering spectacle that cuts like a crysknife, Dune: Part Three follows through on Frank Herbert's subversion of the hero's journey with a contemplative conclusion that still makes room for awe-inspiring set pieces.",
+      "critics_overview": "On December 16, 2026, its opening day in France, it sold 225,874 seats (including 95,592 seats in previews) on 750 screens throughout the country. This was Denis Villeneuve's best Paris opening (to date) on initial screenings (4,960 admissions over 32 film prints).",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q124714245",
+        "wikipedia": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+      }
     }
   ]
 }
