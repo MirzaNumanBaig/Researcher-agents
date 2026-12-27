@@ -1,9 +1,9 @@
-# Publish report 2026-12-27 13:10 UTC
+# Publish report 2026-12-27 13:47 UTC
 
-Published 1, rejected 1.
+Published 0, rejected 2.
 
 ## Published
-- Druski Coulda Been Records: The Rock's Blunt Moment Goes Viral (WordPress #5862)
 
 ## Rejected
-- Elizabeth Debicki on the Fincher Email and Slapping Brad Pitt: rule 4, already published as 'Elizabeth Debicki Steals Cliff Booth, Says Review' (WordPress #4706): same focus keyword 'elizabeth debicki cliff booth'
+- Callum Turner and Dua Lipa Share First Married Christmas in Ireland: rule 6, a figure or quote has no source link in its paragraph: 'Her caption read: "Happy Holidays everyone!! Soaking up the magic and '
+- Johnny Depp's Ebenezer Beat Robert Eggers' Christmas Carol: rule 4, already published as 'Johnny Depp's Ebenezer: Scrooge Film Doubles Its Budget' (WordPress #3934): same focus keyword 'johnny depp ebenezer'
