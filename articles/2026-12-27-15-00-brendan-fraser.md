@@ -1,11 +1,11 @@
 ---
-title: "Michael Johnston calls Brendan Fraser Mummy sequel a dream"
-description: "Obsession actor Michael Johnston says joining Brendan Fraser in The Mummy: Book of the Dead is a dream come true. The film opens on 15 October 2027."
+title: "Michael Johnston gets starstruck beside Brendan Fraser on Mummy set"
+description: "New cast member Michael Johnston says he forgets his lines around Brendan Fraser on The Mummy: Book of the Dead, due 15 October 2027."
 seo_title: "Brendan Fraser Mummy sequel: Johnston's starstruck slip"
 seo_description: "The Brendan Fraser Mummy sequel has a new cast member who keeps forgetting his lines on set. Here's what Michael Johnston said and when it opens."
 focus_keyword: "Brendan Fraser Mummy sequel"
 permalink: "brendan-fraser-mummy-sequel"
-status: rewrite
+status: pending
 wp_status: publish
 batch: "2026-12-27 15:00"
 celebrity: "Brendan Fraser"
@@ -13,76 +13,71 @@ categories: ["Movies", "Actors"]
 tags: ["Brendan Fraser"]
 image_prompt: "An empty vintage cinema at night, a golden desert sand dune glowing on the screen, dust drifting in the projector beam"
 gap_items:
-  - "Timeline: The Mummy in 1999, The Mummy Returns in 2001, Tomb of the Dragon Emperor in 2008, new film announced by Universal in October | https://www.thenews.com.pk/amp/1429262-michael-johnston-drops-exciting-update-on-brendan-frasers-new-mummy-film"
-  - "What happens next: The Mummy: Book of the Dead opens on 15 October 2027 | https://www.thenews.com.pk/amp/1429262-michael-johnston-drops-exciting-update-on-brendan-frasers-new-mummy-film"
-  - "Johnston's own words on watching the films as a child and forgetting lines on set | https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/"
+  - "Timeline: The Mummy in 1999, The Mummy Returns in 2001, Tomb of the Dragon Emperor in 2008, new film announced by Universal in October | https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/"
+  - "What happens next: The Mummy: Book of the Dead opens on 15 October 2027 | https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/"
+  - "Johnston's own account of watching the films as a child and losing his lines on set | https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/"
 sources:
-  - "https://www.thenews.com.pk/amp/1429262-michael-johnston-drops-exciting-update-on-brendan-frasers-new-mummy-film"
   - "https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/"
 outlets_n: 4
-image: "images/2026-12-27-15-00-brendan-fraser.webp"
-image_alt: "Brendan Fraser: Fraser at the Montclair Film Festival to promote new film \"Rental Family\""
-image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Brendan_Fraser_MFF_2025.jpg\" rel=\"noopener\">Montclair Film</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Brendan_Fraser_MFF_2025.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
-rewrite_note: "The publisher refused this article: a figure or quote has no source link in its paragraph: '- He spoke to People at the Golden Globes' Golden Eve event, as report'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states."
 ---
 
 **Quick summary**
 
-- [Michael Johnston](https://en.wikipedia.org/wiki/Michael_Johnston_(actor)) says working with Brendan Fraser on The Mummy: Book of the Dead is a "dream come true", [according to The News International](https://www.thenews.com.pk/amp/1429262-michael-johnston-drops-exciting-update-on-brendan-frasers-new-mummy-film).
-- He spoke to People at the Golden Globes' Golden Eve event, as reported on 27 December 2026.
-- His role has not been disclosed, and he gave no plot details.
-- The film is [scheduled for 15 October 2027](https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/).
+- [Michael Johnston](https://en.wikipedia.org/wiki/Michael_Johnston_(actor)) says joining Brendan Fraser in The Mummy: Book of the Dead is a dream, [according to Minute Mirror](https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/).
+- He admits he sometimes forgets his lines because he is starstruck working with Fraser, [Minute Mirror reported](https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/) on 27 December 2026.
+- His character has not been revealed, and no plot details were given.
+- The film is [expected in theatres on 15 October 2027](https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/).
 
-The newest face in the Brendan Fraser Mummy sequel says he is so starstruck on set that he sometimes forgets his lines. [Michael Johnston](https://en.wikipedia.org/wiki/Michael_Johnston_(actor)), known for the film Obsession, told People that joining [Brendan Fraser](https://en.wikipedia.org/wiki/Brendan_Fraser) and the returning original cast in The Mummy: Book of the Dead feels unreal, [The News International reported](https://www.thenews.com.pk/amp/1429262-michael-johnston-drops-exciting-update-on-brendan-frasers-new-mummy-film).
+The newest face in the Brendan Fraser Mummy sequel says he gets so distracted by his co-stars that he loses track of his own dialogue. [Michael Johnston](https://en.wikipedia.org/wiki/Michael_Johnston_(actor)), known for the film Obsession, has joined [Brendan Fraser](https://en.wikipedia.org/wiki/Brendan_Fraser) in The Mummy: Book of the Dead, and [Minute Mirror reports](https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/) he still can't quite believe it.
 
-It is a rare behind-the-scenes glimpse of a film that has said very little publicly so far.
+It is a rare look behind the scenes of a film that has shared very little publicly. So what did he actually reveal?
 
 ## What Michael Johnston said about the Brendan Fraser Mummy sequel
 
 <!-- photo: Michael Johnston -->
 
-Johnston was speaking at the Golden Globes' Golden Eve event. He said he watched the original films "over and over", to the point of pretending he was being chased by mummies or wrapping himself in toilet paper to play one, [according to The News International](https://www.thenews.com.pk/amp/1429262-michael-johnston-drops-exciting-update-on-brendan-frasers-new-mummy-film).
+Johnston told the outlet the original Mummy films were a big part of his childhood, [according to Minute Mirror](https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/). He watched them repeatedly and imagined himself surrounded by terrifying mummies.
 
-Sitting at a table with those actors, he said, "felt crazy."
+He also remembered wrapping himself in toilet paper to look like one.
 
-The slip-ups followed. Johnston joked that colleagues have to prompt him: "Hello, say your line," and he answers, "Sorry, sorry. I'm watching The Mummy," [as quoted by the same report](https://www.thenews.com.pk/amp/1429262-michael-johnston-drops-exciting-update-on-brendan-frasers-new-mummy-film). [Minute Mirror's account](https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/) tells the same story, saying he gets distracted watching actors he once admired.
+Years later, he is now at the table with the cast, including familiar faces from the original franchise. He described the feeling as almost unbelievable, the same report said.
 
-What he would not say is who he plays.
+The starstruck moments are the funniest part. Johnston says he sometimes forgets his lines because he is watching actors he once admired on screen. He joked that other people have to remind him to deliver his dialogue.
 
-## What is still unknown
+What he did not say is who he plays.
 
-Johnston's character is under wraps. He offered no plot insight, only a hint that audiences should expect what he called a "beautiful, exhilarating adventure", according to [The News International](https://www.thenews.com.pk/amp/1429262-michael-johnston-drops-exciting-update-on-brendan-frasers-new-mummy-film).
+## What is still under wraps
 
-The coverage names Fraser and "other original cast members" but does not list them, so no further casting should be assumed. People's own report could not be opened for this article, so the quotes above rely on the two outlets that carried them.
+Johnston's character is being kept secret. [Minute Mirror said](https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/) he offered only a general hint of what to expect, calling the film a beautiful and exhilarating adventure.
 
-For a sense of the pressure on the sequel, look at the numbers behind the franchise.
+That is all the coverage supports. It mentions Fraser and unnamed returning cast members, so nobody else should be assumed to be involved. The report was the only readable source for this article, so treat the details as one outlet's account until others confirm them.
+
+The film's history shows why fans are paying attention.
 
 ## How the franchise got here
 
 <!-- photo: Brendan Fraser -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Brendan_Fraser_%2854886110968%29.jpg/1920px-Brendan_Fraser_%2854886110968%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Brendan Fraser" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Brendan Fraser. Photo: <a href="https://www.flickr.com/people/montclairfilmfest/" rel="noopener">Montclair Film</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Brendan_Fraser_(54886110968).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
-The original The Mummy arrived in 1999 and earned more than $400 million worldwide, [Minute Mirror reported](https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/). The Mummy Returns followed in 2001, and The Mummy: Tomb of the Dragon Emperor in 2008.
+The first The Mummy premiered in 1999 and earned more than $400 million worldwide, [Minute Mirror noted](https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/). That success led to The Mummy Returns in 2001, followed by The Mummy: Tomb of the Dragon Emperor in 2008.
 
-That is a gap of about 19 years between Fraser's last outing in the series and the planned 2027 release. Universal Pictures announced the new instalment in October, per [The News International](https://www.thenews.com.pk/amp/1429262-michael-johnston-drops-exciting-update-on-brendan-frasers-new-mummy-film).
+Universal Pictures announced the new instalment in October, the same report said. Fraser has been talking up the project for months, and our earlier coverage follows the build-up. He said [Mummy 4 is in the homestretch](https://moduscarry.com/brendan-fraser-mummy-4-update/), and props from the films were [headed to auction before the sequel](https://moduscarry.com/brendan-fraser-mummy-props-auction/).
 
-Fraser has been talking up the project for months. Our earlier coverage includes his comment that [Mummy 4 is in the homestretch](https://moduscarry.com/brendan-fraser-mummy-4-update/), the news that [Mummy props were heading to auction](https://moduscarry.com/brendan-fraser-mummy-props-auction/) before the sequel, and a look at him [turning 58 as the sequel nears](https://moduscarry.com/brendan-fraser-turns-58-mummy-sequel/).
+There is also our look at [Fraser turning 58 as the sequel nears](https://moduscarry.com/brendan-fraser-turns-58-mummy-sequel/).
 
 ## What happens next
 
-The Mummy: Book of the Dead is set to reach theatres on 15 October 2027, according to both [The News International](https://www.thenews.com.pk/amp/1429262-michael-johnston-drops-exciting-update-on-brendan-frasers-new-mummy-film) and [Minute Mirror](https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/). Johnston's character, and the rest of the cast, are the details still to come. For more on the actor's projects, see our [Movies coverage](https://moduscarry.com/category/movies/).
+The Mummy: Book of the Dead is scheduled to open in theatres on 15 October 2027, [according to Minute Mirror](https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/). Johnston's role and the wider cast are the details still to come. For more on upcoming releases, see our [Movies coverage](https://moduscarry.com/category/movies/).
 
 ## Frequently asked questions
 
 ### When does The Mummy: Book of the Dead come out?
 
-It is scheduled for 15 October 2027, [per The News International](https://www.thenews.com.pk/amp/1429262-michael-johnston-drops-exciting-update-on-brendan-frasers-new-mummy-film).
+It is scheduled for 15 October 2027, [per Minute Mirror](https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/).
 
 ### Who is Michael Johnston in the new Mummy film?
 
-Johnston, known for Obsession, has joined the cast, but his role has not been disclosed.
+Johnston, known for Obsession, has joined the cast alongside Brendan Fraser, but his role has not been disclosed.
 
 ## Sources
 
-- [The News International](https://www.thenews.com.pk/amp/1429262-michael-johnston-drops-exciting-update-on-brendan-frasers-new-mummy-film)
 - [Minute Mirror](https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/)
