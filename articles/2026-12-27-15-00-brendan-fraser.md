@@ -5,7 +5,7 @@ seo_title: "Brendan Fraser Mummy sequel: Johnston's starstruck slip"
 seo_description: "The Brendan Fraser Mummy sequel has a new cast member who keeps forgetting his lines on set. Here's what Michael Johnston said and when it opens."
 focus_keyword: "Brendan Fraser Mummy sequel"
 permalink: "brendan-fraser-mummy-sequel"
-status: pending
+status: rewrite
 wp_status: publish
 batch: "2026-12-27 15:00"
 celebrity: "Brendan Fraser"
@@ -20,6 +20,10 @@ sources:
   - "https://www.thenews.com.pk/amp/1429262-michael-johnston-drops-exciting-update-on-brendan-frasers-new-mummy-film"
   - "https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/"
 outlets_n: 4
+image: "images/2026-12-27-15-00-brendan-fraser.webp"
+image_alt: "Brendan Fraser: Fraser at the Montclair Film Festival to promote new film \"Rental Family\""
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Brendan_Fraser_MFF_2025.jpg\" rel=\"noopener\">Montclair Film</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Brendan_Fraser_MFF_2025.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+rewrite_note: "The publisher refused this article: a figure or quote has no source link in its paragraph: '- He spoke to People at the Golden Globes' Golden Eve event, as report'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states."
 ---
 
 **Quick summary**
@@ -56,6 +60,7 @@ For a sense of the pressure on the sequel, look at the numbers behind the franch
 ## How the franchise got here
 
 <!-- photo: Brendan Fraser -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Brendan_Fraser_%2854886110968%29.jpg/1920px-Brendan_Fraser_%2854886110968%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Brendan Fraser" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Brendan Fraser. Photo: <a href="https://www.flickr.com/people/montclairfilmfest/" rel="noopener">Montclair Film</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Brendan_Fraser_(54886110968).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The original The Mummy arrived in 1999 and earned more than $400 million worldwide, [Minute Mirror reported](https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/). The Mummy Returns followed in 2001, and The Mummy: Tomb of the Dragon Emperor in 2008.
 
