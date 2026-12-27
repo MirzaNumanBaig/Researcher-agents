@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-26",
-   "time": "2026-11-26T20:45:52+00:00",
-   "batch": "2026-11-27 06:00",
-   "celebrity": "Miranda Kerr",
-   "article": "2026-11-27-06-00-miranda-kerr.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 868,
-   "cache_read_tokens": 79422,
-   "cache_write_tokens": 20486,
-   "turns": 6,
-   "seconds": 7,
-   "cost_usd": 0.0987
-  },
-  {
-   "date": "2026-11-26",
    "time": "2026-11-26T20:48:11+00:00",
    "batch": "2026-11-27 06:00",
    "celebrity": "Nathan Fielder",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 26,
    "cost_usd": 0.1337
+  },
+  {
+   "date": "2026-12-27",
+   "time": "2026-12-27T19:07:30+00:00",
+   "batch": "2026-12-27 06:00",
+   "celebrity": "Druski",
+   "article": "2026-12-27-06-00-druski.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 424,
+   "cache_read_tokens": 92650,
+   "cache_write_tokens": 709,
+   "turns": 2,
+   "seconds": 4,
+   "cost_usd": 0.0191
   }
  ]
 }
