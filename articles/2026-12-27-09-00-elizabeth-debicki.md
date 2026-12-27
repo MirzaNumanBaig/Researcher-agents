@@ -5,7 +5,7 @@ seo_title: "Elizabeth Debicki Cliff Booth: Why the Slap Made Her Nervous"
 seo_description: "Elizabeth Debicki Cliff Booth interview: the cryptic Fincher email, the Brad Pitt slap and the improvised moments that shaped Karen Crosby."
 focus_keyword: "Elizabeth Debicki Cliff Booth"
 permalink: "elizabeth-debicki-cliff-booth-karen"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-27 09:00"
 celebrity: "Elizabeth Debicki"
@@ -22,6 +22,10 @@ sources:
   - "https://cwibc.co.id/en/elizabeth-debicki-film-theater-career"
   - "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
 outlets_n: 8
+image: "images/2026-12-27-09-00-elizabeth-debicki.webp"
+image_alt: "Elizabeth Debicki: Elizabeth Debicki"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/58820009@N05/8432642392\" rel=\"noopener\">Eva Rinaldi Celebrity Photographer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/58820009@N05/8432642392\" rel=\"noopener\">Flickr</a> (cropped)"
+skip_reason: "publish gate rule 4: already published as 'Elizabeth Debicki Steals Cliff Booth, Says Review' (WordPress #4706): same focus keyword 'elizabeth debicki cliff booth'"
 ---
 
 **Quick summary**
@@ -46,6 +50,7 @@ Her character is only part of the story, though.
 Karen is a movie critic turned talent agent in the sequel to Quentin Tarantino's [Once Upon a Time in Hollywood](https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Hollywood), which Fincher directs from a Tarantino script. She connects [Brad Pitt](https://en.wikipedia.org/wiki/Brad_Pitt)'s stuntman Cliff with her client Charlie Peters, played by [Scott Caan](https://en.wikipedia.org/wiki/Scott_Caan), who needs a Hollywood fixer, [Variety reports](https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/).
 
 <!-- photo: Elizabeth Debicki -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/7025/6699059841_0353ecce83_b.jpg" alt="Elizabeth Debicki" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Elizabeth Debicki. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/6699059841" rel="noopener">Openverse</a></figcaption></figure>
 
 Debicki and Fincher bonded over 1970s cinema and its women, with [Periskopi](https://periskopi.com/en/2026/12/elizabeth-debicki-slapping-brad-pitt-improvising-karen-1970s-screen-inspirations) naming Clue, Alice Doesn't Live Here Anymore and Shampoo. Fincher and costume designer Trish Somerville put Karen in white, so she looks untouchable. Debicki also asked to change a scene in Karen's apartment so that she shaves her legs at the sink instead of sitting at a vanity, and Fincher agreed, per the same report.
 
