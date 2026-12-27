@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-26",
-   "time": "2026-11-26T20:37:32+00:00",
-   "batch": "2026-11-27 06:00",
-   "celebrity": "Katy Perry",
-   "article": "2026-11-27-06-00-katy-perry.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4307,
-   "cache_read_tokens": 130463,
-   "cache_write_tokens": 32302,
-   "turns": 7,
-   "seconds": 29,
-   "cost_usd": 0.1855
-  },
-  {
-   "date": "2026-11-26",
    "time": "2026-11-26T20:39:42+00:00",
    "batch": "2026-11-27 06:00",
    "celebrity": "Keanu Reeves",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 5,
    "cost_usd": 0.0914
+  },
+  {
+   "date": "2026-12-27",
+   "time": "2026-12-27T17:22:56+00:00",
+   "batch": "2026-12-27 06:00",
+   "celebrity": "Druski",
+   "article": "2026-12-27-06-00-druski.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 2,
+   "output_tokens": 280,
+   "cache_read_tokens": 41641,
+   "cache_write_tokens": 0,
+   "turns": 1,
+   "seconds": 4,
+   "cost_usd": 0.0093
   }
  ]
 }
