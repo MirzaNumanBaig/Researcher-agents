@@ -44,24 +44,28 @@
     "categories": []
   },
   {
+    "path": "articles/2026-12-27-09-00-callum-turner.md",
+    "title": "Callum Turner",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2026-12-27 09:00",
+    "celebrity": "Callum Turner",
+    "skip_reason": "no readable source text",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
     "path": "articles/2026-12-27-09-00-daniel-craig.md",
-    "title": "Daniel Craig's Layer Cake lands on Tubi free from 1 January",
-    "description": "Daniel Craig's 2004 crime thriller Layer Cake streams free on Tubi from 1 January, and Vince Vaughn has explained why a Wedding Crashers sequel never happened.",
-    "status": "rewrite",
+    "title": "Vince Vaughn explains why no Daniel Craig Wedding Crashers sequel",
+    "status": "skipped",
     "wp_status": "publish",
-    "wp_synced": "",
     "batch": "2026-12-27 09:00",
     "celebrity": "Daniel Craig",
-    "wp_link": "",
-    "wp_id": null,
-    "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'In his Entertainment Tonight interview, Vaughn said he never pitched t'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "skip_reason": "publish gate rule 6: 1 independent source(s) (minimum 2)",
     "image": "",
-    "categories": [
-      "Actors",
-      "Movies"
-    ],
-    "slug": "daniel-craig-layer-cake"
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-12-27-09-00-elizabeth-debicki.md",
@@ -86,6 +90,26 @@
     "image": "",
     "description": "",
     "categories": []
+  },
+  {
+    "path": "articles/2026-12-27-09-00-robert-pattinson.md",
+    "title": "Jamie Dornan told Robert Pattinson he should have played Christian Grey",
+    "description": "Jamie Dornan says he once asked Robert Pattinson over dinner why he didn't take the Christian Grey role himself, and joked about Pattinson's Bond casting.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-27 09:00",
+    "celebrity": "Robert Pattinson",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'Looking back 13 years on, he said, he was \"a bit bamboozled by it\".'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Actors",
+      "Celebrities"
+    ],
+    "slug": "robert-pattinson-christian-grey"
   },
   {
     "path": "articles/2026-12-27-06-00-callum-turner.md",
