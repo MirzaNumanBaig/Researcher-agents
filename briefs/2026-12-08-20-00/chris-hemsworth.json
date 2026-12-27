@@ -97,12 +97,40 @@
         {
           "source": "Nine.com.au",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZE90MFpDZkRKSE5UT3VfSjdOdEtScmktRG5XNGVxX2tpMW1LcXVwT1VhNlZaMFlJT2JLZTlxaUs3VWFBa0tyUUlRTWt3Wm4zbHpjeDlaNzVtS01pakhQbHdYTEtkMzkzdmxnMHlBX3NhSzRrWENMX3YwNXJTUy1OZkpZbUpYMGhYSjdVLW50aVV3T2M0V1hhOXVwNmZGRjFlZ3p1V2hWSGRUNG1MME5tSl9Ec1JJQ1M3a01UcnM4OWUtckpiRnpVRTlidS1UM29uM3YwNlNiRUdXQ0hIRkRLUEVKbmJFUE5SS3pSNlQyUQ?oc=5",
-          "article_url": "",
-          "image": ""
+          "article_url": "https://www.nine.com.au/australia-news/today-show/videos/chris-hemsworth-on-news-avengers-movie-and-working-with-sir-patrick-stewart/cmxckn43h002k0hnoqknwyvgi",
+          "image": "https://imageresizer.static9.net.au/TgYMhKtD02x84_6GFM3b0g4ziWw=/800x0/filters:no_upscale()/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F811110%2Fthumbnail.jpg"
         }
       ],
-      "image": "",
-      "image_source": ""
+      "image": "https://imageresizer.static9.net.au/TgYMhKtD02x84_6GFM3b0g4ziWw=/800x0/filters:no_upscale()/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F811110%2Fthumbnail.jpg",
+      "image_source": "https://www.nine.com.au/australia-news/today-show/videos/chris-hemsworth-on-news-avengers-movie-and-working-with-sir-patrick-stewart/cmxckn43h002k0hnoqknwyvgi"
+    }
+  ],
+  "film_facts": [
+    {
+      "title": "Avengers: Doomsday",
+      "release": "2026-12-14",
+      "director": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "cast": [
+        "Chris Hemsworth",
+        "Sebastian Stan",
+        "Paul Rudd"
+      ],
+      "budget_usd": 400000000,
+      "box_office_usd": 1080000000,
+      "scope": "Blockbuster",
+      "verdict": "Too early",
+      "gross_vs_budget": 2.7,
+      "rotten_tomatoes": "39%",
+      "metacritic": "38/100 from 58 critics",
+      "critics_consensus": "While Robert Downey Jr. cuts a fittingly menacing figure as Doctor Doom, this apocalyptic Avengers entry buckles under the weight of trying to reassemble an MCU that's become too cluttered for its own good.",
+      "critics_overview": "It was the top film in all territories, with 28 having the highest opening weekend ever and 17 more having the second-highest opening weekend ever. Several other territories had the second-highest opening day ever.",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q113244839",
+        "wikipedia": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+      }
     }
   ]
 }

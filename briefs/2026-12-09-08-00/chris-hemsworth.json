@@ -91,12 +91,12 @@
         {
           "source": "Facebook",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOUt3SVNJY1JrcmRkcGtOUm9GVmdyRjdsazhrSWtPR3VRLXNkeTdYTDlIbWU3enU2aS1YVHVKWE81djltZHZfVUZ1bnh1MjlXS2ZDWjZJOGZ1VFI1cklLRll3UDVGMVhQSkhBVUtqamNyTXdOX1hqOHRBT0trMlB3WkVZOE11Y2FDYTJSVUtSX3VkN1FYSWN5YVVRZnhHdVpOUU14eUxOVk5sWEF2NTFNM0Y1dnFpWk53a3NKMWdBZUVjM0I3a1FaQ1R5YTY5Y2pHazFqaW9OLWs?oc=5",
-          "article_url": "",
-          "image": ""
+          "article_url": "https://www.facebook.com/abscbnNEWS/videos/chris-hemsworth-shared-his-thoughts-on-reprising-thor-in-avengersdoomsdaythis-fi/2712569275884127/",
+          "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/946332123_1713736033495438_7492622657437591572_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=lMtQS1tsQJsQ7kNvwFHXu-r&_nc_oc=AdrQN25_IlXa9RhwrYWcDfkx98asWc4xflR6YXFyI8FxL344_VBtTFZVh8X8ixVeM9g&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=DwRkwQYrgp8JUtS7LctOMA&_nc_ss=7030f&oh=00_AQaMfE80u_EOoiXjU9PHeFXI_9O-zY4HXXQ7o4WdZPCksA&oe=6B3628B0"
         }
       ],
-      "image": "",
-      "image_source": ""
+      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/946332123_1713736033495438_7492622657437591572_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=lMtQS1tsQJsQ7kNvwFHXu-r&_nc_oc=AdrQN25_IlXa9RhwrYWcDfkx98asWc4xflR6YXFyI8FxL344_VBtTFZVh8X8ixVeM9g&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=DwRkwQYrgp8JUtS7LctOMA&_nc_ss=7030f&oh=00_AQaMfE80u_EOoiXjU9PHeFXI_9O-zY4HXXQ7o4WdZPCksA&oe=6B3628B0",
+      "image_source": "https://www.facebook.com/abscbnNEWS/videos/chris-hemsworth-shared-his-thoughts-on-reprising-thor-in-avengersdoomsdaythis-fi/2712569275884127/"
     },
     {
       "title": "Chris Hemsworth speaks after Thor’s big ‘Avengers: Doomsday’ moment",
@@ -124,6 +124,34 @@
       ],
       "image": "https://s.yimg.com/lo/mysterio/api/b567eee0c772bfe47379f276be2391ad491a7297aacd1517c5c26e677b12cbeb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbang_showbiz_au_766%2Fca59413f290dd9fb912d624bfd99a698.jpg",
       "image_source": "https://au.lifestyle.yahoo.com/chris-hemsworth-opens-thors-pivotal-125000301.html"
+    }
+  ],
+  "film_facts": [
+    {
+      "title": "Avengers: Doomsday",
+      "release": "2026-12-14",
+      "director": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "cast": [
+        "Chris Hemsworth",
+        "Sebastian Stan",
+        "Paul Rudd"
+      ],
+      "budget_usd": 400000000,
+      "box_office_usd": 1080000000,
+      "scope": "Blockbuster",
+      "verdict": "Too early",
+      "gross_vs_budget": 2.7,
+      "rotten_tomatoes": "39%",
+      "metacritic": "38/100 from 58 critics",
+      "critics_consensus": "While Robert Downey Jr. cuts a fittingly menacing figure as Doctor Doom, this apocalyptic Avengers entry buckles under the weight of trying to reassemble an MCU that's become too cluttered for its own good.",
+      "critics_overview": "It was the top film in all territories, with 28 having the highest opening weekend ever and 17 more having the second-highest opening weekend ever. Several other territories had the second-highest opening day ever.",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q113244839",
+        "wikipedia": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+      }
     }
   ]
 }
