@@ -1,5 +1,45 @@
 [
   {
+    "path": "articles/2026-12-27-15-00-brendan-fraser.md",
+    "title": "Michael Johnston calls Brendan Fraser Mummy sequel a dream",
+    "description": "Obsession actor Michael Johnston says joining Brendan Fraser in The Mummy: Book of the Dead is a dream come true. The film opens on 15 October 2027.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-27 15:00",
+    "celebrity": "Brendan Fraser",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: '- He spoke to People at the Golden Globes' Golden Eve event, as report'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Actors"
+    ],
+    "slug": "brendan-fraser-mummy-sequel"
+  },
+  {
+    "path": "articles/2026-12-27-12-00-jacob-elordi.md",
+    "title": "Jacob Elordi's name iced on Kris Jenner's gingerbread house",
+    "description": "Jacob Elordi and Lewis Hamilton appear on Kris Jenner's annual Christmas gingerbread house, a first for Kendall Jenner's and Kim Kardashian's partners.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-27 12:00",
+    "celebrity": "Jacob Elordi",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'Kris captioned the post: \"Christmas magic!! My heart is so full!\" She '. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Actors"
+    ],
+    "slug": "jacob-elordi-gingerbread-house"
+  },
+  {
     "path": "articles/2026-12-27-09-00-elizabeth-debicki.md",
     "title": "Elizabeth Debicki on the Fincher Email and Slapping Brad Pitt",
     "status": "skipped",
@@ -26,22 +66,14 @@
   {
     "path": "articles/2026-12-27-06-00-callum-turner.md",
     "title": "Callum Turner and Dua Lipa Share First Married Christmas in Ireland",
-    "description": "Dua Lipa posted photos of her first Christmas as a newlywed with Callum Turner, spent in Ireland with family, friends and a pub round of Guinness.",
-    "status": "rewrite",
+    "status": "skipped",
     "wp_status": "publish",
-    "wp_synced": "",
     "batch": "2026-12-27 06:00",
     "celebrity": "Callum Turner",
-    "wp_link": "",
-    "wp_id": null,
-    "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'Her caption read: \"Happy Holidays everyone!! Soaking up the magic and '. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "skip_reason": "publish gate rule 4: already published as 'Callum Turner and Dua Lipa Spotted Around Toronto' (WordPress #4367): same subject (callum turner) and event words ['dua', 'lipa']",
     "image": "",
-    "categories": [
-      "Celebrities",
-      "Music"
-    ],
-    "slug": "callum-turner-dua-lipa-christmas"
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-12-27-06-00-druski.md",
