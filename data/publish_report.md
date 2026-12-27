@@ -1,10 +1,11 @@
-# Publish report 2026-12-27 17:32 UTC
+# Publish report 2026-12-27 19:18 UTC
 
-Published 0, rejected 3.
+Published 1, rejected 3.
 
 ## Published
+- Dwayne Johnson and Druski: Christmas Special Clip Draws Debate (WordPress #5870)
 
 ## Rejected
-- Jamie Dornan told Robert Pattinson he should have played Christian Grey: rule 6, a figure or quote has no source link in its paragraph: 'Now he has a reply. He worked out who else had auditioned, and says: "'
-- Johnny Flynn on Lucius Malfoy: 'Easy' bond with Lox Pratt: rule 6, only 487 words of content (minimum 500)
-- Florence Pugh's plan for facing Downey Jr. and Pattinson: rule 6, 1 independent source(s) (minimum 2)
+- Johnny Flynn on Lucius Malfoy: 'Easy' bond with Lox Pratt: rule 9, 0 picture(s) in the body besides the featured image (minimum 1): no credited free photo or official embed found
+- Jason Statham reportedly set to front Burberry alongside Rosie: rule 8, the 19:00 UTC slot already has its post; retried in the next slot
+- Florence Pugh's plan for facing Downey Jr. and Pattinson: rule 8, the 19:00 UTC slot already has its post; retried in the next slot
