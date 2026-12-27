@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-26",
-   "time": "2026-11-26T20:24:48+00:00",
-   "batch": "2026-11-27 06:00",
-   "celebrity": "Druski",
-   "article": "2026-11-27-06-00-druski.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3237,
-   "cache_read_tokens": 121193,
-   "cache_write_tokens": 26290,
-   "turns": 7,
-   "seconds": 23,
-   "cost_usd": 0.1499
-  },
-  {
-   "date": "2026-11-26",
    "time": "2026-11-26T20:27:34+00:00",
    "batch": "2026-11-27 06:00",
    "celebrity": "Hugh Jackman",
@@ -23999,6 +23983,22 @@
    "turns": 3,
    "seconds": 23,
    "cost_usd": 0.1734
+  },
+  {
+   "date": "2026-12-27",
+   "time": "2026-12-27T15:13:38+00:00",
+   "batch": "2026-12-27 12:00",
+   "celebrity": "Jacob Elordi",
+   "article": "2026-12-27-12-00-jacob-elordi.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4630,
+   "cache_read_tokens": 62715,
+   "cache_write_tokens": 39539,
+   "turns": 2,
+   "seconds": 24,
+   "cost_usd": 0.2138
   }
  ]
 }
