@@ -1,5 +1,25 @@
 [
   {
+    "path": "articles/2026-12-28-01-00-florence-pugh.md",
+    "title": "Florence Pugh's plan for facing Downey Jr. and Pattinson",
+    "description": "At the Avengers: Doomsday premiere, Florence Pugh was asked which Robert she'd face as a villain. Her answer was a joke about making them laugh.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-28 01:00",
+    "celebrity": "Florence Pugh",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: 1 independent source(s) (minimum 2). Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Actors",
+      "Movies"
+    ],
+    "slug": "florence-pugh-doomsday"
+  },
+  {
     "path": "articles/2026-12-27-21-00-mckenna-grace.md",
     "title": "Mckenna Grace and Mason Thames: breakup rumours unconfirmed",
     "description": "Fans say Mason Thames unpinned a post about Mckenna Grace, but neither actor has announced a split. Here is what is confirmed and what is not.",
@@ -42,6 +62,26 @@
     "image": "",
     "description": "",
     "categories": []
+  },
+  {
+    "path": "articles/2026-12-27-12-00-johnny-flynn.md",
+    "title": "Johnny Flynn on Lucius Malfoy: 'Easy' bond with Lox Pratt",
+    "description": "Johnny Flynn says playing Lucius Malfoy opposite Lox Pratt in HBO's Harry Potter series felt natural because he is a parent himself.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-27 12:00",
+    "celebrity": "Johnny Flynn",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: only 487 words of content (minimum 500). Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Actors",
+      "TV & Dramas"
+    ],
+    "slug": "johnny-flynn-lucius-malfoy"
   },
   {
     "path": "articles/2026-12-27-09-00-callum-turner.md",
@@ -94,22 +134,14 @@
   {
     "path": "articles/2026-12-27-09-00-robert-pattinson.md",
     "title": "Jamie Dornan told Robert Pattinson he should have played Christian Grey",
-    "description": "Jamie Dornan says he once asked Robert Pattinson over dinner why he didn't take the Christian Grey role himself, and joked about Pattinson's Bond casting.",
-    "status": "rewrite",
+    "status": "skipped",
     "wp_status": "publish",
-    "wp_synced": "",
     "batch": "2026-12-27 09:00",
     "celebrity": "Robert Pattinson",
-    "wp_link": "",
-    "wp_id": null,
-    "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'Looking back 13 years on, he said, he was \"a bit bamboozled by it\".'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: 'Now he has a reply. He worked out who else had auditioned, and says: \"'",
     "image": "",
-    "categories": [
-      "Actors",
-      "Celebrities"
-    ],
-    "slug": "robert-pattinson-christian-grey"
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-12-27-06-00-callum-turner.md",
