@@ -2,8 +2,8 @@
   {
     "path": "articles/2026-12-28-01-00-florence-pugh.md",
     "title": "Florence Pugh's plan for facing Downey Jr. and Pattinson",
-    "description": "At the Avengers: Doomsday premiere, Florence Pugh was asked which Robert she'd face as a villain. Her answer was a joke about making them laugh.",
-    "status": "rewrite",
+    "description": "Asked which Robert she'd face as a villain, Florence Pugh skipped the fight and offered a joke plan at the Avengers: Doomsday premiere.",
+    "status": "approved",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2026-12-28 01:00",
@@ -11,7 +11,7 @@
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: 1 independent source(s) (minimum 2). Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "rewrite_note": "",
     "image": "",
     "categories": [
       "Actors",
@@ -52,6 +52,45 @@
     "categories": []
   },
   {
+    "path": "articles/2026-12-27-15-00-druski.md",
+    "title": "Dwayne Johnson and Druski: Christmas Special Clip Draws Debate",
+    "description": "Dwayne Johnson used the N-word on camera in Druski's Christmas Day Coulda Been Records special, and neither has addressed the clip.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-27 15:00",
+    "celebrity": "Druski",
+    "wp_link": "https://moduscarry.com/dwayne-johnson-druski/",
+    "wp_id": 5870,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-27-15-00-druski-768x432.webp",
+    "categories": [
+      "Celebrities"
+    ],
+    "slug": "dwayne-johnson-druski"
+  },
+  {
+    "path": "articles/2026-12-27-15-00-jason-statham.md",
+    "title": "Jason Statham reportedly set to front Burberry alongside Rosie",
+    "description": "Jason Statham is reportedly set to become a face of Burberry, joining his fiancée Rosie Huntington-Whiteley. Burberry hasn't confirmed the deal.",
+    "status": "approved",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-27 15:00",
+    "celebrity": "Jason Statham",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Fashion"
+    ],
+    "slug": "jason-statham-burberry"
+  },
+  {
     "path": "articles/2026-12-27-12-00-jacob-elordi.md",
     "title": "Jacob Elordi's name iced on Kris Jenner's gingerbread house",
     "status": "skipped",
@@ -66,22 +105,14 @@
   {
     "path": "articles/2026-12-27-12-00-johnny-flynn.md",
     "title": "Johnny Flynn on Lucius Malfoy: 'Easy' bond with Lox Pratt",
-    "description": "Johnny Flynn says playing Lucius Malfoy opposite Lox Pratt in HBO's Harry Potter series felt natural because he is a parent himself.",
-    "status": "rewrite",
+    "status": "skipped",
     "wp_status": "publish",
-    "wp_synced": "",
     "batch": "2026-12-27 12:00",
     "celebrity": "Johnny Flynn",
-    "wp_link": "",
-    "wp_id": null,
-    "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: only 487 words of content (minimum 500). Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "skip_reason": "publish gate rule 9: 0 picture(s) in the body besides the featured image (minimum 1): no credited free photo or official embed found",
     "image": "",
-    "categories": [
-      "Actors",
-      "TV & Dramas"
-    ],
-    "slug": "johnny-flynn-lucius-malfoy"
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-12-27-09-00-callum-turner.md",
