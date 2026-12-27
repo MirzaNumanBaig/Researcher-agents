@@ -1,78 +1,6 @@
 {
- "updated": "2026-12-27T00:21:43+00:00",
+ "updated": "2026-12-27T01:38:49+00:00",
  "terms": [
-  {
-   "term": "australia vs new zealand",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 10000,
-   "news": [
-    {
-     "title": "Live: Aussies looking to steady ship on day two at MCG",
-     "url": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-    },
-    {
-     "title": "Australia vs NZ third Test LIVE: Aussies lose third wicket of day two as Carey goes cheaply; Phillips takes a blinder",
-     "url": "https://www.theage.com.au/sport/cricket/australia-vs-new-zealand-third-test-live-smith-green-set-about-vital-rescue-mission-20261227-p61ouu.html",
-     "source": "The Age"
-    },
-    {
-     "title": "'Just not the same': New star's brutal reality check; nagging Smith secret no one knows as fresh history made",
-     "url": "https://www.foxsports.com.au/en-AU/news/cricket/boxing-day-test-day-one-talking-points-australia-new-zealand-bowl-first-steve-smith-record/14eruz2a0sp6n1wke7hmal3gid",
-     "source": "Fox Sports"
-    }
-   ]
-  },
-  {
-   "term": "harry potter series jk rowling",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 10000,
-   "news": [
-    {
-     "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
-     "source": "The Guardian"
-    },
-    {
-     "title": "JK Rowling backs Harry Potter show's Snape casting",
-     "url": "https://www.canberratimes.com.au/story/9414174/jk-rowling-backs-harry-potter-shows-snape-casting/",
-     "source": "The Canberra Times"
-    },
-    {
-     "title": "HBO’s Harry Potter is even better than we dared hope",
-     "url": "https://www.theaustralian.com.au/culture/hbos-harry-potter-is-even-better-than-we-dared-hope/news-story/44dd5ceaa7c8c14306f1191bb9eb646a",
-     "source": "The Australian"
-    }
-   ]
-  },
-  {
-   "term": "mark labbett",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 5000,
-   "news": [
-    {
-     "title": "The Chase star's girlfriend shares 'miracle' update",
-     "url": "https://www.devonlive.com/news/celebs-tv/mark-labbetts-girlfriend-shares-christmas-11293663",
-     "source": "Devon Live"
-    },
-    {
-     "title": "Mark Labbett's girlfriend issues update after The Chase star rushed to intensive care",
-     "url": "https://www.express.co.uk/celebrity-news/2276880/mark-labbetts-girlfriend-issues-update",
-     "source": "Daily Express"
-    },
-    {
-     "title": "The Chase star Mark Labbett's health update after being rushed to intensive care",
-     "url": "https://www.dailystar.co.uk/showbiz/chase-star-mark-labbetts-health-38012590",
-     "source": "Daily Star"
-    }
-   ]
-  },
   {
    "term": "newcastle mot man. city tabeller",
    "countries": [
@@ -86,14 +14,62 @@
      "source": "ESPN"
     },
     {
+     "title": "Newcastle 1-2 Man City: How the players rated",
+     "url": "https://www.bbc.com/sport/football/articles/cmzxxd5jvzkxo",
+     "source": "BBC"
+    },
+    {
      "title": "Newcastle United 1-2 Manchester City: Premier League – as it happened",
      "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
      "source": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "auckland airport security incident",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Passenger on Air NZ plane police boarded allegedly made comment 'that had to be taken seriously'",
+     "url": "https://www.nzherald.co.nz/nz/auckland/auckland-airport-flights-disrupted-after-security-incident-on-aircraft/TSZ3Z7OTDRBYVMGY2TROLNHGK4/",
+     "source": "NZ Herald"
     },
     {
-     "title": "Haaland puts Man City 1-0 in front of Newcastle",
-     "url": "https://www.nbcsports.com/watch/watch/premier-league/erling-haaland-puts-manchester-city-1-0-in-front-of-newcastle-united",
-     "source": "NBC Sports"
+     "title": "Person arrested after incident on plane at Auckland Airport",
+     "url": "https://www.1news.co.nz/2026/12/27/person-arrested-after-incident-on-plane-at-auckland-airport/",
+     "source": "1News"
+    },
+    {
+     "title": "Flights cancelled as police respond to security incident at Auckland Airport",
+     "url": "https://www.rnz.co.nz/news/emergencies_local/3370968/flights-cancelled-as-police-respond-to-security-incident-at-auckland-airport",
+     "source": "RNZ"
+    }
+   ]
+  },
+  {
+   "term": "cuba",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "US Navy warship spotted near Cuba amid mounting tensions",
+     "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+     "source": "ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+     "url": "https://www.bbc.com/news/articles/cmn44xd9ndxzo",
+     "source": "BBC"
+    },
+    {
+     "title": "Trump downplays immediate Cuba operation",
+     "url": "https://www.politico.com/news/2026/12/22/trump-downplays-immediate-cuba-operation-01225535",
+     "source": "Politico"
     }
    ]
   },
@@ -105,14 +81,14 @@
    "traffic": 2000,
    "news": [
     {
-     "title": "Haaland-hyllest: –⁠ Finnes ikke noe mer spektakulært i Premier League",
-     "url": "https://www.vg.no/sport/i/PvyJRe/haaland-med-maal-og-maalgivende-da-city-slo-newcastle",
-     "source": "VG"
-    },
-    {
      "title": "Haaland brøt barriere med ny scoring: – Nådeløs",
      "url": "https://www.nrk.no/artikkel/haaland-brot-barriere-med-ny-scoring-nadelos-1536985",
      "source": "NRK"
+    },
+    {
+     "title": "Haaland-hyllest: –⁠ Finnes ikke noe mer spektakulært i Premier League",
+     "url": "https://www.vg.no/sport/i/PvyJRe/haaland-med-maal-og-maalgivende-da-city-slo-newcastle",
+     "source": "VG"
     },
     {
      "title": "Haalands julehilsen: Mål og målgivende i ny City-seier",
@@ -129,8 +105,8 @@
    "traffic": 2000,
    "news": [
     {
-     "title": "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error",
-     "url": "https://www.bbc.com/sport/football/live/cm200679g4e5t",
+     "title": "Newcastle 1-2 Man City: How the players rated",
+     "url": "https://www.bbc.com/sport/football/articles/cmzxxd5jvzkxo",
      "source": "BBC"
     },
     {
@@ -139,8 +115,8 @@
      "source": "Sky Sports"
     },
     {
-     "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-     "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+     "title": "Newcastle United 1-2 Manchester City: Premier League – as it happened",
+     "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
      "source": "The Guardian"
     }
    ]
@@ -153,11 +129,6 @@
    "traffic": 2000,
    "news": [
     {
-     "title": "Ementa drømmer om landsholdet: Danmark eller intet",
-     "url": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/ementa-droemmer-om-landsholdet-danmark-eller-intet/11394600",
-     "source": "Ekstra Bladet"
-    },
-    {
      "title": "Foreslår Ementa til storklub: De kan bruge ham",
      "url": "https://www.tipsbladet.dk/nyhed/benelux/foreslaar-ementa-til-storklub-de-kan-bruge-ham",
      "source": "Tipsbladet.dk"
@@ -166,30 +137,61 @@
      "title": "Han er 202 centimeter og brandvarm: Nu vil han spille for Danmark",
      "url": "https://www.plbold.dk/nyhed/han-er-202-centimeter-og-brandvarm-nu-vil-han-spille-for-danmark/",
      "source": "PLBOLD"
+    },
+    {
+     "title": "Dansker på vej mod toppen? – Ingen har så stor indflydelse",
+     "url": "https://campo.dk/2026/12/26/dansker-paa-vej-mod-toppen-ingen-har-saa-stor-indflydelse/",
+     "source": "Campo.dk"
     }
    ]
   },
   {
-   "term": "cameron green",
+   "term": "vikings vs commanders",
    "countries": [
-    "Australia"
+    "Australia",
+    "UK"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "For BGT in India, Ricky Ponting throws up unusual option as opener for Australia",
-     "url": "https://indianexpress.com/article/sports/cricket/india-australia-border-gavaskar-trophy-cameron-green-11021691/",
-     "source": "The Indian Express"
+     "title": "Best bets and top prop plays for Saturday's Commanders-Vikings game",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50873046/nfl-week-16-odds-commanders-vikings-betting-preview",
+     "source": "ESPN"
     },
     {
-     "title": "'Open the batting with him': Ricky Ponting's bold Cameron Green call for Border-Gavaskar Trophy",
-     "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/open-the-batting-with-him-ricky-pontings-bold-cameron-green-call-for-border-gavaskar-trophy/articleshow/137057233.cms",
-     "source": "The Times of India"
+     "title": "Stefon Diggs goes for first win over Vikings",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-goes-for-first-win-over-vikings",
+     "source": "NBC Sports"
     },
     {
-     "title": "How can Australia's XI look like ahead of crucial Test series against India? Ricky Ponting opines",
-     "url": "https://www.indiatvnews.com/sports/cricket/how-can-australia-s-xi-look-like-ahead-of-crucial-test-series-against-india-ricky-ponting-opines-2026-12-26-1062929",
-     "source": "India TV News"
+     "title": "NFL Saturday Week 16 preview: Vikings can clinch playoff berth vs. desperate Commanders",
+     "url": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-16-preview-vikings-can-clinch-playoff-berth-vs-desperate-commanders-031540178.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "term": "bulls vs pistons",
+   "countries": [
+    "Australia",
+    "UK"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Best bets today for all sports: Saturday's picks include Pistons vs. Bulls NBA play [12/26/2026]",
+     "url": "https://www.dimers.com/news/best-bets-12-26-2026-ac",
+     "source": "Dimers"
+    },
+    {
+     "title": "Detroit Pistons vs. Chicago Bulls Prediction, Pick for Saturday 12/26/26",
+     "url": "https://dknetwork.draftkings.com/2026/12/26/detroit-pistons-vs-chicago-bulls-prediction-pick-for-saturday-12-26-26/",
+     "source": "DraftKings Network"
+    },
+    {
+     "title": "Pistons Bulls Basketball",
+     "url": "https://www.couriernews.com/sports/pistons-bulls-basketball/image_2d055852-e0df-513a-8d66-be2d4182db23.html",
+     "source": "couriernews.com"
     }
    ]
   },
@@ -214,30 +216,6 @@
      "title": "Kongefamilien har forlatt Asker kirke",
      "url": "https://www.aftenposten.no/norge/i/Ebwn15/kongefamilien-har-forlatt-asker-kirke",
      "source": "Aftenposten"
-    }
-   ]
-  },
-  {
-   "term": "frank løke",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Frank Løkes datter ble alvorlig syk: –⁠ Livet er urettferdig",
-     "url": "https://www.vg.no/sport/i/nLwxpJ/frank-loekes-datter-ada-20-ble-alvorlig-syk-livet-er-urettferdig",
-     "source": "VG"
-    },
-    {
-     "title": "Sykdom, Helse | Datteren ble alvorlig syk og kjempet for livet: – Det var kjempealvorlig",
-     "url": "https://www.sb.no/datteren-ble-alvorlig-syk-og-kjempet-for-livet-det-var-kjempealvorlig/s/80-73-61591",
-     "source": "Sandefjords Blad"
-    },
-    {
-     "title": "Løke feller dom over boksekampen: – Skulle gjerne sett mer blod",
-     "url": "https://www.nettavisen.no/kjendis/loke-feller-dom-over-boksekampen-mellom-riise-og-northug-skulle-gjerne-sett-mer-blod/s/80-95-362110",
-     "source": "Nettavisen"
     }
    ]
   },
@@ -290,98 +268,74 @@
    ]
   },
   {
-   "term": "chute montmorency",
+   "term": "nhl score",
    "countries": [
     "Canada"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "Augmentation du débit d'eau: la chute Montmorency offre tout un spectacle",
-     "url": "https://www.journaldequebec.com/2026/12/26/augmentation-du-debit-deau-la-chute-montmorency-offre-tout-un-spectacle",
-     "source": "Journal de Québec"
-    },
-    {
-     "title": "Inondations à Noël: excursion en kayak pour des résidents de Lanaudière",
-     "url": "https://www.journaldemontreal.com/2026/12/26/inondations-a-noel--excursion-en-kayak-pour-des-residents-de-lanaudiere",
-     "source": "Le Journal de Montréal"
-    },
-    {
-     "title": "Fortes pluies: la montée du niveau de la rivière Montmorency a forcé l'évacuation de 80 résidents riverains",
-     "url": "https://www.tvanouvelles.ca/2026/12/25/fortes-pluies-la-montee-du-niveau-de-la-riviere-montmorency-a-force-levacuation-de-80-residents-riverains",
-     "source": "TVA Nouvelles"
-    }
-   ]
-  },
-  {
-   "term": "jets vs wild",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Jets at Wild projected lineups",
-     "url": "https://www.nhl.com/news/winnipeg-jets-minnesota-wild-game-preview-december-26-2026",
+     "title": "World Junior Championship roundup: Cihar has 4 points, Czechia rolls in opener",
+     "url": "https://www.nhl.com/news/topic/world-junior-championship/2027-iihf-wjc-roundup-day-1-december-26-2026",
      "source": "NHL.com"
     },
     {
-     "title": "Winnipeg Jets at Minnesota Wild",
-     "url": "https://www.winnipegfreepress.com/briefings/winnipeg-jets-at-minnesota-wild-5",
-     "source": "Winnipeg Free Press"
+     "title": "2027 World Juniors: Čihař, Koblar highlight top standouts from Czechia vs. Norway",
+     "url": "https://www.dailyfaceoff.com/news/2027-world-juniors-cihar-koblar-highlight-top-standouts-from-czechia-norway-zahejsky-benak-eriksen",
+     "source": "Daily Faceoff"
     },
     {
-     "title": "'You're trying to gain in standings': Wild and Jets set for pivotal Central Division clash",
-     "url": "https://www.tsn.ca/nhl/video/2026/12/26/youre-trying-to-gain-in-standings-wild-and-jets-set-for-pivotal-central-division-clash/",
-     "source": "TSN"
+     "title": "Czechs down Norway in opener",
+     "url": "https://www.iihf.com/news-press-releases/czechs-down-norway-in-opener",
+     "source": "IIHF"
     }
    ]
   },
   {
-   "term": "pokemon winds waves",
+   "term": "bengals standings",
    "countries": [
-    "Australia"
+    "Canada"
    ],
-   "traffic": 500,
+   "traffic": 1000,
    "news": [
     {
-     "title": "Game Freak says Pokémon Winds & Waves development \"going strong\"",
-     "url": "https://gonintendo.com/contents/68531-game-freak-says-pokemon-winds-waves-development-going-strong",
-     "source": "GoNintendo"
+     "title": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
+     "url": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
+     "source": "ESPN"
     },
     {
-     "title": "Rumour: Leaked Pokémon Winds and Waves Clip Shows Roaming Group Fights",
-     "url": "https://stevivor.com/news/pokemon-winds-waves-leaked-battle/",
-     "source": "Stevivor"
+     "title": "Week 16 Injury Report | Bengals at Colts",
+     "url": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals",
+     "source": "Cincinnati Bengals"
     },
     {
-     "title": "Pokemon Winds and Waves beta battle gameplay footage has leaked",
-     "url": "https://nintendoeverything.com/pokemon-winds-and-waves-beta-battle-gameplay-footage-has-leaked/",
-     "source": "Nintendo Everything"
+     "title": "Chase Brown is inactive for the Bengals on Saturday afternoon",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-brown-is-inactive-for-the-bengals-on-saturday-afternoon",
+     "source": "NBC Sports"
     }
    ]
   },
   {
-   "term": "kyle jamieson",
+   "term": "états unis cuba",
    "countries": [
-    "Australia"
+    "Canada"
    ],
-   "traffic": 500,
+   "traffic": 1000,
    "news": [
     {
-     "title": "Equalling Hadlee no tall order for giant NZ paceman",
-     "url": "https://www.cricket.com.au/news/4628156/equalling-sir-richard-hadlee-no-tall-order-for-giant-nz-paceman-kyle-jamieson-day-one-mcg-test-boxing-day-australia-v-new-zealand",
-     "source": "cricket.com.au"
+     "title": "Menaces contre Cuba | L’armée américaine repositionne des avions ravitailleurs en Floride",
+     "url": "https://www.lapresse.ca/international/etats-unis/2026-12-26/menaces-contre-cuba/l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride.php",
+     "source": "La Presse"
     },
     {
-     "title": "Milestone a testament to Jamieson's 'character, resilience, work ethic'",
-     "url": "https://www.cricinfo.com/story/aus-vs-nz-boxing-day-test-at-mcg-kyle-jamieson-s-100th-wicket-thrilled-for-him-says-matt-henry-1568349",
-     "source": "Cricinfo"
+     "title": "Washington - La Havane: deux pays au bord de la rupture diplomatique",
+     "url": "https://www.tvanouvelles.ca/2026/12/26/washington---la-havane-deux-pays-au-bord-de-la-rupture-diplomatique",
+     "source": "TVA Nouvelles"
     },
     {
-     "title": "New Zealand seamer Kyle Jamieson equals Kiwi icon Sir Richard Hadlee with stunning Test feat",
-     "url": "https://7news.com.au/sport/cricket/new-zealand-seamer-kyle-jamieson-equals-kiwi-icon-sir-richard-hadlee-with-stunning-test-feat-c-23342232",
-     "source": "7NEWS"
+     "title": "La Chine appelle les États-Unis à «cesser leurs menaces de recours à la force» contre Cuba",
+     "url": "https://www.journaldequebec.com/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba",
+     "source": "Journal de Québec"
     }
    ]
   },
@@ -393,19 +347,19 @@
    "traffic": 500,
    "news": [
     {
-     "title": "Strong winds bring down marquee at Bristol on Ice",
+     "title": "Strong winds bring down ice rink marquee",
      "url": "https://www.bbc.co.uk/news/articles/c6y99qrqqnxvo",
      "source": "BBC"
     },
     {
-     "title": "Eyewitnesses describe chaos as Bristol harbourside marquee collapses",
-     "url": "https://www.bristolpost.co.uk/news/bristol-news/police-fire-ambulance-rush-bristol-11293431",
+     "title": "Bristol on Ice event closed after dramatic tent collapse",
+     "url": "https://www.bristolpost.co.uk/news/bristol-news/bristol-ice-event-closed-after-11293739",
      "source": "Bristol Live"
     },
     {
-     "title": "Bristol on Ice event closed after dramatic tent collapse",
-     "url": "https://uk.news.yahoo.com/bristol-ice-event-closed-dramatic-215739318.html",
-     "source": "Yahoo News UK"
+     "title": "Strong Winds Collapse Bristol on Ice Marquees on Boxing Day",
+     "url": "https://cwibc.co.id/en/bristol-ice-marquee-collapse",
+     "source": "cwibc.co.id"
     }
    ]
   },
@@ -428,9 +382,33 @@
      "source": "The Manila Times"
     },
     {
-     "title": "Netflixable? “The Further Mis-Adventures of Cliff Booth”",
-     "url": "https://rogersmovienation.com/2026/12/26/netflixable-the-further-mis-adventures-of-cliff-booth/",
-     "source": "Movie Nation"
+     "title": "Timothy Olyphant & Brad Pitt’s R-Rated Thriller Is An Instant Streaming Hit",
+     "url": "https://screenrant.com/the-further-misadventures-of-cliff-booth-netflix-streaming-success-december-2026/",
+     "source": "ScreenRant"
+    }
+   ]
+  },
+  {
+   "term": "frank løke",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Frank Løkes datter ble alvorlig syk: –⁠ Livet er urettferdig",
+     "url": "https://www.vg.no/sport/i/nLwxpJ/frank-loekes-datter-ada-20-ble-alvorlig-syk-livet-er-urettferdig",
+     "source": "VG"
+    },
+    {
+     "title": "Sykdom, Helse | Datteren ble alvorlig syk og kjempet for livet: – Det var kjempealvorlig",
+     "url": "https://www.sb.no/datteren-ble-alvorlig-syk-og-kjempet-for-livet-det-var-kjempealvorlig/s/80-73-61591",
+     "source": "Sandefjords Blad"
+    },
+    {
+     "title": "Løke feller dom over boksekampen: – Skulle gjerne sett mer blod",
+     "url": "https://www.nettavisen.no/kjendis/loke-feller-dom-over-boksekampen-mellom-riise-og-northug-skulle-gjerne-sett-mer-blod/s/80-95-362110",
+     "source": "Nettavisen"
     }
    ]
   },
@@ -459,81 +437,130 @@
    ]
   },
   {
-   "term": "islanders vs bruins",
+   "term": "canadien de montreal",
    "countries": [
     "Canada"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Islanders at Bruins projected lineups",
-     "url": "https://www.nhl.com/news/new-york-islanders-boston-bruins-game-preview-december-26-2026",
-     "source": "NHL.com"
+     "title": "Échange de cadeaux entre le CH et les Leafs",
+     "url": "https://www.rds.ca/hockey/canadiens/article/le-ch-reprend-ses-activites-contre-les-leafs/",
+     "source": "RDS"
     },
     {
-     "title": "Bruins vs. Islanders Score, Live Updates, Highlights From NHL Game",
-     "url": "https://ca.sports.yahoo.com/news/bruins-vs-islanders-score-live-230001711.html",
-     "source": "Yahoo"
+     "title": "Deuxième période | Maple Leafs 1 – Canadien 1",
+     "url": "https://www.lapresse.ca/sports/hockey/2026-12-26/deuxieme-periode/maple-leafs-1-canadien-1.php",
+     "source": "La Presse"
     },
     {
-     "title": "Recap: Bruins fall behind early, can’t climb back in 5-2 loss",
-     "url": "https://www.stanleycupofchowder.com/26-27-game-coverage/60089/recap-bruins-fall-behind-early-cant-climb-back-in-5-2-loss",
-     "source": "Stanley Cup of Chowder"
+     "title": "Reprise atypique pour le CH contre un adversaire en déroute",
+     "url": "https://ici.radio-canada.ca/article/sports/2309630/une-reprise-atypique-pour-le-canadien-contre-un-adversaire-en-deroute",
+     "source": "Radio-Canada"
     }
    ]
   },
   {
-   "term": "dubai international airport",
+   "term": "pete hegseth",
+   "countries": [
+    "Australia",
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Pete Hegseth appoints controversial Christian figure to head new religious defence arm",
+     "url": "https://www.sbs.com.au/news/article/pete-hegseth-appoints-controversial-christian-figure-to-head-new-religious-defence-arm/2qrud5sab",
+     "source": "SBS"
+    },
+    {
+     "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+     "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Department Names ORA Director to Boost Warfighter Readiness",
+     "url": "https://www.miragenews.com/department-names-ora-director-to-boost-1800139/",
+     "source": "Mirage News"
+    }
+   ]
+  },
+  {
+   "term": "jalen green",
    "countries": [
     "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "The world's busiest airport to close down forever - first opened in 1960",
-     "url": "https://www.express.co.uk/news/world/2274590/worlds-busiest-airport-close-forever",
-     "source": "Daily Express"
+     "title": "NOR starts Fears, Green, Porter, Zion, Jordan",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/nor-starts-fears-green-porter-zion-jordan",
+     "source": "NBC Sports"
     },
     {
-     "title": "Dubai International Airport: Al Maktoum expansion timeline",
-     "url": "https://uknip.co.uk/news/uk/uk-news/dubai-international-airport-dxb-al-maktoum-2032-expansion/",
-     "source": "UKNIP"
+     "title": "DeAndre Jordan News: Starting vs. Brooklyn",
+     "url": "https://www.rotowire.com/basketball/headlines/deandre-jordan-news-starting-vs-brooklyn-545622",
+     "source": "RotoWire"
     },
     {
-     "title": "Dubai Is Investing Billions in the Construction of the World's Largest Airport: What We Know About This Ambitious Project",
-     "url": "https://www.unian.info/en/economy/dubai-is-investing-billions-in-the-construction-of-the-world-6803",
-     "source": "www.unian.info"
+     "title": "Pelicans' DeAndre Jordan: Starting vs. Brooklyn",
+     "url": "https://www.cbssports.com/fantasy/basketball/news/pelicans-deandre-jordan-starting-vs-brooklyn/",
+     "source": "CBS Sports"
     }
    ]
   },
   {
-   "term": "todd murphy",
+   "term": "mavericks vs suns",
    "countries": [
     "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Murphy, Weatherald recalled amid four Boxing Day changes",
-     "url": "https://www.cricket.com.au/news/4627966/pat-cummins-australia-xi-boxing-day-test-mcg-konstas-weatherald-renshaw-starc-injuries-melbourne-new-zealand-tom-latham",
-     "source": "cricket.com.au"
+     "title": "Mavs’ Tarik Biberovic Could Make NBA Debut Saturday",
+     "url": "https://www.hoopsrumors.com/2026/12/mavs-tarik-biberovic-could-make-nba-debut-saturday.html",
+     "source": "Hoops Rumors"
     },
     {
-     "title": "Renshaw hopeful for Sydney Test, Starc unsure amid hamstring recovery",
-     "url": "https://www.cricinfo.com/story/matt-renshaw-hopeful-for-sydney-test-mitchell-starc-unsure-1568344",
-     "source": "Cricinfo"
+     "title": "‘He’s A Movement Shooter’: Dusty May Explains How Tarik Biberović Can Help Dallas Mavericks Against Phoenix Suns",
+     "url": "https://dallassportsjournal.com/dusty-may-tarik-biberovic-movement-shooter-suns/",
+     "source": "Dallas Hoops Journal"
     },
     {
-     "title": "Home-town expertise helps Todd Murphy earn Boxing Day recall as Australia confirm four changes",
-     "url": "https://www.theage.com.au/sport/cricket/murphy-one-of-four-changes-to-australian-team-for-boxing-day-20261225-p61or8.html",
-     "source": "The Age"
+     "title": "Jalen Smith (calf) remains out vs. Detroit",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-25/jalen-smith-calf-remains-out-vs-detroit",
+     "source": "NBC Sports"
+    }
+   ]
+  },
+  {
+   "term": "william shatner",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "‘Star Trek’ icon William Shatner says he was broke and living in a truck after show’s cancellation",
+     "url": "https://www.foxnews.com/entertainment/star-trek-william-shatner-broke-living-truck-shows-cancellation",
+     "source": "Fox News"
+    },
+    {
+     "title": "William Shatner Says He Was Broke and Living in a Truck After ‘Star Trek’ Cancellation",
+     "url": "https://people.com/william-shatner-says-he-was-broke-and-living-in-truck-after-star-trek-cancellation-12418452",
+     "source": "People.com"
+    },
+    {
+     "title": "William Shatner Recalls Financial Struggles After Star Trek Ended",
+     "url": "https://cwibc.co.id/en/shatner-financial-struggles-star-trek",
+     "source": "cwibc.co.id"
     }
    ]
   },
   {
    "term": "magic vs raptors",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 200,
    "news": [
@@ -543,39 +570,14 @@
      "source": "Sportsgambler"
     },
     {
-     "title": "5 Burning Questions as Magic Face Raptors, Avoid Scottie Barnes",
-     "url": "https://sports.yahoo.com/nba/articles/5-burning-questions-magic-face-182350450.html",
-     "source": "Yahoo Sports"
+     "title": "Orlando Magic vs. Toronto Raptors: Game Preview",
+     "url": "https://orlandomagic.com/news/orlando-magic-toronto-raptors-game-preview-injury-report-20261226",
+     "source": "NBA.com"
     },
     {
      "title": "How the Magic Can Bounce Back Against Raptors After Their Tough Loss to Hornets",
      "url": "https://www.si.com/nba/magic/onsi/how-the-magic-can-bounce-back-against-raptors-after-their-tough-loss-to-hornets",
      "source": "Sports Illustrated"
-    }
-   ]
-  },
-  {
-   "term": "tee higgins",
-   "countries": [
-    "Australia",
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Quick Hits | Notes And Stats As Ja'Marr Chase and Tee Higgins Keep Grabbing Numbers",
-     "url": "https://www.bengals.com/news/quick-hits-notes-and-stats-as-ja-marr-chase-and-tee-higgins-keep-grabbing-numbers",
-     "source": "Cincinnati Bengals"
-    },
-    {
-     "title": "Higgins With Another Amazing TD Catch",
-     "url": "https://www.theclemsoninsider.com/2026/12/20/higgins-with-another-amazing-td-catch/",
-     "source": "The Clemson Insider"
-    },
-    {
-     "title": "Bengals' Joe Burrow hits Tee Higgins for 42-yard TD, tying the game vs Panthers | NFL Highlights",
-     "url": "https://www.foxsports.com/watch/fmc-2muu1h8dkgritvyd",
-     "source": "FOX Sports"
     }
    ]
   },
@@ -587,139 +589,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "New Orleans Pelicans vs Brooklyn Nets Prediction, Picks & Odds | NBA Saturday",
-     "url": "https://www.sportsgambler.com/betting-tips/basketball/new-orleans-pelicans-vs-brooklyn-nets-prediction-odds-6019996/",
-     "source": "Sportsgambler"
+     "title": "LIVE DISCUSSION: Brooklyn Nets vs. New Orleans Pelicans, 6 p.m. ET",
+     "url": "https://www.netsdaily.com/nets-discussion/118156/nets-pelicans-game-thread-december-26-2026",
+     "source": "NetsDaily"
     },
     {
-     "title": "+^!FREE LIVE COVERAGE: New Orleans Pelicans vs. Brooklyn Nets 2026",
-     "url": "https://steady.page/en/pelicans-vs-nets/posts/f693f03e-f243-4d9f-b388-29c242741ff5",
-     "source": "Steady"
+     "title": "Photos: Pelicans vs. Nets | Game Action 12/26/26",
+     "url": "https://www.nba.com/pelicans/photos/pelicans-vs-nets-photos-game-action-12-26-2026",
+     "source": "NBA.com"
     },
     {
-     "title": "Michael Porter Jr., Trey Murphy III face former teams as Nets, Pelicans clash",
-     "url": "https://www.thenewstribune.com/sports/nba/article318731039.html",
-     "source": "Tacoma News Tribune"
-    }
-   ]
-  },
-  {
-   "term": "simon pegg",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "We’ve Been Getting Shaun of the Dead All Wrong, According to Simon Pegg",
-     "url": "https://comicbook.com/movies/news/weve-been-getting-shaun-of-the-dead-all-wrong-according-to-simon-pegg/",
-     "source": "ComicBook.com"
-    },
-    {
-     "title": "Shaun Of The Dead Cast And Story Explained And Why The 2004 Zombie Comedy Still Rules The Winchester After 20 Years",
-     "url": "https://www.mcgoo.com.au/shaun-of-the-dead-cast-and-story-explained-and-why-the-2004-zombie-comedy-still-rules-the-winchester-after-20-years/",
-     "source": "www.mcgoo.com.au"
-    },
-    {
-     "title": "Simon Pegg Reframes Shaun of the Dead as Rom-Com Satire",
-     "url": "https://www.limapagi.id/en/simon-pegg-shaun-romcom-satire",
-     "source": "Limapagi"
-    }
-   ]
-  },
-  {
-   "term": "türkiye",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Türkiye'den son dakika Suudi Arabistan duyurusu! \"Kabul edilemez\"",
-     "url": "https://www.haber7.com/dunya/haber/3688274-turkiyeden-son-dakika-suudi-arabistan-duyurusu-kabul-edilemez",
-     "source": "Haber 7"
-    },
-    {
-     "title": "Dışişleri'nden Husiler'e kınama",
-     "url": "https://www.haberturk.com/dunya/son-dakika-disisleri-nden-husiler-e-kinama-3938102",
-     "source": "Habertürk"
-    },
-    {
-     "title": "Riyad'da füze parçaları insanların üzerine düştü: İki kişi hayatını kaybetti (video)",
-     "url": "https://zamin.uz/tr/dunya/230930-riyadda-fuze-parcalari-insanlarin-uzerine-dustu-iki-kisi-hayatini-kaybetti-video.html",
-     "source": "Zamin.uz"
-    }
-   ]
-  },
-  {
-   "term": "jacob elordi",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Kim Kardashian Makes Sweet Gesture To Lewis Hamilton Joining Family Holiday Tradition",
-     "url": "https://www.si.com/onsi/athlete-lifestyle/kim-kardashian-sweet-gesture-lewis-hamilton-joining-family-holiday-tradition",
-     "source": "Sports Illustrated"
-    },
-    {
-     "title": "Kim Kardashian Shares Glimpse of ‘Insane’ Private Jet Gingerbread House Featuring Frosted Images of Her Family",
-     "url": "https://people.com/kim-kardashian-shares-glimpse-insane-private-jet-gingerbread-house-12412803",
-     "source": "People.com"
-    },
-    {
-     "title": "Kim Kardashian fans spot huge clue Lewis Hamilton spent Xmas with reality star and four kids thanks to sweet tradition",
-     "url": "https://www.thesun.co.uk/tvandshowbiz/41505267/kim-kardashian-lewis-hamilton-xmas-clue/",
-     "source": "The Sun"
-    }
-   ]
-  },
-  {
-   "term": "samaje perine",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "McPherson's 35-yard field goal gives Bengals a 10-7 lead in Indianapolis",
-     "url": "https://www.nfl.com/videos/mcpherson-s-35-yard-field-goal-gives-bengals-a-10-7-lead-in-indianapolis",
-     "source": "NFL.com"
-    },
-    {
-     "title": "Joe Burrow's 33rd TD Pass of Season Finds Mike Gesicki | 2026 HIGHLIGHTS",
-     "url": "https://www.bengals.com/video/joe-burrow-s-33rd-td-pass-of-season-finds-mike-gesicki-2026-highlights",
-     "source": "Cincinnati Bengals"
-    },
-    {
-     "title": "Perine Powers Bengals to Early Lead Against Colts",
-     "url": "https://www.suaralandak.co.id/en/perine-bengals-early-colts-lead",
-     "source": "www.suaralandak.co.id"
-    }
-   ]
-  },
-  {
-   "term": "cuba",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "El-Sayed calls rising Cuba tensions ‘a diversion’ from US affordability issues",
-     "url": "https://thehill.com/homenews/senate/6302683-el-sayed-trump-cuba-threats/",
-     "source": "The Hill"
-    },
-    {
-     "title": "We Talk: New Yorkers urge Washington to respect Cuban people's will",
-     "url": "https://news.cgtn.com/news/2026-12-26/We-Talk-New-Yorkers-urge-Washington-to-respect-Cuban-people-s-will-1TceBCb5Amk/p.html",
-     "source": "CGTN"
-    },
-    {
-     "title": "Menendez opposes military intervention in Cuba as Trump weighs options",
-     "url": "https://newjerseyglobe.com/congress/menendez-opposes-military-intervention-in-cuba-as-trump-weighs-options/",
-     "source": "New Jersey Globe"
+     "title": "Pelicans vs Nets Player Prop Bets Tonight – NBA, Dec. 26",
+     "url": "https://sports.betmgm.com/en/blog/nba/pelicans-nets-player-prop-bets-picks-nba-dec-26-jaa/",
+     "source": "BetMGM US"
     }
    ]
   },
@@ -821,153 +703,181 @@
      "source": "Haber Sunum"
     },
     {
-     "title": "﻿Dominik Szoboszlai: 1 puanla yetinmek oldukça sinir bozucu",
-     "url": "https://www.star.com.tr/spor/dominik-szoboszlai-1-puanla-yetinmek-oldukca-sinir-bozucu-haber-2062657/",
-     "source": "STAR - Haberler"
+     "title": "Dominik Szoboszlai: 'Hull City savaşçı bir takım!'",
+     "url": "https://www.sporx.com/dominik-szoboszlai-hull-city-savasci-bir-takim-SXHBQ1188658SXQ",
+     "source": "Sporx.com"
     }
    ]
   },
   {
-   "term": "commanders vs vikings",
+   "term": "slafkovsky",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "NFL odds and best bets for Commanders-Vikings on Saturday",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50873046/nfl-week-16-odds-commanders-vikings-betting-preview",
-     "source": "ESPN"
-    },
-    {
-     "title": "Stefon Diggs goes for first win over Vikings",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-goes-for-first-win-over-vikings",
-     "source": "NBC Sports"
-    },
-    {
-     "title": "NFL Saturday Week 16 preview: Vikings can clinch playoff berth vs. desperate Commanders",
-     "url": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-16-preview-vikings-can-clinch-playoff-berth-vs-desperate-commanders-031540178.html",
-     "source": "Yahoo Sports"
+     "title": "Saturday Habs Headlines: Juraj Slafkovský is set for his perennial breakout",
+     "url": "https://www.habseyesontheprize.com/montreal-canadiens-news-juraj-slafkovsky-slow-start-pattern-habs-rebuild-lane-hutson-skating-distance-stats-2027-world-juniors-nhl-officiating/",
+     "source": "Habs Eyes on the Prize"
     }
    ]
   },
   {
-   "term": "united states department of justice",
+   "term": "moon tonight",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
-     "url": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/",
-     "source": "The Washington Post"
+     "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
+     "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
+     "source": "Space"
     },
     {
-     "title": "After Stunning Blue Wave, Trump Remains Fixated On One Thing",
-     "url": "https://www.huffpost.com/entry/trump-fixation-construction-white-house_n_6b2065e9e4b0a3b641e96722",
-     "source": "HuffPost"
+     "title": "Moon, Jupiter and Mars create year-end sky lineup",
+     "url": "https://discovermoosejaw.com/articles/moon-jupiter-and-mars-create-year-end-sky-lineup",
+     "source": "DiscoverMooseJaw"
     },
     {
-     "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
-     "url": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
-     "source": "NBC News"
+     "title": "Don’t Miss The Naked Eye ‘Planet Parade’ On Christmas Morning",
+     "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/24/dont-miss-the-naked-eye-planet-parade-on-christmas-morning/",
+     "source": "Forbes"
     }
    ]
   },
   {
-   "term": "red wings vs predators",
+   "term": "kirk cousins",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Red Wings at Predators projected lineups",
-     "url": "https://www.nhl.com/news/detroit-red-wings-nashville-predators-game-preview-december-26-2026",
-     "source": "NHL.com"
+     "title": "Vikings' Cousins faces turnover test against ball-hawking Commanders",
+     "url": "https://www.sportsnet.ca/nfl/article/vikings-cousins-faces-turnover-test-against-ball-hawking-commanders/",
+     "source": "Sportsnet.ca"
     },
     {
-     "title": "Line Combinations: Red Wings at Predators",
-     "url": "https://sports.yahoo.com/nhl/articles/line-combinations-red-wings-predators-200511960.html",
-     "source": "Yahoo Sports"
+     "title": "The Commanders MUST Get After Kirk Cousins! | Chris Russell Show",
+     "url": "https://www.audacy.com/theteam980/video/the-commanders-must-get-after-kirk-cousins-chris-russell-show-xc845o6",
+     "source": "Audacy"
     },
     {
-     "title": "Red Wings Travel to Music City to Take on Red Hot Predators",
-     "url": "https://www.si.com/nhl/red-wings/onsi/news/red-wings-travel-music-city-take-on-red-hot-predators",
-     "source": "Sports Illustrated"
+     "title": "Kirk Cousins Understands the Brutal Side of the NFL and Could Face Another Blow at Conclusion of Vikings' Season",
+     "url": "https://athlonsports.com/nfl/minnesota-vikings/kirk-cousins-understands-the-brutal-side-of-the-nfl-and-could-face-another-blow-at-conclusion-of-vikings-season",
+     "source": "Athlon Sports"
     }
    ]
   },
   {
-   "term": "penguins vs hurricanes",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Penguins at Hurricanes projected lineups",
-     "url": "https://www.nhl.com/news/pittsburgh-penguins-carolina-hurricanes-game-preview-december-26-2026",
-     "source": "NHL.com"
-    },
-    {
-     "title": "Pittsburgh Penguins vs Carolina Hurricanes Prediction, Picks & Odds | 26 Dec 2026",
-     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/pittsburgh-penguins-vs-carolina-hurricanes-prediction-odds-2026-12-26/",
-     "source": "Sportsgambler"
-    },
-    {
-     "title": "Gamethread: Penguins @ Hurricanes",
-     "url": "https://sports.yahoo.com/nhl/articles/gamethread-penguins-hurricanes-234500119.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "term": "devils vs sabres",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Devils at Sabres projected lineups",
-     "url": "https://www.nhl.com/news/new-jersey-devils-buffalo-sabres-game-preview-december-26-2026",
-     "source": "NHL.com"
-    },
-    {
-     "title": "New Jersey Devils vs Buffalo Sabres Prediction, Picks & Odds | 26 Dec 2026",
-     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/new-jersey-devils-vs-buffalo-sabres-prediction-odds-2026-12-26/",
-     "source": "Sportsgambler"
-    },
-    {
-     "title": "2026-27 Gamethread #39: New Jersey Devils at Buffalo Sabres",
-     "url": "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-39-jersey-220000961.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "term": "demi moore",
+   "term": "chicago bulls",
    "countries": [
     "Australia"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Bruce Willis & Demi Moore’s Daughter Shares Rare Insight Into the Family’s Christmas Traditions: Photos",
-     "url": "https://entertainmentnow.com/90s-tv-shows/bruce-willis-demi-moore-daughters-christmas-traditions/",
-     "source": "EntertainmentNow"
+     "title": "Caleb Wilson set to return after missing 20 games due to right hand fracture",
+     "url": "https://www.nba.com/news/caleb-wilson-returns-to-action",
+     "source": "NBA.com"
     },
     {
-     "title": "Demi Moore fans gobsmacked over granddaughter's striking resemblance to Bruce Willis",
-     "url": "https://www.newsbreak.com/the-mirror-us-1900780/5092645687113-demi-moore-fans-gobsmacked-over-granddaughter-s-striking-resemblance-to-bruce-willis",
-     "source": "NewsBreak: Local News & Alerts"
+     "title": "Eastern Notes: Wilson, Powell, Harden, Hawks, Nets",
+     "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-wilson-powell-harden-hawks-nets.html",
+     "source": "Hoops Rumors"
     },
     {
-     "title": "Demi Moore and Her 3 Daughters Rumer, Scout, and Tallulah Looked So Alike in Matching Christmas Pajamas",
-     "url": "https://sg.news.yahoo.com/demi-moore-her-3-daughters-202000552.html",
-     "source": "Yahoo News Singapore"
+     "title": "Eastern NBA Notes: Wilson Update, Harden Milestone, Hawks, Nets",
+     "url": "https://bvmsports.com/2026/12/25/eastern-nba-notes-wilson-update-harden-milestone-hawks-nets/",
+     "source": "BVM Sports"
+    }
+   ]
+  },
+  {
+   "term": "valery gerasimov",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Russia Fails to Capture Lyman—Gerasimov Reportedly Fires an Entire Army’s Commander",
+     "url": "https://united24media.com/war-in-ukraine/russia-fails-to-capture-lyman-gerasimov-reportedly-fires-an-entire-armys-commander-25586",
+     "source": "UNITED24 Media"
+    }
+   ]
+  },
+  {
+   "term": "josh hazlewood",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Hazlewood takes 'cautious approach' as duo eye SCG return",
+     "url": "https://www.cricket.com.au/news/4628147/josh-hazlewood-injury-update-mitch-starc-matt-renshaw-day-one-australia-v-new-zealand-boxing-day-mcg",
+     "source": "cricket.com.au"
+    },
+    {
+     "title": "'Maybe it was a good miss': Star's call on Adelaide absence after Renshaw's New Year's Test update",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/josh-hazlewood-on-fitness-after-missing-adelaide-test-matt-renshaw-hamstring-injury/orvnjnkmurpp1ba8c9b3k1r1v",
+     "source": "Fox Sports"
+    },
+    {
+     "title": "'Little things': Aussie quick details injury troubles",
+     "url": "https://www.canberratimes.com.au/story/9414168/little-things-aussie-quick-details-injury-troubles/",
+     "source": "The Canberra Times"
+    }
+   ]
+  },
+  {
+   "term": "paddy pimblett",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "MMA Fighting’s 2026 Submission of the Year: Paddy Pimblett vs. Benoit Saint Denis",
+     "url": "https://www.mmafighting.com/ufc/527745/mma-fightings-2026-submission-of-the-year-paddy-pimblett-vs-benoit-saint-denis",
+     "source": "MMA Fighting"
+    },
+    {
+     "title": "The Knockouts | UFC.com 2026 Awards",
+     "url": "https://www.ufc.com/news/the-knockouts-ufccom-2026-awards",
+     "source": "UFC.com"
+    },
+    {
+     "title": "Top Five UFC/MMA ‘Knockouts Of The Year’ Of 2026",
+     "url": "https://www.mmamania.com/ufc-news/493596/ufc-mma-best-knockouts-of-the-year-2026-top-5-list",
+     "source": "MMA Mania"
+    }
+   ]
+  },
+  {
+   "term": "canadiens vs maple leafs",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "NHL On Tap: Canadiens' six-game point streak on line against Maple Leafs",
+     "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026",
+     "source": "NHL.com"
+    },
+    {
+     "title": "Leafs Make Goalie Decision After Bobrovsky Makes Brutal History",
+     "url": "https://heavy.com/sports/nhl/toronto-maple-leafs/goaltending-decisions-bobrovsky-brutal-history/",
+     "source": "Heavy.com"
+    },
+    {
+     "title": "~!@!wATCH#Montreal Canadiens @ Toronto Maple Leafs- Hockey Live",
+     "url": "https://www.stalbertgazette.com/classifieds/homes-rentals-and-real-estate/open-houses/2204659",
+     "source": "St. Albert Gazette"
     }
    ]
   },
@@ -979,19 +889,19 @@
    "traffic": 100,
    "news": [
     {
-     "title": "Epic Games Store Makes 93-Rated PC Game From 2025 Free",
-     "url": "https://comicbook.com/gaming/news/epic-games-store-egs-pc-free-game-december-26/",
-     "source": "ComicBook.com"
+     "title": "Got a gamer on your holiday list? We've got you covered",
+     "url": "https://www.npr.org/share/audio/media/nx-s1-6075919:nx-s1-10046282",
+     "source": "NPR"
     },
     {
-     "title": "Well-rated 1960s-themed FPS headlines as 2026 Christmas mystery free game on Epic Games Store",
-     "url": "https://www.notebookcheck.net/Well-rated-1960s-themed-FPS-headlines-as-2026-Christmas-mystery-free-game-on-Epic-Games-Store.1488527.0.html",
+     "title": "Weekend PC Game Deals: Daily giveaways and more winter specials",
+     "url": "https://www.neowin.net/news/weekend-pc-game-deals-daily-giveaways-and-more-winter-specials/",
+     "source": "Neowin"
+    },
+    {
+     "title": "Update | 10th Epic Games Store mystery free game for Christmas Day 2026 may be an AAA hit",
+     "url": "https://www.notebookcheck.net/10th-Epic-Games-Store-mystery-free-game-for-Christmas-Day-2026-may-be-an-AAA-hit.1488076.0.html",
      "source": "Notebookcheck"
-    },
-    {
-     "title": "Get UNBEATABLE For Free For The Next 24 Hours From The Epic Games Store",
-     "url": "https://steamdeckhq.com/news/get-unbeatable-free-from-epic-games-store/",
-     "source": "Steam Deck HQ"
     }
    ]
   },
@@ -1013,9 +923,33 @@
      "source": "Daily Mail"
     },
     {
-     "title": "Made In Chelsea's Maeva D'Ascanio, 34, reveals thyroid cancer diagnosis",
-     "url": "https://www.mirror.co.uk/3am/celebrity-news/made-in-chelsea-maeva-cancer-38015059",
-     "source": "The Mirror"
+     "title": "Made In Chelsea star shares thyroid cancer diagnosis",
+     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/maeva-dascanio-thyroid-cancer-made-in-chelsea-b3108721.html",
+     "source": "The Independent"
+    }
+   ]
+  },
+  {
+   "term": "tee higgins",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Burrow's 35th TD pass of 2026 hits Higgins, boosting Bengals' lead to 33-16",
+     "url": "https://www.nfl.com/videos/burrow-s-35th-td-pass-of-2026-hits-higgins-boosting-bengals-lead-to-33-16",
+     "source": "NFL.com"
+    },
+    {
+     "title": "Tee Higgins hauls in touchdown in loss Sunday",
+     "url": "https://www.fantasypros.com/nfl/news/628219/tee-higgins-hauls-touchdown-loss-sunday.php",
+     "source": "FantasyPros"
+    },
+    {
+     "title": "Tee Higgins Scores Touchdown Against Colts",
+     "url": "https://cwibc.co.id/en/higgins-scores-colts-touchdown",
+     "source": "cwibc.co.id"
     }
    ]
   },
@@ -1027,11 +961,6 @@
    "traffic": 100,
    "news": [
     {
-     "title": "‘The Thing’: Why Morgan Freeman objected to the racial representation in John Carpenter’s horror classic",
-     "url": "https://faroutmagazine.co.uk/morgan-freeman-and-the-racial-representation-of-john-carpenters-the-thing/",
-     "source": "Far Out Magazine"
-    },
-    {
      "title": "Exclusive | Clint Eastwood’s cause of death revealed",
      "url": "https://pagesix.com/2026/12/23/celebrity-news/clint-eastwoods-cause-of-death-revealed/",
      "source": "Page Six"
@@ -1040,6 +969,11 @@
      "title": "Watch: The complicated politics of Clint Eastwood",
      "url": "https://www.bbc.com/news/videos/crlyyg4q7xd2o",
      "source": "BBC"
+    },
+    {
+     "title": "Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96",
+     "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+     "source": "The New York Times"
     }
    ]
   },
@@ -1076,50 +1010,50 @@
    ]
   },
   {
-   "term": "2027 nhl mock draft",
+   "term": "nor'easter",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "2027 NHL Mock Draft: World Junior Championship Update",
-     "url": "https://www.bleachernation.com/blackhawks/2026/12/26/2027-nhl-mock-draft-world-junior-championship-update/",
-     "source": "Bleacher Nation"
+     "title": "Potent nor’easter threatens heavy rain, snow and wind across Northeast",
+     "url": "https://www.cnn.com/2026/12/26/weather/developing-noreaster-after-christmas-climate",
+     "source": "CNN"
     },
     {
-     "title": "Three Round Mock Draft – WJC27 Edition",
-     "url": "https://www.diebytheblade.com/december-26-three-round-nhl-mock-draft-wjc-27-buffalo-sabres/",
-     "source": "Die by the Blade"
+     "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
+     "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
+     "source": "NBC News"
     },
     {
-     "title": "2027 NHL Draft first-round prospects the Blackhawks should target",
-     "url": "https://allchgo.com/blackhawks/2027-nhl-draft-first-round-prospects-blackhawks-target/",
-     "source": "CHGO Sports"
+     "title": "East Coast storm may become bomb cyclone with winds, flooding",
+     "url": "https://weather.com/2026/12/26/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast",
+     "source": "The Weather Channel"
     }
    ]
   },
   {
-   "term": "tva sport",
+   "term": "jessica simpson",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "La descente aux enfers de Bobrovsky",
-     "url": "https://www.tvasports.ca/article/la-descente-aux-enfers-de-bobrovsky-1851112653",
-     "source": "TVA Sports"
+     "title": "Jessica Simpson Reunites with Ex Eric Johnson for Family Christmas Photo Shared by Dad Joe",
+     "url": "https://people.com/jessica-simpson-reunites-with-eric-johnson-family-christmas-photo-12418435",
+     "source": "People.com"
     },
     {
-     "title": "Une pause de Noël qui fera du bien aux Leafs",
-     "url": "https://www.rds.ca/hockey/lnh/article/un-noel-amer-mais-attendu-a-toronto/",
-     "source": "RDS"
+     "title": "Jessica Simpson & Estranged Husband Eric Johnson Reunite for Family Christmas",
+     "url": "https://www.tmz.com/2026/12/26/jessica-simpson-eric-johnson-reunite-family-christmas/",
+     "source": "TMZ"
     },
     {
-     "title": "Mardi dans la LNH | Kirby Dach marque son premier but avec les Red Wings",
-     "url": "https://www.lapresse.ca/sports/hockey/2026-12-22/mardi-dans-la-lnh/kirby-dach-marque-son-premier-but-avec-les-red-wings.php",
-     "source": "La Presse"
+     "title": "Jessica Simpson Reunites With Eric Johnson for Christmas",
+     "url": "https://www.limapagi.id/en/simpson-johnson-christmas-reunion",
+     "source": "Limapagi"
     }
    ]
   }
