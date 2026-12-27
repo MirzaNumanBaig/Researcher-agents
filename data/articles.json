@@ -1,18 +1,30 @@
 [
   {
+    "path": "articles/2026-12-27-09-00-elizabeth-debicki.md",
+    "title": "Elizabeth Debicki on the Fincher Email and Slapping Brad Pitt",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-27 09:00",
+    "celebrity": "Elizabeth Debicki",
+    "skip_reason": "publish gate rule 4: already published as 'Elizabeth Debicki Steals Cliff Booth, Says Review' (WordPress #4706): same focus keyword 'elizabeth debicki cliff booth'",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
     "path": "articles/2026-12-27-06-00-druski.md",
     "title": "Druski Coulda Been Records: The Rock's Blunt Moment Goes Viral",
     "description": "Dwayne Johnson shocked Druski on the Christmas Day Coulda Been Records special, and the clip has already passed 4 million views on X.",
-    "status": "approved",
+    "status": "sent",
     "wp_status": "publish",
-    "wp_synced": "",
+    "wp_synced": "publish",
     "batch": "2026-12-27 06:00",
     "celebrity": "Druski",
-    "wp_link": "",
-    "wp_id": null,
+    "wp_link": "https://moduscarry.com/druski-coulda-been-records/",
+    "wp_id": 5862,
     "skip_reason": "",
     "rewrite_note": "",
-    "image": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-27-06-00-druski-768x432.webp",
     "categories": [
       "Celebrities",
       "News"
