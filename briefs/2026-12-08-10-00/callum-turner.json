@@ -25,12 +25,12 @@
         {
           "source": "The Direct",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVkpKQWxHNjNHLUZkcjl0NmladHoyUUk2Yy1mZ0tOc29pZjdmcWt1Xzg4S3UyRHgtZlViZFJxcTgwM1ltXzFYQVByUFF6WXhYSkJUNzM3dVI1Vnh0Zi1wTHI1djlzSXdBMzVYTFR1T1ZJb1prZzA4M2dkbVFpclhnQlpINjlMYldRWDM0ODVVaU54WEhYenU1aDVOYjVGUQ?oc=5",
-          "article_url": "",
-          "image": ""
+          "article_url": "https://thedirect.com/article/robert-pattinson-dune-3-character-denis-villeneuve-james-bond-movie",
+          "image": "https://images.thedirect.com/media/article_full/robert-pattinson-dune.jpg"
         }
       ],
-      "image": "",
-      "image_source": ""
+      "image": "https://images.thedirect.com/media/article_full/robert-pattinson-dune.jpg",
+      "image_source": "https://thedirect.com/article/robert-pattinson-dune-3-character-denis-villeneuve-james-bond-movie"
     },
     {
       "title": "'I’m thinking about it': Denis Villeneuve on casting Florence Pugh in the new James Bond film",
@@ -88,5 +88,31 @@
         "wikipedia": "https://en.wikipedia.org/wiki/One_Night_Only_(2026_film)"
       }
     }
-  ]
+  ],
+  "google_trends": {
+    "searches": [
+      "callum turner"
+    ],
+    "countries": [
+      "Canada"
+    ],
+    "approx_searches": 100,
+    "headlines": [
+      {
+        "title": "Forget Festive Red: Dua Lipa’s Hypnotic New Manicure Is Winter’s Chicest Nail Trend",
+        "url": "https://graziamagazine.com/us/articles/dua-lipa-green-cat-eye-manicure-winter-trend/",
+        "source": "Grazia"
+      },
+      {
+        "title": "Dua Lipa & Callum Turner Share Inside Look at First Christmas as Newlyweds!",
+        "url": "https://www.justjared.com/2026/12/26/dua-lipa-callum-turner-share-inside-look-at-first-christmas-as-newlyweds/",
+        "source": "Just Jared"
+      },
+      {
+        "title": "Owner of Dublin pub that hosted Dua Lipa and Callum Turner reveals their visit was planned DAYS in advance",
+        "url": "https://goss.ie/showbiz/owner-of-dublin-pub-that-hosted-dua-lipa-and-callum-turner-reveals-their-visit-was-planned-days-in-advance-498844",
+        "source": "Goss.ie"
+      }
+    ]
+  }
 }
