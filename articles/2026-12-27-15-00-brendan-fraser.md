@@ -5,7 +5,7 @@ seo_title: "Brendan Fraser Mummy sequel: Johnston's starstruck slip"
 seo_description: "The Brendan Fraser Mummy sequel has a new cast member who keeps forgetting his lines on set. Here's what Michael Johnston said and when it opens."
 focus_keyword: "Brendan Fraser Mummy sequel"
 permalink: "brendan-fraser-mummy-sequel"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-27 15:00"
 celebrity: "Brendan Fraser"
@@ -19,6 +19,10 @@ gap_items:
 sources:
   - "https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/"
 outlets_n: 4
+image: "images/2026-12-27-15-00-brendan-fraser.webp"
+image_alt: "Brendan Fraser: Fraser at the Montclair Film Festival to promote new film \"Rental Family\""
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Brendan_Fraser_MFF_2025.jpg\" rel=\"noopener\">Montclair Film</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Brendan_Fraser_MFF_2025.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+skip_reason: "publish gate rule 6: 1 independent source(s) (minimum 2)"
 ---
 
 **Quick summary**
@@ -57,6 +61,7 @@ The film's history shows why fans are paying attention.
 ## How the franchise got here
 
 <!-- photo: Brendan Fraser -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Brendan_Fraser_%2854886110968%29.jpg/1920px-Brendan_Fraser_%2854886110968%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Brendan Fraser" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Brendan Fraser. Photo: <a href="https://www.flickr.com/people/montclairfilmfest/" rel="noopener">Montclair Film</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Brendan_Fraser_(54886110968).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The first The Mummy premiered in 1999 and earned more than $400 million worldwide, [Minute Mirror noted](https://minutemirror.com.pk/brendan-fraser-makes-michael-johnstons-dream-come-true-679786/). That success led to The Mummy Returns in 2001, followed by The Mummy: Tomb of the Dragon Emperor in 2008.
 

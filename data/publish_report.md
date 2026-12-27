@@ -1,10 +1,11 @@
-# Publish report 2026-12-27 14:22 UTC
+# Publish report 2026-12-27 15:18 UTC
 
-Published 0, rejected 3.
+Published 1, rejected 3.
 
 ## Published
+- Mckenna Grace and Mason Thames: breakup rumours unconfirmed (WordPress #5866)
 
 ## Rejected
-- Callum Turner and Dua Lipa Share First Married Christmas in Ireland: rule 4, already published as 'Callum Turner and Dua Lipa Spotted Around Toronto' (WordPress #4367): same subject (callum turner) and event words ['dua', 'lipa']
-- Jacob Elordi's name iced on Kris Jenner's gingerbread house: rule 6, a figure or quote has no source link in its paragraph: 'Kris captioned the post: "Christmas magic!! My heart is so full!" She '
-- Michael Johnston calls Brendan Fraser Mummy sequel a dream: rule 6, a figure or quote has no source link in its paragraph: '- He spoke to People at the Golden Globes' Golden Eve event, as report'
+- Daniel Craig's Layer Cake lands on Tubi free from 1 January: rule 6, a figure or quote has no source link in its paragraph: 'In his Entertainment Tonight interview, Vaughn said he never pitched t'
+- Jacob Elordi's name iced on Kris Jenner's gingerbread house: rule 6, a figure or quote has no source link in its paragraph: '- Kris's late mother Mary Jo "MJ" Shannon, who died aged 91 in July, h'
+- Michael Johnston gets starstruck beside Brendan Fraser on Mummy set: rule 6, 1 independent source(s) (minimum 2)
