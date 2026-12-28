@@ -2,42 +2,70 @@
   {
     "path": "articles/2026-12-28-18-00-avengers-doomsday.md",
     "title": "Avengers: Doomsday box office hits $1.5b after $118m weekend",
-    "description": "Avengers: Doomsday added $118 million in its second US weekend, passed $1.5 billion worldwide and held first place in Korea and China.",
-    "status": "pending",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-28 18:00",
+    "celebrity": "Avengers: Doomsday",
+    "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: 'The whole market gained. Rentrak projects $275 million for the weekend'",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-28-18-00-johnny-flynn.md",
+    "title": "Johnny Flynn on Lucius Malfoy: Jason Isaacs Was 'Very Sweet'",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-28 18:00",
+    "celebrity": "Johnny Flynn",
+    "skip_reason": "publish gate rule 9: 0 picture(s) in the body besides the featured image (minimum 1): no credited free photo or official embed found",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-28-12-00-johnny-depp.md",
+    "title": "Charlie Sheen says Johnny Depp made smoking look cool on Platoon",
+    "description": "Charlie Sheen says he took up cigarettes on the Platoon set because a young Johnny Depp looked so cool smoking, and he quit in 2019.",
+    "status": "approved",
     "wp_status": "publish",
     "wp_synced": "",
-    "batch": "2026-12-28 06:00",
-    "celebrity": "Hugh Jackman",
+    "batch": "2026-12-28 12:00",
+    "celebrity": "Johnny Depp",
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
     "rewrite_note": "",
     "image": "",
     "categories": [
-      "Movies",
+      "Celebrities",
       "Actors"
     ],
-    "slug": "real-steel-hulu"
+    "slug": "charlie-sheen-johnny-depp-platoon"
+  },
+  {
+    "path": "articles/2026-12-28-06-00-callum-turner.md",
+    "title": "Callum Turner and Dua Lipa share first married Christmas in Ireland",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-28 06:00",
+    "celebrity": "Callum Turner",
+    "skip_reason": "publish gate rule 4: already published as 'Callum Turner and Dua Lipa Spotted Around Toronto' (WordPress #4367): same subject (callum turner) and event words ['dua', 'lipa']",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-12-28-06-00-hugh-jackman.md",
     "title": "Hugh Jackman's Real Steel lands on Hulu on 1 January",
-    "description": "Hugh Jackman's 2011 robot-boxing drama Real Steel joins Hulu on New Year's Day, with Confessions of a Shopaholic and the John Wick films.",
-    "status": "pending",
+    "status": "skipped",
     "wp_status": "publish",
-    "wp_synced": "",
     "batch": "2026-12-28 06:00",
     "celebrity": "Hugh Jackman",
-    "wp_link": "",
-    "wp_id": null,
-    "skip_reason": "",
-    "rewrite_note": "",
+    "skip_reason": "publish gate rule 4: already published as 'Hugh Jackman's Real Steel Returns to Netflix 15 Years On' (WordPress #5140): same subject (hugh jackman) and event words ['real', 'steel']",
     "image": "",
-    "categories": [
-      "Movies",
-      "Actors"
-    ],
-    "slug": "real-steel-hulu"
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-12-28-01-00-florence-pugh.md",
