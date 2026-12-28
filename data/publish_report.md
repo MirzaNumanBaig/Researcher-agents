@@ -1,10 +1,9 @@
-# Publish report 2026-12-28 19:56 UTC
+# Publish report 2026-12-28 21:34 UTC
 
-Published 0, rejected 3.
+Published 0, rejected 2.
 
 ## Published
 
 ## Rejected
-- Amanda Seyfried's Paris premiere sweater has a $19 lookalike: rule 7, 5 posts already created today (cap 5)
-- Avengers: Doomsday tops Christmas box office as stars meet at Knicks: rule 6, a figure or quote has no source link in its paragraph: 'Critics are far less united than ticket buyers. The page lists 39% on '
-- Ryan Reynolds and Jason Momoa's Animal Friends Pulled From Calendar: rule 6, 1 independent source(s) (minimum 2)
+- Amanda Seyfried's Paris premiere sweater has a $19 lookalike: rule 8, outside the posting slots [11, 13, 15, 17, 19] UTC (now 21:00 UTC); retried in the next slot
+- Ryan Reynolds and Jason Momoa's Animal Friends Pulled From Calendar: rule 8, outside the posting slots [11, 13, 15, 17, 19] UTC (now 21:00 UTC); retried in the next slot
