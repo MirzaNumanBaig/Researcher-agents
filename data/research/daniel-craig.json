@@ -1,0 +1,198 @@
+{
+ "name": "Daniel Craig",
+ "qid": "Q4547",
+ "description": "English actor (born 1968)",
+ "wikipedia_editions": 105,
+ "born": "1968-03-02",
+ "birthplace": "Chester",
+ "occupations": [
+  "television actor",
+  "film actor",
+  "actor",
+  "voice actor",
+  "model",
+  "stage actor"
+ ],
+ "relationships": [
+  {
+   "name": "Fiona Loudon",
+   "qid": "Q131058225",
+   "kind": "spouse",
+   "start": "1992-00-00",
+   "end": "1994-00-00",
+   "ended_by": "",
+   "fame": 0
+  },
+  {
+   "name": "Heike Makatsch",
+   "qid": "Q62510",
+   "kind": "partner",
+   "start": "1996-00-00",
+   "end": "2004-00-00",
+   "ended_by": "",
+   "fame": 32
+  },
+  {
+   "name": "Rachel Weisz",
+   "qid": "Q134077",
+   "kind": "spouse",
+   "start": "2011-06-22",
+   "end": "",
+   "ended_by": "",
+   "fame": 93
+  }
+ ],
+ "family": {
+  "children_recorded": 1,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [
+  {
+   "title": "Narnia: The Magician's Nephew",
+   "qid": "Q134235227",
+   "date": "2027-02-12",
+   "type": "film project",
+   "directors": [
+    "Greta Gerwig"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "title": "Wake Up Dead Man",
+   "qid": "Q115931717",
+   "date": "2025-11-26",
+   "type": "film",
+   "directors": [
+    "Rian Johnson"
+   ]
+  },
+  {
+   "title": "Queer",
+   "qid": "Q116771681",
+   "date": "2025-03-13",
+   "type": "film",
+   "directors": [
+    "Luca Guadagnino"
+   ]
+  },
+  {
+   "title": "Glass Onion: A Knives Out Mystery",
+   "qid": "Q84712797",
+   "date": "2022-12-23",
+   "type": "film",
+   "directors": [
+    "Rian Johnson"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Rian Johnson",
+   "projects": 2
+  },
+  {
+   "name": "Greta Gerwig",
+   "projects": 1
+  },
+  {
+   "name": "Luca Guadagnino",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Ralph Fiennes",
+   "qid": "Q28493",
+   "projects": 3,
+   "fame": 81
+  },
+  {
+   "name": "Naomie Harris",
+   "qid": "Q156586",
+   "projects": 3,
+   "fame": 59
+  },
+  {
+   "name": "Ben Whishaw",
+   "qid": "Q342617",
+   "projects": 3,
+   "fame": 52
+  },
+  {
+   "name": "Michael G. Wilson",
+   "qid": "Q460578",
+   "projects": 3,
+   "fame": 25
+  },
+  {
+   "name": "Rory Kinnear",
+   "qid": "Q1320782",
+   "projects": 3,
+   "fame": 32
+  },
+  {
+   "name": "Harrison Ford",
+   "qid": "Q81328",
+   "projects": 2,
+   "fame": 117
+  },
+  {
+   "name": "Frank Oz",
+   "qid": "Q311319",
+   "projects": 2,
+   "fame": 55
+  },
+  {
+   "name": "Adam Driver",
+   "qid": "Q4678990",
+   "projects": 2,
+   "fame": 61
+  },
+  {
+   "name": "Jessica Henwick",
+   "qid": "Q6187270",
+   "projects": 2,
+   "fame": 32
+  },
+  {
+   "name": "Judi Dench",
+   "qid": "Q28054",
+   "projects": 2,
+   "fame": 98
+  },
+  {
+   "name": "Christopher Plummer",
+   "qid": "Q190523",
+   "projects": 2,
+   "fame": 104
+  },
+  {
+   "name": "Q768899",
+   "qid": "Q768899",
+   "projects": 2,
+   "fame": 23
+  },
+  {
+   "name": "Christoph Waltz",
+   "qid": "Q76819",
+   "projects": 2,
+   "fame": 80
+  },
+  {
+   "name": "Q231096",
+   "qid": "Q231096",
+   "projects": 2,
+   "fame": 66
+  },
+  {
+   "name": "Ana de Armas",
+   "qid": "Q698173",
+   "projects": 2,
+   "fame": 68
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-28"
+}

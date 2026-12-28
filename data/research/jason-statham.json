@@ -1,0 +1,267 @@
+{
+ "name": "Jason Statham",
+ "qid": "Q169963",
+ "description": "English actor (born 1967)",
+ "wikipedia_editions": 97,
+ "born": "1967-07-26",
+ "birthplace": "Shirebrook",
+ "occupations": [
+  "film producer",
+  "film actor",
+  "model",
+  "competitive diver",
+  "karateka",
+  "kickboxer",
+  "martial artist",
+  "actor",
+  "voice actor",
+  "association football player"
+ ],
+ "relationships": [
+  {
+   "name": "Kelly Brook",
+   "qid": "Q255060",
+   "kind": "partner",
+   "start": "1997-00-00",
+   "end": "2004-00-00",
+   "ended_by": "",
+   "fame": 49
+  },
+  {
+   "name": "",
+   "qid": "Q212006",
+   "kind": "partner",
+   "start": "2010-00-00",
+   "end": "",
+   "ended_by": "",
+   "fame": 53
+  }
+ ],
+ "family": {
+  "children_recorded": 0,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [
+  {
+   "title": "The Beekeeper 2",
+   "qid": "Q133728937",
+   "date": "2027-01-15",
+   "type": "film project",
+   "directors": [
+    "Timo Tjahjanto"
+   ]
+  },
+  {
+   "title": "Jason Statham Stole My Bike",
+   "qid": "Q140067873",
+   "date": "2027-08-06",
+   "type": "film project",
+   "directors": [
+    "David Leitch"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "title": "Mutiny",
+   "qid": "Q125878994",
+   "date": "2026-09-03",
+   "type": "film",
+   "directors": [
+    "Jean-François Richet"
+   ]
+  },
+  {
+   "title": "Shelter",
+   "qid": "Q133448995",
+   "date": "2026-04-09",
+   "type": "film",
+   "directors": [
+    "Ric Roman Waugh"
+   ]
+  },
+  {
+   "title": "A Working Man",
+   "qid": "Q125495342",
+   "date": "2025-03-28",
+   "type": "film",
+   "directors": [
+    "David Ayer"
+   ]
+  },
+  {
+   "title": "The Beekeeper",
+   "qid": "Q115766625",
+   "date": "2024-02-21",
+   "type": "film",
+   "directors": [
+    "David Ayer"
+   ]
+  },
+  {
+   "title": "Expend4bles",
+   "qid": "Q108813842",
+   "date": "2023-10-11",
+   "type": "film",
+   "directors": [
+    "Scott Waugh"
+   ]
+  },
+  {
+   "title": "Meg 2: The Trench",
+   "qid": "Q110842446",
+   "date": "2023-08-17",
+   "type": "film",
+   "directors": [
+    "Ben Wheatley"
+   ]
+  },
+  {
+   "title": "Fast X",
+   "qid": "Q31271369",
+   "date": "2023-05-19",
+   "type": "film",
+   "directors": [
+    "Louis Leterrier"
+   ]
+  },
+  {
+   "title": "Operation Fortune: Ruse de Guerre",
+   "qid": "Q104822312",
+   "date": "2023-01-05",
+   "type": "film",
+   "directors": [
+    "Guy Ritchie"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "David Ayer",
+   "projects": 2
+  },
+  {
+   "name": "David Leitch",
+   "projects": 1
+  },
+  {
+   "name": "Timo Tjahjanto",
+   "projects": 1
+  },
+  {
+   "name": "Jean-François Richet",
+   "projects": 1
+  },
+  {
+   "name": "Ric Roman Waugh",
+   "projects": 1
+  },
+  {
+   "name": "Scott Waugh",
+   "projects": 1
+  },
+  {
+   "name": "Ben Wheatley",
+   "projects": 1
+  },
+  {
+   "name": "Louis Leterrier",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Sylvester Stallone",
+   "qid": "Q40026",
+   "projects": 5,
+   "fame": 126
+  },
+  {
+   "name": "Dolph Lundgren",
+   "qid": "Q181678",
+   "projects": 5,
+   "fame": 72
+  },
+  {
+   "name": "Randy Couture",
+   "qid": "Q352733",
+   "projects": 5,
+   "fame": 35
+  },
+  {
+   "name": "Vin Diesel",
+   "qid": "Q178166",
+   "projects": 5,
+   "fame": 106
+  },
+  {
+   "name": "Michelle Rodriguez",
+   "qid": "Q184219",
+   "projects": 5,
+   "fame": 82
+  },
+  {
+   "name": "Ludacris",
+   "qid": "Q193676",
+   "projects": 5,
+   "fame": 55
+  },
+  {
+   "name": "Tyrese Gibson",
+   "qid": "Q311232",
+   "projects": 5,
+   "fame": 53
+  },
+  {
+   "name": "Arnold Schwarzenegger",
+   "qid": "Q2685",
+   "projects": 4,
+   "fame": 155
+  },
+  {
+   "name": "Jet Li",
+   "qid": "Q159577",
+   "projects": 4,
+   "fame": 120
+  },
+  {
+   "name": "Terry Crews",
+   "qid": "Q271464",
+   "projects": 4,
+   "fame": 63
+  },
+  {
+   "name": "Q10738",
+   "qid": "Q10738",
+   "projects": 4,
+   "fame": 113
+  },
+  {
+   "name": "Jordana Brewster",
+   "qid": "Q230827",
+   "projects": 4,
+   "fame": 55
+  },
+  {
+   "name": "Sung Kang",
+   "qid": "Q317563",
+   "projects": 4,
+   "fame": 37
+  },
+  {
+   "name": "Luke Evans",
+   "qid": "Q722001",
+   "projects": 4,
+   "fame": 51
+  },
+  {
+   "name": "Nathalie Emmanuel",
+   "qid": "Q6968794",
+   "projects": 4,
+   "fame": 42
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-28"
+}

@@ -1,0 +1,254 @@
+{
+ "name": "Anne Hathaway",
+ "qid": "Q36301",
+ "description": "American actress (born 1982)",
+ "wikipedia_editions": 114,
+ "born": "1982-11-12",
+ "birthplace": "Brooklyn",
+ "occupations": [
+  "film actor",
+  "television actor",
+  "stage actor",
+  "dub actor",
+  "actor",
+  "musician",
+  "voice actor"
+ ],
+ "relationships": [
+  {
+   "name": "Adam Shulman",
+   "qid": "Q669973",
+   "kind": "spouse",
+   "start": "2012-00-00",
+   "end": "",
+   "ended_by": "",
+   "fame": 4
+  }
+ ],
+ "family": {
+  "children_recorded": 2,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [
+  {
+   "title": "Verity",
+   "qid": "Q131523413",
+   "date": "2026-10-02",
+   "type": "film",
+   "directors": [
+    "Michael Showalter"
+   ]
+  },
+  {
+   "title": "The End of Oak Street",
+   "qid": "Q124804916",
+   "date": "2026-08-14",
+   "type": "film",
+   "directors": [
+    "David Robert Mitchell"
+   ]
+  },
+  {
+   "title": "Mother Mary",
+   "qid": "Q120735817",
+   "date": "2026-05-21",
+   "type": "film",
+   "directors": [
+    "David Lowery"
+   ]
+  },
+  {
+   "title": "The Devil Wears Prada 2",
+   "qid": "Q134611972",
+   "date": "2026-05-01",
+   "type": "film",
+   "directors": [
+    "David Frankel"
+   ]
+  },
+  {
+   "title": "Interstellar",
+   "qid": "Q13417189",
+   "date": "2025-02-26",
+   "type": "film",
+   "directors": [
+    "Q25191"
+   ]
+  },
+  {
+   "title": "Mothers’ Instinct",
+   "qid": "Q112182515",
+   "date": "2024-05-30",
+   "type": "film",
+   "directors": [
+    "Benoît Delhomme"
+   ]
+  },
+  {
+   "title": "The Idea of You",
+   "qid": "Q115010349",
+   "date": "2024-05-02",
+   "type": "film",
+   "directors": [
+    "Michael Showalter"
+   ]
+  },
+  {
+   "title": "Eileen",
+   "qid": "Q113335768",
+   "date": "2023-12-01",
+   "type": "film",
+   "directors": [
+    "William Oldroyd"
+   ]
+  },
+  {
+   "title": "Armageddon Time",
+   "qid": "Q108877975",
+   "date": "2023-03-02",
+   "type": "film",
+   "directors": [
+    "James Gray"
+   ]
+  },
+  {
+   "title": "She Came to Me",
+   "qid": "Q116172540",
+   "date": "2023-01-01",
+   "type": "film",
+   "directors": [
+    "Rebecca Miller"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Michael Showalter",
+   "projects": 2
+  },
+  {
+   "name": "David Robert Mitchell",
+   "projects": 1
+  },
+  {
+   "name": "David Lowery",
+   "projects": 1
+  },
+  {
+   "name": "David Frankel",
+   "projects": 1
+  },
+  {
+   "name": "Q25191",
+   "projects": 1
+  },
+  {
+   "name": "Benoît Delhomme",
+   "projects": 1
+  },
+  {
+   "name": "William Oldroyd",
+   "projects": 1
+  },
+  {
+   "name": "James Gray",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Helena Bonham Carter",
+   "qid": "Q170428",
+   "projects": 5,
+   "fame": 87
+  },
+  {
+   "name": "Josh Stewart",
+   "qid": "Q117415",
+   "projects": 3,
+   "fame": 26
+  },
+  {
+   "name": "Johnny Depp",
+   "qid": "Q37175",
+   "projects": 3,
+   "fame": 149
+  },
+  {
+   "name": "Mia Wasikowska",
+   "qid": "Q228865",
+   "projects": 3,
+   "fame": 59
+  },
+  {
+   "name": "Sacha Baron Cohen",
+   "qid": "Q29055",
+   "projects": 3,
+   "fame": 80
+  },
+  {
+   "name": "Jessica Chastain",
+   "qid": "Q229313",
+   "projects": 3,
+   "fame": 82
+  },
+  {
+   "name": "Q123351",
+   "qid": "Q123351",
+   "projects": 2,
+   "fame": 112
+  },
+  {
+   "name": "Joseph Gordon-Levitt",
+   "qid": "Q177311",
+   "projects": 2,
+   "fame": 70
+  },
+  {
+   "name": "Lindsay Duncan",
+   "qid": "Q242504",
+   "projects": 2,
+   "fame": 32
+  },
+  {
+   "name": "Matt Lucas",
+   "qid": "Q317251",
+   "projects": 2,
+   "fame": 37
+  },
+  {
+   "name": "Geraldine James",
+   "qid": "Q440926",
+   "projects": 2,
+   "fame": 32
+  },
+  {
+   "name": "Leo Bill",
+   "qid": "Q1387747",
+   "projects": 2,
+   "fame": 16
+  },
+  {
+   "name": "Frances Ruffelle",
+   "qid": "Q466934",
+   "projects": 2,
+   "fame": 25
+  },
+  {
+   "name": "Matt Damon",
+   "qid": "Q175535",
+   "projects": 2,
+   "fame": 115
+  },
+  {
+   "name": "Matthew McConaughey",
+   "qid": "Q188955",
+   "projects": 2,
+   "fame": 93
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-28"
+}

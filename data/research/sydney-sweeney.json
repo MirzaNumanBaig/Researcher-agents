@@ -1,0 +1,265 @@
+{
+ "name": "Sydney Sweeney",
+ "qid": "Q49561909",
+ "description": "American actress (born 1997)",
+ "wikipedia_editions": 85,
+ "born": "1997-09-12",
+ "birthplace": "Spokane",
+ "occupations": [
+  "television actor",
+  "film actor",
+  "actor",
+  "film producer",
+  "producer",
+  "voice actor",
+  "model",
+  "erotic photography model"
+ ],
+ "relationships": [
+  {
+   "name": "Jonathan Davino",
+   "qid": "Q124813674",
+   "kind": "partner",
+   "start": "2018-00-00",
+   "end": "2025-00-00",
+   "ended_by": "",
+   "fame": 0
+  },
+  {
+   "name": "Scooter Braun",
+   "qid": "Q1189670",
+   "kind": "partner",
+   "start": "2025-00-00",
+   "end": "",
+   "ended_by": "",
+   "fame": 29
+  }
+ ],
+ "family": {
+  "children_recorded": 0,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [
+  {
+   "title": "The Housemaid's Secret",
+   "qid": "Q141913322",
+   "date": "2027-12-17",
+   "type": "film project",
+   "directors": [
+    "Paul Feig"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "title": "The Devil Wears Prada 2",
+   "qid": "Q134611972",
+   "date": "2026-05-01",
+   "type": "film",
+   "directors": [
+    "David Frankel"
+   ]
+  },
+  {
+   "title": "The Housemaid",
+   "qid": "Q131630491",
+   "date": "2026-01-15",
+   "type": "film",
+   "directors": [
+    "Paul Feig"
+   ]
+  },
+  {
+   "title": "Christy",
+   "qid": "Q130403642",
+   "date": "2025-11-27",
+   "type": "film",
+   "directors": [
+    "David Michôd"
+   ]
+  },
+  {
+   "title": "Americana",
+   "qid": "Q117049250",
+   "date": "2025-08-15",
+   "type": "film",
+   "directors": [
+    "Tony Tost"
+   ]
+  },
+  {
+   "title": "Echo Valley",
+   "qid": "Q119053380",
+   "date": "2025-06-13",
+   "type": "film",
+   "directors": [
+    "Michael Pearce"
+   ]
+  },
+  {
+   "title": "Immaculate",
+   "qid": "Q116980365",
+   "date": "2024-04-04",
+   "type": "film",
+   "directors": [
+    "Michael Mohan"
+   ]
+  },
+  {
+   "title": "Madame Web",
+   "qid": "Q111677117",
+   "date": "2024-02-15",
+   "type": "film",
+   "directors": [
+    "S. J. Clarkson"
+   ]
+  },
+  {
+   "title": "Anyone but You",
+   "qid": "Q118405167",
+   "date": "2024-01-19",
+   "type": "film",
+   "directors": [
+    "Will Gluck"
+   ]
+  },
+  {
+   "title": "Reality",
+   "qid": "Q115707569",
+   "date": "2023-08-16",
+   "type": "film",
+   "directors": [
+    "Tina Satter"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Paul Feig",
+   "projects": 2
+  },
+  {
+   "name": "David Frankel",
+   "projects": 1
+  },
+  {
+   "name": "David Michôd",
+   "projects": 1
+  },
+  {
+   "name": "Tony Tost",
+   "projects": 1
+  },
+  {
+   "name": "Michael Pearce",
+   "projects": 1
+  },
+  {
+   "name": "Michael Mohan",
+   "projects": 1
+  },
+  {
+   "name": "S. J. Clarkson",
+   "projects": 1
+  },
+  {
+   "name": "Will Gluck",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Michele Morrone",
+   "qid": "Q96106282",
+   "projects": 2,
+   "fame": 31
+  },
+  {
+   "name": "Eric Dane",
+   "qid": "Q299421",
+   "projects": 2,
+   "fame": 54
+  },
+  {
+   "name": "Q873",
+   "qid": "Q873",
+   "projects": 1,
+   "fame": 137
+  },
+  {
+   "name": "Anne Hathaway",
+   "qid": "Q36301",
+   "projects": 1,
+   "fame": 114
+  },
+  {
+   "name": "Kenneth Branagh",
+   "qid": "Q55294",
+   "projects": 1,
+   "fame": 71
+  },
+  {
+   "name": "Kirsten Dunst",
+   "qid": "Q76478",
+   "projects": 1,
+   "fame": 104
+  },
+  {
+   "name": "Lucy Liu",
+   "qid": "Q188375",
+   "projects": 1,
+   "fame": 80
+  },
+  {
+   "name": "Amanda Seyfried",
+   "qid": "Q189226",
+   "projects": 1,
+   "fame": 87
+  },
+  {
+   "name": "Emily Blunt",
+   "qid": "Q193517",
+   "projects": 1,
+   "fame": 96
+  },
+  {
+   "name": "Stanley Tucci",
+   "qid": "Q223117",
+   "projects": 1,
+   "fame": 63
+  },
+  {
+   "name": "Brittany Snow",
+   "qid": "Q229975",
+   "projects": 1,
+   "fame": 42
+  },
+  {
+   "name": "Elizabeth Perkins",
+   "qid": "Q232047",
+   "projects": 1,
+   "fame": 38
+  },
+  {
+   "name": "Tracie Thoms",
+   "qid": "Q241160",
+   "projects": 1,
+   "fame": 30
+  },
+  {
+   "name": "Justin Theroux",
+   "qid": "Q316596",
+   "projects": 1,
+   "fame": 44
+  },
+  {
+   "name": "B. J. Novak",
+   "qid": "Q459925",
+   "projects": 1,
+   "fame": 37
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-28"
+}

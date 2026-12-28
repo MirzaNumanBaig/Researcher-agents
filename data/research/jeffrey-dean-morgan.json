@@ -1,0 +1,242 @@
+{
+ "name": "Jeffrey Dean Morgan",
+ "qid": "Q342665",
+ "description": "American actor",
+ "wikipedia_editions": 49,
+ "born": "1966-04-22",
+ "birthplace": "Seattle",
+ "occupations": [
+  "actor",
+  "television actor",
+  "film actor"
+ ],
+ "relationships": [
+  {
+   "name": "Mary-Louise Parker",
+   "qid": "Q229957",
+   "kind": "partner",
+   "start": "2006-01-01",
+   "end": "",
+   "ended_by": "",
+   "fame": 55
+  },
+  {
+   "name": "Hilarie Burton",
+   "qid": "Q229054",
+   "kind": "spouse",
+   "start": "2019-10-05",
+   "end": "",
+   "ended_by": "",
+   "fame": 44
+  }
+ ],
+ "family": {
+  "children_recorded": 1,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [
+  {
+   "title": "Neighborhood Watch",
+   "qid": "Q133808367",
+   "date": "2025-04-25",
+   "type": "film",
+   "directors": [
+    "Duncan Skiles"
+   ]
+  },
+  {
+   "title": "Fall",
+   "qid": "Q113470320",
+   "date": "2022-08-12",
+   "type": "film",
+   "directors": [
+    "Scott Mann"
+   ]
+  },
+  {
+   "title": "Acts of God",
+   "qid": "Q111604363",
+   "date": "2022-04-10",
+   "type": "television series episode",
+   "directors": [
+    "Catriona McKenzie"
+   ]
+  },
+  {
+   "title": "Trust",
+   "qid": "Q111604313",
+   "date": "2022-04-03",
+   "type": "television series episode",
+   "directors": [
+    "Lily Mariye"
+   ]
+  },
+  {
+   "title": "The Rotten Core",
+   "qid": "Q111604303",
+   "date": "2022-03-27",
+   "type": "television series episode",
+   "directors": []
+  },
+  {
+   "title": "Warlords",
+   "qid": "Q111604288",
+   "date": "2022-03-20",
+   "type": "television series episode",
+   "directors": []
+  },
+  {
+   "title": "The Lucky Ones",
+   "qid": "Q111604276",
+   "date": "2022-03-13",
+   "type": "television series episode",
+   "directors": [
+    "Tawnia McKiernan"
+   ]
+  },
+  {
+   "title": "Rogue Element",
+   "qid": "Q111604265",
+   "date": "2022-03-06",
+   "type": "television series episode",
+   "directors": [
+    "Michael Cudlitz"
+   ]
+  },
+  {
+   "title": "New Haunts",
+   "qid": "Q111540494",
+   "date": "2022-02-27",
+   "type": "television series episode",
+   "directors": [
+    "Jon Amiel"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Duncan Skiles",
+   "projects": 1
+  },
+  {
+   "name": "Scott Mann",
+   "projects": 1
+  },
+  {
+   "name": "Catriona McKenzie",
+   "projects": 1
+  },
+  {
+   "name": "Lily Mariye",
+   "projects": 1
+  },
+  {
+   "name": "Tawnia McKiernan",
+   "projects": 1
+  },
+  {
+   "name": "Michael Cudlitz",
+   "projects": 1
+  },
+  {
+   "name": "Jon Amiel",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Christian Serratos",
+   "qid": "Q235719",
+   "projects": 16,
+   "fame": 42
+  },
+  {
+   "name": "Melissa McBride",
+   "qid": "Q348940",
+   "projects": 16,
+   "fame": 38
+  },
+  {
+   "name": "Norman Reedus",
+   "qid": "Q503545",
+   "projects": 16,
+   "fame": 56
+  },
+  {
+   "name": "Seth Gilliam",
+   "qid": "Q982795",
+   "projects": 16,
+   "fame": 29
+  },
+  {
+   "name": "Khary Payton",
+   "qid": "Q2507611",
+   "projects": 16,
+   "fame": 33
+  },
+  {
+   "name": "Josh McDermitt",
+   "qid": "Q6289166",
+   "projects": 16,
+   "fame": 21
+  },
+  {
+   "name": "Ross Marquand",
+   "qid": "Q7369490",
+   "projects": 16,
+   "fame": 27
+  },
+  {
+   "name": "Lauren Cohan",
+   "qid": "Q128507",
+   "projects": 14,
+   "fame": 47
+  },
+  {
+   "name": "Callan McAuliffe",
+   "qid": "Q923241",
+   "projects": 8,
+   "fame": 29
+  },
+  {
+   "name": "Cooper Andrews",
+   "qid": "Q42939425",
+   "projects": 7,
+   "fame": 20
+  },
+  {
+   "name": "Michael Shannon",
+   "qid": "Q41449",
+   "projects": 3,
+   "fame": 48
+  },
+  {
+   "name": "Matt Gerald",
+   "qid": "Q1889482",
+   "projects": 3,
+   "fame": 23
+  },
+  {
+   "name": "Ryan Hurst",
+   "qid": "Q621099",
+   "projects": 3,
+   "fame": 30
+  },
+  {
+   "name": "Will Yun Lee",
+   "qid": "Q974139",
+   "projects": 2,
+   "fame": 25
+  },
+  {
+   "name": "Marley Shelton",
+   "qid": "Q235072",
+   "projects": 2,
+   "fame": 36
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-28"
+}

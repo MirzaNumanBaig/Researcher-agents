@@ -1,5 +1,5 @@
 # Celebrity research report
-Built 2026-12-21 from Wikidata. Relationships and children are only what Wikidata records; minors are never named.
+Built 2026-12-28 from Wikidata. Relationships and children are only what Wikidata records; minors are never named.
 
 ## Upcoming projects (release date in the future)
 - 2026-11-19: **The Weight** (film) with Russell Crowe, directed by Padraic McKinley
@@ -9,8 +9,11 @@ Built 2026-12-21 from Wikidata. Relationships and children are only what Wikidat
 - 2027-01-07: **You Can See Everything** (film) with Nathan Fielder, directed by Nathan Fielder, Lance Oppenheim
 - 2027-01-15: **The Take** (film) with Robert Pattinson, directed by Fernando Meirelles
 - 2027-01-15: **Painter** (film) with Claes Bang
+- 2027-01-15: **The Beekeeper 2** (film project) with Jason Statham, directed by Timo Tjahjanto
+- 2027-01-28: **Spider-Man: Brand New Day** (film) with Florence Pugh, directed by Destin Daniel Cretton
 - 2027-02-11: **Wicker** (film) with Alexander Skarsgård, directed by Eleanor Wilson, Alex Huston Fischer
 - 2027-02-11: **Wicker** (film) with Elizabeth Debicki, directed by Eleanor Wilson, Alex Huston Fischer
+- 2027-02-12: **Narnia: The Magician's Nephew** (film project) with Daniel Craig, directed by Greta Gerwig
 - 2027-02-18: **Fjord** (film) with Renate Reinsve, directed by Cristian Mungiu
 - 2027-02-18: **Fjord** (film) with Lisa Loven Kongsli, directed by Cristian Mungiu
 - 2027-02-25: **Ink** (film) with Guy Pearce, directed by Danny Boyle
@@ -24,8 +27,10 @@ Built 2026-12-21 from Wikidata. Relationships and children are only what Wikidat
 - 2027-06-24: **The Last Druid** (film project) with Russell Crowe, directed by William Eubank
 - 2027-06-25: **untitled Ocean's Eleven prequel** (film project) with Margot Robbie, directed by Bradley Cooper
 - 2027-07-30: **The Comebacker** (film project) with Callum Turner, directed by Marielle Heller
+- 2027-08-06: **Jason Statham Stole My Bike** (film project) with Jason Statham, directed by David Leitch
 - 2027-08-13: **Shiver** (film project) with Keanu Reeves, directed by Tim Miller
 - 2027-10-15: **The Mummy: Book of the Dead** (film project) with Brendan Fraser, directed by Matt Bettinelli-Olpin, Tyler Gillett
+- 2027-12-17: **The Housemaid's Secret** (film project) with Sydney Sweeney, directed by Paul Feig
 - 2208-02-17: **The Batman: Part II** (film project) with Scarlett Johansson, directed by Matt Reeves
 - 2208-02-17: **The Batman: Part II** (film project) with Robert Pattinson, directed by Matt Reeves
 
@@ -89,6 +94,17 @@ Built 2026-12-21 from Wikidata. Relationships and children are only what Wikidat
 - **Ann Hjort**: Q6007606 (spouse, 1989-2010); Q12332921 (partner, 2017-now)
 - **Ron Howard**: Cheryl Howard (spouse, ?-now)
 - **Paul McCartney**: Linda McCartney (spouse, 1969-1998, annulment); Heather Mills (spouse, 2002-2008, Q93190); Nancy Shevell (spouse, 2011-now)
+- **Jason Statham**: Kelly Brook (partner, 1997-2004); Q212006 (partner, 2010-now)
+- **Jeffrey Dean Morgan**: Mary-Louise Parker (partner, 2006-now); Hilarie Burton (spouse, 2019-now)
+- **Michelle Yeoh**: Jean Todt (spouse, 2023-now)
+- **Anne Hathaway**: Adam Shulman (spouse, 2012-now)
+- **Jennifer Lawrence**: Nicholas Hoult (partner, 2010-2014); Chris Martin (partner, 2014-2015); Darren Aronofsky (partner, 2016-2017); Cooke Maroney (spouse, 2019-now)
+- **Florence Pugh**: Zach Braff (partner, 2019-2022)
+- **Dakota Johnson**: Jordan Masterson (partner, 2011-2014); Matthew Hitt (partner, 2014-2016); Chris Martin (partner, 2017-2025); Role Model (partner, 2025-2026)
+- **Daniel Craig**: Fiona Loudon (spouse, 1992-1994); Heike Makatsch (partner, 1996-2004); Rachel Weisz (spouse, 2011-now)
+- **Kristen Stewart**: Michael Angarano (partner, 2005-2009); Robert Pattinson (partner, 2009-2013); Stella Maxwell (partner, 2016-2018); Soko (partner, 2016-2016); Dylan Meyer (partner, 2019-now); Dylan Meyer (spouse, 2025-now); St. Vincent (partner, ?-now)
+- **Sydney Sweeney**: Jonathan Davino (partner, 2018-2025); Scooter Braun (partner, 2025-now)
+- **Hunter Schafer**: Rosalía (partner, 2019-2019); Dominic Fike (partner, 2021-2023)
 
 ## Family
 - **Chris Hemsworth**: 3 child(ren) recorded
@@ -116,6 +132,9 @@ Built 2026-12-21 from Wikidata. Relationships and children are only what Wikidat
 - **Denis Villeneuve**: 1 child(ren) recorded; adult and public: Salomé Villeneuve
 - **Ron Howard**: 4 child(ren) recorded; adult and public: Bryce Dallas Howard, Paige Howard
 - **Paul McCartney**: 5 child(ren) recorded; adult and public: Heather McCartney, Mary McCartney, Stella McCartney, James McCartney
+- **Jeffrey Dean Morgan**: 1 child(ren) recorded
+- **Anne Hathaway**: 2 child(ren) recorded
+- **Daniel Craig**: 1 child(ren) recorded
 
 ## Most frequent directors
 - **Margot Robbie**: Bradley Cooper (1), Kogonada (1), Wes Anderson (1), Greta Gerwig (1), David O. Russell (1)
@@ -194,48 +213,60 @@ Built 2026-12-21 from Wikidata. Relationships and children are only what Wikidat
 - **Cobie Smulders**: Anthony Russo (1), Joe Russo (1), Nic Pizzolatto (1), Jason Buxton (1), Q233347 (1)
 - **Paul McCartney**: Andrei Ujică (1), David Leland (1)
 - **Pedro Pascal**: Ali Abbasi (2), Anthony Russo (1), Joe Russo (1), Tony Gilroy (1), Jon Favreau (1)
+- **Martin Clunes**: Michael Samuels (1), Nick Moorcroft (1)
+- **Jason Statham**: David Ayer (2), David Leitch (1), Timo Tjahjanto (1), Jean-François Richet (1), Ric Roman Waugh (1)
+- **Jeffrey Dean Morgan**: Duncan Skiles (1), Scott Mann (1), Catriona McKenzie (1), Lily Mariye (1), Tawnia McKiernan (1)
+- **Michelle Yeoh**: Jon M. Chu (2), Roshan Sethi (1), Bai Xue (1), Olatunde Osunsanmi (1), Kenneth Branagh (1)
+- **Anne Hathaway**: Michael Showalter (2), David Robert Mitchell (1), David Lowery (1), David Frankel (1), Q25191 (1)
+- **Jennifer Lawrence**: Lynne Ramsay (1), Gene Stupnitsky (1), Lila Neugebauer (1)
+- **Florence Pugh**: Destin Daniel Cretton (1), Anthony Russo (1), Joe Russo (1), Denis Villeneuve (1), Jake Schreier (1)
+- **Dakota Johnson**: Michael Showalter (1), Michael Angelo Covino (1), Celine Song (1), Christy Hall (1), S. J. Clarkson (1)
+- **Daniel Craig**: Rian Johnson (2), Greta Gerwig (1), Luca Guadagnino (1)
+- **Kristen Stewart**: Dylan Meyer (1), Michael Angarano (1), Sam Zuchero (1), Andrew Zuchero (1), Rose Glass (1)
+- **Sydney Sweeney**: Paul Feig (2), David Frankel (1), David Michôd (1), Tony Tost (1), Michael Pearce (1)
+- **Hunter Schafer**: David Lowery (1), Tilman Singer (1), Yorgos Lanthimos (1)
 
 ## Anime and animation voice roles
 - **Michael Cera**: Scott Pilgrim Takes Off
 
 ## Who to add next (connected to your celebrities, not tracked yet)
-1. **Dave Bautista** (co-star; linked to Claes Bang, Elizabeth Debicki, Inde Navarrette, Pamela Anderson)
-2. **Anthony Russo** (director; linked to Chris Hemsworth, Cobie Smulders, Evangeline Lilly, Pedro Pascal)
-3. **Joe Russo** (director; linked to Chris Hemsworth, Cobie Smulders, Evangeline Lilly, Pedro Pascal)
-4. **Samuel L. Jackson** (co-star; linked to Chris Hemsworth, Cobie Smulders, Sam Rockwell, Sandra Oh)
-5. **Stellan Skarsgård** (co-star; linked to Anders Danielsen Lie, Chris Hemsworth, Connie Nielsen, Renate Reinsve)
-6. **Stephen Merchant** (co-star; linked to Claes Bang, Hugh Jackman, Isla Fisher, Jacob Tremblay)
-7. **Robert Downey Jr.** (co-star; linked to Chris Hemsworth, Cobie Smulders, Rachel McAdams, Scarlett Johansson)
-8. **Q147077** (co-star; linked to David Walliams, Druski, Jason Sudeikis, Ryan Gosling)
-9. **Q6060** (co-star; linked to Callina Liang, Mel Jarnson, Rachel McAdams, Sylvester Stallone)
-10. **Chris Evans** (co-star; linked to Chris Hemsworth, Cobie Smulders, Mckenna Grace, Scarlett Johansson)
-11. **Liam Neeson** (co-star, partner/spouse; linked to Alexander Skarsgård, Amanda Seyfried, Pamela Anderson, Sam Worthington)
-12. **Benedict Cumberbatch** (co-star; linked to Cate Blanchett, Chris Hemsworth, Evangeline Lilly, Rachel McAdams)
-13. **Mark Ruffalo** (co-star; linked to Chris Hemsworth, Isla Fisher, Mckenna Grace, Scarlett Johansson)
-14. **Idris Elba** (co-star; linked to Chris Hemsworth, Guy Pearce, Jim Carrey, Keanu Reeves)
-15. **Olivia Wilde** (co-star, director, partner/spouse; linked to Amanda Seyfried, Jason Sudeikis, Sam Rockwell, Seth Rogen)
-16. **Jason Momoa** (co-star; linked to Callina Liang, Lisa Loven Kongsli, Mel Jarnson, Nicole Kidman)
-17. **Elle Fanning** (co-star; linked to Anders Danielsen Lie, Nicole Kidman, Pamela Anderson, Renate Reinsve)
-18. **Elizabeth Banks** (co-star, director; linked to Jason Sudeikis, Kristofer Hivju, Liam Hemsworth, Rebel Wilson)
-19. **Greta Gerwig** (co-star, director; linked to Margot Robbie, Michael Cera, Russell Brand, Ryan Gosling)
-20. **Pål Sverre Hagen** (co-star; linked to Aksel Hennie, Ingrid Bolsø Berdal, Thorbjørn Harr, Tobias Santelmann)
-21. **Rihanna** (co-star; linked to Alexander Skarsgård, Michael Cera, Michael J. Fox)
-22. **Leonardo DiCaprio** (co-star; linked to Isla Fisher, Margot Robbie, Tom Hardy)
-23. **Robert De Niro** (co-star; linked to Martin Short, Ron Howard, Sylvester Stallone)
-24. **Bradley Cooper** (co-star, director; linked to Elizabeth Debicki, Margot Robbie, Sylvester Stallone)
-25. **George Clooney** (co-star, director; linked to Callum Turner, Michael J. Fox, Ryan Gosling)
-26. **Jeremy Renner** (co-star; linked to Chris Hemsworth, Ingrid Bolsø Berdal, Scarlett Johansson)
-27. **Chris Pine** (co-star; linked to Druski, Emilie Ullerup, Sandra Oh)
-28. **Dwayne Johnson** (co-star; linked to Aksel Hennie, Kylie Minogue, Tobias Santelmann)
-29. **Gary Oldman** (co-star; linked to Amanda Seyfried, Heath Ledger, Tom Hardy)
-30. **Winona Ryder** (co-star, partner/spouse; linked to Dacre Montgomery, Johnny Depp, Keanu Reeves)
-31. **Diane Keaton** (co-star; linked to Alisha Boe, Amanda Seyfried, Martin Short)
-32. **Christian Bale** (co-star; linked to Heath Ledger, Margot Robbie, Ryan Gosling)
-33. **Patrick Stewart** (co-star; linked to Amanda Seyfried, Martin Short, Ryan Reynolds)
-34. **Jude Law** (co-star; linked to Callum Turner, Heath Ledger, Rachel McAdams)
-35. **Ian McShane** (co-star; linked to Aksel Hennie, Keanu Reeves, Tobias Santelmann)
-36. **Colin Firth** (co-star; linked to Guy Pearce, Keira Knightley, Nicole Kidman)
-37. **Amber Heard** (co-star, partner/spouse; linked to Johnny Depp, Lisa Loven Kongsli, Nicole Kidman)
-38. **James Franco** (co-star; linked to Michael Cera, Nathan Fielder, Seth Rogen)
-39. **Zoe Saldaña** (co-star; linked to Elizabeth Debicki, Sam Worthington, Sylvester Stallone)
-40. **Woody Harrelson** (co-star; linked to Isla Fisher, Liam Hemsworth, Sam Rockwell)
+1. **Anthony Russo** (director; linked to Chris Hemsworth, Cobie Smulders, Evangeline Lilly, Florence Pugh)
+2. **Joe Russo** (director; linked to Chris Hemsworth, Cobie Smulders, Evangeline Lilly, Florence Pugh)
+3. **Dave Bautista** (co-star; linked to Claes Bang, Elizabeth Debicki, Inde Navarrette, Pamela Anderson)
+4. **Robert Downey Jr.** (co-star; linked to Chris Hemsworth, Cobie Smulders, Florence Pugh, Rachel McAdams)
+5. **Q147077** (co-star; linked to David Walliams, Druski, Hunter Schafer, Jason Sudeikis)
+6. **Samuel L. Jackson** (co-star; linked to Chris Hemsworth, Cobie Smulders, Sam Rockwell, Sandra Oh)
+7. **Elizabeth Banks** (co-star, director; linked to Jason Sudeikis, Jennifer Lawrence, Kristofer Hivju, Liam Hemsworth)
+8. **Greta Gerwig** (co-star, director; linked to Daniel Craig, Margot Robbie, Michael Cera, Russell Brand)
+9. **Stellan Skarsgård** (co-star; linked to Anders Danielsen Lie, Chris Hemsworth, Connie Nielsen, Renate Reinsve)
+10. **Stephen Merchant** (co-star; linked to Claes Bang, Hugh Jackman, Isla Fisher, Jacob Tremblay)
+11. **Bradley Cooper** (co-star, director; linked to Elizabeth Debicki, Jennifer Lawrence, Margot Robbie, Sylvester Stallone)
+12. **Chris Pine** (co-star; linked to Druski, Emilie Ullerup, Florence Pugh, Sandra Oh)
+13. **Q6060** (co-star; linked to Callina Liang, Mel Jarnson, Rachel McAdams, Sylvester Stallone)
+14. **Chris Evans** (co-star; linked to Chris Hemsworth, Cobie Smulders, Mckenna Grace, Scarlett Johansson)
+15. **Liam Neeson** (co-star, partner/spouse; linked to Alexander Skarsgård, Amanda Seyfried, Pamela Anderson, Sam Worthington)
+16. **Benedict Cumberbatch** (co-star; linked to Cate Blanchett, Chris Hemsworth, Evangeline Lilly, Rachel McAdams)
+17. **Mark Ruffalo** (co-star; linked to Chris Hemsworth, Isla Fisher, Mckenna Grace, Scarlett Johansson)
+18. **Idris Elba** (co-star; linked to Chris Hemsworth, Guy Pearce, Jim Carrey, Keanu Reeves)
+19. **Zoe Saldaña** (co-star; linked to Elizabeth Debicki, Michelle Yeoh, Sam Worthington, Sylvester Stallone)
+20. **Woody Harrelson** (co-star; linked to Isla Fisher, Jennifer Lawrence, Liam Hemsworth, Sam Rockwell)
+21. **Olivia Wilde** (co-star, director, partner/spouse; linked to Amanda Seyfried, Jason Sudeikis, Sam Rockwell, Seth Rogen)
+22. **Jason Momoa** (co-star; linked to Callina Liang, Lisa Loven Kongsli, Mel Jarnson, Nicole Kidman)
+23. **Michael Fassbender** (co-star; linked to Bob Dylan, Guy Pearce, Hugh Jackman, Jennifer Lawrence)
+24. **Dolph Lundgren** (co-star; linked to Brigitte Nielsen, Jason Statham, Nicole Kidman, Sylvester Stallone)
+25. **Elle Fanning** (co-star; linked to Anders Danielsen Lie, Nicole Kidman, Pamela Anderson, Renate Reinsve)
+26. **Kenneth Branagh** (co-star, director; linked to Keira Knightley, Michelle Yeoh, Russell Brand, Sydney Sweeney)
+27. **Joseph Gordon-Levitt** (co-star; linked to Anne Hathaway, Nathan Fielder, Seth Rogen, Tom Hardy)
+28. **Jason Segel** (co-star; linked to Cobie Smulders, Dakota Johnson, Martin Short, Michael Cera)
+29. **Luke Evans** (co-star; linked to Cate Blanchett, Evangeline Lilly, Jason Statham, Russell Crowe)
+30. **Matt Lucas** (co-star; linked to Anne Hathaway, David Walliams, Johnny Depp, Nicole Kidman)
+31. **Geraldine James** (co-star; linked to Anne Hathaway, Johnny Depp, Johnny Flynn, Rachel McAdams)
+32. **Pål Sverre Hagen** (co-star; linked to Aksel Hennie, Ingrid Bolsø Berdal, Thorbjørn Harr, Tobias Santelmann)
+33. **Rihanna** (co-star; linked to Alexander Skarsgård, Michael Cera, Michael J. Fox)
+34. **Leonardo DiCaprio** (co-star; linked to Isla Fisher, Margot Robbie, Tom Hardy)
+35. **Robert De Niro** (co-star; linked to Martin Short, Ron Howard, Sylvester Stallone)
+36. **George Clooney** (co-star, director; linked to Callum Turner, Michael J. Fox, Ryan Gosling)
+37. **Jeremy Renner** (co-star; linked to Chris Hemsworth, Ingrid Bolsø Berdal, Scarlett Johansson)
+38. **Dwayne Johnson** (co-star; linked to Aksel Hennie, Kylie Minogue, Tobias Santelmann)
+39. **Q123351** (co-star; linked to Anne Hathaway, Martin Clunes, Tom Hardy)
+40. **Gary Oldman** (co-star; linked to Amanda Seyfried, Heath Ledger, Tom Hardy)

@@ -1,0 +1,198 @@
+{
+ "name": "Jennifer Lawrence",
+ "qid": "Q189490",
+ "description": "American actress and producer (born 1990)",
+ "wikipedia_editions": 123,
+ "born": "1990-08-15",
+ "birthplace": "Indian Hills",
+ "occupations": [
+  "actor",
+  "television actor",
+  "film actor",
+  "voice actor",
+  "film producer",
+  "film screenwriter",
+  "film director"
+ ],
+ "relationships": [
+  {
+   "name": "Nicholas Hoult",
+   "qid": "Q298347",
+   "kind": "partner",
+   "start": "2010-00-00",
+   "end": "2014-00-00",
+   "ended_by": "",
+   "fame": 76
+  },
+  {
+   "name": "Chris Martin",
+   "qid": "Q712860",
+   "kind": "partner",
+   "start": "2014-07-00",
+   "end": "2015-08-00",
+   "ended_by": "",
+   "fame": 74
+  },
+  {
+   "name": "Darren Aronofsky",
+   "qid": "Q192762",
+   "kind": "partner",
+   "start": "2016-09-00",
+   "end": "2017-11-00",
+   "ended_by": "",
+   "fame": 61
+  },
+  {
+   "name": "Cooke Maroney",
+   "qid": "Q111461955",
+   "kind": "spouse",
+   "start": "2019-10-00",
+   "end": "",
+   "ended_by": "",
+   "fame": 2
+  }
+ ],
+ "family": {
+  "children_recorded": 0,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [
+  {
+   "title": "Die My Love",
+   "qid": "Q117745793",
+   "date": "2026-02-05",
+   "type": "film",
+   "directors": [
+    "Lynne Ramsay"
+   ]
+  },
+  {
+   "title": "No Hard Feelings",
+   "qid": "Q114397511",
+   "date": "2023-06-30",
+   "type": "film",
+   "directors": [
+    "Gene Stupnitsky"
+   ]
+  },
+  {
+   "title": "Causeway",
+   "qid": "Q64691760",
+   "date": "2022-01-01",
+   "type": "film",
+   "directors": [
+    "Lila Neugebauer"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Lynne Ramsay",
+   "projects": 1
+  },
+  {
+   "name": "Gene Stupnitsky",
+   "projects": 1
+  },
+  {
+   "name": "Lila Neugebauer",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Liam Hemsworth",
+   "qid": "Q32045",
+   "projects": 4,
+   "fame": 63
+  },
+  {
+   "name": "Donald Sutherland",
+   "qid": "Q103784",
+   "projects": 4,
+   "fame": 97
+  },
+  {
+   "name": "Woody Harrelson",
+   "qid": "Q201279",
+   "projects": 4,
+   "fame": 79
+  },
+  {
+   "name": "Josh Hutcherson",
+   "qid": "Q217004",
+   "projects": 4,
+   "fame": 67
+  },
+  {
+   "name": "Elizabeth Banks",
+   "qid": "Q219373",
+   "projects": 4,
+   "fame": 71
+  },
+  {
+   "name": "Stanley Tucci",
+   "qid": "Q223117",
+   "projects": 4,
+   "fame": 63
+  },
+  {
+   "name": "Willow Shields",
+   "qid": "Q259144",
+   "projects": 4,
+   "fame": 35
+  },
+  {
+   "name": "Toby Jones",
+   "qid": "Q342419",
+   "projects": 4,
+   "fame": 41
+  },
+  {
+   "name": "Paula Malcomson",
+   "qid": "Q433198",
+   "projects": 4,
+   "fame": 24
+  },
+  {
+   "name": "Bradley Cooper",
+   "qid": "Q205707",
+   "projects": 4,
+   "fame": 135
+  },
+  {
+   "name": "Michael Fassbender",
+   "qid": "Q57147",
+   "projects": 4,
+   "fame": 74
+  },
+  {
+   "name": "James McAvoy",
+   "qid": "Q193659",
+   "projects": 4,
+   "fame": 69
+  },
+  {
+   "name": "Nicholas Hoult",
+   "qid": "Q298347",
+   "projects": 4,
+   "fame": 76
+  },
+  {
+   "name": "Philip Seymour Hoffman",
+   "qid": "Q180560",
+   "projects": 3,
+   "fame": 92
+  },
+  {
+   "name": "Jena Malone",
+   "qid": "Q233368",
+   "projects": 3,
+   "fame": 46
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-28"
+}

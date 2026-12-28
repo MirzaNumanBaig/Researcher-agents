@@ -1,0 +1,269 @@
+{
+ "name": "Kristen Stewart",
+ "qid": "Q126599",
+ "description": "American actress (born 1990)",
+ "wikipedia_editions": 103,
+ "born": "1990-04-09",
+ "birthplace": "Los Angeles",
+ "occupations": [
+  "actor",
+  "film actor",
+  "television actor",
+  "voice actor",
+  "film director",
+  "television director",
+  "film screenwriter"
+ ],
+ "relationships": [
+  {
+   "name": "Michael Angarano",
+   "qid": "Q317024",
+   "kind": "partner",
+   "start": "2005-00-00",
+   "end": "2009-00-00",
+   "ended_by": "",
+   "fame": 36
+  },
+  {
+   "name": "Robert Pattinson",
+   "qid": "Q36767",
+   "kind": "partner",
+   "start": "2009-00-00",
+   "end": "2013-00-00",
+   "ended_by": "",
+   "fame": 95
+  },
+  {
+   "name": "Stella Maxwell",
+   "qid": "Q18637716",
+   "kind": "partner",
+   "start": "2016-00-00",
+   "end": "2018-00-00",
+   "ended_by": "",
+   "fame": 30
+  },
+  {
+   "name": "Soko",
+   "qid": "Q257551",
+   "kind": "partner",
+   "start": "2016-03-00",
+   "end": "2016-05-00",
+   "ended_by": "",
+   "fame": 28
+  },
+  {
+   "name": "Dylan Meyer",
+   "qid": "Q124987937",
+   "kind": "partner",
+   "start": "2019-00-00",
+   "end": "",
+   "ended_by": "",
+   "fame": 4
+  },
+  {
+   "name": "Dylan Meyer",
+   "qid": "Q124987937",
+   "kind": "spouse",
+   "start": "2025-00-00",
+   "end": "",
+   "ended_by": "",
+   "fame": 4
+  },
+  {
+   "name": "St. Vincent",
+   "qid": "Q238795",
+   "kind": "partner",
+   "start": "",
+   "end": "",
+   "ended_by": "",
+   "fame": 36
+  }
+ ],
+ "family": {
+  "children_recorded": 0,
+  "adult_children_public": [],
+  "note": "Minors are never named. Only relationships and children recorded on Wikidata are listed; no rumours."
+ },
+ "upcoming": [],
+ "recent": [
+  {
+   "title": "The Wrong Girls",
+   "qid": "Q132560837",
+   "date": "2026-08-14",
+   "type": "film",
+   "directors": [
+    "Dylan Meyer"
+   ]
+  },
+  {
+   "title": "Sacramento",
+   "qid": "Q119149787",
+   "date": "2025-04-11",
+   "type": "film",
+   "directors": [
+    "Michael Angarano"
+   ]
+  },
+  {
+   "title": "Love Me",
+   "qid": "Q123690366",
+   "date": "2025-01-31",
+   "type": "film",
+   "directors": [
+    "Sam Zuchero",
+    "Andrew Zuchero"
+   ]
+  },
+  {
+   "title": "Love Lies Bleeding",
+   "qid": "Q113488690",
+   "date": "2024-08-02",
+   "type": "film",
+   "directors": [
+    "Rose Glass"
+   ]
+  },
+  {
+   "title": "Crimes of the Future",
+   "qid": "Q107883998",
+   "date": "2023-01-05",
+   "type": "film",
+   "directors": [
+    "David Cronenberg"
+   ]
+  },
+  {
+   "title": "Spencer",
+   "qid": "Q105100020",
+   "date": "2022-01-13",
+   "type": "film",
+   "directors": [
+    "Pablo Larraín"
+   ]
+  }
+ ],
+ "directors": [
+  {
+   "name": "Dylan Meyer",
+   "projects": 1
+  },
+  {
+   "name": "Michael Angarano",
+   "projects": 1
+  },
+  {
+   "name": "Sam Zuchero",
+   "projects": 1
+  },
+  {
+   "name": "Andrew Zuchero",
+   "projects": 1
+  },
+  {
+   "name": "Rose Glass",
+   "projects": 1
+  },
+  {
+   "name": "David Cronenberg",
+   "projects": 1
+  },
+  {
+   "name": "Pablo Larraín",
+   "projects": 1
+  }
+ ],
+ "costars": [
+  {
+   "name": "Dakota Fanning",
+   "qid": "Q115541",
+   "projects": 4,
+   "fame": 88
+  },
+  {
+   "name": "Taylor Lautner",
+   "qid": "Q23359",
+   "projects": 3,
+   "fame": 114
+  },
+  {
+   "name": "Robert Pattinson",
+   "qid": "Q36767",
+   "projects": 3,
+   "fame": 95
+  },
+  {
+   "name": "Elizabeth Reaser",
+   "qid": "Q60802",
+   "projects": 3,
+   "fame": 42
+  },
+  {
+   "name": "Anna Kendrick",
+   "qid": "Q67701",
+   "projects": 3,
+   "fame": 76
+  },
+  {
+   "name": "Ashley Greene",
+   "qid": "Q189992",
+   "projects": 3,
+   "fame": 58
+  },
+  {
+   "name": "Peter Facinelli",
+   "qid": "Q192052",
+   "projects": 3,
+   "fame": 41
+  },
+  {
+   "name": "Jackson Rathbone",
+   "qid": "Q223854",
+   "projects": 3,
+   "fame": 41
+  },
+  {
+   "name": "Sarah Clarke",
+   "qid": "Q234809",
+   "projects": 3,
+   "fame": 34
+  },
+  {
+   "name": "Nikki Reed",
+   "qid": "Q234847",
+   "projects": 3,
+   "fame": 54
+  },
+  {
+   "name": "Kellan Lutz",
+   "qid": "Q235707",
+   "projects": 3,
+   "fame": 50
+  },
+  {
+   "name": "Christian Serratos",
+   "qid": "Q235719",
+   "projects": 3,
+   "fame": 42
+  },
+  {
+   "name": "Justin Chon",
+   "qid": "Q236086",
+   "projects": 3,
+   "fame": 27
+  },
+  {
+   "name": "Michael Welch",
+   "qid": "Q236463",
+   "projects": 3,
+   "fame": 28
+  },
+  {
+   "name": "Julia Jones",
+   "qid": "Q239240",
+   "projects": 3,
+   "fame": 28
+  }
+ ],
+ "anime_voice_roles": [],
+ "researched": "2026-12-28"
+}
