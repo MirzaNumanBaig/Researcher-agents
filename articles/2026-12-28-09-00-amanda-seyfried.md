@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried Sweater: The Paris Premiere Look for $19"
 seo_description: "The Amanda Seyfried sweater from the You Can See Everything Paris premiere has a $19 Amazon lookalike. See the outfit and the film's numbers."
 focus_keyword: "Amanda Seyfried sweater"
 permalink: "amanda-seyfried-sweater"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-12-28 09:00"
 celebrity: "Amanda Seyfried"
@@ -21,6 +21,9 @@ sources:
   - "https://www.aol.com/articles/amanda-seyfried-cashmere-sweater-capsule-223031000.html"
   - "https://en.wikipedia.org/wiki/You_Can_See_Everything"
 outlets_n: 3
+image: "images/2026-12-28-09-00-amanda-seyfried.webp"
+image_alt: "Amanda Seyfried: Amanda Seyfried, model, actrs, at 83rd Venice International Film Festival in Venice, Italy for the film Miu Miu Women's Tales ."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-3.jpg\" rel=\"noopener\">LucaFazPhoto</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-3.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 ---
 
 **Quick summary**
@@ -37,6 +40,7 @@ The Amanda Seyfried sweater from the You Can See Everything premiere in Paris is
 [Us Weekly](https://www.usmagazine.com/shopping/news/amanda-seyfried-capsule-sweater-look-for-less/) describes a cosy dark grey V-neck that "read as pure cashmere". Seyfried paired it with a red sequin skirt and black slingback pumps, a mix of soft knit and shimmer that the magazine calls effortlessly luxe.
 
 <!-- photo: Amanda Seyfried -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-2.jpg/1920px-Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Amanda Seyfried" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Amanda Seyfried. Photo: <a href="https://commons.wikimedia.org/wiki/User:LucaFazPhoto" rel="noopener">LucaFazPhoto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-2.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The magazine's pick is the Softmuted Fuzzy V-Neck Sweater, listed at $19 after a cut from $28. It has a relaxed fit, ribbed hems and a classic V-neckline, [according to Us Weekly](https://www.usmagazine.com/shopping/news/amanda-seyfried-capsule-sweater-look-for-less/). The same text appears on [AOL](https://www.aol.com/articles/amanda-seyfried-cashmere-sweater-capsule-223031000.html), which carries the Us Weekly shopping feature.
 
@@ -53,6 +57,7 @@ Us Weekly also discloses that it earns a commission when readers buy through its
 ## The film behind the premiere
 
 <!-- photo: Amanda Seyfried -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-1.jpg/1920px-Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Amanda Seyfried" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Amanda Seyfried. Photo: <a href="https://commons.wikimedia.org/wiki/User:LucaFazPhoto" rel="noopener">LucaFazPhoto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-1.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The premiere was for You Can See Everything, which [Wikipedia](https://en.wikipedia.org/wiki/You_Can_See_Everything) lists as released on 6 September 2026. Seyfried stars alongside Nathan Fielder and Christopher Abbott, and Fielder co-directed with Lance Oppenheim.
 
