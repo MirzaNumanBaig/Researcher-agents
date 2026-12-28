@@ -5,7 +5,7 @@ seo_title: "Brendan Fraser Mummy 4: Michael Johnston Forgot His Lines"
 seo_description: "Brendan Fraser Mummy 4 set story: Obsession star Michael Johnston says he forgot his lines watching Fraser. Here's what else we know about the sequel."
 focus_keyword: "Brendan Fraser Mummy 4"
 permalink: "brendan-fraser-mummy-4-michael-johnston"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-28 12:00"
 celebrity: "Brendan Fraser"
@@ -20,6 +20,10 @@ sources:
   - "https://www.aol.com/articles/michael-johnston-admits-forgot-lines-233016000.html"
   - "https://www.martincid.com/movies/michael-johnston-forgot-lines-the-mummy-brendan-fraser/"
 outlets_n: 3
+image: "images/2026-12-28-12-00-brendan-fraser.webp"
+image_alt: "Brendan Fraser: Fraser at the Montclair Film Festival to promote new film \"Rental Family\""
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Brendan_Fraser_MFF_2025.jpg\" rel=\"noopener\">Montclair Film</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Brendan_Fraser_MFF_2025.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+skip_reason: "publish gate rule 4: already published as 'Brendan Fraser Says Mummy 4 Is in the Homestretch' (WordPress #4226): same focus keyword 'brendan fraser mummy 4'"
 ---
 
 **Quick summary**
@@ -36,6 +40,7 @@ It's a fan's confession, and it says a lot about how this sequel is being built 
 ## A fan at the table with Brendan Fraser
 
 <!-- photo: Brendan Fraser -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Brendan_Fraser_%2854886110968%29.jpg/1920px-Brendan_Fraser_%2854886110968%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Brendan Fraser" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Brendan Fraser. Photo: <a href="https://www.flickr.com/people/montclairfilmfest/" rel="noopener">Montclair Film</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Brendan_Fraser_(54886110968).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 Johnston, 30, spoke at the Golden Globes' Golden Eve event in Beverly Hills on 17 December. He called working with [Brendan Fraser](https://en.wikipedia.org/wiki/Brendan_Fraser) "a dream come true", [according to AOL](https://www.aol.com/articles/michael-johnston-admits-forgot-lines-233016000.html).
 
