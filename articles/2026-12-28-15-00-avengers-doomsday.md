@@ -5,7 +5,7 @@ seo_title: "Avengers Doomsday box office: Christmas No. 1 and Spidey secret"
 seo_description: "The Avengers Doomsday box office win came as Ryan Reynolds and David Harbour met at a Knicks game, and the Russos explained a Spider-Man suit nod."
 focus_keyword: "Avengers Doomsday box office"
 permalink: "avengers-doomsday-box-office"
-status: rewrite
+status: pending
 wp_status: publish
 batch: "2026-12-28 15:00"
 celebrity: "Avengers: Doomsday"
@@ -13,7 +13,7 @@ categories: ["Movies", "Celebrities"]
 tags: ["Marvel Studios", "Marvel", "Ryan Reynolds", "Box Office"]
 image_prompt: "A packed cinema auditorium glowing in blue light with a giant empty screen, popcorn buckets on armrests, festive lights in the lobby behind"
 gap_items:
-  - "Where outlets disagree: Yahoo reports more than US$1.5 billion worldwide, while the film's reference page records a figure near US$1.08 billion, so the total is unsettled | https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  - "Where outlets disagree: Yahoo reports more than US$1.5 billion worldwide, while the film's reference page records about US$1.08 billion, so the total is unsettled | https://en.wikipedia.org/wiki/Avengers:_Doomsday"
   - "Background: the Spider-Man suit in the opening battle comes from Alex Ross's unused 2002 design, and Joe Russo called it one of their favourite suits | https://www.cinemablend.com/movies/avengers-doomsday-spider-man-costume-detail-deep-cut-sam-raimi"
   - "Critical reception: 39% on Rotten Tomatoes and 38/100 on Metacritic, a sharp contrast with the commercial run | https://en.wikipedia.org/wiki/Avengers:_Doomsday"
 sources:
@@ -21,8 +21,6 @@ sources:
   - "https://www.cinemablend.com/movies/avengers-doomsday-spider-man-costume-detail-deep-cut-sam-raimi"
   - "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
 outlets_n: 3
-embed: [{"kind": "instagram", "url": "https://www.instagram.com/p/DhLTECHFiUq/", "who": "Marvel Movies"}]
-rewrite_note: "The publisher refused this article: a figure or quote has no source link in its paragraph: 'His costume looks different from the one in Sam Raimi's trilogy or in '. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states."
 ---
 
 **Quick summary**
@@ -32,9 +30,9 @@ rewrite_note: "The publisher refused this article: a figure or quote has no sour
 - [Cinemablend](https://www.cinemablend.com/movies/avengers-doomsday-spider-man-costume-detail-deep-cut-sam-raimi) says the film's Spider-Man suit is based on an unused 2002 design by Alex Ross.
 - [Wikipedia](https://en.wikipedia.org/wiki/Avengers:_Doomsday) lists a lower worldwide total, so the exact Avengers Doomsday box office figure is unsettled.
 
-The Avengers Doomsday box office run kept growing over Christmas, with [Yahoo](https://www.yahoo.com/entertainment/celebrity/articles/avengers-doomsday-co-stars-ryan-030428648.html) reporting on 27 December that the Marvel film took the top spot for the holiday weekend and passed US$1.5 billion worldwide in just two weeks. The same day, two of its cast turned up at a basketball game in New York.
+The Avengers Doomsday box office run kept growing over Christmas. [Yahoo](https://www.yahoo.com/entertainment/celebrity/articles/avengers-doomsday-co-stars-ryan-030428648.html) reported on 27 December that the Marvel film took the top spot for the holiday weekend and passed US$1.5 billion worldwide in two weeks. The same day, two of its cast turned up at a basketball game in New York.
 
-That is only part of what's new around the film this week.
+That's only part of what's new around the film this week.
 
 ## Reynolds and Harbour reunite at Madison Square Garden
 
@@ -43,17 +41,16 @@ That is only part of what's new around the film this week.
 Their roles differ in size. Reynolds makes a brief appearance as [Wade Wilson](https://en.wikipedia.org/wiki/Deadpool), also known as Deadpool, while Harbour has a bigger part, returning as Alexei Shostakov, the Red Guardian, Yahoo said.
 
 <!-- photo: Ryan Reynolds -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ryan_Reynolds_at_the_2025_Toronto_International_Film_Festival.jpg/1920px-Ryan_Reynolds_at_the_2025_Toronto_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Ryan Reynolds" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Ryan Reynolds. Photo: <a href="https://commons.wikimedia.org/wiki/User:Gabriel_Hutchinson" rel="noopener">Gabriel Hutchinson</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ryan_Reynolds_at_the_2025_Toronto_International_Film_Festival.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The crowd was a starry one. Yahoo listed [Scott Foley](https://en.wikipedia.org/wiki/Scott_Foley) with his wife [Marika Dominczyk](https://en.wikipedia.org/wiki/Marika_Domi%C5%84czyk), [Chris Rock](https://en.wikipedia.org/wiki/Chris_Rock), [Kelly Bensimon](https://en.wikipedia.org/wiki/Kelly_Bensimon), [Ben Stiller](https://en.wikipedia.org/wiki/Ben_Stiller), [Katie Holmes](https://en.wikipedia.org/wiki/Katie_Holmes), [Tracee Ellis Ross](https://en.wikipedia.org/wiki/Tracee_Ellis_Ross) and [Chrissy Teigen](https://en.wikipedia.org/wiki/Chrissy_Teigen) among those arriving. Formula 1 driver Lando Norris also sat courtside.
 
 ## How big is the Avengers Doomsday box office?
 
-The headline number depends on where you look. Yahoo put the worldwide total above US$1.5 billion after two weeks, but the film's [Wikipedia page](https://en.wikipedia.org/wiki/Avengers:_Doomsday) records US$1.08 billion against a reported US$400 million budget. That page was likely updated earlier, so treat the higher figure as the latest report and the lower one as a snapshot.
+The headline number depends on where you look. Yahoo put the worldwide total above US$1.5 billion after two weeks, but the film's [Wikipedia page](https://en.wikipedia.org/wiki/Avengers:_Doomsday) records US$1.08 billion against a reported US$400 million budget. The reference page may simply be older, so treat the higher figure as the latest report and the lower one as a snapshot.
 
-Either way, the film opened on 14 December and, per the same [Wikipedia](https://en.wikipedia.org/wiki/Avengers:_Doomsday) entry, was the top film in all territories, with 28 of them recording their biggest opening weekend ever.
+Either way, the film opened on 14 December. Per the same [Wikipedia](https://en.wikipedia.org/wiki/Avengers:_Doomsday) entry, it was the top film in all territories, with 28 of them recording their biggest opening weekend ever.
 
-Critics are far less united than ticket buyers. The page lists 39% on Rotten Tomatoes and 38/100 from 58 critics on Metacritic. Its consensus line praises [Robert Downey Jr.](https://en.wikipedia.org/wiki/Robert_Downey_Jr.) as a menacing Doctor Doom but says the film struggles under the weight of an overcrowded Marvel universe.
+Critics are far less united than ticket buyers. The page lists 39% on Rotten Tomatoes and 38/100 from 58 critics on Metacritic. Its consensus line praises the actor playing Doctor Doom as menacing but says the film struggles under the weight of an overcrowded Marvel universe.
 
 <!-- photo: David Harbour -->
 
@@ -65,11 +62,11 @@ His costume looks different from the one in Sam Raimi's trilogy or in Spider-Man
 
 Directors Joe and Anthony Russo spoke to Comic Book Resources after release. Joe Russo called it "one of our favorite suits" and said it was "a great opportunity to get to use it", as quoted by [Cinemablend](https://www.cinemablend.com/movies/avengers-doomsday-spider-man-costume-detail-deep-cut-sam-raimi).
 
-Whether Maguire's Peter is truly gone is open. Cinemablend notes that Doctor Doom grabbed Deadpool and Wolverine before the universe was destroyed, so a capture remains possible. That is speculation from the outlet, not confirmation from Marvel.
+Whether Maguire's Peter is truly gone is open. Cinemablend notes that Doctor Doom grabbed Deadpool and Wolverine before the universe was destroyed, so a capture remains possible. That's speculation from the outlet, not confirmation from Marvel.
 
 ## What happens next
 
-The film is still in cinemas, and Cinemablend says Maguire's Spider-Man trilogy and No Way Home stream on Disney+ for anyone wanting to compare the suits. No new release or streaming date for Doomsday has been confirmed in the sources.
+The film is still in cinemas, and [Cinemablend](https://www.cinemablend.com/movies/avengers-doomsday-spider-man-costume-detail-deep-cut-sam-raimi) says Maguire's Spider-Man trilogy and No Way Home stream on Disney+ for anyone wanting to compare the suits. No new release or streaming date for Doomsday has been confirmed in the sources.
 
 More on the film: our [Chris Hemsworth Doomsday coverage](https://moduscarry.com/chris-hemsworth-thor-doomsday-2/), the reaction to [Pedro Pascal's Reed Richards scene](https://moduscarry.com/pedro-pascal-reed-richards/), and [more movie news](https://moduscarry.com/category/movies/).
 
