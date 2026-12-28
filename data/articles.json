@@ -46,22 +46,34 @@
   {
     "path": "articles/2026-12-28-15-00-avengers-doomsday.md",
     "title": "Avengers: Doomsday tops Christmas box office as stars meet at Knicks",
-    "description": "Avengers: Doomsday led the Christmas weekend box office, while Ryan Reynolds and David Harbour met at a Knicks game and a Spider-Man suit detail emerged.",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-28 15:00",
+    "celebrity": "Avengers: Doomsday",
+    "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: 'Critics are far less united than ticket buyers. The page lists 39% on '",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-28-15-00-ryan-reynolds.md",
+    "title": "Ryan Reynolds and Jason Momoa's Animal Friends Pulled From Calendar",
+    "description": "Warner Bros has removed Animal Friends, starring Ryan Reynolds and Jason Momoa, from its schedule with no new date, leaving the comedy's future unclear.",
     "status": "rewrite",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2026-12-28 15:00",
-    "celebrity": "Avengers: Doomsday",
+    "celebrity": "Ryan Reynolds",
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'His costume looks different from the one in Sam Raimi's trilogy or in '. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "rewrite_note": "The publisher refused this article: 1 independent source(s) (minimum 2). Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
     "image": "",
     "categories": [
       "Movies",
       "Celebrities"
     ],
-    "slug": "avengers-doomsday-box-office"
+    "slug": "animal-friends-release-date"
   },
   {
     "path": "articles/2026-12-28-12-00-brendan-fraser.md",
