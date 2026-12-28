@@ -5,7 +5,7 @@ seo_title: "Avengers Doomsday box office: Christmas No. 1 and Spidey secret"
 seo_description: "The Avengers Doomsday box office win came as Ryan Reynolds and David Harbour met at a Knicks game, and the Russos explained a Spider-Man suit nod."
 focus_keyword: "Avengers Doomsday box office"
 permalink: "avengers-doomsday-box-office"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-28 15:00"
 celebrity: "Avengers: Doomsday"
@@ -21,6 +21,8 @@ sources:
   - "https://www.cinemablend.com/movies/avengers-doomsday-spider-man-costume-detail-deep-cut-sam-raimi"
   - "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
 outlets_n: 3
+embed: [{"kind": "instagram", "url": "https://www.instagram.com/p/DhLTECHFiUq/", "who": "Marvel Movies"}]
+skip_reason: "publish gate rule 6: a figure or quote has no source link in its paragraph: 'Critics are far less united than ticket buyers. The page lists 39% on '"
 ---
 
 **Quick summary**
@@ -41,6 +43,7 @@ That's only part of what's new around the film this week.
 Their roles differ in size. Reynolds makes a brief appearance as [Wade Wilson](https://en.wikipedia.org/wiki/Deadpool), also known as Deadpool, while Harbour has a bigger part, returning as Alexei Shostakov, the Red Guardian, Yahoo said.
 
 <!-- photo: Ryan Reynolds -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ryan_Reynolds_at_the_2025_Toronto_International_Film_Festival.jpg/1920px-Ryan_Reynolds_at_the_2025_Toronto_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Ryan Reynolds" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Ryan Reynolds. Photo: <a href="https://commons.wikimedia.org/wiki/User:Gabriel_Hutchinson" rel="noopener">Gabriel Hutchinson</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ryan_Reynolds_at_the_2025_Toronto_International_Film_Festival.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The crowd was a starry one. Yahoo listed [Scott Foley](https://en.wikipedia.org/wiki/Scott_Foley) with his wife [Marika Dominczyk](https://en.wikipedia.org/wiki/Marika_Domi%C5%84czyk), [Chris Rock](https://en.wikipedia.org/wiki/Chris_Rock), [Kelly Bensimon](https://en.wikipedia.org/wiki/Kelly_Bensimon), [Ben Stiller](https://en.wikipedia.org/wiki/Ben_Stiller), [Katie Holmes](https://en.wikipedia.org/wiki/Katie_Holmes), [Tracee Ellis Ross](https://en.wikipedia.org/wiki/Tracee_Ellis_Ross) and [Chrissy Teigen](https://en.wikipedia.org/wiki/Chrissy_Teigen) among those arriving. Formula 1 driver Lando Norris also sat courtside.
 
