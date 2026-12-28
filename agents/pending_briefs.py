@@ -94,7 +94,16 @@ def live_posts(cfg, all_batches, log, names):
         srcs = e.get("sources", [])
         key = gate.story(fm(front, "title"), names, fm(front, "celebrity"), e.get("slug", ""), e.get("focus", "") or fm(front, "focus_keyword"), e.get("sources", []))
         brief = next((b / f"{f.stem[len(b.name) + 1:]}.json" for b in all_batches if f.stem.startswith(b.name + "-")), None)
-        out.append({"article": f"articles/{f.name}", "key": key, "brief": brief, "batch": batch, "celebrity": fm(front, "celebrity")})
+        # the post's own brief stories count too: a rewritten headline and its few cited links missed the same event told in other words
+        # (Dec 27: #5862 "The Rock says the N-word to Druski" and #5870 "Dwayne Johnson uses racial slur on Druski show")
+        keys = [key]
+        for src in [brief, brief and ROOT / "briefs-merged" / brief.parent.name / brief.name]:
+            try:
+                keys += [cluster_stories.keys(st, names, fm(front, "celebrity")) for st in json.loads(src.read_text()).get("stories", [])]
+            except (OSError, ValueError, AttributeError, TypeError):
+                pass
+        known = set().union(*(k["sources"] for k in keys))
+        out.append({"article": f"articles/{f.name}", "key": key, "keys": keys, "known": known, "brief": brief, "batch": batch, "celebrity": fm(front, "celebrity")})
     return out
 
 
@@ -142,9 +151,10 @@ def main():
             stories = []
             for st in data.get("stories", []):
                 k = cluster_stories.keys(st, names, data.get("celebrity", ""))
-                post = next((lp for lp in live if cluster_stories.related(k, lp["key"])), None)
-                if post and k["sources"] - post["key"]["sources"]:  # same topic, new outlet: it updates that post instead of a new one
-                    followups.setdefault(post["article"], (post, []))[1].append((batch_dir, st))
+                post = next((lp for lp in live if any(cluster_stories.related(k, pk) for pk in lp.get("keys", [lp["key"]]))), None)
+                if post:  # same topic as a live post: a new outlet updates that post, a known one adds nothing; never a second post
+                    if k["sources"] - post.get("known", post["key"]["sources"]):
+                        followups.setdefault(post["article"], (post, []))[1].append((batch_dir, st))
                     covered.append(k)
                 else:
                     stories.append(st)
