@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T03:19:41+00:00",
-   "batch": "2026-11-27 13:00",
-   "celebrity": "Scarlett Johansson",
-   "article": "2026-11-27-13-00-scarlett-johansson.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 1058,
-   "cache_read_tokens": 82298,
-   "cache_write_tokens": 23439,
-   "turns": 6,
-   "seconds": 9,
-   "cost_usd": 0.1127
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T03:22:14+00:00",
    "batch": "2026-11-27 13:00",
    "celebrity": "Street Fighter",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 25,
    "cost_usd": 0.1497
+  },
+  {
+   "date": "2026-12-28",
+   "time": "2026-12-28T21:28:39+00:00",
+   "batch": "2026-12-28 12:00",
+   "celebrity": "Johnny Depp",
+   "article": "2026-12-28-12-00-johnny-depp.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 2,
+   "output_tokens": 479,
+   "cache_read_tokens": 53454,
+   "cache_write_tokens": 0,
+   "turns": 1,
+   "seconds": 4,
+   "cost_usd": 0.0136
   }
  ]
 }
