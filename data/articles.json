@@ -1,23 +1,47 @@
 [
   {
     "path": "articles/2026-12-28-18-00-avengers-doomsday.md",
-    "title": "Avengers: Doomsday adds $118m, passes $1.5b worldwide",
-    "description": "Avengers: Doomsday took $118 million in its second US weekend and $1.5 billion globally, and kept the top spot in Korea and China.",
+    "title": "Avengers: Doomsday box office hits $1.5b after $118m weekend",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-28 18:00",
+    "celebrity": "Avengers: Doomsday",
+    "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: 'The whole market gained. Rentrak projects $275 million for the weekend'",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-28-06-00-callum-turner.md",
+    "title": "Callum Turner and Dua Lipa share first married Christmas in Ireland",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-28 06:00",
+    "celebrity": "Callum Turner",
+    "skip_reason": "publish gate rule 4: already published as 'Callum Turner and Dua Lipa Spotted Around Toronto' (WordPress #4367): same subject (callum turner) and event words ['dua', 'lipa']",
+    "image": "",
+    "description": "",
+    "categories": []
+  },
+  {
+    "path": "articles/2026-12-28-06-00-hugh-jackman.md",
+    "title": "Hugh Jackman's Real Steel lands on Hulu on 1 January",
+    "description": "Hugh Jackman's 2011 robot-boxing drama Real Steel joins Hulu on New Year's Day, with Confessions of a Shopaholic and the John Wick films.",
     "status": "rewrite",
     "wp_status": "publish",
     "wp_synced": "",
-    "batch": "2026-12-28 18:00",
-    "celebrity": "Avengers: Doomsday",
+    "batch": "2026-12-28 06:00",
+    "celebrity": "Hugh Jackman",
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: '- Final US figures are due on Monday, 28 December.'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: '- A two-part Michael Jackson trial documentary is listed for 31 Decemb'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
     "image": "",
     "categories": [
       "Movies",
-      "News"
+      "Actors"
     ],
-    "slug": "avengers-doomsday-box-office"
+    "slug": "real-steel-hulu"
   },
   {
     "path": "articles/2026-12-28-01-00-florence-pugh.md",
