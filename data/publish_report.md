@@ -1,8 +1,9 @@
-# Publish report 2026-12-28 11:46 UTC
+# Publish report 2026-12-28 13:09 UTC
 
-Published 0, rejected 1.
+Published 1, rejected 1.
 
 ## Published
+- Florence Pugh's plan for facing Downey Jr. and Pattinson (WordPress #6163)
 
 ## Rejected
-- Florence Pugh's plan for facing Downey Jr. and Pattinson: rule 8, the 11:00 UTC slot already has its post; retried in the next slot
+- Avengers: Doomsday adds $118m, passes $1.5b worldwide: rule 6, a figure or quote has no source link in its paragraph: '- Final US figures are due on Monday, 28 December.'
