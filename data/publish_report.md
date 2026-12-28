@@ -1,10 +1,10 @@
-# Publish report 2026-12-28 13:54 UTC
+# Publish report 2026-12-28 14:07 UTC
 
 Published 0, rejected 3.
 
 ## Published
 
 ## Rejected
-- Callum Turner and Dua Lipa share first married Christmas in Ireland: rule 4, already published as 'Callum Turner and Dua Lipa Spotted Around Toronto' (WordPress #4367): same subject (callum turner) and event words ['dua', 'lipa']
-- Hugh Jackman's Real Steel lands on Hulu on 1 January: rule 6, a figure or quote has no source link in its paragraph: '- A two-part Michael Jackson trial documentary is listed for 31 Decemb'
-- Avengers: Doomsday box office hits $1.5b after $118m weekend: rule 6, a figure or quote has no source link in its paragraph: 'The whole market gained. Rentrak projects $275 million for the weekend'
+- Hugh Jackman's Real Steel lands on Hulu on 1 January: rule 4, already published as 'Hugh Jackman's Real Steel Returns to Netflix 15 Years On' (WordPress #5140): same subject (hugh jackman) and event words ['real', 'steel']
+- Charlie Sheen says Johnny Depp made smoking look cool on Platoon: rule 8, the 13:00 UTC slot already has its post; retried in the next slot
+- Johnny Flynn on Lucius Malfoy: Jason Isaacs Was 'Very Sweet': rule 9, 0 picture(s) in the body besides the featured image (minimum 1): no credited free photo or official embed found
