@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-26",
-   "time": "2026-11-26T21:02:40+00:00",
-   "batch": "2026-11-27 06:00",
-   "celebrity": "Ryan Reynolds",
-   "article": "2026-11-27-06-00-ryan-reynolds.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4273,
-   "cache_read_tokens": 134886,
-   "cache_write_tokens": 34042,
-   "turns": 7,
-   "seconds": 29,
-   "cost_usd": 0.1925
-  },
-  {
-   "date": "2026-11-26",
    "time": "2026-11-26T21:05:27+00:00",
    "batch": "2026-11-27 06:00",
    "celebrity": "Scarlett Johansson",
@@ -23999,6 +23983,22 @@
    "turns": 1,
    "seconds": 4,
    "cost_usd": 0.0098
+  },
+  {
+   "date": "2026-12-28",
+   "time": "2026-12-28T13:49:37+00:00",
+   "batch": "2026-12-28 18:00",
+   "celebrity": "Avengers: Doomsday",
+   "article": "2026-12-28-18-00-avengers-doomsday.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 4600,
+   "cache_read_tokens": 121994,
+   "cache_write_tokens": 44431,
+   "turns": 3,
+   "seconds": 27,
+   "cost_usd": 0.2394
   }
  ]
 }
