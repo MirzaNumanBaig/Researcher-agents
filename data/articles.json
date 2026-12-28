@@ -1,5 +1,25 @@
 [
   {
+    "path": "articles/2026-12-28-21-00-russell-brand.md",
+    "title": "Russell Brand's wife posts 2026 look-back as fans urge her to stop",
+    "description": "Laura Gallacher shared a year-end video on Russell Brand's X account while he is in HMP Littlehey, and some followers asked her to stop.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-28 21:00",
+    "celebrity": "Russell Brand",
+    "wp_link": "https://moduscarry.com/russell-brand-wife-video/",
+    "wp_id": 6170,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-28-21-00-russell-brand-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "News"
+    ],
+    "slug": "russell-brand-wife-video"
+  },
+  {
     "path": "articles/2026-12-28-18-00-avengers-doomsday.md",
     "title": "Avengers: Doomsday box office hits $1.5b after $118m weekend",
     "status": "skipped",
@@ -54,6 +74,26 @@
       "Actors"
     ],
     "slug": "charlie-sheen-johnny-depp-platoon"
+  },
+  {
+    "path": "articles/2026-12-28-09-00-amanda-seyfried.md",
+    "title": "Amanda Seyfried's Paris premiere sweater has a $19 lookalike",
+    "description": "Amanda Seyfried wore a slouchy grey V-neck to the You Can See Everything premiere in Paris. Us Weekly found a $19 Amazon version.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-28 09:00",
+    "celebrity": "Amanda Seyfried",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'Neither outlet names the designer of the sweater Seyfried wore, and ne'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Fashion",
+      "Celebrities"
+    ],
+    "slug": "amanda-seyfried-sweater"
   },
   {
     "path": "articles/2026-12-28-06-00-callum-turner.md",
