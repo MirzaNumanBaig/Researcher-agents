@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T03:05:10+00:00",
-   "batch": "2026-11-27 13:00",
-   "celebrity": "Pamela Anderson",
-   "article": "2026-11-27-13-00-pamela-anderson.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 22,
-   "output_tokens": 6957,
-   "cache_read_tokens": 513927,
-   "cache_write_tokens": 41275,
-   "turns": 15,
-   "seconds": 49,
-   "cost_usd": 0.2863
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T03:07:04+00:00",
    "batch": "2026-11-27 13:00",
    "celebrity": "Rebel Wilson",
@@ -23999,6 +23983,22 @@
    "turns": 1,
    "seconds": 3,
    "cost_usd": 0.0082
+  },
+  {
+   "date": "2026-12-28",
+   "time": "2026-12-28T19:15:48+00:00",
+   "batch": "2026-12-28 09:00",
+   "celebrity": "Amanda Seyfried",
+   "article": "2026-12-28-09-00-amanda-seyfried.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 3888,
+   "cache_read_tokens": 93018,
+   "cache_write_tokens": 29405,
+   "turns": 3,
+   "seconds": 22,
+   "cost_usd": 0.1679
   }
  ]
 }
