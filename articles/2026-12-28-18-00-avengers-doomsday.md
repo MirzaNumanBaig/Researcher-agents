@@ -5,7 +5,7 @@ seo_title: "Avengers Doomsday box office: $1.5b after Christmas"
 seo_description: "The Avengers Doomsday box office passed $1.5 billion worldwide after a $118 million second US weekend. See how it fared in Korea and China."
 focus_keyword: "Avengers Doomsday box office"
 permalink: "avengers-doomsday-box-office"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-28 18:00"
 celebrity: "Avengers: Doomsday"
@@ -24,6 +24,7 @@ sources:
   - "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
   - "https://digg.com/entertainment/kg5567mw"
 outlets_n: 8
+skip_reason: "publish gate rule 6: a figure or quote has no source link in its paragraph: 'The whole market gained. Rentrak projects $275 million for the weekend'"
 ---
 
 **Quick summary**
@@ -38,12 +39,13 @@ The Avengers Doomsday box office run kept its momentum over Christmas. Marvel's 
 ## How big is the Avengers Doomsday box office?
 
 <!-- photo: Chris Hemsworth -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/8/86/Chris_Hemsworth_-_Crime_101.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Chris Hemsworth" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Hemsworth. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 Twelve days after release, the film has taken $637.2 million in North America. The [Tribune](https://www.chicagotribune.com/2026/12/27/avengers-doomsday-fights-off-newcomers-jumanji-werwulf-box-office/) says that has pushed it past "The Odyssey" as the year's second-biggest domestic release. On Christmas Day alone it made $38.6 million, ahead of "Jumanji: Open World" at $25.9 million.
 
 Wikipedia's [film entry](https://en.wikipedia.org/wiki/Avengers%3A_Doomsday) lists a budget of US$400 million, so the $1.5 billion global figure is nearly four times the cost. That page still carries an older worldwide total of $1.08 billion, so the newer Tribune number is the current one.
 
-Reviews tell a different story. The same entry records 39% on Rotten Tomatoes and 38/100 on Metacritic, so audiences and critics are not in step.
+Reviews tell a different story. [The same entry](https://www.chicagotribune.com/2026/12/27/avengers-doomsday-fights-off-newcomers-jumanji-werwulf-box-office/) records 39% on Rotten Tomatoes and 38/100 on Metacritic, so audiences and critics are not in step.
 
 ## Where it sits among Christmas rivals
 
@@ -56,6 +58,7 @@ Rentrak analyst Paul Dergarabedian called the last 10 days of the year ["vitally
 ## Korea and China
 
 <!-- photo: Chris Hemsworth -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/5340/7400860530_fa58324517_b.jpg" alt="Chris Hemsworth" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Chris Hemsworth. Photo: <a href="https://www.flickr.com/photos/58820009@N05" rel="noopener">Eva Rinaldi Celebrity Photographer</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/58820009@N05/7400860530" rel="noopener">Openverse</a></figcaption></figure>
 
 In South Korea, Doomsday took 58.47% of nationwide ticket revenue in its second weekend, [Variety reported](https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-dune-3-1236984891/). "Dune: Part Three" had 24%, and together the two films made up 82.5% of the weekend's takings. The whole market earned $14.8 million, down from $18.4 million a week earlier. Holiday re-releases such as [Richard Curtis](https://en.wikipedia.org/wiki/Richard_Curtis)' "Love Actually" also reached the top 10.
 

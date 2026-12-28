@@ -1,9 +1,10 @@
-# Publish report 2026-12-28 13:09 UTC
+# Publish report 2026-12-28 13:54 UTC
 
-Published 1, rejected 1.
+Published 0, rejected 3.
 
 ## Published
-- Florence Pugh's plan for facing Downey Jr. and Pattinson (WordPress #6163)
 
 ## Rejected
-- Avengers: Doomsday adds $118m, passes $1.5b worldwide: rule 6, a figure or quote has no source link in its paragraph: '- Final US figures are due on Monday, 28 December.'
+- Callum Turner and Dua Lipa share first married Christmas in Ireland: rule 4, already published as 'Callum Turner and Dua Lipa Spotted Around Toronto' (WordPress #4367): same subject (callum turner) and event words ['dua', 'lipa']
+- Hugh Jackman's Real Steel lands on Hulu on 1 January: rule 6, a figure or quote has no source link in its paragraph: '- A two-part Michael Jackson trial documentary is listed for 31 Decemb'
+- Avengers: Doomsday box office hits $1.5b after $118m weekend: rule 6, a figure or quote has no source link in its paragraph: 'The whole market gained. Rentrak projects $275 million for the weekend'
