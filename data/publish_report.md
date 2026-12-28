@@ -1,9 +1,9 @@
-# Publish report 2026-12-28 15:10 UTC
+# Publish report 2026-12-28 17:14 UTC
 
 Published 1, rejected 1.
 
 ## Published
-- Charlie Sheen says Johnny Depp made smoking look cool on Platoon (WordPress #6166)
+- Russell Brand's wife posts 2026 look-back as fans urge her to stop (WordPress #6170)
 
 ## Rejected
-- Michael Johnston Forgot Mummy Lines Watching Brendan Fraser: rule 4, already published as 'Brendan Fraser Says Mummy 4 Is in the Homestretch' (WordPress #4226): same focus keyword 'brendan fraser mummy 4'
+- Amanda Seyfried's Paris premiere sweater has a $19 lookalike: rule 6, a figure or quote has no source link in its paragraph: 'Neither outlet names the designer of the sweater Seyfried wore, and ne'
