@@ -5781,5 +5781,11 @@
  ],
  "missing": [
   "threads"
- ]
+ ],
+ "capped": {
+  "date": "2026-12-29",
+  "platforms": [
+   "pinterest"
+  ]
+ }
 }
