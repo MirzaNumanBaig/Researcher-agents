@@ -12,10 +12,16 @@
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CeURqVXd3VWwtdTk4TFMycFNBLXViMWhKTnVwa1ZmWkh0cXZmVVFIdnVTZlJUdjdNRml5djQ1cmh1aTJQZzlxNU5OVWpzWktGeFRrY0hvWGVBSEpjNHpJNnJnMmZKVnc?oc=5",
           "article_url": "https://www.imdb.com/news/ni66170680/?ref_=ttnw_art_perm",
           "image": ""
+        },
+        {
+          "source": "Yahoo Lifestyle Australia",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNFRmb0lSemY2aTUxNTNJcDRZbnVFbDZ6cEExVlhaQ1hRaFI5Rm9NZGs0YzdCMV9zamhxVFZiYmhkajRPN2Y3bVJhN3NVRTVlWGtHcUFCQUtNcG92U0liN3ctOFlsSG1RUmV5ZjBUZ2tmLTlPcl9CRGtmVUVadHhhU1dDZEg0enot?oc=5",
+          "article_url": "https://au.lifestyle.yahoo.com/robert-pattinsons-james-bond-reveal-080000259.html",
+          "image": "https://s.yimg.com/lo/mysterio/api/db39bb70775117bd12e9097c34a42a459b86b4d40409aff924d63a54768c8017/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbang_showbiz_au_766%2F453873d76fbc23fcf956590af5e4a2ce.jpg"
         }
       ],
-      "image": "",
-      "image_source": ""
+      "image": "https://s.yimg.com/lo/mysterio/api/db39bb70775117bd12e9097c34a42a459b86b4d40409aff924d63a54768c8017/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbang_showbiz_au_766%2F453873d76fbc23fcf956590af5e4a2ce.jpg",
+      "image_source": "https://au.lifestyle.yahoo.com/robert-pattinsons-james-bond-reveal-080000259.html"
     },
     {
       "title": "Robert Pattinson Was Basically Auditioning For James Bond In 2008 And Nobody Noticed",
@@ -32,5 +38,31 @@
       "image": "https://res.cloudinary.com/jerrick/image/upload/c_scale,f_jpg,q_auto/U9WN5BZUVxu066nbnYuzi4iIk1Q.jpg",
       "image_source": "https://vocal.media/journal/robert-pattinson-was-basically-auditioning-for-james-bond-in-2008-and-nobody-noticed"
     }
-  ]
+  ],
+  "google_trends": {
+    "searches": [
+      "daniel craig"
+    ],
+    "countries": [
+      "Australia"
+    ],
+    "approx_searches": 100,
+    "headlines": [
+      {
+        "title": "Daniel Craig & Tom Hardy's 105-Minute Crime Thriller Hits Free Streaming Ahead of Statham-Led Sequel",
+        "url": "https://movieweb.com/layer-cake-streaming-free-december-2026/",
+        "source": "MovieWeb"
+      },
+      {
+        "title": "The 50 biggest films in UK cinema history revealed",
+        "url": "https://www.the-independent.com/arts-entertainment/films/news/top-grossing-films-uk-box-office-star-wars-james-bond-b3109429.html",
+        "source": "The Independent"
+      },
+      {
+        "title": "Daniel Craig’s Bond dominates highest-grossing films in UK since 1975",
+        "url": "https://www.telegraph.co.uk/news/2026/12/28/daniel-craig-bond-dominates-highest-grossing-films-uk/",
+        "source": "The Telegraph"
+      }
+    ]
+  }
 }
