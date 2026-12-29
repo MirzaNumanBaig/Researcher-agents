@@ -5,7 +5,7 @@ seo_title: "Stallone Rocky Fight Choreography: The 'Ballet' Story"
 seo_description: "Stallone Rocky fight choreography took months, says brother Frank, after the fight co-ordinator quit. Here is what he told Boxing News."
 focus_keyword: "Stallone Rocky fight choreography"
 permalink: "stallone-rocky-fight-choreography"
-status: pending
+status: rewrite
 wp_status: publish
 batch: "2026-12-29 21:00"
 celebrity: "Sylvester Stallone"
@@ -20,12 +20,16 @@ sources:
   - "https://www.femalefirst.co.uk/movies/movie-news/sylvester-stallone-spent-months-choreographing-rocky-fight-1455784.html"
   - "https://moduscarry.com/stallone-demille-award/"
 outlets_n: 4
+image: "images/2026-12-29-21-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/4840620570\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/4840620570\" rel=\"noopener\">Flickr</a> (cropped)"
+rewrite_note: "The publisher refused this article: a figure or quote has no source link in its paragraph: 'Frank said a fight co-ordinator was brought in, but Sylvester disliked'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states."
 ---
 
 **Quick summary**
 
 - Frank Stallone told Boxing News that his brother choreographed the final fight in Rocky himself, [according to Female First](https://www.femalefirst.co.uk/movies/movie-news/sylvester-stallone-spent-months-choreographing-rocky-fight-1455784.html).
-- The 80-year-old actor reportedly worked on the scenes for months with Carl Weathers.
+- The 80-year-old actor reportedly worked on the scenes for months with [Carl Weathers](https://en.wikipedia.org/wiki/Carl_Weathers).
 - The fight co-ordinator hired for the film quit after Stallone disliked his approach, Frank said.
 - Frank says the film endures because it is a love story, not just a boxing film.
 
@@ -40,6 +44,7 @@ So why did a star who never boxed end up designing the fight?
 Frank said a fight co-ordinator was brought in, but Sylvester disliked the work and the co-ordinator quit. "The producers went crazy and he did it all himself," Frank told Boxing News, as quoted by the outlet.
 
 <!-- photo: Sylvester Stallone -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/7120/7588423560_e2a4f46290_b.jpg" alt="Sylvester Stallone" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Sylvester Stallone. Photo: <a href="https://www.flickr.com/photos/22007612@N05" rel="noopener">Gage Skidmore</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/22007612@N05/7588423560" rel="noopener">Openverse</a></figcaption></figure>
 
 Frank said his brother "never really boxed" and "invented that stuff". In his telling, body shots, uppercuts and left hooks had not been seen in boxing movies before.
 
