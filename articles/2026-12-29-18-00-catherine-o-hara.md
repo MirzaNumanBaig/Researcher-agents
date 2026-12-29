@@ -5,7 +5,7 @@ seo_title: "Culkin O'Hara reunion: the favour he 'owed her one'"
 seo_description: "The Culkin O'Hara reunion explained: Macaulay Culkin on losing touch with Catherine O'Hara, her Walk of Fame speech and his Emmys tribute."
 focus_keyword: "Culkin O'Hara reunion"
 permalink: "culkin-ohara-reunion"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-12-29 18:00"
 celebrity: "Catherine O'Hara"
@@ -22,6 +22,9 @@ sources:
   - "https://cwibc.co.id/en/culkin-ohara-reunion-walk-fame"
   - "https://au.lifestyle.yahoo.com/macaulay-culkin-lost-touch-catherine-070000726.html"
 outlets_n: 5
+image: "images/2026-12-29-18-00-catherine-o-hara.webp"
+image_alt: "Catherine O'Hara: Catherine O'Hara, actor in 'The Wild Robot', at the 2024 Toronto International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg\" rel=\"noopener\">John Sears</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 ---
 
 **Quick summary**
@@ -52,6 +55,7 @@ According to [Female First](https://www.femalefirst.co.uk/celebrity/macaulay-cul
 Her answer was that he had a quality the writer John Hughes recognised. She called it a sign of intelligence in a child and said Culkin had brought that sense of humour to everything he had done.
 
 <!-- photo: Catherine O'Hara -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Catherine_O%27Hara-63919_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Catherine O&#x27;Hara" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Catherine O&#x27;Hara. Photo: <a href="https://www.wikidata.org/wiki/Q640" rel="noopener">Harald Krichel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara-63919_(cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The two also talked about working together again as adults. "Even (if) we just did one thing as adults, I thought that would have been a lot of fun," Culkin said, [according to Rova](https://www.rova.nz/articles/macaulay-culkin-lost-touch-with-catherine-ohara-before-walk-of-fame-ceremony).
 
@@ -59,7 +63,7 @@ The two also talked about working together again as adults. "Even (if) we just d
 
 They did get one more job. In 2024 they filmed a Home Alone-inspired commercial, which [cwibc.co.id](https://cwibc.co.id/en/culkin-ohara-reunion-walk-fame) says also featured [Kevin Hart](https://en.wikipedia.org/wiki/Kevin_Hart) and Kevin Garnett. [Female First](https://www.femalefirst.co.uk/celebrity/macaulay-culkin-lost-touch-catherine-ohara-emotional-reunion-1455767.html) names the advertiser as Chase.
 
-"That was the last time I saw her, on the set of that," Culkin said.
+"That was the last time I saw her, on the set of that," [Culkin](https://au.lifestyle.yahoo.com/macaulay-culkin-lost-touch-catherine-070000726.html) said.
 
 ## The Emmys tribute
 
