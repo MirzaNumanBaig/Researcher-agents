@@ -1,184 +1,12 @@
 {
- "updated": "2026-12-29T19:49:08+00:00",
+ "updated": "2026-12-29T21:44:10+00:00",
  "terms": [
-  {
-   "term": "championship",
-   "countries": [
-    "Australia",
-    "UK"
-   ],
-   "traffic": 5000,
-   "news": [
-    {
-     "title": "Tottenham v Brighton, Hull v Leeds, Championship and more: clockwatch",
-     "url": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Manchester City, Brighton hit road in Premier League race to top | Daily Sabah",
-     "url": "https://www.dailysabah.com/sports/football/manchester-city-brighton-hit-road-in-premier-league-race-to-top",
-     "source": "Daily Sabah"
-    },
-    {
-     "title": "Premier League Fixture Difficulty: Who Has the Toughest Christmas Period?",
-     "url": "https://theanalyst.com/articles/premier-league-fixture-difficulty-who-has-toughest-christmas-period",
-     "source": "Opta Analyst"
-    }
-   ]
-  },
-  {
-   "term": "everton vs man city",
-   "countries": [
-    "Australia",
-    "Canada"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Everton v Manchester City: Premier League – live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Everton vs Manchester City LIVE: Premier League updates as Enzo Maresca drops Gianluigi Donnarumma from starting XI",
-     "url": "https://www.espn.com.au/football/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
-     "source": "ESPN"
-    },
-    {
-     "title": "Maresca expects ‘complicated’ trip to ‘upset’ Everton",
-     "url": "https://www.news.com.au/sport/maresca-expects-complicated-trip-to-upset-everton/video/1ce169d8d3cedaf192d092a27e1d296b",
-     "source": "News.com.au"
-    }
-   ]
-  },
-  {
-   "term": "spurs vs brighton",
-   "countries": [
-    "Australia",
-    "Canada"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Tottenham's Roberto De Zerbi backs former club Brighton as genuine title contenders",
-     "url": "https://www.espn.com.au/football/story/_/id/50904134/tottenham-roberto-de-zerbi-brighton-premier-league",
-     "source": "ESPN"
-    },
-    {
-     "title": "Tottenham guaranteed to be without 10 players for Brighton as tough squad decision made",
-     "url": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-guaranteed-without-10-players-35111740",
-     "source": "Football London"
-    },
-    {
-     "title": "'We have to be very annoying!' - Brighton's Fabian Hurzeler relishes Premier League touchline battle with 'incredible' Tottenham boss Roberto De Zerbi",
-     "url": "https://www.goal.com/en-au/news/brighton-fabian-hurzeler-relishes-tottenham-roberto-de-zerbi-battle/bltebcccbb629007e78",
-     "source": "Goal.com"
-    }
-   ]
-  },
-  {
-   "term": "southampton vs west ham",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Southampton vs West Ham United: Championship stats & head-to-head",
-     "url": "https://www.bbc.co.uk/sport/football/live/c6399nenzn13t",
-     "source": "BBC"
-    },
-    {
-     "title": "Live Video: Saints vs West Ham United",
-     "url": "https://www.southamptonfc.com/en/video/live-video-saints-vs-west-ham-united-29-12-2026",
-     "source": "Southampton FC Official Site"
-    },
-    {
-     "title": "Preview: Southampton vs West Ham United - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/southampton/preview/southampton-vs-west-ham-prediction-team-news-lineups_611929.html",
-     "source": "Sports Mole"
-    }
-   ]
-  },
-  {
-   "term": "tottenham mot brighton",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Tottenham – Brighton: Odds, analyse og tips",
-     "url": "https://tipsbladet.no/kampanalyse/tottenham-brighton-odds-analyse-og-tips/",
-     "source": "tipsbladet.no"
-    },
-    {
-     "title": "Fabian Hurzeler hails 'special' Luka Vuskovic as £46m Brighton defender prepares to face former club Tottenham",
-     "url": "https://www.goal.com/en-ng/news/fabian-hurzeler-hails-luka-vuskovic-brighton-tottenham-premier-league/bltb8b5a4c9652fecaf",
-     "source": "Goal.com"
-    },
-    {
-     "title": "Who got the better centre back deal? Jan Paul Van Hecke vs Luka Vuskovic's analysed",
-     "url": "https://www.skysports.com/football/video/13628184/who-got-the-better-centre-back-deal-jan-paul-van-hecke-vs-luka-vuskovics-analysed",
-     "source": "Sky Sports"
-    }
-   ]
-  },
-  {
-   "term": "vogntog",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Tre vogntog kollidert",
-     "url": "https://www.nrk.no/artikkel/tre-vogntog-kollidert-1537189",
-     "source": "NRK"
-    },
-    {
-     "title": "Trafikken nå",
-     "url": "https://www.bt.no/trafikken-direkte/rrgbWl/siste-nytt?pinnedEntry=343805",
-     "source": "Bergens Tidende"
-    },
-    {
-     "title": "E 134 ble stengt: – Tre vogntog har kjørt i hverandre",
-     "url": "https://www.h-avis.no/e-134-stengt-tre-vogntog-har-kjort-i-hverandre/s/80-62-74251",
-     "source": "Haugesunds Avis"
-    }
-   ]
-  },
-  {
-   "term": "hull vs leeds",
-   "countries": [
-    "Australia",
-    "Canada"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Information for supporters travelling to the MKM Stadium",
-     "url": "https://onefootball.com/en/news/information-for-supporters-travelling-to-the-mkm-stadium-44035302",
-     "source": "OneFootball"
-    },
-    {
-     "title": "Hull City – Leeds United – live · stream · lineups | Premier League | All Football",
-     "url": "https://m.dongqiudi.com/en/live/4558742",
-     "source": "懂球帝"
-    },
-    {
-     "title": "Captain, defender and attacker all return to Daniel Farke’s side for Hull visit",
-     "url": "https://sports.yahoo.com/soccer/articles/captain-defender-attacker-return-daniel-061500943.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
   {
    "term": "everton mot man. city",
    "countries": [
     "Norway"
    ],
-   "traffic": 1000,
+   "traffic": 5000,
    "news": [
     {
      "title": "Everton vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
@@ -186,9 +14,9 @@
      "source": "Sky Sports"
     },
     {
-     "title": "Everton vs Manchester City: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cm6224946ln6t",
-     "source": "BBC"
+     "title": "Everton v Manchester City: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
+     "source": "The Guardian"
     },
     {
      "title": "On Demand: Moyes’ Man City Pre-Match Press Conference",
@@ -198,26 +26,333 @@
    ]
   },
   {
-   "term": "hull mot leeds",
+   "term": "boots sutherland",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "'Yellowstone' actor Marlin 'Boots' Southerland dies at 80",
+     "url": "https://abcnews.com/GMA/News/yellowstone-actor-marlin-boots-southerland-dies-80/story?id=139218887",
+     "source": "ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+     "title": "‘Yellowstone’ Actor Marlin ‘Boots’ Southerland’s Cause of Death Revealed After He Died on Christmas Day at 80",
+     "url": "https://people.com/marlin-boots-southerland-cause-of-death-12428042",
+     "source": "People.com"
+    },
+    {
+     "title": "'Rough-and-tumble' cowboy actor Boots Southerland dies in Moriarty at 80",
+     "url": "https://www.koat.com/article/rough-and-tumble-cowboy-actor-boots-southerland-dies-in-moriarty-at-80/74799427",
+     "source": "KOAT"
+    }
+   ]
+  },
+  {
+   "term": "premier league standings",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+     "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Pochettino: Playing for Man Utd is a privilege",
+     "url": "https://www.manutd.com/en/news/pochettino-says-playing-for-united-is-a-privilege-dec-2026",
+     "source": "Manchester United"
+    },
+    {
+     "title": "Mauricio Pochettino says he ‘avoids’ looking at table amid Man Utd crisis",
+     "url": "https://www.independent.co.uk/sport/football/man-utd-relegation-mauricio-pochettino-b3109139.html",
+     "source": "The Independent"
+    }
+   ]
+  },
+  {
+   "term": "toronto maple leafs coach",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Hiller firing on players, Maple Leafs captain Matthews says",
+     "url": "https://www.nhl.com/news/auston-matthews-maple-leafs-players-to-blame-for-jim-hiller-firing",
+     "source": "NHL.com"
+    },
+    {
+     "title": "Why Gerard Gallant and Maple Leafs are a match",
+     "url": "https://www.sportsnet.ca/nhl/article/why-gerard-gallant-and-maple-leafs-are-a-match/",
+     "source": "Sportsnet.ca"
+    },
+    {
+     "title": "Gallant knows Maple Leafs haven’t played well, but believes ‘they’re a better team than their record shows’",
+     "url": "https://www.tsn.ca/nhl/article/new-coach-gallant-looking-to-reverse-the-struggling-maple-leafs-losing-ways/",
+     "source": "TSN"
+    }
+   ]
+  },
+  {
+   "term": "gta vi game",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Rockstar Games Sued By Actor Who Claims His Likeness Was Used in 'GTA 6'",
+     "url": "https://www.tmz.com/2026/12/28/rockstar-games-sued-by-actor-over-gta-vi/",
+     "source": "TMZ"
+    },
+    {
+     "title": "Rockstar Games Sued by ‘GTA 6’ Actor Who Swears a Character Is Wearing His Face",
+     "url": "https://parade.com/news/gta-6-boobie-ike-lawsuit-george-anthony-richardson",
+     "source": "Parade Magazine"
+    },
+    {
+     "title": "Broadway actor sues ‘GTA 6’ makers for allegedly using face for strip club owner without permission",
+     "url": "https://nypost.com/2026/12/29/business/broadway-actor-george-richardson-sues-gta-6-makers-for-allegedly-using-face-for-strip-club-owner-without-permission/",
+     "source": "New York Post"
+    }
+   ]
+  },
+  {
+   "term": "wrexham a.f.c. vs blackburn rovers standings",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Wrexham vs Blackburn Rovers: Championship stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/c9e88dkd1kdgt",
+     "source": "BBC"
+    },
+    {
+     "title": "Wrexham 0-1 Blackburn (Dec 29, 2026) Game Analysis",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879666",
+     "source": "ESPN"
+    },
+    {
+     "title": "Southampton vs West Ham LIVE! Championship match updates, score, stream and free highlights",
+     "url": "https://www.skysports.com/football/live-blog/13626530/wrexham-vs-blackburn-live-championship-match-updates-score-stream-and-free-highlights",
+     "source": "Sky Sports"
+    }
+   ]
+  },
+  {
+   "term": "australian road rule changes",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Australian drivers face major road rule changes in 2027",
+     "url": "https://www.news24.com.au/news/australia/australian-drivers-face-major-road-rule-changes-in-2027-as-states-tighten-driving-laws-and-overhaul-licenses/news-story/76a97f156285ac009e35b83e56a511b5",
+     "source": "News24"
+    },
+    {
+     "title": "The new road rules coming to Australia in 2027",
+     "url": "https://www.drive.com.au/caradvice/new-australian-road-rules-in-2027/",
+     "source": "Drive"
+    },
+    {
+     "title": "‘Nanny state stuff’: New road rules divide Aus",
+     "url": "https://www.news.com.au/technology/motoring/on-the-road/major-road-rule-changes-coming-in-2027/news-story/07f7e72701975cba6b4d6a2295091f23",
+     "source": "News.com.au"
+    }
+   ]
+  },
+  {
+   "term": "centrelink",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Weeks left to claim $600 Centrelink refund after millions of Aussies impacted",
+     "url": "https://au.finance.yahoo.com/news/weeks-left-to-claim-600-centrelink-refund-after-millions-of-aussies-impacted-050000180.html",
+     "source": "Yahoo Finance Australia"
+    },
+    {
+     "title": "Centrelink’s $600 compensation deadline looms for millions of Aussies",
+     "url": "https://www.news24.com.au/business/finance/millions-of-aussies-have-just-weeks-to-apply-for-up-to-600-in-centrelink-compensation-with-about-three-million-potentially-affected/news-story/79ac0b5f4fe30cb906cc375f100f7241",
+     "source": "News24"
+    },
+    {
+     "title": "Centrelink Debt Compensation Deadline Nears: Who Can Claim Up to A$600",
+     "url": "https://aroundprague.cz/en/news/world/centrelink-debt-compensation-deadline-nears-who-can-claim-up-to-a-600",
+     "source": "Around Prague"
+    }
+   ]
+  },
+  {
+   "term": "grand unified theory of mathematics",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Math’s ‘grand unified theory’ may be partly solved thanks to AI",
+     "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
+     "source": "Scientific American"
+    },
+    {
+     "title": "The anonymous Langlands proof shares code with a Claude project",
+     "url": "https://kingy.ai/blog/langlands-proof/",
+     "source": "Kingy AI"
+    },
+    {
+     "title": "AI-assisted Langlands proof claim passes five checks without settling what it proves",
+     "url": "https://superpowerdaily.com/posts/ai-assisted-langlands-proof-claim-passes-five-checks-without-settling-what-it-proves",
+     "source": "Superpower Daily"
+    }
+   ]
+  },
+  {
+   "term": "charles dickens",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Charles Dickens’ Bleak House decoded in new exhibition to mark 175th anniversary",
+     "url": "https://www.theguardian.com/artanddesign/2026/dec/27/charles-dickens-bleak-house-exhibition-175th-anniversary",
+     "source": "The Guardian"
+    },
+    {
+     "title": "‘Masterpiece' BBC period drama based on classic 1852 novel is 'best of all time'",
+     "url": "https://www.aol.co.uk/articles/masterpiece-bbc-period-drama-based-093700000.html",
+     "source": "AOL.co.uk"
+    },
+    {
+     "title": "Charles Dickens Museum Opens Bleak House 175 Exhibition in 2027",
+     "url": "https://beritajejaring.co.id/en/bleak-house-175-exhibition-london",
+     "source": "BeritaJejaring.co.id"
+    }
+   ]
+  },
+  {
+   "term": "lynsjakk",
    "countries": [
     "Norway"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "Joe Gelhardt reveals how Leeds United made his dreams come true before Hull reunion",
-     "url": "https://motleedsnews.com/match/joe-gelhardt-reveals-how-leeds-united-made-his-dreams-come-true-before-hull-reunion",
-     "source": "MOT Leeds News"
+     "title": "Hans Niemann beskylder Magnus Carlsen for regelbrudd: – Han bannet ganske høyt",
+     "url": "https://www.nrk.no/sport/hans-niemann-beskylder-magnus-carlsen-for-regelbrudd_-_-han-bannet-ganske-hoyt-1.18098819",
+     "source": "NRK"
     },
     {
-     "title": "Match Preview: Leeds United (H)",
-     "url": "https://www.wearehullcity.co.uk/news/2026/december/28/match-preview-leeds-united-h/",
-     "source": "www.wearehullcity.co.uk"
+     "title": "Carlsen-beskyldninger fra erkerivalen: –⁠ Det er mot reglene",
+     "url": "https://www.vg.no/sport/i/KLpV2e/magnus-carlsen-avsluttet-med-remis-mot-erkerivalen-i-lynsjakk-vm",
+     "source": "VG"
     },
     {
-     "title": "Hull City vs Leeds United: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/ckreez4znq0jt",
+     "title": "Niemann reagerte på Carlsen etter VM-duell: – Han bannet ganske høylytt",
+     "url": "https://www.aftenposten.no/sport/i/lMzqkG/niemann-reagerte-paa-carlsen-etter-vm-duell-han-bannet-ganske-hoeylytt",
+     "source": "Aftenposten"
+    }
+   ]
+  },
+  {
+   "term": "cor dekker",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Kollegaene hyller sensasjonen: –⁠ Han er en av oss",
+     "url": "https://www.vg.no/sport/i/PvybKR/cor-dekker-i-dart-vm-kjoelelageret-i-vestby-heier-paa-verdensstjernen",
+     "source": "VG"
+    },
+    {
+     "title": "Dekkers uvanlige grep før stjernemøtet: – Det hjelper mye",
+     "url": "https://www.nrk.no/artikkel/dekkers-uvanlige-grep-for-stjernemotet-det-hjelper-mye-1537077",
+     "source": "NRK"
+    },
+    {
+     "title": "Ønsker seg en «Magnus Carlsen-effekt»: – Men vi må få bort alkoholen!",
+     "url": "https://www.aftenposten.no/sport/i/Vx1Aw6/dekker-har-blitt-en-vekker-kan-cor-dekker-bli-dartens-magnus-carlsen",
+     "source": "Aftenposten"
+    }
+   ]
+  },
+  {
+   "term": "ine eriksen søreide",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Ine Eriksen Søreides klare kritikk: –⁠ Det kan vi aldri være med på",
+     "url": "https://www.vg.no/nyheter/i/Qrm4VJ/klar-kirkebeskjed-fra-eriksen-soereide-det-kan-vi-aldri-vaere-med-paa",
+     "source": "VG"
+    },
+    {
+     "title": "Frps folkekirkekutt forvitrer fellesskapet",
+     "url": "https://www.dagsavisen.no/kommentar/frps-folkekirkekutt-forvitrer-fellesskapet/10700250",
+     "source": "Dagsavisen"
+    },
+    {
+     "title": "Listhaug om kritikken av Frps kirkekutt: – Det er bare tull",
+     "url": "https://www.vl.no/nyheter/listhaug-om-kritikken-av-frps-kirkekutt-det-er-bare-tull/10703385",
+     "source": "Vårt Land"
+    }
+   ]
+  },
+  {
+   "term": "julia roberts",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "David Letterman and Julia Roberts’ Rooftop Painting Fetches $80,000 at Auction",
+     "url": "https://latenighter.com/news/david-letterman-julia-roberts-painting-auction-80000/",
+     "source": "LateNighter"
+    },
+    {
+     "title": "Julia Roberts’ Creamy Beige Maxi Coat Is a Hack to Look Like a NYC Rich Mom — Copy the Style",
+     "url": "https://shopping.yahoo.com/style/clothing/articles/julia-roberts-creamy-beige-maxi-190014535.html",
+     "source": "Yahoo"
+    }
+   ]
+  },
+  {
+   "term": "everton - man city",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Everton vs Manchester City: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cm6224946ln6t",
      "source": "BBC"
+    },
+    {
+     "title": "Everton vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+     "url": "https://www.skysports.com/football/live-blog/13610535/everton-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "Preview: Everton vs. Manchester City - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html",
+     "source": "Sports Mole"
     }
    ]
   },
@@ -229,9 +364,9 @@
    "traffic": 1000,
    "news": [
     {
-     "title": "Tottenham Hotspur vs Brighton & Hove Albion: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/c9144l1lke20t",
-     "source": "BBC"
+     "title": "Tottenham v Brighton, Hull v Leeds, Championship and more: clockwatch",
+     "url": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+     "source": "The Guardian"
     },
     {
      "title": "Premier League talking points as Spurs face Brighton test, Man Utd chase back-to-back wins, Aston Villa and Liverpool prepare for shoot-out",
@@ -239,483 +374,108 @@
      "source": "Sky Sports"
     },
     {
-     "title": "Why Italy star Tonali is out of Tottenham Hotspur squad, unhappy Udogie dropped again",
-     "url": "https://football-italia.net/italy-star-tonali-out-tottenham-hotspur-udogie/",
-     "source": "Football Italia"
+     "title": "Jake Osgathorpe's Premier League tips and Super 6 predictions: 26/27 Tuesday Matchday 18",
+     "url": "https://www.sportinglife.com/football/news/jake-osgathorpes-premier-league-tips-and-super-6-predictions-2627-tuesday-matchday-18/236283",
+     "source": "Sporting Life"
     }
    ]
   },
   {
-   "term": "benyamin netanyahou",
+   "term": "championship",
    "countries": [
     "Canada"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "Netanyahu Refuses To Vacate Prime Minister’s Residence In Jerusalem | Exclusive",
-     "url": "https://www.i24news.tv/en/news/israel/politics/artc-netanyahu-refuses-to-vacate-prime-minister-s-residence-in-jerusalem-exclusive",
-     "source": "i24NEWS"
-    },
-    {
-     "title": "Netanyahu refusing to leave Israeli prime minister's residence, citing security at private home",
-     "url": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
-     "source": "CBS News"
-    },
-    {
-     "title": "Netanyahu Refuses to Vacate Prime Minister's Residence Intended for Eisenkot",
-     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-28/ty-article/.premium/netanyahu-refuses-to-vacate-state-owned-prime-ministers-residence/000001a2-be0c-d02c-affb-bf0e918e0000",
-     "source": "Haaretz"
-    }
-   ]
-  },
-  {
-   "term": "날씨",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "내일 아침 영하권…모레 눈비 오고 매서운 한파",
-     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261229200450xzo",
-     "source": "연합뉴스TV"
-    },
-    {
-     "title": "[날씨] 수요일 출근길 영하 11도 강추위…밤부터 제주 눈·비",
-     "url": "https://www.yna.co.kr/view/AKR20261229157100004",
-     "source": "연합뉴스"
-    },
-    {
-     "title": "대구·경북 맑다가 구름 많음…아침 최저 -8도·한낮 9도",
-     "url": "https://www.newsis.com/view/NISX20261229_0003928424",
-     "source": "뉴시스"
-    }
-   ]
-  },
-  {
-   "term": "anthony davis",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
-     "url": "https://www.espn.com.au/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
-     "source": "ESPN"
-    },
-    {
-     "title": "Reports: Wizards trade Anthony Davis to Warriors",
-     "url": "https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors",
-     "source": "NBA.com"
-    },
-    {
-     "title": "Anthony Davis Traded to Warriors: Fantasy Basketball Fallout",
-     "url": "https://sports.yahoo.com/fantasy/article/anthony-davis-traded-to-warriors-fantasy-basketball-fallout-190419117.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "term": "wrexham vs blackburn rovers",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Wrexham vs Blackburn Rovers: Championship stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/c9e88dkd1kdgt",
-     "source": "BBC"
-    },
-    {
-     "title": "Wrexham vs Blackburn - Prediction, where to watch, kick-off time and line-ups 29-12-2026",
-     "url": "https://onefootball.com/en/betting/predictions/wrexham-vs-blackburn-29-12-2026",
-     "source": "OneFootball"
-    },
-    {
-     "title": "Licensable picture: Wrexham v Blackburn Rovers, Sky Bet Championship",
-     "url": "https://www.reutersconnect.com/item/wrexham-v-blackburn-rovers-sky-bet-championship/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUlNR09TUDAwMFZRVUc4RQ",
-     "source": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "term": "omar marmoush",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "De Zerbi names four 'unbelievable' Tottenham stars vs Bournemouth but blasts Marmoush",
-     "url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/de-zerbi-names-unbelievable-tottenham-35107480",
-     "source": "Football London"
-    },
-    {
-     "title": "Omar Marmoush poised for Tottenham return against Brighton",
-     "url": "https://www.freepressseries.co.uk/sport/national/26850024.omar-marmoush-poised-tottenham-return-brighton/",
-     "source": "Free Press Series"
-    },
-    {
-     "title": "Roberto De Zerbi drops big Omar Marmoush selection hint for Tottenham vs Brighton",
-     "url": "https://www.spurs-web.com/spurs-news/roberto-de-zerbi-drops-big-omar-marmoush-selection-hint-for-tottenham-vs-brighton/",
-     "source": "Spurs Web"
-    }
-   ]
-  },
-  {
-   "term": "reading vs peterborough",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Reading v Peterborough United: League One stats & head-to-head",
-     "url": "https://www.bbc.co.uk/sport/football/live/cmn88lnl69l5t",
-     "source": "BBC"
-    },
-    {
-     "title": "Reading v Posh: Match Preview",
-     "url": "https://www.theposh.com/news/reading-v-posh-match-preview-0",
-     "source": "Peterborough United"
-    },
-    {
-     "title": "Opposition Lowdown: Robbie Savage’s Peterborough United",
-     "url": "https://thetilehurstend.sbnation.com/opposition-lowdown-reading-fc-royals/62352/opposition-lowdown-robbie-savages-peterborough-united",
-     "source": "The Tilehurst End"
-    }
-   ]
-  },
-  {
-   "term": "newport county vs shrewsbury",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Newport County vs Shrewsbury Town: League Two stats & head-to-head",
-     "url": "https://www.bbc.co.uk/sport/football/live/c6gmmvkvw9w1t",
-     "source": "BBC"
-    },
-    {
-     "title": "Matchday Guide | Newport County vs. Shrewsbury Town",
-     "url": "https://www.newport-county.co.uk/news/matchday-guide-newport-county-vs-shrewsbury-town-0",
-     "source": "Newport County"
-    },
-    {
-     "title": "Newport County boss says side are 'in a good place' after Exeter win",
-     "url": "https://www.southwalesargus.co.uk/sport/26849282.newport-county-boss-says-side-good-place/",
-     "source": "South Wales Argus"
-    }
-   ]
-  },
-  {
-   "term": "swindon town vs exeter city",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Swindon Town v Exeter City: League Two stats & head-to-head",
-     "url": "https://www.bbc.co.uk/sport/football/live/cmg44ldlr1l2t",
-     "source": "BBC"
-    },
-    {
-     "title": "Match Preview: Swindon Town (A)",
-     "url": "https://www.exetercityfc.co.uk/SwinPreview26A",
-     "source": "Exeter City Football Club"
-    },
-    {
-     "title": "Swindon vs Exeter: Lineups, Prediction, Betting Tips & Odds",
-     "url": "https://www.oddschecker.com/tips/football/english-league-two/cng101-20261229-swindon-vs-exeter-predictions-bet-builder-tips-lineups-odds",
-     "source": "Oddschecker"
-    }
-   ]
-  },
-  {
-   "term": "york city vs fleetwood",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "York City v Fleetwood Town: League Two stats & head-to-head",
-     "url": "https://www.bbc.co.uk/sport/football/live/cw988evejgl4t",
-     "source": "BBC"
-    },
-    {
-     "title": "LIVE BLOG: York City vs Fleetwood Town",
-     "url": "https://www.yorkpress.co.uk/sport/26853056.live-blog-york-city-vs-fleetwood-town/",
-     "source": "The York Press"
-    },
-    {
-     "title": "Match Pack: York City (A)",
-     "url": "https://www.fleetwoodtownfc.com/match-pack-york-city-a/",
-     "source": "Fleetwood Town Football Club"
-    }
-   ]
-  },
-  {
-   "term": "heat wave",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Watch 9News Latest Stories - Season 2026 - Queensland faces 47-degree heat and heavy rain in two weather extremes",
-     "url": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmy8fy2fx002h0hpbgm1gneuj",
-     "source": "9Now"
-    },
-    {
-     "title": "47C scorcher: Qld braces for brutal heatwave",
-     "url": "https://www.heraldsun.com.au/news/queensland/queensland-braces-for-heatwave-temperatures-to-hit-47c/news-story/41e7c7e131b6f09fc959d0afe16de32c",
-     "source": "Herald Sun"
-    },
-    {
-     "title": "First Edition | 28 December 6am",
-     "url": "https://www.news24.com.au/watch/news-shows/first-edition/first-edition-28-december-6am/video/30106e57d7931d82f443fc41213a3554",
-     "source": "News24"
-    }
-   ]
-  },
-  {
-   "term": "south africa vs india",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Shafali Verma sets the tone for 2nd T20I in Potchefstroom",
-     "url": "https://www.bcci.tv/videos/s-shafali-verma-sets-the-tone-for-2nd-t20i-in-potchefstroom-q037o",
-     "source": "BCCI"
-    },
-    {
-     "title": "Focus on Champions Trophy as India look to seal South Africa T20Is",
-     "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/focus-on-champions-trophy-as-india-look-to-seal-south-africa-t20is",
-     "source": "ICC"
-    },
-    {
-     "title": "India Women Vs South Africa Women Highlights, 2nd T20: SA Win By 29 Runs To Level The Series",
-     "url": "https://www.news18.com/cricket/india-women-vs-south-africa-women-live-cricket-score-2nd-t20i-ind-w-vs-sa-w-latest-scorecard-potchefstroom-match-updates-liveblog-ws-l-10488260.html",
-     "source": "News18"
-    }
-   ]
-  },
-  {
-   "term": "gate",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "What Does Clearing Gate 1 Mean for Ceryvyn Therapeutics (ASX:CYV)?",
-     "url": "https://kalkine.com.au/news/healthcare/what-does-clearing-gate-1-mean-for-ceryvyn-therapeutics-asxcyv",
-     "source": "Kalkine"
-    },
-    {
-     "title": "Metre-plus cod, a new boom gate for the Town Lake and a hot day at the Moulamein Races",
-     "url": "https://thegrazier.com.au/metre-plus-cod-a-new-boom-gate-for-the-town-lake-and-a-hot-day-at-the-moulamein-races/",
-     "source": "The Riverine Grazier"
-    },
-    {
-     "title": "Licensable picture: Children run next to Yongdingmen Gate in Beijing",
-     "url": "https://www.reutersconnect.com/item/children-run-next-to-yongdingmen-gate-in-beijing/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkxIUEFCNENTSg",
-     "source": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "term": "reading fc",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "League One: Stevenage 0-3 Reading - Royals go fifth",
-     "url": "https://www.bbc.co.uk/sport/football/live/c6kggn2xvkkzt",
-     "source": "BBC"
-    },
-    {
-     "title": "Leam Richardson Praises Reading’s Intensity In Boxing Day Win At Stevenage",
-     "url": "https://thetilehurstend.sbnation.com/news-info/62267/leam-richardson-praises-readings-intensity-in-boxing-day-win-at-stevenage",
-     "source": "The Tilehurst End"
-    },
-    {
-     "title": "Stevenage - Reading Live - League One: Football Scores & Highlights - 26/12/2026",
-     "url": "https://www.tntsports.co.uk/football/league-one/2026-2027/stevenage-reading_mtc21886647/live.shtml",
-     "source": "TNT Sports"
-    }
-   ]
-  },
-  {
-   "term": "spurs game",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
-     "url": "https://www.espn.co.uk/nba/story/_/id/50892707/spurs-holding-victor-wembanyama-due-sprained-ankle",
-     "source": "ESPN"
-    },
-    {
-     "title": "Mitch Johnson: “We’ve got to act like we’re playing 32 minutes”",
-     "url": "https://www.talkbasket.net/236753-mitch-johnson-weve-got-to-act-like-were-playing-32-minutes",
-     "source": "TalkBasket.net"
-    },
-    {
-     "title": "The San Antonio Spurs controlled Atlanta with relentless efficiency",
-     "url": "https://www.nba.com/inside-the-game/blueprint/0022600453/postgame",
-     "source": "NBA.com"
-    }
-   ]
-  },
-  {
-   "term": "crewe vs tranmere",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Crewe Alexandra vs Tranmere Rovers: League Two stats & head-to-head",
-     "url": "https://www.bbc.co.uk/sport/football/live/cmq552623z26t",
-     "source": "BBC"
-    },
-    {
-     "title": "Crewe vs Tranmere: Lineups, Prediction, Betting Tips & Odds",
-     "url": "https://www.oddschecker.com/tips/football/english-league-two/cng101-20261229-crewe-vs-tranmere-predictions-bet-builder-tips-lineups-odds",
-     "source": "Oddschecker"
-    },
-    {
-     "title": "Boss urges men to see out the year in style",
-     "url": "https://www.crewealex.net/news/2026/december/28/boss-wants-to-see-out-the-year-in-style/",
-     "source": "Crewe Alexandra Football Club"
-    }
-   ]
-  },
-  {
-   "term": "sport",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "‘We’re better than that’: Stephen Fleming ‘annoyed’ by England’s batting in Test defeat",
-     "url": "https://www.theguardian.com/sport/2026/dec/29/were-better-than-that-stephen-fleming-annoyed-by-englands-batting-in-test-defeat",
-     "source": "The Guardian"
-    },
-    {
-     "title": "'England will not win anything': Michael Vaughan lashes out at Joe Root's side after embarrassing loss vs SA in Centurion",
-     "url": "https://sports.yahoo.com/cricket/articles/england-not-win-anything-michael-175703567.html",
+     "title": "USA vs Finland Hockey Live Score And Updates From The 2027 World Juniors",
+     "url": "https://sports.yahoo.com/nhl/articles/usa-vs-finland-hockey-live-194600040.html",
      "source": "Yahoo Sports"
     },
     {
-     "title": "England’s cavalier batting not explained by captain Joe Root",
-     "url": "https://kuwaittimes.com/article/56395/sports/cricket/englands-cavalier-batting-not-explained-by-captain-joe-root/",
-     "source": "Kuwait Times"
+     "title": "GAME DAY | U.S. Continues World Juniors Preliminary Round Against Finland",
+     "url": "https://teamusa.usahockey.com/news_article/show/1372757",
+     "source": "Team USA Hockey"
+    },
+    {
+     "title": "IIHF World Junior Championship 2027 Group A Preview: Red Deer",
+     "url": "https://www.iihf.com/news-press-releases/iihf-world-junior-championship-2027-group-a-preview-red-deer",
+     "source": "IIHF"
     }
    ]
   },
   {
-   "term": "johann forfang",
+   "term": "james maddison",
    "countries": [
-    "Norway"
+    "UK"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
-     "title": "Isak Andreas Langmo til sykehus etter fall: - I store smerter",
-     "url": "https://tv.vg.no/video/422608/langmo-ut-pa-bare-etter-fall-i-store-smerter",
-     "source": "VGTV"
+     "title": "Maddison seals Spurs win to extend Bournemouth's barren streak",
+     "url": "https://www.bbc.co.uk/sport/football/live/cm3vvkx4l22xt",
+     "source": "BBC"
     },
     {
-     "title": "Tung start på hoppuka for Forfang: - Utrolig skuffende",
-     "url": "https://www.itromso.no/sport/n/JnEmM4/hoppuka-er-i-gang-skuffende-foersteomgang-for-forfang",
-     "source": "itromso.no"
-    },
-    {
-     "title": "Dramatisk fall for Langmo – ble fraktet på båre",
-     "url": "https://www.nrk.no/artikkel/dramatisk-fall-for-langmo-ble-fraktet-pa-bare-1537186",
-     "source": "NRK"
-    }
-   ]
-  },
-  {
-   "term": "gård",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Huset var en falleferdig rønne. Nå skal Morten drive byens mest sentrale gård her.",
-     "url": "https://www.bt.no/byliv/i/g30BOL/saelen-gaard-skal-gjenoppstaa-morten-fredriksen-viser-rundt-og-forteller-om-planene",
-     "source": "Bergens Tidende"
-    },
-    {
-     "title": "Selger storgård for andre gang: – Vi har ofret hele livet",
-     "url": "https://www.nationen.no/selger-gard-til-20-5-millioner-for-andre-gang-vi-har-ofret-hele-livet/s/80-148-102848",
-     "source": "Nationen"
-    },
-    {
-     "title": "Fortsetter kampen mot Løvenskiold (+)",
-     "url": "https://www.dn.no/eiendom/carl-otto-lovenskiold/line-boleyn-melle/stubberud-gard/fortsetter-kampen-mot-lovenskiold/2-1-2091208",
-     "source": "Dagens Næringsliv | DN"
-    }
-   ]
-  },
-  {
-   "term": "everton - man city",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Everton vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-     "url": "https://www.skysports.com/football/live-blog/13610535/everton-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+     "title": "Spurs 1-0 Bournemouth: James Maddison hits winner as Tottenham see off Cherries in Premier League clash",
+     "url": "https://www.skysports.com/football/news/13626800/spurs-1-0-bournemouth-james-maddison-hits-winner-as-tottenham-see-off-cherries-in-premier-league-clash",
      "source": "Sky Sports"
     },
     {
-     "title": "Could Enzo Maresca to take an educated risk with his Manchester City lineup tonight?",
-     "url": "https://sports.yahoo.com/soccer/articles/could-enzo-maresca-educated-risk-070600976.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Man City bid to extend unbeaten run at Everton",
-     "url": "https://www.beinsports.com/en-mena/football/premier-league/articles-video/man-city-bid-to-extend-unbeaten-league-run-at-everton-2026-12-29",
-     "source": "beIN SPORTS"
+     "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
+     "url": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
+     "source": "The Guardian"
     }
    ]
+  },
+  {
+   "term": "beau greaves",
+   "countries": [
+    "Norway",
+    "Denmark"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "World Darts Championship LIVE! Latest scores, highlights with Luke Littler, Beau Greaves and Michael van Gerwen in action at Alexandra Palace",
+     "url": "https://www.skysports.com/darts/live-blog/13627295/world-darts-championship-live-latest-scores-highlights-with-michael-van-gerwen-beau-greaves-and-luke-littler-in-action-at-alexandra-palace",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "PDC World Darts last 16: Greaves v Cross after Joyce knocks out Van Gerwen – live",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live",
+     "source": "The Guardian"
+    },
+    {
+     "title": "World Darts Championship LIVE RESULTS: Greaves vs Cross on NOW, Van Gerwen OUT",
+     "url": "https://www.thesun.co.uk/sport/41534771/world-darts-championship-live-results-luke-littler-beau-greaves-latest/",
+     "source": "The Sun"
+    }
+   ]
+  },
+  {
+   "term": "wetter morgen",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 500,
+   "news": []
   },
   {
    "term": "hull city - leeds",
    "countries": [
     "Denmark"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
-     "title": "Hull City vs Leeds United: Premier League preview, team news, stats & head-to-head",
+     "title": "Hull City 0-4 Leeds United: Daniel Farke's side brush aside Hull to move into top four",
      "url": "https://www.bbc.com/sport/football/live/ckreez4znq0jt",
      "source": "BBC"
     },
     {
-     "title": "Premier League predictions & Jones Knows' best bets: Manchester United vs Sunderland, Aston Villa vs Liverpool and more!",
-     "url": "https://www.skysports.com/football/news/13627892/premier-league-predictions-and-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
+     "title": "Hull City vs Leeds LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+     "url": "https://www.skysports.com/football/live-blog/13610510/hull-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
      "source": "Sky Sports"
     },
     {
@@ -730,7 +490,7 @@
    "countries": [
     "Denmark"
    ],
-   "traffic": 200,
+   "traffic": 500,
    "news": [
     {
      "title": "Odense og Viborg kæmper om pokaltitlen",
@@ -738,14 +498,280 @@
      "source": "dr.dk"
     },
     {
-     "title": "Medaljerne skal fordeles ved Final 4",
-     "url": "https://sport.tv2.dk/live/haandbold/2026-12-29-medaljerne-skal-fordeles-ved-final-4",
-     "source": "tv2.dk"
+     "title": "Trine Østergaard gik scoringsamok i Viborgs pokalavancement",
+     "url": "https://www.tvmidtvest.dk/midt-og-vestjylland/trine-ostergaard-gik-scoringsamok-i-viborgs-pokalavancement-6f690",
+     "source": "TV Midtvest"
     },
     {
-     "title": "Viborg HK bliver forstærket i aftenens pokalfinale",
-     "url": "https://viborg-folkeblad.dk/viborghk/viborg-hk-bliver-forstaerket-inden-aftenens-pokalfinale",
-     "source": "Viborg Stifts Folkeblad"
+     "title": "Spillerne på banen",
+     "url": "https://sport.tv2.dk/live/haandbold/2026-12-29-medaljerne-skal-fordeles-ved-final-4/spillerne-paa-banen?entry=fe93e6e8-c59a-4598-9823-de4d5e16cd98",
+     "source": "tv2.dk"
+    }
+   ]
+  },
+  {
+   "term": "harbour bridge",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Why Sydney’s New Year’s Eve fireworks promise to be the most spectacular yet",
+     "url": "https://www.smh.com.au/national/nsw/why-sydney-s-new-year-s-eve-fireworks-promise-to-be-the-most-spectacular-yet-20261229-p61p8i.html",
+     "source": "SMH.com.au"
+    },
+    {
+     "title": "Sydney Harbour ready to explode in colour as final New Years Eve preps ramp up",
+     "url": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmy8ef4es002z0hqxf000s2m1",
+     "source": "9Now"
+    },
+    {
+     "title": "NYE fireworks promise to be 'better than ever'",
+     "url": "https://www.canberratimes.com.au/story/9414974/nye-fireworks-promise-to-be-better-than-ever/",
+     "source": "The Canberra Times"
+    }
+   ]
+  },
+  {
+   "term": "hayden panettiere",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Hayden Panettiere's Parents Back Wladimir Klitschko's Proposal to Appoint an Estate Administrator",
+     "url": "https://karlobag.eu/en/entertainment/hayden-panettiere-s-parents-back-wladimir-klitschko-s-proposal-to-appoint-an-est-fopap/",
+     "source": "KarloBag.eu"
+    },
+    {
+     "title": "Court Documents Say Hayden Panettiere’s Parents Back Klitschko’s Estate Nominee; Court Seeks More Evidence Before Appointment",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/court-documents-hayden-panettiere-parents-164448736.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Hayden Panettiere’s Parents Support Motion to Appoint Estate Administrator",
+     "url": "https://www.zoomtventertainment.com/hollywood/hayden-panettiere-estate-administrator-klitschko-court-update-article-156736569",
+     "source": "Zoom TV"
+    }
+   ]
+  },
+  {
+   "term": "benfica vs sporting",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "The decisive roles Irankunda & Circati could play in Portugal’s season-defining ‘eternal derby’",
+     "url": "https://football360.com.au/benfica-vs-sporting-cp-match-preview-how-to-watch-irankunda-vs-circati-liga-portugal-betclic/",
+     "source": "football360.com.au"
+    },
+    {
+     "title": "Benfica boss Silva says Derby de Lisboa result will not be decisive in title race",
+     "url": "https://www.beinsports.com/en-nz/football/primeira-liga/articles/benfica-boss-silva-says-derby-de-lisboa-result-will-not-be-decisive-in-title-race-2026-12-28",
+     "source": "beIN SPORTS"
+    },
+    {
+     "title": "Paulo Fonseca, 800th match: Sporting won't go to the Luz to defend",
+     "url": "https://www.tufutbolero.com/en/news/paulo-fonseca-800th-match-sporting-won-t-go-to-the-luz-to-f420a3",
+     "source": "Tu Futbolero"
+    }
+   ]
+  },
+  {
+   "term": "middlesbrough vs bolton",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "~!@Middlesbrough vs Bolton Live Free Score Updates, Stats and EFL Play-by-Play 2026",
+     "url": "https://steady.page/en/tnt-news/posts/a0f28903-cc09-486f-ada1-b39bce12b3cd",
+     "source": "Steady"
+    },
+    {
+     "title": "Bolton Wanderers vs Middlesbrough - Championship",
+     "url": "https://www.boltonwanderers.news/talkingpoints/bolton-wanderers-vs-middlesbrough-championship-261229/",
+     "source": "www.boltonwanderers.news"
+    },
+    {
+     "title": "Middlesbrough vs Bolton Confirmed Lineups",
+     "url": "https://www.whoscored.com/news/ltsz_crqREGoLRBGKhtnAA/show/cng112-20261229-middlesbrough-vs-bolton-confirmed-lineup-1798570045",
+     "source": "WhoScored.com"
+    }
+   ]
+  },
+  {
+   "term": "championship standings",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "EFL preview: Five things to look out for on Boxing Day",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o",
+     "source": "BBC"
+    },
+    {
+     "title": "Promotion contenders and mid-table spoilers: A look at Championship standings",
+     "url": "https://www.theleaguepaper.com/guest-blogs/473408/promotion-contenders-and-mid-table-spoilers-a-look-at-championship-standings/",
+     "source": "The League Paper"
+    },
+    {
+     "title": "How will promotion race unfold over Christmas? - Championship Catch-up",
+     "url": "https://www.skysports.com/football/news/13627031/how-will-promotion-race-unfold-over-christmas-championship-catch-up",
+     "source": "Sky Sports"
+    }
+   ]
+  },
+  {
+   "term": "penelope cruz",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Penélope Cruz’s Golden Globe Awards Style Through the Years, Photos",
+     "url": "https://wwd.com/pop-culture/celebrity-news/gallery/penelope-cruz-golden-globes-style-photos-1239513764/",
+     "source": "WWD"
+    },
+    {
+     "title": "Penélope Cruz's Most Unforgettable Red-Carpet Moments Revealed!",
+     "url": "https://www.yahoo.com/entertainment/videos/pen-lope-cruzs-most-unforgettable-163500773.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Breaking Down Penelope Cruz’s Golden Globe Awards Style Through the Years",
+     "url": "https://wwd.com/pop-culture/celebrity-news/penelope-cruz-golden-globe-awards-fashion-evolution-1239513812/",
+     "source": "WWD"
+    }
+   ]
+  },
+  {
+   "term": "sufc",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Derby v Blades - confirmed teams",
+     "url": "https://www.sufc.co.uk/news/2026/december/29/derby-v-blades/",
+     "source": "Sheffield United FC"
+    },
+    {
+     "title": "SUFC News: Spot a Blades fan you know v Boro as cheeky song choice causes a stir",
+     "url": "https://www.thestar.co.uk/sport/football/sheffield-united/sheffield-uniteds-cheeky-song-choice-that-upset-middlesbrough-fans-explained-as-gallery-captures-big-boxing-day-crowd-9529165",
+     "source": "The Star"
+    },
+    {
+     "title": "Derby County vs Sheffield United: Championship stats & head-to-head",
+     "url": "https://www.bbc.co.uk/sport/football/live/c5399nenz1z7t",
+     "source": "BBC"
+    }
+   ]
+  },
+  {
+   "term": "tottenham",
+   "countries": [
+    "Norway",
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Tottenham v Brighton, Hull v Leeds, Championship and more: clockwatch",
+     "url": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Ten KEY questions for Matchweek 18's fixtures",
+     "url": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-matchweek-18-fixtures-including-aston-villa-v-liverpool",
+     "source": "Premier League"
+    },
+    {
+     "title": "Premier League talking points as Spurs face Brighton test, Man Utd chase back-to-back wins, Aston Villa and Liverpool prepare for shoot-out",
+     "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+     "source": "Sky Sports"
+    }
+   ]
+  },
+  {
+   "term": "spurs vs brighton",
+   "countries": [
+    "Norway",
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Marmoush strikes but Brighton fightback denies Spurs",
+     "url": "https://www.bbc.com/sport/football/live/c9144l1lke20t",
+     "source": "BBC"
+    },
+    {
+     "title": "Confirmed line-ups: Spurs vs Brighton",
+     "url": "https://www.tottenhamhotspur.com/news/1272352/confirmed-line-ups-spurs-vs-brighton-december-2026-premier-league",
+     "source": "Tottenham Hotspur"
+    },
+    {
+     "title": "De Zerbi identifies one Tottenham player nobody asks him about and delivers James Maddison doubt",
+     "url": "https://www.football.london/tottenham-hotspur-fc/news/de-zerbi-mentions-one-tottenham-35111472",
+     "source": "Football London"
+    }
+   ]
+  },
+  {
+   "term": "nord-korea",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "China tightens its leash on North Korean defectors",
+     "url": "https://www.dailynk.com/english/china-police-north-korean-defectors-report-travel-repatriation/",
+     "source": "데일리NK"
+    },
+    {
+     "title": "Rekordbølge av cyberangrep rammet kryptobransjen i julen",
+     "url": "https://tradersunion.com/nb/news/cryptocurrency-news/show/4879528-record-wave-of-cyberattacks/",
+     "source": "Traders Union"
+    },
+    {
+     "title": "Nord-Korea har satt ny rekord i kryptotyverier",
+     "url": "https://www.finansavisen.no/valuta/2026/12/29/8406840/nord-korea-har-satt-ny-rekord-i-kryptotyverier",
+     "source": "Finansavisen"
+    }
+   ]
+  },
+  {
+   "term": "sport",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Falkirk boss John McGlynn on Ross MacIver, Liam Henderson and Ethan Ross latest",
+     "url": "https://www.falkirkherald.co.uk/sport/football/falkirk-fc/falkirk-boss-john-mcglynn-on-trio-9525778",
+     "source": "Falkirk Herald"
+    },
+    {
+     "title": "Wingers top of McGlynn's January wishlist?",
+     "url": "https://malaysia.news.yahoo.com/wingers-top-mcglynns-january-wishlist-114912653.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "John McGlynn's defiant Falkirk message amid European dream fight",
+     "url": "https://www.heraldscotland.com/sport/26835895.john-mcglynn-falkirk-injuries-european-hopes/",
+     "source": "The Herald"
     }
    ]
   },
@@ -767,340 +793,311 @@
      "source": "Aston Villa"
     },
     {
-     "title": "Arbeloa needs Arsenal miracle to avoid sack before Villa try to leapfrog Liverpool",
-     "url": "https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league",
-     "source": "Football365"
+     "title": "Sky Bet Enhanced Odds Offer: Get 50/1 for A Goal To Be Scored in Aston Villa v Liverpool",
+     "url": "https://andysbetclub.co.uk/news/sky-bet-50-1-enhanced-odds-aston-villa-v-liverpool-sign-up-offer/",
+     "source": "Andy's Bet Club"
     }
    ]
   },
   {
-   "term": "rockstar games",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Rockstar Games Sued By Actor Who Claims His Likeness Was Used in 'GTA 6'",
-     "url": "https://www.tmz.com/2026/12/28/rockstar-games-sued-by-actor-over-gta-vi/",
-     "source": "TMZ"
-    },
-    {
-     "title": "GTA 6 actor says Rockstar used his likeness for Boobie Ike, and the character's credited actor has responded",
-     "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-     "source": "Eurogamer.net"
-    },
-    {
-     "title": "Rockstar Games faces a GTA 6 likeness suit after earlier GTA cases",
-     "url": "https://qz.com/a-timeline-of-gta-likeness-lawsuits",
-     "source": "qz.com"
-    }
-   ]
-  },
-  {
-   "term": "ulykke",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Borger sendte bekymringsmail til kommunen, seks år før Tesla bragede ind i parcelhus. Først nu kommer der bump på vejen",
-     "url": "https://www.dr.dk/nyheder/indland/borger-sendte-bekymringsmail-til-kommunen-seks-aar-foer-tesla-bragede-ind-i-parcelhus-foerst-nu",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Der er gode grunde til at slippe 17-årige løs i trafikken. Men endnu flere til at lade være",
-     "url": "https://jyllands-posten.dk/debat/leder/ECE19959591/der-er-gode-grunde-til-at-slippe-17aarige-loes-i-trafikken-men-endnu-flere-til-at-lade-vaere/",
-     "source": "Jyllandsposten"
-    },
-    {
-     "title": "Anders skrev til kommunen i 2020 - i weekenden blev hans frygt til virkelighed",
-     "url": "https://www.tv2east.dk/naestved/borger-advarede-for-seks-ar-siden-14790",
-     "source": "TV2 ØST"
-    }
-   ]
-  },
-  {
-   "term": "anders antonsen",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "'Det er sgu lidt sørgeligt': Antonsen kommer til at savne 'sliderkampe'",
-     "url": "https://www.dr.dk/sporten/slut-med-maratonkampe-antonsen-mister-mulig-fordel-med-nyt-pointsystem",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Flere ændringer træder snart i kraft – landstræner er skuffet",
-     "url": "https://sport.tv2.dk/badminton/2026-12-21-flere-aendringer-traeder-snart-i-kraft-landstraener-er-skuffet",
-     "source": "tv2.dk"
-    }
-   ]
-  },
-  {
-   "term": "vieillesse",
+   "term": "michael hage",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Pension de la Sécurité de la vieillesse : Voici toutes les dates de paiement en 2027",
-     "url": "https://www.narcity.com/fr/pension-securite-vieillesse-dates-paiement-2027",
-     "source": "Narcity"
+     "title": "Red Wings top prospect setting records at Spengler Cup",
+     "url": "https://octopusthrower.com/red-wings-top-prospect-setting-records-at-spengler-cup-01maygbn060n",
+     "source": "Octopus Thrower"
     },
     {
-     "title": "Devrais-je prendre ma pension de vieillesse à 65 ans ou attendre ?",
-     "url": "https://www.qub.ca/article/devrais-je-prendre-ma-pension-de-vieillesse-a-65-ans-ou-attendre-2030817294",
-     "source": "QUB Radio"
+     "title": "Michael Hage named Player of the Game vs. Frölunda HC at 2027 Spengler Cup",
+     "url": "https://sports.yahoo.com/college-sports/articles/michael-hage-named-player-game-054658202.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "TéléVioc, quand les boomers découvrent que la vieillesse existe",
-     "url": "https://www.bvoltaire.fr/televioc-quand-les-boomers-decouvrent-que-la-vieillesse-existe/",
-     "source": "Boulevard Voltaire"
+     "title": "U.S. Collegiate Selects Clipped Late in 2026 Spengler Cup Opener",
+     "url": "https://www.collegehockeyinc.com/2026/12/u-s-collegiate-selects-clipped-late-in-2026-spengler-cup-opener/",
+     "source": "College Hockey, Inc."
     }
    ]
   },
   {
-   "term": "ad",
+   "term": "benfica",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Sydney Sweeney’s Novig ad ranks among 2026’s most memorable ads",
-     "url": "https://biz.chosun.com/en/en-sports/2026/12/30/XPUGVPLCIVA4LD3JZAEPIDE76E/",
-     "source": "Chosunbiz"
+     "title": "Benfica x Sporting: quantos dérbis já foram disputados, quem ganhou mais e quem são os melhores marcadores?",
+     "url": "https://www.dazn.com/pt-PT/news/futebol/benfica-x-sporting-quantos-derbis-ja-foram-disputados-quem-ganhou-mais-melhores-marcadores/24y40qm1me2d1li53qmu3lwsv",
+     "source": "DAZN"
     },
     {
-     "title": "From ‘soft porn’ to topless adverts, Sydney Sweeney’s had her most controversial year yet",
-     "url": "https://heatworld.com/celebrity/news/from-soft-porn-to-topless-adverts-sydney-sweeneys-had-her-most-controversial-year-yet/",
-     "source": "Heatworld"
+     "title": "O onze do Benfica para o dérbi com o Sporting",
+     "url": "https://www.abola.pt/noticias/o-onze-do-benfica-para-o-derbi-com-o-sporting-2026122916464801820",
+     "source": "A Bola"
     },
     {
-     "title": "Every wild thing Sydney Sweeney did each month of 2026 – including THAT advert",
-     "url": "https://www.dailystar.co.uk/showbiz/every-wild-thing-sydney-sweeney-38020939",
-     "source": "Daily Star"
+     "title": "Milhares de cartolinhas e uma águia gigante: a coreografia na Luz antes do dérbi",
+     "url": "https://tvi.iol.pt/noticias/videos/milhares-de-cartolinhas-e-uma-aguia-gigante-a-coreografia-na-luz-antes-do-derbi/6b341eed0cf26fcef58ba17c",
+     "source": "TVI"
     }
    ]
   },
   {
-   "term": "90 million lottery prize",
+   "term": "gerónimo rulli",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Lotto Max jackpot climbs to $90M for second time in history",
-     "url": "https://globalnews.ca/news/12208955/lottomax-jackpot-ontario/",
-     "source": "Global News"
+     "title": "Kudus met nieuwe knieblessure en Tonali ziek tegen Brighton",
+     "url": "https://www.tufutbolero.com/nl/nieuws/kudus-met-nieuwe-knieblessure-en-tonali-ziek-tegen-brighton-12a29a",
+     "source": "Tu Futbolero"
     },
     {
-     "title": "$90 million Lotto Max jackpot up for grabs tonight",
-     "url": "https://www.ctvnews.ca/toronto/article/90-million-lotto-max-jackpot-up-for-grabs-tonight/",
+     "title": "LIVE Premier League | Manchester City en Everton komen nog niet tot scoren, Spurs speelt gelijk tegen Brighton",
+     "url": "https://www.destentor.nl/voetbal/live-premier-league-manchester-city-en-everton-komen-nog-niet-tot-scoren-spurs-speelt-gelijk-tegen-brighton~a30ffe95/",
+     "source": "de Stentor"
+    },
+    {
+     "title": "Praat mee op VP: 4 Nederlanders in de basis bij Tottenham Hotspur - Brighton",
+     "url": "https://voetbal.headliner.nl/item/praat-mee-op-vp-4-nederlanders-in-de-basis-bij-tottenham-hotspur-brighton-voetbalprimeur-723646",
+     "source": "Headliner.nl"
+    }
+   ]
+  },
+  {
+   "term": "ad trade",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "The laughable Joel Embiid-AD trade ideas will go away for good",
+     "url": "https://thesixersense.com/the-laughable-joel-embiid-ad-trade-ideas-will-go-away-for-good",
+     "source": "The Sixer Sense"
+    },
+    {
+     "title": "Warriors Could Land Joel Embiid in Blockbuster 3-Team Mock Trade Also Involving Anthony Davis",
+     "url": "https://sports.yahoo.com/nba/articles/warriors-could-land-joel-embiid-203606182.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Why The Sixers Need To Address Their Big Man Issue",
+     "url": "https://www.yardbarker.com/nba/articles/why_the_sixers_need_to_address_their_big_man_issue/s1_17893_44750541",
+     "source": "Yardbarker"
+    }
+   ]
+  },
+  {
+   "term": "pl",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Prezes polskiego związku zachwycona startem sezonu. Mówi też o Rosji",
+     "url": "https://sportowefakty.wp.pl/biathlon/1290700/ostre-stanowisko-polskiej-prezes-ws-rosjan-zagrazajace-zyciu",
+     "source": "SportoweFakty"
+    },
+    {
+     "title": "Spełni się czarny scenariusz ws. Rosji? Tak powinna zareagować Polska",
+     "url": "https://www.sport.pl/zimowe/7,79264,33197661,spelni-sie-czarny-scenariusz-ws-rosji-tak-powinna-zareagowac.html",
+     "source": "Sport.pl"
+    },
+    {
+     "title": "Rosjanie zaskarżyli zakaz startu w biathlonie. Jest wyrok CAS",
+     "url": "https://sport.interia.pl/biathlon/news-rosjanie-polegli-w-cas-niekorzystny-werdykt-dla-moskwy,nId,23592509",
+     "source": "Interia Sport"
+    }
+   ]
+  },
+  {
+   "term": "jordan pickford",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Jordan Pickford’s under-the-radar emotional message to Sunderland fans before Everton clash",
+     "url": "https://www.sunderlandecho.com/sport/football/sunderland-afc/jordan-pickford-sunderland-emotional-message-9527448",
+     "source": "Sunderland Echo"
+    },
+    {
+     "title": "Sue Smith can’t believe what she saw from ‘brilliant’ Jordan Pickford in Everton vs Sunderland",
+     "url": "https://www.goodisonnews.com/match/sue-smith-cant-believe-what-she-saw-from-brilliant-jordan-pickford-in-everton-vs-sunderland",
+     "source": "Goodison News"
+    }
+   ]
+  },
+  {
+   "term": "fabian hürzeler",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Liveticker | Tottenham Hotspur - Brighton & Hove Albion 1:1 | 18. Spieltag | Premier League 2026/27",
+     "url": "https://www.kicker.de/tottenham-gegen-brighton-2026-premier-league-5213449/ticker",
+     "source": "Kicker"
+    },
+    {
+     "title": "Abha Club - Al Fateh Wett Tipp & Quoten 01.01.2027",
+     "url": "https://www.sport.de/sportwetten/tipps/abha-club-vs-al-fateh-wett-tipp-01-01-2027/",
+     "source": "Sport.de"
+    },
+    {
+     "title": "Kudus mit neuer Knieverletzung, Tonali krank gegen Brighton",
+     "url": "https://www.tufutbolero.com/de/nachrichten/kudus-mit-neuer-knieverletzung-tonali-krank-gegen-brighton-12a29a",
+     "source": "Tu Futbolero"
+    }
+   ]
+  },
+  {
+   "term": "mitoma",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Albion star welcomes Mitoma back to training after seven months out injured",
+     "url": "https://www.theargus.co.uk/sport/26849000.kaoru-mitoma-returns-brighton-training-seven-months/",
+     "source": "The Argus"
+    },
+    {
+     "title": "Brighton boss provides fresh Kaoru Mitoma update ahead of Tottenham and Manchester United",
+     "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/brighton-boss-provides-fresh-kaoru-mitoma-update-ahead-of-tottenham-and-manchester-united-9528650",
+     "source": "SussexWorld"
+    },
+    {
+     "title": "Dunk expected back early January",
+     "url": "https://www.aol.com/articles/dunk-expected-back-early-january-105702000.html",
+     "source": "AOL.com"
+    }
+   ]
+  },
+  {
+   "term": "pensjonskuppet",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Hele 350.000 så den på kino – nå kan du strømme årets største norske kinofilm hjemme",
+     "url": "https://www.moviezine.no/nyheter/hele-350-000-sa-den-pa-kino-na-kan-du-stromme-arets-storste-norske-kinofilm-hjemme",
+     "source": "Moviezine.no"
+    },
+    {
+     "title": "Forelsket i samme mann",
+     "url": "https://www.seher.no/kjendis/forelsket-i-samme-mann/85564869",
+     "source": "Seoghør.no"
+    }
+   ]
+  },
+  {
+   "term": "royal ottawa hospital",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Nurse sent to hospital in 'life threatening' condition following incident at Royal Ottawa, police say",
+     "url": "https://www.cbc.ca/news/canada/ottawa/nurse-hospital-police-9.7476586",
+     "source": "CBC"
+    },
+    {
+     "title": "Suspect in custody after nurse fatally stabbed at Royal Ottawa, police say",
+     "url": "https://www.ctvnews.ca/ottawa/article/nurse-suffers-life-threatening-injuries-in-incident-at-royal-ottawa/",
      "source": "CTV News"
     },
     {
-     "title": "Massive $117 million in lottery up for grabs tonight in Canada",
-     "url": "https://www.insauga.com/massive-117-million-in-lottery-up-for-grabs-tonight-in-canada/",
-     "source": "insauga.com"
+     "title": "Nurse suffers ‘life-threatening’ injuries in incident at Royal Ottawa",
+     "url": "https://www.cp24.com/news/canada/2026/12/29/nurse-suffers-life-threatening-injuries-in-incident-at-royal-ottawa/",
+     "source": "CP24"
     }
    ]
   },
   {
-   "term": "jimmy butler",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Warriors Notes: Butler, Curry, Green, Podziemski",
-     "url": "https://www.hoopsrumors.com/2026/12/warriors-notes-butler-curry-green-podziemski.html",
-     "source": "Hoops Rumors"
-    },
-    {
-     "title": "\"We’re Trading For Moses And Jimmy\": Steve Kerr Jokes About Warriors’ Trade Plans",
-     "url": "https://sports.ndtv.com/us/nba/we-re-trading-for-moses-and-jimmy-steve-kerr-jokes-about-warriors-trade-plans-12509148",
-     "source": "NDTV Sports"
-    },
-    {
-     "title": "Warriors Trade Deadline: Keep Curry, Target a Starting Center",
-     "url": "https://bvmsports.com/2026/12/25/warriors-trade-deadline-keep-curry-target-a-starting-center/",
-     "source": "BVM Sports"
-    }
-   ]
-  },
-  {
-   "term": "nord-korea",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "China tightens its leash on North Korean defectors",
-     "url": "https://www.dailynk.com/english/china-police-north-korean-defectors-report-travel-repatriation/",
-     "source": "데일리NK"
-    },
-    {
-     "title": "Rekordbølge av cyberangrep rammet kryptobransjen i julen",
-     "url": "https://tradersunion.com/nb/news/cryptocurrency-news/show/4879528-record-wave-of-cyberattacks/",
-     "source": "Traders Union"
-    },
-    {
-     "title": "Nord-Korea har satt ny rekord i kryptotyverier",
-     "url": "https://www.finansavisen.no/valuta/2026/12/29/8406840/nord-korea-har-satt-ny-rekord-i-kryptotyverier",
-     "source": "Finansavisen"
-    }
-   ]
-  },
-  {
-   "term": "investering",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Tesla vs. SpaceX: De beste Musk-investering voor 2027 Door Investing.com",
-     "url": "https://nl.investing.com/news/stock-market-news/tesla-vs-spacex-de-beste-muskinvestering-voor-2027-1007452",
-     "source": "Investing.com"
-    },
-    {
-     "title": "Elon Musk kan Tesla en SpaceX in 2027 alsnog laten fuseren",
-     "url": "https://newsbit.nl/musk-geeft-megafusie-niet-op-tesla-en-spacex-kunnen-alsnog-samen/",
-     "source": "Newsbit"
-    },
-    {
-     "title": "Ho Chi Minh-stad stelt voor om de maximale winstmarge voor investeringen in sociale woningbouw te verhogen naar 15%.",
-     "url": "https://www.vietnam.vn/nl/tp-hcm-de-xuat-nang-loi-nhuan-dau-tu-nha-o-xa-hoi-len-toi-da-15",
-     "source": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "term": "bymarka",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Turgåere fant kvinne død i Trondheim",
-     "url": "https://www.adressa.no/nyheter/trondheim/i/Ebw1o5/soek-etter-savnet-person-i-bymarka",
-     "source": "adressa.no"
-    },
-    {
-     "title": "Bymarka, Leteaksjon | Savnet kvinne funnet død",
-     "url": "https://www.nidaros.no/leter-etter-savnet-person-i-bymarka/s/80-113-71332",
-     "source": "Nidaros"
-    },
-    {
-     "title": "Leteaksjon i Trondheim",
-     "url": "https://www.nrk.no/trondelag/leteaksjon-i-trondheim-1.18098775",
-     "source": "NRK"
-    }
-   ]
-  },
-  {
-   "term": "anna vyakhireva",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Vanvittigt Odense-comeback er en realitet",
-     "url": "https://www.dr.dk/sporten/haandbold/storklubber-brager-sammen-i-kamp-om-finaleplads",
-     "source": "dr.dk"
-    },
-    {
-     "title": "Semifinalerne ved Final 4",
-     "url": "https://sport.tv2.dk/live/haandbold/2026-12-28-semifinalerne-ved-final-4",
-     "source": "tv2.dk"
-    },
-    {
-     "title": "Spøgelserne blev ikke fordrevet fra sidste år",
-     "url": "https://www.teamesbjerg.dk/2026/12/28/spoegelserne-blev-ikke-fordrevet-fra-sidste-aar/",
-     "source": "Team Esbjerg"
-    }
-   ]
-  },
-  {
-   "term": "rune kampe",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Kvartfinaler i Skomar Champ",
-     "url": "https://sport.tv2.dk/live/2026-12-29-kvartfinaler-i-skomar-champ",
-     "source": "tv2.dk"
-    },
-    {
-     "title": "Kongen af keglerne",
-     "url": "https://www.weekendavisen.dk/kultur/kongen-af-keglerne?gaa_at=eafs&gaa_n=AWgc1eMqmBptLPBsLy77IloT8AhCf8_pcuxLI_N84jDJ1kSPp01ZqtVruQEp&gaa_ts=6b341088&gaa_sig=fN95zRVuXrqtPrql449Lp4tCudqLv4_Fju26h1tyNa2mPuztDRoMLxLJN8OpIISP5Pw4yrDfuhji2NYU8zH7og%3D%3D",
-     "source": "Weekendavisen"
-    },
-    {
-     "title": "To fra Horsens stødte sig igennem til finalestævne, der er blevet en kultbegivenhed",
-     "url": "https://hsfo.dk/sport/to-fra-horsens-stoedte-sig-igennem-til-finalestaevne-der-er-blevet-en-kultbegivenhed",
-     "source": "Horsens Folkeblad"
-    }
-   ]
-  },
-  {
-   "term": "diverticulitis",
+   "term": "mike waltz",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Nicole ‘Snooki’ Polizzi Reveals New Diagnosis Months After Cervical Cancer Journey: ‘Why Is This Happening?’",
-     "url": "https://ca.news.yahoo.com/nicole-snooki-polizzi-reveals-diagnosis-163204739.html",
-     "source": "Yahoo News Canada"
+     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "url": "https://www.bbc.com/news/articles/cm4gg0p7ljnyo",
+     "source": "BBC"
     },
     {
-     "title": "Nicole ‘Snooki’ Polizzi reveals new health diagnosis months after beating cervical cancer",
-     "url": "https://pagesix.com/2026/12/29/celebrity-news/nicole-snooki-polizzi-reveals-new-health-diagnosis-months-after-beating-cervical-cancer/",
-     "source": "Page Six"
+     "title": "U.S., Cuban diplomats spar during emergency UN Security Council meeting",
+     "url": "https://www.theglobeandmail.com/world/article-trump-faces-questions-over-cuba-as-us-weighs-next-steps/",
+     "source": "The Globe and Mail"
     },
     {
-     "title": "Nicole ‘Snooki’ Polizzi Diagnosed with Diverticulitis After Beating Cancer in 2026",
-     "url": "https://www.justjared.com/2026/12/29/nicole-snooki-polizzi-diagnosed-with-diverticulitis-after-cancer/",
-     "source": "Just Jared"
+     "title": "Trump admin. defends Cuba strikes at U.N. Security Council meeting as world leaders condemn attack",
+     "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html",
+     "source": "Yahoo"
     }
    ]
   },
   {
-   "term": "wwe hall of fame",
+   "term": "barry cutler",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "WWE Hall of Famer hospitalized: ‘My blood levels have dropped quite a bit’",
-     "url": "https://www.pennlive.com/entertainment/2026/12/wwe-hall-of-famer-hospitalized-my-blood-levels-have-dropped-quite-a-bit.html",
-     "source": "PennLive.com"
+     "title": "Barry Cutler, the Parrot Man on ‘Days of Our Lives,’ Dies at 79",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/",
+     "source": "The Hollywood Reporter"
     },
     {
-     "title": "Ricky Morton shares health update from hospital",
-     "url": "https://www.cagesideseats.com/indies-independent-wrestling-indy-promotions/494209/ricky-morton-health-update-hospitalized",
-     "source": "Cageside Seats"
+     "title": "“Seinfeld ”and “Days of Our Lives” actor Barry Cutler dies at 79",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/seinfeld-days-lives-actor-barry-194557533.html",
+     "source": "Yahoo"
     },
     {
-     "title": "Ricky Morton Shares Health Update From Hospital: “It’s My Turn To Listen To That Advice”",
-     "url": "https://www.newsbreak.com/sescoops-388636570/5096029059343-ricky-morton-shares-health-update-from-hospital-it-s-my-turn-to-listen-to-that-advice",
-     "source": "NewsBreak: Local News & Alerts"
+     "title": "'Days of Our Lives' and 'Seinfeld' Actor Barry Cutler Dead at 79",
+     "url": "https://www.tmz.com/2026/12/29/barry-cutler-dead/",
+     "source": "TMZ"
+    }
+   ]
+  },
+  {
+   "term": "canada vs norway",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "World Juniors Preview: Canada vs. Norway",
+     "url": "https://www.hockeycanada.ca/en-ca/news/dec-29-can-nor-preview-2027-wjc",
+     "source": "Hockey Canada"
+    },
+    {
+     "title": "2027 IIHF World Junior Championship Betting Odds, Picks: Norway vs. Canada",
+     "url": "https://news.sportsinteraction.com/nhl/story/2027-iihf-world-junior-championship-betting-odds-picks-norway-vs-canada-877123",
+     "source": "Sports Interaction"
+    },
+    {
+     "title": "Canada looks to stay perfect at World Juniors against Norway on TSN",
+     "url": "https://www.tsn.ca/hockey-canada/article/canada-looks-to-stay-perfect-at-world-juniors-against-norway/",
+     "source": "TSN"
     }
    ]
   }
