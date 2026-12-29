@@ -5,7 +5,7 @@ seo_title: "Stallone Rocky Fight Choreography: The 'Ballet' Story"
 seo_description: "Stallone Rocky fight choreography took months, says brother Frank, after the fight co-ordinator quit. Here is what he told Boxing News."
 focus_keyword: "Stallone Rocky fight choreography"
 permalink: "stallone-rocky-fight-choreography"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-12-29 21:00"
 celebrity: "Sylvester Stallone"
@@ -20,6 +20,9 @@ sources:
   - "https://www.femalefirst.co.uk/movies/movie-news/sylvester-stallone-spent-months-choreographing-rocky-fight-1455784.html"
   - "https://moduscarry.com/stallone-demille-award/"
 outlets_n: 4
+image: "images/2026-12-29-21-00-sylvester-stallone.webp"
+image_alt: "Sylvester Stallone: Sylvester Stallone"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/4840620570\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/4840620570\" rel=\"noopener\">Flickr</a> (cropped)"
 ---
 
 **Quick summary**
@@ -40,6 +43,7 @@ The showdown between [Rocky Balboa](https://en.wikipedia.org/wiki/Rocky_Balboa) 
 Frank's account is that the production hired a fight co-ordinator, but Sylvester didn't like his work and the co-ordinator left. "The producers went crazy and he did it all himself," Frank said, [as quoted by the outlet](https://www.femalefirst.co.uk/movies/movie-news/sylvester-stallone-spent-months-choreographing-rocky-fight-1455784.html).
 
 <!-- photo: Sylvester Stallone -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/7120/7588423560_e2a4f46290_b.jpg" alt="Sylvester Stallone" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Sylvester Stallone. Photo: <a href="https://www.flickr.com/photos/22007612@N05" rel="noopener">Gage Skidmore</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/22007612@N05/7588423560" rel="noopener">Openverse</a></figcaption></figure>
 
 Frank also said his brother "invented that stuff", [per the same report](https://www.femalefirst.co.uk/movies/movie-news/sylvester-stallone-spent-months-choreographing-rocky-fight-1455784.html). In his telling, audiences had not seen body shots, uppercuts and left hooks in boxing movies before.
 
