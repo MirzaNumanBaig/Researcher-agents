@@ -30,6 +30,7 @@ wp_id: 6175
 wp_link: "https://moduscarry.com/amanda-seyfried-sweater/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
