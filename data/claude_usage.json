@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T12:05:16+00:00",
-   "batch": "2026-11-27 22:00",
-   "celebrity": "Hugh Jackman",
-   "article": "2026-11-27-22-00-hugh-jackman.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 16,
-   "output_tokens": 4460,
-   "cache_read_tokens": 230553,
-   "cache_write_tokens": 27897,
-   "turns": 11,
-   "seconds": 44,
-   "cost_usd": 0.1955
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T12:06:34+00:00",
    "batch": "2026-11-27 22:00",
    "celebrity": "Inde Navarrette",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 6,
    "cost_usd": 0.0209
+  },
+  {
+   "date": "2026-12-29",
+   "time": "2026-12-29T21:47:02+00:00",
+   "batch": "2026-12-29 09:00",
+   "celebrity": "Anne Hathaway",
+   "article": "2026-12-29-09-00-anne-hathaway.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 2,
+   "output_tokens": 441,
+   "cache_read_tokens": 48716,
+   "cache_write_tokens": 0,
+   "turns": 1,
+   "seconds": 4,
+   "cost_usd": 0.0123
   }
  ]
 }
