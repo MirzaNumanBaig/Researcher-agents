@@ -5,7 +5,7 @@ seo_title: "Dune: Part Three IMAX Record: US$116m in Ten Days"
 seo_description: "Dune: Part Three IMAX takings hit US$116 million in ten days, a franchise first, but the second weekend fell 51%. See the full numbers."
 focus_keyword: "Dune: Part Three IMAX"
 permalink: "dune-part-three-imax-record"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-12-29 09:00"
 celebrity: "Dune: Part Three"
@@ -39,6 +39,7 @@ The Dune: Part Three IMAX run has reached US$116 million after ten days in cinem
 IMAX banked US$30 million globally over the Christmas weekend, according to [Deadline](https://deadline.com/2026/12/dune-part-three-fastest-in-franchise-to-pass-imax-100-million-mark-1237259206/). In North America the format delivered 40% of the weekend gross (US$15 million). Internationally it added another US$15 million, or 30% of the overseas total.
 
 <!-- photo: Denis Villeneuve -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Denis_Villeneuve_by_Gage_Skidmore.jpg/1920px-Denis_Villeneuve_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Denis Villeneuve" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Denis Villeneuve. Photo: Gage Skidmore, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The premium 70mm prints did the heaviest lifting per screen. All 41 IMAX 70mm locations worldwide kept playing the film, earning US$4 million for the weekend and US$17 million so far, per [Deadline](https://deadline.com/2026/12/dune-part-three-fastest-in-franchise-to-pass-imax-100-million-mark-1237259206/). [FlickDirect](https://flickdirect.com/news/8914/dune-part-three-earns-116-million-on-imax-screens-in-10-days/article.ashx) adds that most of those sites sold out and many added shows between midnight and 7am.
 
@@ -51,10 +52,11 @@ One detail differs between outlets. Deadline and FlickDirect count ten days sinc
 Outside IMAX, the story is less rosy. [Collider](https://collider.com/dune-3-box-office-second-weekend-drop/) reports the film opened to US$78 million domestically and fell 51% in its second weekend, losing second place to Jumanji: Open World. For comparison, the first Dune dropped 62% in 2021 and Dune: Part Two dropped 44% in 2024.
 
 <!-- photo: Denis Villeneuve -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Denis_Villeneuve_2017_crop.jpg/1920px-Denis_Villeneuve_2017_crop.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Denis Villeneuve" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Denis Villeneuve. Photo: Gage Skidmore, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_2017_crop.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
-Collider puts the worldwide total at nearly US$350 million, with more than US$155 million from domestic cinemas. iXBT gives US$348.8 million, split US$156.1 million in North America and US$192.7 million elsewhere. That is against a reported budget above US$250 million, the highest of the three films (the first reportedly cost US$165 million and the second US$190 million).
+[Collider](https://collider.com/dune-3-box-office-second-weekend-drop/) puts the worldwide total at nearly US$350 million, with more than US$155 million from domestic cinemas. iXBT gives US$348.8 million, split US$156.1 million in North America and US$192.7 million elsewhere. That is against a reported budget above US$250 million, the highest of the three films (the first reportedly cost US$165 million and the second US$190 million).
 
-Collider also notes the film has a 77% Rotten Tomatoes score, below the 83% of the first film and 93% of Part Two. IMAX, by iXBT's count, supplied roughly a third of the worldwide gross.
+[Collider](https://collider.com/dune-3-box-office-second-weekend-drop/) also notes the film has a 77% Rotten Tomatoes score, below the 83% of the first film and 93% of Part Two. IMAX, by iXBT's count, supplied roughly a third of the worldwide gross.
 
 So who is still buying tickets? For now, premium-format audiences, with the weekend led by Marvel's Avengers: Doomsday, as covered in [our Pedro Pascal Doomsday story](https://moduscarry.com/pedro-pascal-avengers-doomsday-premiere/).
 
