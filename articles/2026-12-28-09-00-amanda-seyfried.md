@@ -5,7 +5,7 @@ seo_title: "Amanda Seyfried Sweater: The Paris Premiere Look for $19"
 seo_description: "The Amanda Seyfried sweater from the You Can See Everything Paris premiere has a $19 Amazon lookalike. See the outfit and the film's numbers."
 focus_keyword: "Amanda Seyfried sweater"
 permalink: "amanda-seyfried-sweater"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-28 09:00"
 celebrity: "Amanda Seyfried"
@@ -24,6 +24,12 @@ outlets_n: 3
 image: "images/2026-12-28-09-00-amanda-seyfried.webp"
 image_alt: "Amanda Seyfried: Amanda Seyfried, model, actrs, at 83rd Venice International Film Festival in Venice, Italy for the film Miu Miu Women's Tales ."
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-3.jpg\" rel=\"noopener\">LucaFazPhoto</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_83rd_Venice_International_Film_Festival-3.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 6174
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-28-09-00-amanda-seyfried-768x432.webp"
+wp_id: 6175
+wp_link: "https://moduscarry.com/amanda-seyfried-sweater/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
