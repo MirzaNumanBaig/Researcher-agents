@@ -474,14 +474,22 @@ def source_photo(front, tries=6):
     return None
 
 
-def real_photo(front):
+def real_photo(front, body=""):
     """(webp bytes, alt, credit) from data/character-sheet.json (newest free-licence Commons photo of the article's celebrity), else None.
     Portrait photos are centred on a blurred copy of themselves so the face is never cropped. Needs image_pipeline.real_photos true."""
     if not (json.loads((ROOT / "config.json").read_text()).get("image_pipeline") or {}).get("real_photos"):
         return None
     try:
         from PIL import Image, ImageFilter
-        entry = json.loads((ROOT / "data" / "character-sheet.json").read_text()).get(field(front, "celebrity")) or {}
+        sheet = json.loads((ROOT / "data" / "character-sheet.json").read_text())
+        who = field(front, "celebrity")
+        entry = sheet.get(who) or {}
+        if not entry.get("photos") and body:
+            # a film or show has no photo of its own (Dune: Part Three, Dec 29): use the person the article names most who has one
+            low = body.lower()
+            named = sorted(((low.count(n.lower()), n) for n, e in sheet.items() if e.get("photos") and n.lower() in low), reverse=True)
+            if named:
+                who, entry = named[0][1], sheet[named[0][1]]
         reuse = (json.loads((ROOT / "config.json").read_text()).get("image_pipeline") or {}).get("reuse_real_photos", True)
         try:
             ban = set(json.loads((ROOT / "data" / "photo_blocklist.json").read_text()).get("files", []))  # photos the owner banned
@@ -506,7 +514,7 @@ def real_photo(front):
         credit = (f'Photo: <a href="{_h.escape(photo["page"])}" rel="noopener">{_h.escape(photo.get("author") or "Wikimedia Commons contributor")}</a>, '
                   f'<a href="{_h.escape(photo.get("license_url") or photo["page"])}" rel="noopener">{_h.escape(photo["license"])}</a>, '
                   f'via <a href="{_h.escape(photo["page"])}" rel="noopener">{_h.escape(photo.get("provider") or "Wikimedia Commons")}</a> (cropped)')
-        return data, f"{field(front, 'celebrity')}: {desc}"[:200], credit
+        return data, f"{who}: {desc}"[:200], credit
     except Exception as e:
         print(f"real photo unavailable for {field(front, 'celebrity')} ({e}); using an AI scene", file=sys.stderr)
         return None
@@ -548,7 +556,7 @@ def main():
                     and f.stem in field(front, "wp_image") and now - datetime.strptime(f.stem[:16], "%Y-%m-%d-%H-%M").replace(tzinfo=timezone.utc) <= timedelta(days=REDO_DAYS))
         if (field(front, "wp_media_id") and not redo) or have or (not redo and not wants_image(field(front, "status"), f.stem, "--include-pending" in sys.argv, now)):
             continue
-        rp = licensed_photo(front) or real_photo(front) or (None if redo else (news_photo(front) or source_photo(front)))  # licensed press image, then a free-licence photo, then (if allowed) a credited news picture
+        rp = licensed_photo(front) or real_photo(front, body) or (None if redo else (news_photo(front) or source_photo(front)))  # licensed press image, then a free-licence photo, then (if allowed) a credited news picture
         if redo and not rp:
             continue
         if rp:  # a real, free-licence photo of the person beats any AI picture; no Cloudflare neurons used
