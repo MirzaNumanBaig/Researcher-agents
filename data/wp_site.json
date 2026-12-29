@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1822,
+      "count": 1823,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -45,7 +45,7 @@
     {
       "id": 29,
       "name": "Movies",
-      "count": 1087,
+      "count": 1088,
       "link": "https://moduscarry.com/category/movies/"
     },
     {
@@ -95,13 +95,13 @@
     {
       "id": 70,
       "name": "Netflix",
-      "count": 244,
+      "count": 245,
       "link": "https://moduscarry.com/tag/netflix/"
     },
     {
       "id": 274,
       "name": "Fashion",
-      "count": 162,
+      "count": 163,
       "link": "https://moduscarry.com/tag/fashion/"
     },
     {
@@ -125,7 +125,7 @@
     {
       "id": 147,
       "name": "Red carpet",
-      "count": 115,
+      "count": 116,
       "link": "https://moduscarry.com/tag/red-carpet/"
     },
     {
@@ -173,7 +173,7 @@
     {
       "id": 331,
       "name": "Box Office",
-      "count": 82,
+      "count": 83,
       "link": "https://moduscarry.com/tag/box-office/"
     },
     {
@@ -694,6 +694,21 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Anne Hathaway’s Verity tops Prime Video after 23 December debut",
+      "link": "https://moduscarry.com/anne-hathaway-verity-prime-video/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        742,
+        331,
+        274,
+        70,
+        147
+      ]
+    },
     {
       "title": "Ryan Reynolds and Jason Momoa’s Animal Friends Pulled From Calendar",
       "link": "https://moduscarry.com/animal-friends-release-date/",
@@ -1933,19 +1948,6 @@
         73,
         196,
         201
-      ]
-    },
-    {
-      "title": "Robert Pattinson Batman pick draws Chalamet’s ‘ego’ jab",
-      "link": "https://moduscarry.com/robert-pattinson-batman-chalamet-ego/",
-      "categories": [
-        1103,
-        29
-      ],
-      "tags": [
-        331,
-        73,
-        383
       ]
     }
   ]
