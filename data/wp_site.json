@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1821,
+      "count": 1822,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -45,7 +45,7 @@
     {
       "id": 29,
       "name": "Movies",
-      "count": 1086,
+      "count": 1087,
       "link": "https://moduscarry.com/category/movies/"
     },
     {
@@ -167,13 +167,13 @@
     {
       "id": 201,
       "name": "Ryan Reynolds",
-      "count": 82,
+      "count": 83,
       "link": "https://moduscarry.com/tag/ryan-reynolds/"
     },
     {
       "id": 331,
       "name": "Box Office",
-      "count": 81,
+      "count": 82,
       "link": "https://moduscarry.com/tag/box-office/"
     },
     {
@@ -694,6 +694,18 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Ryan Reynolds and Jason Momoa’s Animal Friends Pulled From Calendar",
+      "link": "https://moduscarry.com/animal-friends-release-date/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        331,
+        201
+      ]
+    },
     {
       "title": "Amanda Seyfried’s Paris premiere sweater has a $19 lookalike",
       "link": "https://moduscarry.com/amanda-seyfried-sweater/",
@@ -1934,19 +1946,6 @@
         331,
         73,
         383
-      ]
-    },
-    {
-      "title": "Pedro Pascal and Robert Downey Jr. reunite at Doomsday premiere",
-      "link": "https://moduscarry.com/pedro-pascal-avengers-doomsday/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        73,
-        196,
-        147
       ]
     }
   ]
