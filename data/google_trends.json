@@ -1,51 +1,124 @@
 {
- "updated": "2026-12-28T23:38:35+00:00",
+ "updated": "2026-12-29T01:46:41+00:00",
  "terms": [
   {
-   "term": "snooker",
+   "term": "cricket score",
    "countries": [
-    "UK"
+    "Australia"
    ],
-   "traffic": 2000,
+   "traffic": 10000,
    "news": [
     {
-     "title": "Former snooker world champion Stephen Hendry facing bankruptcy threat",
-     "url": "https://www.nytimes.com/athletic/7891504/2026/12/27/snooker-stephen-hendry-bankruptcy/",
-     "source": "The New York Times"
+     "title": "LIVE BLOG: NZ bat on, Blundell reveals lucky towel origins",
+     "url": "https://www.cricket.com.au/news/4628041/live-blog-scores-video-highlights-wicket-replays-updates-latest-news-australia-new-zealand-third-test-xi-mcg-melbourne",
+     "source": "cricket.com.au"
     },
     {
-     "title": "How Stephen Hendry faces bankruptcy, from messy divorce to lavish lifestyle",
-     "url": "https://www.thesun.co.uk/sport/41533119/stephen-hendry-bankruptcy-divorce-battle-lifestyle-fortune/",
-     "source": "The Sun"
+     "title": "Australia v New Zealand - New Zealand in Australia 2026/2027, 3rd Test - Cricket Score Centre - Live Cricket Scores",
+     "url": "https://www.abc.net.au/news/sport/score-centre/cricket/2026-12-29/aus-nzl/67305",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
-     "title": "Stephen Hendry facing bankruptcy amid HMRC legal action over unpaid tax debts",
-     "url": "https://www.dailyrecord.co.uk/news/scottish-news/stephen-hendry-facing-bankruptcy-after-38016475",
-     "source": "Daily Record"
+     "title": "Blunt one-word reaction to blunder that could cost Aussies series... and plan to avoid disaster",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-2026-boxing-day-test-day-3-alex-carey-press-conference/12gix8fqrf1nh1vttfbpx3akrz",
+     "source": "Fox Sports"
     }
    ]
   },
   {
-   "term": "patrick stewart",
+   "term": "upcoming australian law changes 1 january",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 5000,
+   "news": [
+    {
+     "title": "Western Australia’s data breach reporting mandate to take effect from Jan. 1",
+     "url": "https://www.mlex.com/mlex/data-privacy-security/articles/2571083/western-australia-s-data-breach-reporting-mandate-to-take-effect-from-jan-1",
+     "source": "MLex"
+    },
+    {
+     "title": "Centrelink, Medicare and more: What's changing in Australia from 1 January",
+     "url": "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s",
+     "source": "SBS"
+    },
+    {
+     "title": "Betting platforms forced to part with ‘sportsfluencers’ as new advertising laws roll out",
+     "url": "https://www.theage.com.au/business/consumer-affairs/betting-platforms-forced-to-part-with-sportsfluencers-as-new-advertising-laws-roll-out-20261226-p61nbi.html",
+     "source": "The Age"
+    }
+   ]
+  },
+  {
+   "term": "doughnut",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 5000,
+   "news": [
+    {
+     "title": "Blue Star Donuts closes all four Portland locations after 14 years",
+     "url": "https://www.kgw.com/article/money/business/blue-star-donuts-closes-four-portland-locations/283-b55f4cc1-e3d3-45be-a1f2-d5eaaaf9f0fd",
+     "source": "KGW"
+    },
+    {
+     "title": "Blue Star Donuts closes after 14 years of hand-making donuts",
+     "url": "https://katu.com/news/local/blue-star-donuts-closes-after-14-years-of-hand-making-donuts-coffee-portland-oregon-instagram",
+     "source": "KATU"
+    },
+    {
+     "title": "Popular donut chain closes all stores after 14 years",
+     "url": "https://www.thestreet.com/retail/popular-chain-blue-star-donuts-closes-all-stores-portland-oregon-after-16-years",
+     "source": "TheStreet"
+    }
+   ]
+  },
+  {
+   "term": "jake weatherald",
+   "countries": [
+    "Australia",
+    "UK"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Australia vs New Zealand LIVE: Weatherald fires, then goes out as Aussies bat to stay in the series; NZ 374 all out",
+     "url": "https://www.watoday.com.au/sport/cricket/australia-vs-new-zealand-live-cummins-aussies-desperately-chase-wickets-as-black-caps-seek-series-win-at-boiling-mcg-20261229-p61p59.html?post=p5bnws",
+     "source": "WAtoday"
+    },
+    {
+     "title": "Third Test live updates: Viral illness hits multiple Aussie players as Kiwis bowled out",
+     "url": "https://www.nine.com.au/sport/cricket/australia-new-zealand-live-scores-third-test-day-four-highlights-results-latest-updates-20261229-p61p4b.html",
+     "source": "Nine.com.au"
+    },
+    {
+     "title": "Opener Weatherald added to Australia squad for New Zealand Tests",
+     "url": "https://www.afp.com/de/node/3856473",
+     "source": "AFP.com"
+    }
+   ]
+  },
+  {
+   "term": "darts results today",
    "countries": [
     "UK"
    ],
    "traffic": 2000,
    "news": [
     {
-     "title": "Star Trek EP fondly recalls Patrick Stewart's 'genuine' reaction in unforgettable scene",
-     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/star-trek-ep-fondly-recalls-180003686.html",
-     "source": "Yahoo"
+     "title": "World Darts Championship: Latest scores, highlights as Luke Humphries, Gian van Veen, Ross Smith feature at Alexandra Palace",
+     "url": "https://www.skysports.com/darts/live-blog/13627284/world-darts-championship-live-latest-scores-highlights-as-luke-humphries-gary-anderson-archie-self-feature-at-alexandra-palace",
+     "source": "Sky Sports"
     },
     {
-     "title": "Terry Matalas Recalls Patrick Stewart's Final Picard Scene",
-     "url": "https://cwibc.co.id/en/matalas-recalls-stewart-picard-finale",
-     "source": "cwibc.co.id"
+     "title": "World Darts Championship Day 15 Tips: Back a 7/4 fast start for Humphries, an 8/1 double and 20/1 Monday Acca",
+     "url": "https://betting.betfair.com/other-sports/darts/2027-world-darts-championship-betting-tips-predictions-day-15-day-preview-monday-best-bets-261226-1063.html",
+     "source": "Betfair"
     },
     {
-     "title": "Terry Matalas Hopes ‘Star Trek’ Stays True In Its HBO Era",
-     "url": "https://gizmodo.com/terry-matalas-hopes-star-trek-stays-true-in-its-hbo-era-2000856787",
-     "source": "Gizmodo"
+     "title": "World Darts Championship LIVE: Third round updates, scores as Luke Humphries, Gian van Veen compete",
+     "url": "https://www.espn.co.uk/darts/story/_/id/50901318/world-darts-championship-live-updates-scores-luke-humphries-gian-van-veen-third-round",
+     "source": "ESPN"
     }
    ]
   },
@@ -70,6 +143,103 @@
      "title": "Løkke tror ikke på fred i Ukraine om et år",
      "url": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7/loekke-tror-ikke-paa-fred-i-ukraine-om-et-aar?entry=bdf345c8-3efd-4a43-9f87-23ba1d5a4744",
      "source": "tv2.dk"
+    }
+   ]
+  },
+  {
+   "term": "piéton",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Montréal | Trois personnes tuées dans une collision routière",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-28/montreal/trois-personnes-tuees-dans-une-collision-routiere.php",
+     "source": "La Presse"
+    },
+    {
+     "title": "Collision mortelle: un piéton happé à mort et un garçon de 4 ans dans un état critique à Montréal",
+     "url": "https://www.tvanouvelles.ca/2026/12/28/collision-mortelle-un-pieton-happe-a-mort-et-un-garcon-de-4-ans-dans-un-etat-critique-a-montreal",
+     "source": "TVA Nouvelles"
+    },
+    {
+     "title": "Un homme de 36 ans happé mortellement par un véhicule dans le quartier Snowdon",
+     "url": "https://ici.radio-canada.ca/article/info/2309925/collision-mortelle-deces-cote-des-neiges-snowdon-montreal",
+     "source": "Radio-Canada"
+    }
+   ]
+  },
+  {
+   "term": "jack clayton",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Has Clayton got enough gears to succeed in Tests?",
+     "url": "https://www.sen.com.au/news/2026/12/26/cricket-news-jack-clayton-test-scores-no-ball-dismissal-melbourne",
+     "source": "SEN"
+    },
+    {
+     "title": "'Landed on the line': No-ball call booed as new angle startles legend... and 'cruel' moment resurfaces",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/matt-henry-no-ball-wicket-debate-pat-cummins-comparison-analysis-vision/x421k5wsoa8x13up2fd2c1z9t",
+     "source": "Fox Sports"
+    },
+    {
+     "title": "Quick hits: The no ball that never was and an MCG slip 'n' slide",
+     "url": "https://www.abc.net.au/news/2026-12-26/quick-hits-australia-new-zealand-boxing-day-test-day-one-no-ball/107534770",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    }
+   ]
+  },
+  {
+   "term": "celtics vs cavaliers",
+   "countries": [
+    "Australia",
+    "UK"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Cavs at Celtics game thread",
+     "url": "https://sports.yahoo.com/nba/articles/cavs-celtics-game-thread-010000972.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "12/28 Game Preview: Cavaliers at Celtics",
+     "url": "https://www.nba.com/celtics/news/gamepreview-20261228-clebos",
+     "source": "NBA.com"
+    },
+    {
+     "title": "Cleveland Cavaliers (14-17) at Boston Celtics (23-8) Game #32 12/28/26",
+     "url": "https://www.celticsblog.com/boston-celtics-game-previews/153311/cleveland-cavaliers-14-17-at-boston-celtics-23-8-game-32-12-28-26",
+     "source": "CelticsBlog"
+    }
+   ]
+  },
+  {
+   "term": "roma",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Matías Soulé Needs to Break His Six-Month Curse at Roma",
+     "url": "https://www.chiesaditotti.com/roma-player-analysis/44819/matias-soule-needs-to-break-his-six-month-curse-at-roma",
+     "source": "Chiesa Di Totti"
+    },
+    {
+     "title": "Unai Emery says Alejandro Garnacho has asked to leave Aston Villa",
+     "url": "https://www.nytimes.com/athletic/7889321/2026/12/26/alejandro-garnacho-villa-emery/",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Alejandro Garnacho: Unai Emery says Argentina forward wants to leave Aston Villa in January",
+     "url": "https://www.bbc.com/sport/football/articles/ckx22vxv7l0xo",
+     "source": "BBC"
     }
    ]
   },
@@ -122,290 +292,195 @@
    ]
   },
   {
-   "term": "zac brown",
+   "term": "suns vs warriors",
    "countries": [
     "Australia"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Zac Brown and Kendra Scott Split, Months After Greece Ceremony",
-     "url": "https://www.tmz.com/2026/12/28/zac-brown-and-kendra-scott-split/",
-     "source": "TMZ"
+     "title": "Golden State Warriors vs. Phoenix Suns Odds, Betting Lines, Expert picks, Game Projections, DFS Projections and Player Prop Projections - Monday 12/28 9:00 PM ET",
+     "url": "https://www.sportsline.com/nba/game-forecast/NBA_20261228_GS@PHO/",
+     "source": "SportsLine"
     },
     {
-     "title": "Country singer Zac Brown and wife Kendra Scott split seven months after their wedding",
-     "url": "https://www.nine.com.au/entertainment/celebrity/country-singer-zac-brown-wife-kendra-scott-split-seven-months-wedding-20261229-p61p41.html",
-     "source": "Nine.com.au"
+     "title": "Golden State plays Phoenix for conference showdown",
+     "url": "https://abcnews.com/Sports/wireStory/golden-state-plays-phoenix-conference-showdown-139204900",
+     "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
-     "title": "‘Too hard’: Stars split months after wedding",
-     "url": "https://www.couriermail.com.au/entertainment/celebrity-life/hook-ups-break-ups/zac-brown-and-kendra-scott-announce-split-six-months-after-wedding/news-story/c49a5ead6738b8779c741588bacc359f",
-     "source": "The Courier Mail"
+     "title": "Preview: Warriors battle Suns in Phoenix without Curry",
+     "url": "https://sports.yahoo.com/nba/articles/preview-warriors-battle-suns-phoenix-215638620.html",
+     "source": "Yahoo Sports"
     }
    ]
   },
   {
-   "term": "boots southerland",
+   "term": "lions vs giants",
    "countries": [
-    "Australia"
+    "Australia",
+    "UK"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Star of hit streaming show dead",
-     "url": "https://www.news.com.au/entertainment/celebrity-life/celebrity-deaths/yellowstone-actor-marlin-boots-southerland-dead-at-80/news-story/80422292e819e6d77fe17a6bfabe45cd",
-     "source": "News.com.au"
+     "title": "Giants vs. Lions live updates, inactives, where to watch: Detroit, New York battle for NFC division leads with Amon-Ra St. Brown ruled active",
+     "url": "https://sports.yahoo.com/nfl/live/giants-lions-score-live-updates-highlights-stats-week-16-monday-night-football-235213555.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "'Rough-and-tumble' cowboy actor Boots Southerland dies in Moriarty at 80",
-     "url": "https://www.koat.com/article/rough-and-tumble-cowboy-actor-boots-southerland-dies-in-moriarty-at-80/74799427",
-     "source": "KOAT"
+     "title": "Giants vs Lions Props, Same-Game Parlay Picks, Odds, Monday Night Football Predictions",
+     "url": "https://www.actionnetwork.com/nfl/giants-vs-lions-picks-props-odds-predictions-monday-night-football-dec-28",
+     "source": "Action Network"
     },
     {
-     "title": "‘Yellowstone’ star died on Christmas Day: ‘Hopped on that saddle for his last ride’",
-     "url": "https://www.pennlive.com/entertainment/2026/12/yellowstone-star-died-on-christmas-day-hopped-on-that-saddle-for-his-last-ride.html",
-     "source": "PennLive.com"
+     "title": "Monday Brew: Keeping a close eye on seeding, and more",
+     "url": "https://www.panthers.com/news/monday-brew-keeping-a-close-eye-on-seeding-and-more-ikem-ekwonu-damien-lewis-guard-chuba-hubbard",
+     "source": "Carolina Panthers"
     }
    ]
   },
   {
-   "term": "why did america attack cuba",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Cuban president says country won’t be intimidated into talks with US after Trump claims ‘we’re not finished’ – live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Trump wanted Cuba's billions. When talks failed, he sent F-35s",
-     "url": "https://www.usatoday.com/story/news/world/2026/12/28/trump-cuba-airstrikes-secret-talks-economic-demands/93397804007/",
-     "source": "USA Today"
-    },
-    {
-     "title": "Sen. Baldwin reacts to air strike on Cuba",
-     "url": "https://www.newsbreak.com/wsaw-1982314/5095491544423-sen-baldwin-reacts-to-air-strike-on-cuba",
-     "source": "NewsBreak: Local News & Alerts"
-    }
-   ]
-  },
-  {
-   "term": "ally pally",
+   "term": "white",
    "countries": [
     "UK"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "To Ally Pally and beyond: Buzz Lightyear joins costume capers at the darts",
-     "url": "https://www.theguardian.com/sport/gallery/2026/dec/27/costumes-world-darts-championship-alexandra-palace-london",
-     "source": "The Guardian"
+     "title": "Kit Harington: Bond shortlist was shockingly white",
+     "url": "https://www.telegraph.co.uk/news/2026/12/28/kit-harington-bond-shortlist-was-shockingly-white/",
+     "source": "The Telegraph"
     },
     {
-     "title": "I’m a cricket man, but the darts has gone posh. Could I enjoy it?",
-     "url": "https://www.thetimes.com/sport/darts/article/darts-ally-pally-tpgnjjp55",
-     "source": "The Times"
+     "title": "Kit Harington: ‘The list of Bond contenders was shockingly white’",
+     "url": "https://www.independent.co.uk/arts-entertainment/tv/features/kit-harington-thrones-potter-tale-of-two-cities-b3100343.html",
+     "source": "The Independent"
     },
     {
-     "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
-     "url": "https://www.pdc.tv/news/2026/december/26/stats-update-2026-27-paddy-power-world-darts-championship/",
-     "source": "PDC"
+     "title": "Kit Harington Calls Out James Bond Casting Search as ‘Shockingly White’ but Says Robert Pattinson Is the ‘Right Fit’: ‘There Were a Lot of White Actors on That List’",
+     "url": "https://variety.com/2026/film/news/kit-harington-james-bond-search-white-robert-pattinson-1236985132/",
+     "source": "Variety"
     }
    ]
   },
   {
-   "term": "ana gabriela",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Ana Gabriela Amato, wife of ex-América striker, Julián Quiñones, dies",
-     "url": "https://onefootball.com/en/news/ana-gabriela-amato-wife-of-ex-america-striker-julian-quinones-dies-44038554",
-     "source": "OneFootball"
-    },
-    {
-     "title": "Wife of Mexican soccer star Julián Quiñones'dies, club team reports",
-     "url": "https://uk.sports.yahoo.com/news/wife-mexican-soccer-star-juli-230510556.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Ana Gabriela Quiñones cause of death: What happened to Julián Quiñones’ wife?",
-     "url": "https://www.marca.com/en/football/2026/12/28/ana-gabriela-quinones-cause-of-death-what-happened-to-julian-quinones-wife.html",
-     "source": "MARCA"
-    }
-   ]
-  },
-  {
-   "term": "parkinson",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "Animal study ties protein clumps to brain signaling in Parkinson’s",
-     "url": "https://parkinsonsnewstoday.com/news/animal-study-ties-protein-clumps-brain-signaling-parkinsons/",
-     "source": "Parkinson's News Today"
-    },
-    {
-     "title": "IISc Researchers Discover Enzymes That Clear Parkinson’s Protein Clumps",
-     "url": "https://beritajejaring.co.id/en/iisc-enzymes-clear-parkinsons-protein-clumps",
-     "source": "BeritaJejaring.co.id"
-    },
-    {
-     "title": "IISc student’s breakthrough may pave way for advances in Parkinson’s research",
-     "url": "https://flipit.money/flips/iisc-students-breakthrough-may-pave-way-for-advances-in-parkinsons-research",
-     "source": "FlipItMoney"
-    }
-   ]
-  },
-  {
-   "term": "fidel castro",
+   "term": "fædrelandsvennen",
    "countries": [
     "Norway"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Demonstranter samles over hele verden etter angrepet på Cuba",
-     "url": "https://www.nrk.no/artikkel/demonstranter-samles-over-hele-verden-etter-angrepet-pa-cuba-1537100",
-     "source": "NRK"
+     "title": "Advarer: – Må pirkes ut av øyet med pinsett",
+     "url": "https://www.fvn.no/nyheter/lokalt/n/dJmWmA/oeyelege-advarer-foer-nyttaarsaften",
+     "source": "fvn.no"
     },
     {
-     "title": "Trump viser frem «dødelige våpen»: –⁠ Kunne bygget dem i garasjen",
-     "url": "https://www.vg.no/nyheter/i/yz7BkA/usa-angrep-cuba-eksperter-tviler-paa-trumps-begrunnelse",
-     "source": "VG"
+     "title": "Sende opp fyrverkeri? Husk dette!",
+     "url": "https://www.sarpsborg.com/aktuelt/sende-opp-fyrverkeri-husk-dette/",
+     "source": "Sarpsborg kommune"
     },
     {
-     "title": "DN mener: Trump slår til igjen (+)",
-     "url": "https://www.dn.no/leder/cuba/usa/donald-trump/dn-mener-trump-slar-til-igjen/2-1-2093679",
-     "source": "Dagens Næringsliv | DN"
+     "title": "– Mange tror kanskje at det holder å stå litt på avstand",
+     "url": "https://www.framtidinord.no/nyheter/n/vkOJow/mange-tror-kanskje-at-det-holder-aa-staa-litt-paa-avstand",
+     "source": "framtidinord.no"
     }
    ]
   },
   {
-   "term": "beckett hamilton",
+   "term": "warriors vs suns",
    "countries": [
     "Canada"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Avalanche Prospects to Represent Organization at IIHF World Junior Championship Canada 2027",
-     "url": "https://www.nhl.com/avalanche/news/avalanche-prospects-at-iihf-world-junior-championship",
-     "source": "NHL.com"
+     "title": "Golden State Warriors vs. Phoenix Suns Odds, Betting Lines, Expert picks, Game Projections, DFS Projections and Player Prop Projections - Monday 12/28 9:00 PM ET",
+     "url": "https://www.sportsline.com/nba/game-forecast/NBA_20261228_GS@PHO/",
+     "source": "SportsLine"
     },
     {
-     "title": "Avalanche prospects Ruml and Tvrznik set to represent Czechia at World Juniors",
-     "url": "https://milehighsticking.com/avalanche-prospects-ruml-and-tvrznik-set-to-represent-czechia-at-world-juniors-01mapan2gadj",
-     "source": "Mile High Sticking"
+     "title": "Preview: Suns Have Massive Advantage vs Warriors After Steph Curry Injury",
+     "url": "https://ca.sports.yahoo.com/news/preview-suns-massive-advantage-vs-161811503.html",
+     "source": "Yahoo"
     },
     {
-     "title": "Beckett Hamilton Leads Four Avalanche Prospects Into World Juniors",
-     "url": "https://www.si.com/nhl/avalanche/onsi/news/beckett-hamilton-leads-four-avalanche-prospects-into-world-juniors",
-     "source": "Sports Illustrated"
+     "title": "Golden State Warriors vs Phoenix Suns Prediction, Picks & Odds | NBA Monday",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/golden-state-warriors-vs-phoenix-suns-prediction-odds-6020027/",
+     "source": "Sportsgambler"
     }
    ]
   },
   {
-   "term": "maddox schultz",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "16-year-old sensation Schultz gets text from Great One at world juniors",
-     "url": "https://torontosun.com/news/16-year-old-sensation-schultz-gets-text-from-great-one-at-world-juniors/",
-     "source": "Toronto Sun"
-    },
-    {
-     "title": "‘Happened in a blink of an eye’: Schultz ready to join Canada’s exclusive World Junior club",
-     "url": "https://www.tsn.ca/world-juniors/article/happened-in-a-blink-of-an-eye-schultz-ready-to-join-canadas-exclusive-world-junior-club/",
-     "source": "TSN"
-    },
-    {
-     "title": "Schultz, potential top pick in 2028 Draft, aims to impress at WJC",
-     "url": "https://www.nhl.com/news/topic/world-junior-championship/maddox-schultz-potential-top-pick-2028-nhl-draft-aims-to-impress-at-wjc",
-     "source": "NHL.com"
-    }
-   ]
-  },
-  {
-   "term": "blue star donuts",
+   "term": "ram-raiding",
    "countries": [
     "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Popular donut chain closes all stores after 14 years",
-     "url": "https://www.thestreet.com/retail/popular-chain-blue-star-donuts-closes-all-stores-portland-oregon-after-16-years",
-     "source": "TheStreet"
+     "title": "Crossbow arrow 'narrowly missed' police officer after overnight ram raids",
+     "url": "https://www.abc.net.au/news/2026-12-29/nine-arrested-following-ram-raids-berrimah-yarrawonga-six-youths/107542408",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
-     "title": "Blue Star Donuts closes all four Portland locations after 14 years",
-     "url": "https://www.kgw.com/article/money/business/blue-star-donuts-closes-four-portland-locations/283-b55f4cc1-e3d3-45be-a1f2-d5eaaaf9f0fd",
-     "source": "KGW"
+     "title": "Nine arrested, weapons seized after wild Darwin raids",
+     "url": "https://www.ntnews.com.au/news/nine-arrested-by-daly-river-adelaide-river-police-following-raids-in-darwin/news-story/40f3df45378ae281eb6f227ff15600b3",
+     "source": "NT News"
     },
     {
-     "title": "Blue Star Donuts in Portland, Oregon.",
-     "url": "https://lufkindailynews.com/news_reuters/national/blue-star-donuts-in-portland-oregon/image_d93bf559-fcac-5b4b-b17f-5b68573c21d4.html",
-     "source": "The Lufkin Daily News"
+     "title": "Nine arrested, weapons seized after wild Darwin raids",
+     "url": "https://www.heraldsun.com.au/news/nine-arrested-by-daly-river-adelaide-river-police-following-raids-in-darwin/news-story/40f3df45378ae281eb6f227ff15600b3",
+     "source": "Herald Sun"
     }
    ]
   },
   {
-   "term": "kyle jamieson",
+   "term": "pension",
    "countries": [
     "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Playing XI - AUS vs NZ 3rd Test | New Zealand tour of Australia Squad",
-     "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/match-playing-xi",
-     "source": "Cricinfo"
+     "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+     "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+     "source": "The Guardian"
     },
     {
-     "title": "Monday 21 December 2026",
-     "url": "https://tvtonight.com.au/2026/12/monday-21-december-2026.html",
-     "source": "TV Tonight | Australia's Leading TV Blog"
+     "title": "1.2 million Fidelity customers’ details at risk after cyberattack",
+     "url": "https://www.yahoo.com/news/world/articles/1-2-million-fidelity-customers-110510274.html",
+     "source": "Yahoo"
     },
     {
-     "title": "Stars fall in the Heat at Junction",
-     "url": "https://www.melbournestars.com.au/news/4627154/stars-fall-in-the-heat-at-junction?",
-     "source": "Melbourne Stars"
+     "title": "Is Fidelity Investments affected by the Fidelity data breach? No, it hit Fidelity International in the UK",
+     "url": "https://www.nacionale.com/en/articles/fidelity-data-breach-cyberattack-are-us-fidelity-investments-customers-affected",
+     "source": "Nacionale"
     }
    ]
   },
   {
-   "term": "mark webber",
+   "term": "raptors vs pelicans",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "‘Embarrassed’ Mark Webber ‘lost Red Bull trust’ as Horner uncovers tense Vettel exchange",
-     "url": "https://www.planetf1.com/news/mark-webber-christian-horner-sebastian-vettel-trust",
-     "source": "PlanetF1"
+     "title": "New Orleans Pelicans vs Toronto Raptors Prediction, Picks & Odds | NBA Monday",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/new-orleans-pelicans-vs-toronto-raptors-prediction-odds-6020029/",
+     "source": "Sportsgambler"
     },
     {
-     "title": "Horner's Red Bull feuds: Vettel and Verstappen both ignored team orders",
-     "url": "https://m.dongqiudi.com/en/news/524349",
-     "source": "懂球帝"
+     "title": "✦ 𝗕𝗔𝗦𝗞𝗘𝗧𝗕𝗔𝗟𝗟 𝗟𝗜𝗩𝗘 ✦ New Orleans Pelicans vs Toronto Raptors",
+     "url": "https://www.enterprise-journal.com/node/569508",
+     "source": "The Enterprise Journal"
     },
     {
-     "title": "Tense Mark Webber, Helmut Marko 2010 exchange in Horner book claim",
-     "url": "https://www.planetf1.com/news/mark-webber-helmut-marko-christian-horner-book",
-     "source": "PlanetF1"
+     "title": "Pelicans look to halt 7-game slide against slumping Raptors",
+     "url": "https://www.cbssports.com/nba/news/pelicans-look-to-halt-7-game-slide-against-slumping-raptors/",
+     "source": "CBS Sports"
     }
    ]
   },
@@ -454,78 +529,6 @@
      "title": "Fussball News: Milan set to compete with Arsenal for Augsburg’s midfield star Rieder",
      "url": "https://www.livescore.com/en/news/football/serie-a/fussball-news-milan-set-to-compete-with-arsenal-for-augsburgs-midfield-star-rieder-sempremilan/",
      "source": "LiveScore"
-    }
-   ]
-  },
-  {
-   "term": "emily in paris cast",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "‘Emily In Paris’ Season 6 Sets A Netflix Rotten Tomatoes Score Record",
-     "url": "https://www.forbes.com/sites/paultassi/2026/12/28/emily-in-paris-season-6-sets-a-netflix-rotten-tomatoes-score-record/",
-     "source": "Forbes"
-    },
-    {
-     "title": "Lily Collins hints Emily in Paris could return after final series",
-     "url": "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o",
-     "source": "BBC"
-    },
-    {
-     "title": "How Does Emily’s Story End? Inside the Emily in Paris Series Finale",
-     "url": "https://www.netflix.com/tudum/articles/emily-in-paris-season-6-ending-explained",
-     "source": "Netflix"
-    }
-   ]
-  },
-  {
-   "term": "jaafar jackson",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Was 2026 the year cinema saw a revival?",
-     "url": "https://news.sky.com/video/was-2026-the-year-cinema-saw-a-revival-13627178",
-     "source": "Sky News"
-    },
-    {
-     "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-     "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
-     "source": "BBC"
-    },
-    {
-     "title": "Domestic Box Office Hits $10 Billion for First Time Since COVID",
-     "url": "https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/",
-     "source": "Variety"
-    }
-   ]
-  },
-  {
-   "term": "nyttårsaften",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Reiser til hytta: – De strekker seg veldig langt",
-     "url": "https://www.adressa.no/nyheter/trondheim/i/lMzxOe/folk-avlyser-nyttaarsaften-og-reiser-langt-borti-gokk",
-     "source": "adressa.no"
-    },
-    {
-     "title": "Halvparten vil forby privat fyrverkeri",
-     "url": "https://www.nationen.no/halvparten-vil-forby-privat-fyrverkeri/s/80-148-109490",
-     "source": "Nationen"
-    },
-    {
-     "title": "Nyttårsfeiring, Dyrebeskyttelsen Norge | Ikke vent til nyttårsaften med å skjerme dyrene",
-     "url": "https://www.namdalsavisa.no/ikke-vent-til-nyttarsaften-med-a-skjerme-dyrene/s/80-121-48870",
-     "source": "Namdalsavisa"
     }
    ]
   },
@@ -597,6 +600,30 @@
    ]
   },
   {
+   "term": "lene beier",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Lene Beier og familien tager konsekvensen: Flytter ud af hotellet til april",
+     "url": "https://www.seoghoer.dk/kendte/lene-beier-og-familien-tager-konsekvensen-flytter-ud-af-hotellet-til-april",
+     "source": "SE og HØR"
+    },
+    {
+     "title": "Ny bolig tæt på familiens hotel i Tyrol",
+     "url": "https://www.tvguide.dk/stories/7112?ref=home",
+     "source": "https://www.tvguide.dk"
+    },
+    {
+     "title": "Lene Beier og familien skal flytte: Her er forklaringen",
+     "url": "https://www.billedbladet.dk/kendte/lene-beier-og-familien-skal-flytte-her-er-forklaringen",
+     "source": "BILLED-BLADET"
+    }
+   ]
+  },
+  {
    "term": "kate winslet",
    "countries": [
     "Denmark"
@@ -628,11 +655,6 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Leonardo Dicaprio & Benicio Del Toro's 10/10 Action Thriller Is a #1 Hit of the Year on Streaming",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/leonardo-dicaprio-benicio-del-toros-160116839.html",
-     "source": "Yahoo"
-    },
-    {
      "title": "In Memoriam: Our top 12 Clint Eastwood films",
      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
      "source": "Ars Technica"
@@ -641,270 +663,155 @@
      "title": "Clint Eastwood’s Daughter Morgan Reflects on Their ‘Unspoken Bond’ After His Death",
      "url": "https://people.com/clint-eastwood-daughter-morgan-reflects-on-unspoken-bond-after-his-death-12421854",
      "source": "People.com"
+    },
+    {
+     "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+     "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+     "source": "CNBC"
     }
    ]
   },
   {
-   "term": "mexico news",
+   "term": "shai gilgeous-alexander",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Mexico’s year in review: The 10 biggest news stories of 2026",
-     "url": "https://mexiconewsdaily.com/news/mexicos-year-in-review-10-biggest-news-stories-2026/",
-     "source": "Mexico News Daily"
-    },
-    {
-     "title": "Iñárritu, the World Cup, El Mencho, and a Former Governor: Mexico’s Key Figures of 2026",
-     "url": "https://www.mundodeportivo.com/en/us/20261225/1004266804/inarritu-the-world-cup-mencho-and-former-governor-mexico-s-key-figures-of-2026.html",
-     "source": "Mundo Deportivo"
-    },
-    {
-     "title": "México Mágico: A look back at weird and wonderful stories from 2026",
-     "url": "https://mexiconewsdaily.com/news/mexico-magico-2026-weird-funny-news/",
-     "source": "Mexico News Daily"
-    }
-   ]
-  },
-  {
-   "term": "lightning vs hurricanes",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Lightning at Hurricanes projected lineups",
-     "url": "https://www.nhl.com/news/tampa-bay-lightning-carolina-hurricanes-game-preview-december-28-2026",
-     "source": "NHL.com"
-    },
-    {
-     "title": "Tampa Bay Lightning vs Carolina Hurricanes Prediction, Picks & Odds | 28 Dec 2026",
-     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/tampa-bay-lightning-vs-carolina-hurricanes-prediction-odds-2026-12-28/",
-     "source": "Sportsgambler"
-    },
-    {
-     "title": "Lightning @ Hurricanes: Preview and Game Thread",
-     "url": "https://sports.yahoo.com/nhl/articles/lightning-hurricanes-preview-game-thread-171203145.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "term": "joy valentin disparue corps retrouvé",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Disparition de Joy Valentin : le corps retrouvé dans un canal est « très probablement » celui de l’adolescente, annonce le parquet de Nancy, qui privilégie la thèse de l’accident",
-     "url": "https://www.lemonde.fr/societe/article/2026/12/28/disparition-de-joy-valentin-le-corps-retrouve-dans-un-canal-est-tres-probablement-celui-de-l-adolescente-annonce-le-parquet-de-nancy-qui-privilegie-la-these-de-l-accident_6826048_3225.html",
-     "source": "Le Monde.fr"
-    },
-    {
-     "title": "«Notre fille avait tant de rêves à réaliser» : après la «très probable» découverte du corps de Joy Valentin, l’hommage poignant de sa famille",
-     "url": "https://www.lefigaro.fr/faits-divers/notre-fille-avait-tant-de-reves-a-realiser-apres-la-tres-probable-decouverte-du-corps-de-joy-valentin-l-hommage-poignant-de-sa-famille-20261228",
-     "source": "Le Figaro"
-    },
-    {
-     "title": "DOCUMENT BFMTV. \"On sait que ce n'est pas une fugue\": le père de Joy Valentin réagit à la disparition de sa fille",
-     "url": "https://www.bfmtv.com/police-justice/document-bftmv-on-sait-que-ce-n-est-pas-une-fugue-le-pere-de-joy-valentin-reagit-a-la-disparition-de-sa-fille_AV-202612270104.html",
-     "source": "BFM"
-    }
-   ]
-  },
-  {
-   "term": "championnat mondial junior hockey 2027",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Championnat mondial junior | La Tchéquie écrase la Norvège lors du premier match",
-     "url": "https://www.lapresse.ca/sports/hockey/2026-12-26/championnat-mondial-junior/la-tchequie-ecrase-la-norvege-lors-du-premier-match.php",
-     "source": "La Presse"
-    },
-    {
-     "title": "CMJ : Résumé des matchs du jour 2",
-     "url": "https://www.nhl.com/fr/news/championnat-mondial-junior-resume-jour-2",
-     "source": "NHL.com"
-    },
-    {
-     "title": "Lettonie vs Tchéquie",
-     "url": "https://www.rds.ca/videos/2026/12/28/lettonie-vs-tchequie/",
-     "source": "RDS"
-    }
-   ]
-  },
-  {
-   "term": "red wings vs sabres",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Red Wings at Sabres projected lineups",
-     "url": "https://www.nhl.com/news/detroit-red-wings-buffalo-sabres-game-preview-december-28-2026",
-     "source": "NHL.com"
-    },
-    {
-     "title": "Buffalo Sabres vs. Detroit Red Wings - Lineups, Injury Updates, And Game Notes",
-     "url": "https://ca.sports.yahoo.com/news/buffalo-sabres-vs-detroit-red-170617250.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Sabres seek eighth straight win as Red Wings visit",
-     "url": "https://www.cbssports.com/nhl/news/sabres-seek-eighth-straight-win-as-red-wings-visit/",
-     "source": "CBS Sports"
-    }
-   ]
-  },
-  {
-   "term": "amon ra st brown",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "NOTEBOOK: St. Brown questionable for Lions-Giants",
-     "url": "https://www.detroitlions.com/news/notebook-st-brown-questionable-lions-giants-moore-cochran",
-     "source": "Detroit Lions"
-    },
-    {
-     "title": "Schefty: St. Brown (ribs) ‘planning to play’",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/schefty-st-brown-ribs-planning-to-play",
+     "title": "Shai Gilgeous-Alexander (ankle) off injury report",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-28/shai-gilgeous-alexander-ankle-off-injury-report",
      "source": "NBC Sports"
     },
     {
-     "title": "Lions elevate 2 WRs with St. Brown’s availability in question",
-     "url": "https://www.prideofdetroit.com/detroit-lions-news/186926/detroit-lions-elevate-2-wrs-with-amon-ra-st-browns-availability-in-question",
-     "source": "Pride Of Detroit"
+     "title": "Shai Gilgeous-Alexander injury update: Will OKC Thunder guard return vs Bucks?",
+     "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/28/shai-gilgeous-alexander-injury-update-nba-okc-thunder-bucks-game-right-ankle-sprain/93401407007/",
+     "source": "The Oklahoman"
+    },
+    {
+     "title": "Shai Gilgeous-Alexander DTD For Dec. 29 Against Bucks Due To Ankle Injury",
+     "url": "https://www.fanduel.com/research/nba/player-news/injuries/shai-gilgeous-alexander-dtd-december-29-2026-against-bucks-ankle",
+     "source": "FanDuel"
     }
    ]
   },
   {
-   "term": "tsn world juniors",
+   "term": "hunger games 2026",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Germany's Max Calce ruled out for remainder of World Juniors",
-     "url": "https://www.sportsnet.ca/world-juniors/article/germanys-max-calce-ruled-out-for-remainder-of-world-juniors/",
-     "source": "Sportsnet.ca"
-    },
-    {
-     "title": "NHL Draft prospect Max Calce to miss remainder of 2027 World Juniors",
-     "url": "https://www.dailyfaceoff.com/news/max-calce-injury-news-germany-prospect-2027-nhl-draft-brantford-bulldogs-hand",
-     "source": "Daily Faceoff"
-    },
-    {
-     "title": "Brantford Bulldogs centre Max Calce ruled out for remainder of World Juniors",
-     "url": "https://www.ctvnews.ca/kitchener/article/brantford-bulldogs-centre-max-calce-ruled-out-for-remainder-of-world-juniors/",
-     "source": "CTV News"
-    }
-   ]
-  },
-  {
-   "term": "cristiano ronaldo",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "'My son will be happy!' - Cristiano Ronaldo reveals Mbappe's special place in his household as he makes bold Ballon d'Or prediction about Real Madrid star",
-     "url": "https://www.goal.com/en-au/news/-cristiano-ronaldo-mbappe-ballon-d-or-prediction-real-madrid-star-/blt625b5299a32beba2",
-     "source": "Goal.com"
-    },
-    {
-     "title": "Ronaldo and Mbappe in a joint interview: “You are my legend”",
-     "url": "https://www.dukagjini.com/en/2026/12/ronaldo-mbappe-joint-interview-legend/",
-     "source": "www.dukagjini.com"
-    },
-    {
-     "title": "Ronaldo and Mbappé Share Spotlight at Globe Soccer Awards 2026",
-     "url": "https://see.news/ronaldo-and-mbapp-share-spotlight-at-globe-soccer-awards-2026",
-     "source": "Sada Elbalad English"
-    }
-   ]
-  },
-  {
-   "term": "kit harington",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
-     "url": "https://variety.com/2026/tv/news/harry-potter-kit-harington-j-k-rowling-controversy-1236984835/",
-     "source": "Variety"
-    },
-    {
-     "title": "Harry Potter Season 2's Kit Harington Reacts To J.K. Rowling’s Controversies",
-     "url": "https://www.imdb.com/news/ni66169331/?ref_=tt_nwr_1",
+     "title": "How To Watch The Hunger Games: Sunrise On The Reaping At Home",
+     "url": "https://www.imdb.com/news/ni66169944/?ref_=nwc_art_perm",
      "source": "IMDb"
     },
     {
-     "title": "‘Harry Potter’ Star Kit Harington Says “People Have Very Strong Feelings” About J.K. Rowling Controversy: “Requires Compassion and Nuance”",
-     "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-kit-harington-lockhart-jk-rowling-views-bond-1236786337/",
-     "source": "The Hollywood Reporter"
+     "title": "‘Hunger Games: Sunrise On The Reaping’ Crosses $580 Million At Box Office As Film Arrives On Digital",
+     "url": "https://www.forbes.com/sites/timlammers/2026/12/28/hunger-games-sunrise-on-the-reaping-crosses-580-million-at-box-office-as-film-arrives-on-digital/",
+     "source": "Forbes"
+    },
+    {
+     "title": "‘The Hunger Games: Sunrise on the Reaping’ Says Goodbye to 2K Theaters",
+     "url": "https://collider.com/hunger-games-sunrise-on-the-reaping-removed-from-2000-theaters-box-office/",
+     "source": "Collider"
     }
    ]
   },
   {
-   "term": "denosh bennett",
+   "term": "miami international airport",
    "countries": [
-    "Australia"
+    "Canada"
    ],
-   "traffic": 100,
+   "traffic": 200,
    "news": [
     {
-     "title": "'Making the Band's Denosh Bennett dies at 50 on Christmas Day",
-     "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/27/denosh-bennett-making-the-band-death/93389145007/",
-     "source": "USA Today"
+     "title": "Potential threat involving Air France flight prompts ground stop at Miami airport",
+     "url": "https://www.foxnews.com/us/potential-threat-involving-air-france-flight-prompts-ground-stop-miami-airport",
+     "source": "Fox News"
     },
     {
-     "title": "MTV star Denosh Bennett, who performed with Justin Timberlake, Mariah Carey and Rihanna, dead at 50",
-     "url": "https://www.yahoo.com/entertainment/celebrity/article/mtv-star-denosh-bennett-who-performed-with-justin-timberlake-mariah-carey-and-rihanna-dead-at-50-230953789.html",
-     "source": "Yahoo"
+     "title": "Potential threat involving Air France flight at MIA",
+     "url": "https://www.cbsnews.com/miami/video/potential-threat-involving-air-france-flight-at-mia/",
+     "source": "CBS News"
     },
     {
-     "title": "Mariah Carey & Rihanna Backup Singer Dies at 50—Why Her Husband Is Taking Her on One Final Tour",
-     "url": "https://parade.com/news/mariah-carey-rihanna-backup-singer-dies-at-50-why-her-husband-is-taking-her-on-one-final-tour",
-     "source": "Parade Magazine"
+     "title": "Security Event At Miami Airport Causes Ground Stop: FAA",
+     "url": "https://patch.com/florida/miami/security-event-miami-airport-causes-ground-stop-faa",
+     "source": "Patch"
     }
    ]
   },
   {
-   "term": "2027",
+   "term": "feu",
    "countries": [
-    "Australia"
+    "Canada"
    ],
-   "traffic": 100,
+   "traffic": 200,
    "news": [
     {
-     "title": "How to use 20 days of annual leave to get 51 days off in 2027",
-     "url": "https://www.smh.com.au/traveller/reviews-and-advice/how-to-use-20-days-of-annual-leave-to-get-51-days-off-in-2027-20261229-p61opn.html",
-     "source": "SMH.com.au"
+     "title": "Le feu couvant s’intensifie au Port de Saguenay",
+     "url": "https://www.tvanouvelles.ca/2026/12/28/le-feu-couvant-sintensifie-au-port-de-saguenay",
+     "source": "TVA Nouvelles"
     },
     {
-     "title": "How to use 20 days of annual leave to get 51 days off in 2027",
-     "url": "https://www.theage.com.au/traveller/reviews-and-advice/how-to-use-20-days-of-annual-leave-to-get-51-days-off-in-2027-20261229-p61opn.html",
-     "source": "The Age"
+     "title": "Un feu s’intensifie dans l’un des dômes de Granule 777 au port de Saguenay",
+     "url": "https://ici.radio-canada.ca/article/info/2309847/feu-incendie-dome",
+     "source": "Radio-Canada"
     },
     {
-     "title": "How Aussie workers can double their annual leave in 2027",
-     "url": "https://au.finance.yahoo.com/news/how-aussie-workers-can-double-their-annual-leave-in-2027-180000610.html",
-     "source": "Yahoo Finance Australia"
+     "title": "Port de Saguenay: «une escalade du feu couvant» dans un des dômes de granules",
+     "url": "https://www.lequotidien.com/actualites/actualites-locales/2026/12/28/port-de-saguenay-une-escalade-du-feu-couvant-dans-un-des-domes-de-granules-55SUA4MAKFFH5PP5TAGZJKXKHQ/",
+     "source": "Le Quotidien"
+    }
+   ]
+  },
+  {
+   "term": "boc macklem inflation rate outlook",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Bank of Canada’s Macklem ‘more comfortable’ with interest rates as inflation cools",
+     "url": "https://globalnews.ca/video/12207835/bank-of-canadas-macklem-more-comfortable-with-interest-rates-as-inflation-cools",
+     "source": "Global News"
+    },
+    {
+     "title": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show",
+     "url": "https://www.reuters.com/world/americas/bank-canada-reached-clear-consensus-cut-interest-rate-reduce-inflation-risk-2026-12-23/",
+     "source": "Reuters"
+    },
+    {
+     "title": "‘Every interest-rate decision is live’: Macklem on monetary policy in a volatile world",
+     "url": "https://www.theglobeandmail.com/business/article-tiff-macklem-bank-of-canada-2026-monetary-policy-interest-rates/",
+     "source": "The Globe and Mail"
+    }
+   ]
+  },
+  {
+   "term": "evan bouchard",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Oilers holiday defencemen grades: Bouchard’s Norris pace and Jake Walman’s C-",
+     "url": "https://oilersnation.com/news/oilers-holiday-defencemen-grades-bouchard-walman",
+     "source": "Oilers Nation"
+    },
+    {
+     "title": "Evan Bouchard Favored to Win Norris Trophy for Oilers",
+     "url": "https://sports.yahoo.com/nhl/articles/evan-bouchard-favored-win-norris-020205370.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Evan Bouchard tallies assist Sunday against Blue Jackets",
+     "url": "https://www.fantasypros.com/nhl/news/629814/evan-bouchard-tallies-assist-sunday-against-blue-jackets.php",
+     "source": "FantasyPros"
     }
    ]
   },
@@ -950,8 +857,8 @@
      "source": "NRK"
     },
     {
-     "title": "Demonstranter samles over hele verden etter angrepet på Cuba",
-     "url": "https://www.nrk.no/artikkel/demonstranter-samles-over-hele-verden-etter-angrepet-pa-cuba-1537100",
+     "title": "Cubanere i Norge: – Håper ikke menneskeliv går tapt",
+     "url": "https://www.nrk.no/artikkel/cubanere-i-norge-haper-ikke-menneskeliv-gar-tapt-1537064",
      "source": "NRK"
     }
    ]
@@ -965,18 +872,42 @@
    "news": [
     {
      "title": "Tarrant County Judge-Elect Draws Criticism Over Che Guevara Photo",
-     "url": "https://dallasexpress.com/tarrant/tarrant-county-judge-elect-draws-criticism-over-che-guevara-photo/",
-     "source": "Dallas Express"
+     "url": "https://www.yahoo.com/news/politics/articles/tarrant-county-judge-elect-draws-231512864.html",
+     "source": "Yahoo"
     },
     {
-     "title": "The Rams took what feels like one final hit in Christmas loss to the Seahawks - The Athletic",
-     "url": "https://www.nytimes.com/athletic/7888799/2026/12/26/rams-loss-seahawks-christmas-sean-mcvay-matthew-stafford/",
-     "source": "The New York Times"
+     "title": "NFL playoff picture: How the Rams can be eliminated in Week 16",
+     "url": "https://www.sbnation.com/nfl/1141039/rams-playoff-picture-elimination-scenarios-week-16",
+     "source": "SB Nation"
     },
     {
      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Giants vs. Lions, NFL Monday Night Football",
      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-giants-vs-lions-nfl-monday-night-football/",
      "source": "CBS Sports"
+    }
+   ]
+  },
+  {
+   "term": "fidel castro",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "How Jimmy Carter and Fidel Castro met across decades of tension",
+     "url": "https://www.wrdw.com/2026/12/28/how-jimmy-carter-fidel-castro-met-across-decades-tension/",
+     "source": "WRDW"
+    },
+    {
+     "title": "Watch: How we got here - 7 moments that explain US-Cuba relations",
+     "url": "https://www.bbc.com/news/videos/cmkggngw9n96o",
+     "source": "BBC"
+    },
+    {
+     "title": "Strained history of U.S.-Cuba relations driven by fear of foreign influence",
+     "url": "https://www.cbsnews.com/news/u-s-cuba-relations/",
+     "source": "CBS News"
     }
    ]
   },
@@ -993,14 +924,14 @@
      "source": "Chess.com"
     },
     {
-     "title": "Meet Pranav Venkatesh - India's second-ever FIDE Rapid World Champion",
-     "url": "https://www.espn.com/chess/story/_/id/50901757/pranav-venkatesh-india-fide-rapid-world-champion-2026",
-     "source": "ESPN"
-    },
-    {
      "title": "World rapid chess championship: Undefeated Pranav crowned champion",
      "url": "https://www.thehindu.com/sport/world-rapid-chess-championship-pranav-crowned-champion/article71866364.ece",
      "source": "The Hindu"
+    },
+    {
+     "title": "Pranav's 'Buddy' tag turns into a badge of honour after World Rapid triumph",
+     "url": "https://www.rediff.com/sports/report/pranavs-buddy-tag-becomes-honour-after-world-rapid-triumph/20261228.htm",
+     "source": "Rediff.com"
     }
    ]
   },
@@ -1025,30 +956,6 @@
      "title": "Sunderland mourns the passing of former captain Bobby Kerr",
      "url": "https://www.safc.com/news/2026/december/28/sunderland-mourns-the-passing-of-former-captain-bobby-kerr/",
      "source": "Sunderland AFC"
-    }
-   ]
-  },
-  {
-   "term": "lene beier",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Lene Beier og familien tager konsekvensen: Flytter ud af hotellet til april",
-     "url": "https://www.seoghoer.dk/kendte/lene-beier-og-familien-tager-konsekvensen-flytter-ud-af-hotellet-til-april",
-     "source": "SE og HØR"
-    },
-    {
-     "title": "Ny bolig tæt på familiens hotel i Tyrol",
-     "url": "https://www.tvguide.dk/stories/7112?ref=home",
-     "source": "https://www.tvguide.dk"
-    },
-    {
-     "title": "Lene Beier og familien skal flytte: Her er forklaringen",
-     "url": "https://www.billedbladet.dk/kendte/lene-beier-og-familien-skal-flytte-her-er-forklaringen",
-     "source": "BILLED-BLADET"
     }
    ]
   },
@@ -1103,19 +1010,19 @@
    "traffic": 100,
    "news": [
     {
-     "title": "OPTAKT: Sønderjyske-Esbjerg Energy",
-     "url": "https://metalligaen.dk/nyheder/optakt-sonderjyske-esbjerg-en-1/",
-     "source": "Metal Ligaen"
+     "title": "White Hawks storsejrede i dramatisk nytårsbrag mod lokalrivalerne",
+     "url": "https://www.tv2nord.dk/frederikshavn/white-hawks-storsejrede-i-dramatisk-nytarsbrag-mod-lokalrivalerne-e84b7",
+     "source": "TV2 Nord"
     },
     {
-     "title": "Ventetiden er ovre for Gemel Smith: Det er perfekt at debutere i Vojens",
-     "url": "https://migogesbjerg.dk/ventetiden-er-ovre-for-gemel-smith-det-er-perfekt-at-debutere-i-vojens/",
-     "source": "MigogEsbjerg"
+     "title": "Rekordstort publikum så Frederikshavn banke Aalborg",
+     "url": "https://nordjyske.dk/nyheder/sport/rekordstort-publikum-saa-frederikshavn-banke-aalborg/6298996",
+     "source": "Nordjyske"
     },
     {
-     "title": "Henriksen stoppede Sønderjyske – Esbjerg tog sin niende sejr i træk",
-     "url": "https://faa.dk/sport/henriksen-stoppede-soenderjyske-esbjerg-tog-sin-niende-sejr-i-traek",
-     "source": "Fyns Amts Avis"
+     "title": "Nytårsfuser i Frederikshavn",
+     "url": "https://aalborgpirates.dk/nyheder/nytarsfuser-i-frederikshavn/",
+     "source": "Aalborg Pirates"
     }
    ]
   },
@@ -1157,7 +1064,7 @@
     },
     {
      "title": "Derfor raser vi stadig: »Alle elsker Rasmus« er et attentat på vores tillid til hinanden | Kommentar | Business",
-     "url": "https://www.berlingske.dk/kommentar/derfor-raser-vi-stadig-alle-elsker-rasmus-er-et-attentat-paa-vores-tillid-til-hinanden?gaa_at=eafs&gaa_n=AWgc1ePwI9yoUNt9683wDd1lMJ0myx5cZOZOZtnMQ9NSh_tGnVcJf2D5K_EN&gaa_ts=6b32f5e6&gaa_sig=bF2XQuxEQSVLo51r8zeHNlQEwBUmt6cI5-Je5FI0QR9qtgLRl0GTGL2NeuGjGAfeFDGFWbs4PXV6w6xOb2muqw%3D%3D",
+     "url": "https://www.berlingske.dk/kommentar/derfor-raser-vi-stadig-alle-elsker-rasmus-er-et-attentat-paa-vores-tillid-til-hinanden?gaa_at=eafs&gaa_n=AWgc1ePScdTPdlI_C-yMlA5lmeoKhBvd1CZSI09nSz3niN4psFfCsmBHKPYO&gaa_ts=6b331306&gaa_sig=KKHQOIwdkg1fvBQe8BwUTXNFLDmSWG9KWGjYXy_e5SrE47-wUCRb2LaNOMY3lt7lEHk_IxRQ2LxJQ-G_mTA6UQ%3D%3D",
      "source": "Berlingske"
     },
     {
@@ -1168,26 +1075,50 @@
    ]
   },
   {
-   "term": "digger",
+   "term": "brendan fraser",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "The year in flops, from 'Digger' to 'Madden,' and what lessons Hollywood can learn from them",
-     "url": "https://vancouver.citynews.ca/2026/12/28/the-year-in-flops-from-digger-to-madden-and-what-lessons-hollywood-can-learn-from-them/",
-     "source": "CityNews Vancouver"
+     "title": "Michael Johnston Says It Was ‘a Dream Come True’ Working with Brendan Fraser on New Mummy Movie (Exclusive)",
+     "url": "https://people.com/michael-johnston-dream-come-true-working-with-brendan-fraser-for-new-mummy-movie-exclusive-12407021",
+     "source": "People.com"
     },
     {
-     "title": "The 10 biggest box office hits — and 5 flops — of 2026",
-     "url": "https://ew.com/biggest-movies-box-office-hits-flops-2026-12407395",
-     "source": "Entertainment Weekly"
+     "title": "'The Mummy 4' New Addition Calls it \"Crazy\" Seeing Brendan Fraser in Action",
+     "url": "https://movieweb.com/the-mummy-4-michael-johnston-reaction/",
+     "source": "MovieWeb"
     },
     {
-     "title": "The Ten Worst Films of 2026",
-     "url": "https://www.thegate.ca/film/074157/the-ten-worst-films-of-2026/",
-     "source": "TheGATE.ca"
+     "title": "Michael Johnston Recalls Forgetting His Lines While Filming ‘The Mummy’ Sequel",
+     "url": "https://www.dukagjini.com/en/2026/12/michael-johnston-recalls-forgetting-lines-filming-mummy-sequel/",
+     "source": "dukagjini.com"
+    }
+   ]
+  },
+  {
+   "term": "amd chip export law january",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Asian stocks sink as Trump to allow US chip bill to become law",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Nvidia Stock Hobbles Into New Year on Perfect Storm of Bad Omens",
+     "url": "https://www.barrons.com/articles/nvidia-stock-china-chip-exports-trump-3027daaf",
+     "source": "Barron's"
+    },
+    {
+     "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
+     "url": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0",
+     "source": "WSJ"
     }
    ]
   }
