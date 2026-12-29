@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1820,
+      "count": 1821,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -39,7 +39,7 @@
     {
       "id": 32,
       "name": "Fashion",
-      "count": 151,
+      "count": 152,
       "link": "https://moduscarry.com/category/fashion/"
     },
     {
@@ -101,7 +101,7 @@
     {
       "id": 274,
       "name": "Fashion",
-      "count": 161,
+      "count": 162,
       "link": "https://moduscarry.com/tag/fashion/"
     },
     {
@@ -123,16 +123,16 @@
       "link": "https://moduscarry.com/tag/denis-villeneuve/"
     },
     {
+      "id": 147,
+      "name": "Red carpet",
+      "count": 115,
+      "link": "https://moduscarry.com/tag/red-carpet/"
+    },
+    {
       "id": 73,
       "name": "Marvel",
       "count": 114,
       "link": "https://moduscarry.com/tag/marvel/"
-    },
-    {
-      "id": 147,
-      "name": "Red carpet",
-      "count": 114,
-      "link": "https://moduscarry.com/tag/red-carpet/"
     },
     {
       "id": 196,
@@ -189,16 +189,16 @@
       "link": "https://moduscarry.com/tag/nicole-kidman/"
     },
     {
+      "id": 446,
+      "name": "Amanda Seyfried",
+      "count": 72,
+      "link": "https://moduscarry.com/tag/amanda-seyfried/"
+    },
+    {
       "id": 171,
       "name": "Heated Rivalry",
       "count": 71,
       "link": "https://moduscarry.com/tag/heated-rivalry/"
-    },
-    {
-      "id": 446,
-      "name": "Amanda Seyfried",
-      "count": 71,
-      "link": "https://moduscarry.com/tag/amanda-seyfried/"
     },
     {
       "id": 431,
@@ -251,7 +251,7 @@
     {
       "id": 447,
       "name": "You Can See Everything",
-      "count": 57,
+      "count": 58,
       "link": "https://moduscarry.com/tag/you-can-see-everything/"
     },
     {
@@ -694,6 +694,20 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Amanda Seyfried’s Paris premiere sweater has a $19 lookalike",
+      "link": "https://moduscarry.com/amanda-seyfried-sweater/",
+      "categories": [
+        31,
+        32
+      ],
+      "tags": [
+        446,
+        274,
+        147,
+        447
+      ]
+    },
     {
       "title": "Russell Brand’s wife posts 2026 look-back as fans urge her to stop",
       "link": "https://moduscarry.com/russell-brand-wife-video/",
@@ -1933,19 +1947,6 @@
         73,
         196,
         147
-      ]
-    },
-    {
-      "title": "Hugh Jackman and Ryan Reynolds Face Live Fan Questions in Sydney",
-      "link": "https://moduscarry.com/hugh-jackman-sydney-audience-with/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        48,
-        73,
-        201
       ]
     }
   ]
