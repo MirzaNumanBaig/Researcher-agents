@@ -1,0 +1,50 @@
+{
+  "batch": "2026-12-29 12:00",
+  "celebrity": "Johnny Flynn",
+  "stories": [
+    {
+      "title": "'Harry Potter' star Johnny Flynn opens up about Lox Pratt bond",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE04Y2ZvOEM0VE8tb044ejNXNnN4S1k3dWpmdkNYSDQ4WnNYS0ZiNDBtMlJCdElTclpmbXRn?oc=5",
+      "published": "2026-12-27T10:50:00+00:00",
+      "outlets": [
+        {
+          "source": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE04Y2ZvOEM0VE8tb044ejNXNnN4S1k3dWpmdkNYSDQ4WnNYS0ZiNDBtMlJCdElTclpmbXRn?oc=5",
+          "article_url": "",
+          "image": ""
+        }
+      ],
+      "image": "",
+      "image_source": ""
+    }
+  ],
+  "film_facts": [
+    {
+      "title": "Elsinore",
+      "release": "2026-09-04",
+      "director": [
+        "Simon Stone"
+      ],
+      "cast": [
+        "Andrew Scott",
+        "Olivia Colman",
+        "Billie Piper",
+        "Johnny Flynn",
+        "Luke Thompson"
+      ],
+      "budget_usd": 4000000,
+      "box_office_usd": 4000000,
+      "scope": "Indie / low budget",
+      "verdict": "Grossed $4.0M",
+      "gross_vs_budget": 1.0,
+      "rotten_tomatoes": "85%",
+      "metacritic": "74/100 from 39 critics",
+      "critics_consensus": "A stirring tribute to Ian Charleson's commitment to his craft that affords Andrew Scott one of his most affecting roles yet, Elsinore is at its most powerful when it lets its star's dignified and shattering performance speak for itself.",
+      "critics_overview": "Initial reviews following the film's Telluride and TIFF premieres broadly and unanimously praised Scott's \"role of a lifetime\" performance as Charleson. The film itself was also praised as affecting and moving.",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q137722359",
+        "wikipedia": "https://en.wikipedia.org/wiki/Elsinore_(film)"
+      }
+    }
+  ]
+}
