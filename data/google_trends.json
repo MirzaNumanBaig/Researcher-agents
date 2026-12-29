@@ -1,28 +1,149 @@
 {
- "updated": "2026-12-29T22:52:14+00:00",
+ "updated": "2026-12-29T23:44:39+00:00",
  "terms": [
+  {
+   "term": "tsn",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 10000,
+   "news": [
+    {
+     "title": "WJC takeaways: Canada's Maddox Schultz, 16, delivers historic hat trick",
+     "url": "https://www.sportsnet.ca/world-juniors/article/wjc-takeaways-canadas-maddox-schultz-16-delivers-historic-hat-trick/",
+     "source": "Sportsnet.ca"
+    },
+    {
+     "title": "Sask. world junior hockey players make parents, fans proud",
+     "url": "https://www.cbc.ca/lite/story/9.7476562",
+     "source": "CBC"
+    },
+    {
+     "title": "Canada rolls over Latvia",
+     "url": "https://www.iihf.com/news-press-releases/canada-rolls-over-latvia",
+     "source": "IIHF"
+    }
+   ]
+  },
   {
    "term": "luke littler",
    "countries": [
+    "Australia",
     "Norway",
     "Denmark"
    ],
    "traffic": 5000,
    "news": [
     {
-     "title": "Kollegaene hyller sensasjonen: –⁠ Han er en av oss",
-     "url": "https://www.vg.no/sport/i/PvybKR/cor-dekker-i-dart-vm-kjoelelageret-i-vestby-heier-paa-verdensstjernen",
+     "title": "PDC World Darts last 16: Littler beats Dekker after Cross defeats Greaves – as it happened",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live",
+     "source": "The Guardian"
+    },
+    {
+     "title": "World Darts Championship: Rob Cross ends Beau Greaves' historic run and sets up Luke Littler quarter-final at Alexandra Palace",
+     "url": "https://www.skysports.com/darts/news/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "Beau Greaves and Luke Littler on course for quarter final meeting at World Darts Championship - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7890514/2026/12/27/beau-greaves-fourth-round-world-darts-championship/",
+     "source": "The New York Times"
+    }
+   ]
+  },
+  {
+   "term": "cor dekker",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 5000,
+   "news": [
+    {
+     "title": "Dekker rystet superstjernen Littler: –⁠ En situasjon han ikke vil være i",
+     "url": "https://www.vg.no/sport/i/oM6qXa/dekker-rystet-superstjernen-littler-situasjon-han-ikke-vil-vaere-i",
      "source": "VG"
     },
     {
-     "title": "Dekkers uvanlige grep før stjernemøtet: – Det hjelper mye",
-     "url": "https://www.nrk.no/artikkel/dekkers-uvanlige-grep-for-stjernemotet-det-hjelper-mye-1537077",
+     "title": "VM-sensasjonen ute – Cor Dekker tapte mot Luke Littler",
+     "url": "https://www.nrk.no/artikkel/vm-sensasjonen-ute-cor-dekker-tapte-mot-luke-littler-1537202",
      "source": "NRK"
     },
     {
-     "title": "Ønsker seg en «Magnus Carlsen-effekt»: – Men vi må få bort alkoholen!",
-     "url": "https://www.aftenposten.no/sport/i/Vx1Aw6/dekker-har-blitt-en-vekker-kan-cor-dekker-bli-dartens-magnus-carlsen",
+     "title": "Cor Dekker i dart-VM: Historien er som skapt for sportsgale nordmenn",
+     "url": "https://www.aftenposten.no/meninger/kommentar/i/2v36lr/cor-dekker-i-dart-vm-historien-er-som-skapt-for-sportsgale-nordmenn",
      "source": "Aftenposten"
+    }
+   ]
+  },
+  {
+   "term": "wycombe wanderers f.c. vs stevenage f.c. standings",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Wycombe Wanderers v Stevenage: League One stats & head-to-head",
+     "url": "https://www.bbc.co.uk/sport/football/live/cqm22mgm0yxjt",
+     "source": "BBC"
+    },
+    {
+     "title": "Wycombe 4-0 Stevenage",
+     "url": "https://www.skysports.com/football/news/13622360/wycombe-4-0-stevenage",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "Preview: Wycombe Wanderers vs Stevenage - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/wycombe-wanderers/preview/wycombe-vs-stevenage-prediction-team-news-lineups_611894.html",
+     "source": "Sports Mole"
+    }
+   ]
+  },
+  {
+   "term": "rochdale a.f.c. vs salford city standings",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Rochdale 0-0 Salford",
+     "url": "https://www.skysports.com/football/news/13622375/rochdale-0-0-salford",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "PREVIEW | ROCHDALE VS SALFORD CITY",
+     "url": "https://www.salfordcityfc.co.uk/news/2026/december/28/preview-rochdale-vs-salford-city/",
+     "source": "Salford City FC"
+    },
+    {
+     "title": "Ian Henderson hails Rochdale togetherness in draw with Salford",
+     "url": "https://www.expressandstar.com/uk-sports/ian-henderson-hails-rochdale-togetherness-in-draw-with-salford-9531472",
+     "source": "Express and Star"
+    }
+   ]
+  },
+  {
+   "term": "harry potter show actor replaced",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "‘Harry Potter’ Season 2 Already Has Two Cast Replacements After Season 1",
+     "url": "https://www.imdb.com/news/ni66171223/?ref_=nmnw_art_perm",
+     "source": "IMDb"
+    },
+    {
+     "title": "Harry Potter TV viewers mourn actor's confirmed recasting despite 'super impressive' performance",
+     "url": "https://www.gamingbible.com/news/tv-and-film/harry-potter/harry-potter-tv-viewers-mourn-recasting-impressive-performance-319610-20261229",
+     "source": "GAMINGbible"
+    },
+    {
+     "title": "‘Harry Potter’: Why Was Ginny Weasley Recast in Season 2? All About Her New Actress",
+     "url": "https://www.tvinsider.com/1346317/harry-potter-ginny-weasley-recast-season-2-new-actress-gracie-cochrane-bonnie-hill/",
+     "source": "TV Insider"
     }
    ]
   },
@@ -34,19 +155,19 @@
    "traffic": 2000,
    "news": [
     {
-     "title": "Hull City 0-5 Leeds United: Daniel Farke's side brush aside Hull to move into top four",
-     "url": "https://www.bbc.com/sport/football/live/ckreez4znq0jt",
-     "source": "BBC"
-    },
-    {
      "title": "Hull 0-5 Leeds (Dec 29, 2026) Game Analysis",
      "url": "https://www.espn.com/soccer/report/_/gameId/401879190",
      "source": "ESPN"
     },
     {
-     "title": "Leeds United climb into Premier League's top four but need Dominic Calvert-Lewin to maintain strong play",
-     "url": "https://www.cbssports.com/soccer/news/leeds-united-climb-into-premier-leagues-top-four-but-need-dominic-calvert-lewin-to-maintain-strong-play/",
-     "source": "CBS Sports"
+     "title": "Premier League: Hull City 0-5 Leeds United - Sergej Jakirovic post match interview",
+     "url": "https://www.bbc.com/sport/football/videos/ck9ddy5dzwjdo",
+     "source": "BBC"
+    },
+    {
+     "title": "Premier League predictions & Jones Knows' best bets: Manchester United vs Sunderland, Aston Villa vs Liverpool and more!",
+     "url": "https://www.skysports.com/football/news/13627892/premier-league-predictions-and-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
+     "source": "Sky Sports"
     }
    ]
   },
@@ -70,50 +191,50 @@
    ]
   },
   {
-   "term": "tommy bleyl",
+   "term": "tottenham - brighton",
    "countries": [
-    "Canada"
+    "Denmark"
    ],
    "traffic": 2000,
    "news": [
     {
-     "title": "World Junior Championship roundup: Cullen breaks tie late in third for United States",
-     "url": "https://www.nhl.com/news/2027-iihf-wjc-roundup-day-3-december-28-2026",
-     "source": "NHL.com"
+     "title": "Marmoush strikes but Brighton fightback denies Spurs",
+     "url": "https://www.bbc.com/sport/football/live/c9144l1lke20t",
+     "source": "BBC"
     },
     {
-     "title": "Wyatt Cullen's late power-play goal lifts United States to win over Slovakia at World Juniors",
-     "url": "https://www.tsn.ca/world-juniors/article/cullens-late-power-play-goal-lifts-united-states-to-win-over-slovakia/",
-     "source": "TSN"
+     "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
+     "url": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+     "source": "The Guardian"
     },
     {
-     "title": "World juniors roundup: Jets prospect Boumedienne shines in Sweden win",
-     "url": "https://www.sportsnet.ca/world-juniors/article/world-juniors-roundup-jets-prospect-boumedienne-shines-in-sweden-win/",
-     "source": "Sportsnet.ca"
+     "title": "Tottenham team confirmed vs Brighton - Tonali, Kudus and Udogie absences explained",
+     "url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/tottenham-team-confirmed-vs-brighton-35116224",
+     "source": "Football London"
     }
    ]
   },
   {
-   "term": "usa vs finland",
+   "term": "woolworths online",
    "countries": [
-    "Canada"
+    "Australia"
    ],
-   "traffic": 2000,
+   "traffic": 1000,
    "news": [
     {
-     "title": "USA’s Nelson blasts home first goal of world juniors vs. Finland",
-     "url": "https://www.sportsnet.ca/hockey/video/americas-nelson-blasts-home-first-goal-of-world-juniors-vs-finland/",
-     "source": "Sportsnet.ca"
+     "title": "Milkrun resumes deliveries as Woolworths’ online store remains offline",
+     "url": "https://www.nine.com.au/business-news/milkrun-resumes-deliveries-woolworths-online-store-offline-cyberattack-20261229-p61p9k.html",
+     "source": "Nine.com.au"
     },
     {
-     "title": "USA vs Finland Hockey Live Score And Updates From The 2027 World Juniors",
-     "url": "https://www.flohockey.tv/articles/16711802-usa-vs-finland-hockey-live-score-updates-world-juniors-2027",
-     "source": "FloHockey"
+     "title": "They were earning up to $1,000 a week. Then Woolworths' online services went dark",
+     "url": "https://www.sbs.com.au/news/article/woolworths-cyber-attack-delivery-drivers-lost-shifts/5gozkz5i6",
+     "source": "SBS"
     },
     {
-     "title": "IIHF World Junior Championship 2027 Group A Preview: Red Deer",
-     "url": "https://www.iihf.com/news-press-releases/iihf-world-junior-championship-2027-group-a-preview-red-deer",
-     "source": "IIHF"
+     "title": "Milkrun resumes deliveries as Woolworths’ online store remains offline",
+     "url": "https://www.nine.com.au/business-news/milkrun-resumes-deliveries-woolworths-online-store-offline-cyberattack-20261229-p61p9k.html",
+     "source": "Nine.com.au"
     }
    ]
   },
@@ -130,7 +251,7 @@
      "source": "BBC"
     },
     {
-     "title": "Everton v Manchester City: Premier League – live",
+     "title": "Everton 0-0 Manchester City: Premier League – as it happened",
      "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
      "source": "The Guardian"
     },
@@ -142,74 +263,26 @@
    ]
   },
   {
-   "term": "tottenham - brighton",
-   "countries": [
-    "Denmark"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Premier League LIVE: Match stats, reaction & live text commentary from across the Premier League",
-     "url": "https://www.bbc.com/sport/football/live/c6n90j2req39t",
-     "source": "BBC"
-    },
-    {
-     "title": "Tottenham 1-1 Brighton, Hull 0-5 Leeds, Championship and more: clockwatch – as it happened",
-     "url": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-     "source": "The Guardian"
-    },
-    {
-     "title": "PL talking points: Spurs attack faces tough test as pressure ramps up on Moyes",
-     "url": "https://b-c-e.us/news/soccer/article.php?id=pl-talking-points-spurs-attack-faces-tough-test-as-pressure-ramps-up-on-moyes",
-     "source": "b-c-e.us"
-    }
-   ]
-  },
-  {
-   "term": "google gemini ai",
+   "term": "margot robbie",
    "countries": [
     "Australia"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Google says Gemini AI code stolen by hackers in potential world first",
-     "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+     "title": "Margot Robbie’s (Very) R-Rated Remake of a Romantic Classic Is One of 2026's Most Popular Movies",
+     "url": "https://collider.com/margot-robbie-wuthering-heights-most-popular-movies-2026/",
+     "source": "Collider"
     },
     {
-     "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
-     "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-     "source": "The Guardian"
+     "title": "Turns out people really did want a sexier 'Wuthering Heights' — it’s officially one of the biggest movies of 2026",
+     "url": "https://www.polygon.com/wuthering-heights-margot-robbie-jacob-elordi-imdb-most-popular-movies-2026/",
+     "source": "Polygon.com"
     },
     {
-     "title": "Google says hackers stole code from two Gemini AI models",
-     "url": "https://www.theaustralian.com.au/business/the-wall-street-journal/hackers-steal-code-from-googles-gemini-ai-models/news-story/c577f0260e7473f5f63319d81fdbfd74",
-     "source": "The Australian"
-    }
-   ]
-  },
-  {
-   "term": "dart world championship",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "World Darts Championship 2027 LIVE: Luke Littler vs Cor Dekker - scores, results & updates",
-     "url": "https://www.bbc.com/sport/darts/live/cmlywgz4e8jvt",
-     "source": "BBC"
-    },
-    {
-     "title": "PDC World Darts last 16: Greaves v Cross after Joyce knocks out Van Gerwen – live",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live",
-     "source": "The Guardian"
-    },
-    {
-     "title": "World Darts Championship: Luke Littler and Beau Greaves are one win away from a quarter-final showdown at Alexandra Palace",
-     "url": "https://www.skysports.com/darts/news/13627181/world-darts-championship-luke-littler-and-beau-greaves-are-a-couple-of-wins-away-from-a-quarter-final-showdown-at-alexandra-palace",
-     "source": "Sky Sports"
+     "title": "Margot Robbie's (Very) R-Rated Adaptation of 179-Year-Old Classic Is Named One of 2026's Biggest Films",
+     "url": "https://www.imdb.com/news/ni66170887/?ref_=nmnw_art_perm",
+     "source": "IMDb"
     }
    ]
   },
@@ -226,22 +299,21 @@
      "source": "BBC"
     },
     {
-     "title": "Everton v Manchester City: Premier League – live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
-     "source": "The Guardian"
+     "title": "Everton 0-0 Man City: Geronimo Rulli justifies replacing Gianluigi Donnarumma as saves earn a point",
+     "url": "https://www.skysports.com/football/news/13626741/everton-0-0-man-city-geronimo-rulli-justifies-replacing-gianluigi-donnarumma-as-saves-earn-a-point",
+     "source": "Sky Sports"
     },
     {
-     "title": "Everton vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-     "url": "https://www.skysports.com/football/live-blog/13610535/everton-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-     "source": "Sky Sports"
+     "title": "Manchester City drop Donnarumma then two points at improved Everton",
+     "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+     "source": "The Guardian"
     }
    ]
   },
   {
    "term": "tottenham",
    "countries": [
-    "Norway",
-    "Denmark"
+    "Norway"
    ],
    "traffic": 500,
    "news": [
@@ -251,14 +323,14 @@
      "source": "BBC"
     },
     {
+     "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
+     "url": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+     "source": "The Guardian"
+    },
+    {
      "title": "Premier League talking points as Spurs face Brighton test, Man Utd chase back-to-back wins, Aston Villa and Liverpool prepare for shoot-out",
      "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
      "source": "Sky Sports"
-    },
-    {
-     "title": "Tottenham player ratings vs Brighton - Mateus Fernandes stars but two others get 8/10s",
-     "url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/tottenham-player-ratings-vs-brighton-35116447",
-     "source": "Football London"
     }
    ]
   },
@@ -278,8 +350,8 @@
    "traffic": 500,
    "news": [
     {
-     "title": "Odense vinder Pokalen for andet år i træk",
-     "url": "https://sport.tv2.dk/live/haandbold/2026-12-29-odense-vinder-pokalen-for-andet-aar-i-traek",
+     "title": "Medaljerne skal fordeles ved Final 4",
+     "url": "https://sport.tv2.dk/live/haandbold/2026-12-29-medaljerne-skal-fordeles-ved-final-4",
      "source": "tv2.dk"
     },
     {
@@ -319,74 +391,166 @@
    ]
   },
   {
-   "term": "playstation 5",
+   "term": "magic vs hornets",
    "countries": [
     "Canada"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "All PlayStation 5 Games That Can Run at 120 Fps",
-     "url": "https://www.imdb.com/news/ni66171352/?ref_=ttnw_art_perm",
-     "source": "IMDb"
+     "title": "Orlando Magic at Charlotte Hornets odds, picks and predictions",
+     "url": "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/28/magic-at-hornets-odds-picks-and-predictions/93404750007/",
+     "source": "Sportsbook Wire"
     },
     {
-     "title": "All PlayStation 5 Games That Can Run at 120 FPS",
-     "url": "https://fandomwire.com/all-playstation-5-games-that-can-run-at-120-fps/",
-     "source": "FandomWire"
+     "title": "3 Burning Questions for Jalen Suggs, Magic This Week",
+     "url": "https://www.si.com/nba/magic/onsi/3-burning-questions-for-jalen-suggs-magic-this-week-01maymdnvwpx",
+     "source": "Sports Illustrated"
     },
     {
-     "title": "These 3+ PS5 Games Will Be Delisted or Disabled in January & February 2027",
-     "url": "https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027",
-     "source": "Push Square"
+     "title": "Magic vs Hornets Prediction 12/29/2026 NBA Picks Today",
+     "url": "https://pickdawgz.com/nba-picks/magic-vs-hornets-prediction-12-29-2026-nba-picks-today/",
+     "source": "PickDawgz"
     }
    ]
   },
   {
-   "term": "margot robbie",
+   "term": "hawks vs bulls",
    "countries": [
     "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Margot Robbie’s (Very) R-Rated Remake of a Romantic Classic Is One of 2026's Most Popular Movies",
-     "url": "https://collider.com/margot-robbie-wuthering-heights-most-popular-movies-2026/",
-     "source": "Collider"
+     "title": "Chicago Bulls vs Atlanta Hawks Prediction, Picks & Odds | NBA Tuesday",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/chicago-bulls-vs-atlanta-hawks-prediction-odds-6020024/",
+     "source": "Sportsgambler"
     },
     {
-     "title": "Turns out people really did want a sexier 'Wuthering Heights' — it’s officially one of the biggest movies of 2026",
-     "url": "https://www.polygon.com/wuthering-heights-margot-robbie-jacob-elordi-imdb-most-popular-movies-2026/",
-     "source": "Polygon.com"
+     "title": "Bulls vs. Hawks Preview: How to Watch, Injury Report & Odds",
+     "url": "https://sports.yahoo.com/nba/articles/bulls-vs-hawks-preview-watch-220048295.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "Margot Robbie's (Very) R-Rated Adaptation of 179-Year-Old Classic Is Named One of 2026's Biggest Films",
-     "url": "https://www.imdb.com/news/ni66170887/?ref_=nmnw_art_perm",
-     "source": "IMDb"
+     "title": "Three Bold Predictions For Tonight's Matchup Between The Hawks and the Bulls",
+     "url": "https://www.si.com/nba/hawks/onsi/three-bold-predictions-for-tonight-s-matchup-between-the-hawks-and-the-bulls-01mb16sgt90m",
+     "source": "Sports Illustrated"
     }
    ]
   },
   {
-   "term": "harry potter show actor replaced",
+   "term": "darren bazeley",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Central Coast Mariners appoint FIFA World Cup Head Coach Darren Bazeley",
+     "url": "https://ccmariners.com.au/news/central-coast-mariners-appoint-fifa-world-cup-head-coach-darren-bazeley/",
+     "source": "Central Coast Mariners"
+    },
+    {
+     "title": "World Cup coach with historic FIFA record lands vacant A-League Men job",
+     "url": "https://football360.com.au/a-league-central-coast-mariners-darren-bazeley/",
+     "source": "football360.com.au"
+    }
+   ]
+  },
+  {
+   "term": "pacers vs clippers",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "LA Clippers vs Indiana Pacers Prediction, Picks & Odds | NBA Tuesday",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/la-clippers-vs-indiana-pacers-prediction-odds-6020025/",
+     "source": "Sportsgambler"
+    },
+    {
+     "title": "Injury report looks better for Pacers for game vs. Clippers",
+     "url": "https://www.indystar.com/story/sports/nba/pacers/2026/12/28/pacers-injury-report-improves-but-pascal-siakam-jarace-walker-questionable/93402566007/",
+     "source": "IndyStar"
+    },
+    {
+     "title": "Pacers to focus on details in visit from sinking Clippers",
+     "url": "https://www.marinelink.com/blogs/blog/pacers-to-focus-on-details-in-visit-from-sinking-clippers-105740",
+     "source": "Marine Link"
+    }
+   ]
+  },
+  {
+   "term": "kailum graves",
+   "countries": [
+    "Australia",
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+     "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Brisbane author’s work pulled by publisher amid AI allegations",
+     "url": "https://www.brisbanetimes.com.au/national/queensland/brisbane-author-s-work-pulled-by-publisher-amid-ai-allegations-20261229-p61p6y.html",
+     "source": "Brisbane Times"
+    },
+    {
+     "title": "Brisbane author denies using AI to write award-winning stories",
+     "url": "https://www.couriermail.com.au/news/queensland/kailum-graves-denies-using-ai-to-write-furphy-literary-award-winning-story/news-story/4c53a33cb153a30e33229af29319009a",
+     "source": "The Courier Mail"
+    }
+   ]
+  },
+  {
+   "term": "sydney storms",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "I prepared for the AI apocalypse, then a summer storm took out my Christmas",
+     "url": "https://www.smh.com.au/national/nsw/i-prepared-for-the-ai-apocalypse-then-a-summer-storm-took-out-my-christmas-20261229-p61p4i.html",
+     "source": "SMH.com.au"
+    },
+    {
+     "title": "I prepared for the AI apocalypse, then a summer storm took out my Christmas",
+     "url": "https://www.theage.com.au/national/nsw/i-prepared-for-the-ai-apocalypse-then-a-summer-storm-took-out-my-christmas-20261229-p61p4i.html",
+     "source": "The Age"
+    },
+    {
+     "title": "NSW residents hit by 'terrifying' flash floods spend Boxing Day cleaning up",
+     "url": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-across-nsw/107537548",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    }
+   ]
+  },
+  {
+   "term": "january uk border changes ireland",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "‘Harry Potter’ Season 2 Already Has Two Cast Replacements After Season 1",
-     "url": "https://www.imdb.com/news/ni66171223/?ref_=nmnw_art_perm",
-     "source": "IMDb"
+     "title": "'No basis' for border poll, reiterate UK officials, as Irish plans continue",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o",
+     "source": "BBC"
     },
     {
-     "title": "Harry Potter TV viewers mourn actor's confirmed recasting despite 'super impressive' performance",
-     "url": "https://www.gamingbible.com/news/tv-and-film/harry-potter/harry-potter-tv-viewers-mourn-recasting-impressive-performance-319610-20261229",
-     "source": "GAMINGbible"
+     "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+     "source": "The Guardian"
     },
     {
-     "title": "‘Harry Potter’: Why Was Ginny Weasley Recast in Season 2? All About Her New Actress",
-     "url": "https://www.tvinsider.com/1346317/harry-potter-ginny-weasley-recast-season-2-new-actress-gracie-cochrane-bonnie-hill/",
-     "source": "TV Insider"
+     "title": "‘Stay in your own lane’: UUP leader hits out at Tanaiste’s ‘madcap’ plans for Irish unity strategy",
+     "url": "https://www.belfasttelegraph.co.uk/news/politics/stay-in-your-own-lane-uup-leader-hits-out-at-tanaistes-madcap-plans-for-irish-unity-strategy/a/166815323.html",
+     "source": "Belfast Telegraph"
     }
    ]
   },
@@ -399,138 +563,66 @@
    "news": [
     {
      "title": "Thousands form ‘river of fire’ through Edinburgh as Hogmanay celebrations begin",
-     "url": "https://www.independent.co.uk/news/uk/home-news/edinburgh-scotland-b3109819.html",
+     "url": "https://www.independent.co.uk/news/uk/home-news/edinburgh-lincoln-scotland-stuttgart-germany-b3109819.html",
      "source": "The Independent"
+    },
+    {
+     "title": "Edinburgh’s Old Town lit-up for the 2026 Torchlight Procession as thousands brave the cold",
+     "url": "https://www.edinburghnews.scotsman.com/news/edinburghs-old-town-is-lit-up-for-the-torchlight-procession-2026-9531333",
+     "source": "Edinburgh News"
     },
     {
      "title": "Weird lyrics and Sean Connery lookalikes: How Scotland shaped new year’s",
      "url": "https://www.smh.com.au/lifestyle/life-and-relationships/weird-lyrics-and-sean-connery-lookalikes-how-scotland-shaped-new-year-s-20261226-p61n6j.html",
      "source": "SMH.com.au"
-    },
-    {
-     "title": "All Edinburgh city centre road closures as Hogmanay celebrations begin",
-     "url": "https://www.edinburghlive.co.uk/news/edinburgh-news/edinburgh-city-centre-road-closures-35113985",
-     "source": "Edinburgh Live"
     }
    ]
   },
   {
-   "term": "enzo fernández",
+   "term": "luke littler height",
    "countries": [
-    "UK"
+    "Norway"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Everton 0-0 Manchester City: resumen y resultado",
-     "url": "https://as.com/futbol/internacional/everton-manchester-city-en-directo-premier-league-hoy-en-vivo-f202612-d/",
-     "source": "Diario AS"
+     "title": "Norway's warehouse worker earns a clash with Littler",
+     "url": "https://www.flashscore.com/news/darts-pdc-world-championship-norwegian-warehouse-worker-the-sheriff-gearing-up-for-clash-with-luke-littler/AsrGg1Bm/",
+     "source": "Flashscore.com"
     },
     {
-     "title": "Rulli debutará en la Premier League en un City con cuatro cambios",
-     "url": "https://es.mancity.com/news/mens/everton-v-city-jornada-18-premier-league-63934167",
-     "source": "Manchester City: web oficial"
+     "title": "Luke Littler’s route to the Paddy Power World Darts Championship final",
+     "url": "https://news.paddypower.com/darts/2026/12/29/luke-littler-route-to-paddy-power-world-darts-championship-final/",
+     "source": "Paddy Power News"
     },
     {
-     "title": "Enzo Fernández y una visita que puede mover la pelea del Manchester City",
-     "url": "https://onefootball.com/es/noticias/enzo-fernandez-y-una-visita-que-puede-mover-la-pelea-del-manchester-city-44039759",
-     "source": "OneFootball"
+     "title": "Highlights: Littler wins battle of the showboaters! Beats Scott Williams 4-2",
+     "url": "https://www.skysports.com/watch/video/13627975/highlights-littler-wins-battle-of-the-showboaters-beats-scott-williams-4-2",
+     "source": "Sky Sports"
     }
    ]
   },
   {
-   "term": "lloyd kelly",
+   "term": "luke littler girlfriend",
    "countries": [
-    "UK"
+    "Norway"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Juventus defender Lloyd Kelly the surprise name on Man Utd’s wish list",
-     "url": "https://www.telegraph.co.uk/football/2026/12/26/pochettino-amazon-cameras-will-show-pressure-man-utd/",
-     "source": "The Telegraph"
+     "title": "Luke Littler Warns Girlfriend About Darts Fame and Online Abuse",
+     "url": "https://beritajejaring.co.id/en/littler-girlfriend-online-abuse-darts",
+     "source": "BeritaJejaring.co.id"
     },
     {
-     "title": "Man United target's release clause revealed as Red Devils consider ex-Premier League defender",
-     "url": "https://talksport.com/football/4790178/manchester-united-lloyd-kelly-juventus-transfer-january/",
-     "source": "talkSPORT"
+     "title": "Luke Littler's warning to girlfriend Faith Millar as she hangs out with celebrities",
+     "url": "https://www.aol.co.uk/articles/luke-littlers-warning-girlfriend-faith-145100000.html",
+     "source": "AOL.co.uk"
     },
     {
-     "title": "Man Utd choose four-man shortlist for 'priority' January signing after green light for £25m transfer",
-     "url": "https://www.football365.com/news/man-utd-choose-four-man-shortlist-priority-january-signing-green-light-25m-transfer",
-     "source": "Football365"
-    }
-   ]
-  },
-  {
-   "term": "jaafar jackson",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "The 2026 Black Movie Hall Of Fame (BMHOF) Award Winners",
-     "url": "https://nextbestpicture.com/the-2026-black-movie-hall-of-fame-bmhof-award-winners/",
-     "source": "Next Best Picture"
-    },
-    {
-     "title": "‘Clarissa' and ‘Is God Is' Lead Black Movie Hall of Fame's 2026 Picks",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/clarissa-god-lead-black-movie-210746950.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Black Movie Hall of Fame Names Clarissa Best Film of 2026; Jaafar Jackson, Taraji P. Henson, Boots Riley and Aleshea Harris Among Winners",
-     "url": "https://blexmedia.com/black-movie-hall-of-fame-names-clarissa-best-film-of-2026/",
-     "source": "Blex Media"
-    }
-   ]
-  },
-  {
-   "term": "government",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Chicago City Council narrowly passes budget, avoiding government shutdown | LIVE",
-     "url": "https://abc7chicago.com/post/chicago-city-council-meets-tuesday-facing-deadline-pass-budget-avoid-government-shutdown/20204010/",
-     "source": "ABC7 Chicago"
-    },
-    {
-     "title": "Chicago City Council narrowly approves 2027 budget plan, avoiding government shutdown",
-     "url": "https://www.cbsnews.com/chicago/video/chicago-city-council-narrowly-approves-2027-budget-plan-avoiding-government-shutdown/",
-     "source": "CBS News"
-    },
-    {
-     "title": "No Police Or Garbage Pickup? Here's What A Government Shutdown Could Mean For Chicago",
-     "url": "https://blockclubchicago.org/2026/12/28/no-police-or-garbage-pickup-heres-what-a-government-shutdown-could-mean-for-chicago/",
-     "source": "Block Club Chicago"
-    }
-   ]
-  },
-  {
-   "term": "javier bardem",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Javier Bardem On 'Dune' & His Tip For The Next James Bond Villain",
-     "url": "https://deadline.com/2026/12/javier-bardem-interview-dune-next-bond-villain-politics-1237255521/",
-     "source": "Deadline"
-    },
-    {
-     "title": "Skyfall Villain's Return In Denis Villeneuve's New James Bond Movie Pitched By Star",
-     "url": "https://screenrant.com/james-bond-26-denis-villeneuve-raoul-silva-return-javier-bardem-idea/",
-     "source": "ScreenRant"
-    },
-    {
-     "title": "The Best Bond Villain of the 21st Century Reveals What the New Movie Needs to Do",
-     "url": "https://comicbook.com/movies/news/the-best-bond-villain-of-the-21st-century-reveals-what-the-new-movie-needs-to-do/",
-     "source": "ComicBook.com"
+     "title": "Luke Littler warns girlfriend Faith Millar amid World Darts Championship row",
+     "url": "https://www.dailystar.co.uk/sport/darts/luke-littler-warns-girlfriend-faith-38017028",
+     "source": "Daily Star"
     }
    ]
   },
@@ -542,43 +634,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Nordmann vant over 29 mill. i andrepremie - Førstepremien øker til ca. 989 millioner kroner",
+     "title": "Nordmann vant over 29 mill. i andrepremie: – Helt suverent",
      "url": "https://www.norsk-tipping.no/nyheter/eurojackpot-291226",
      "source": "Norsk Tipping"
+    },
+    {
+     "title": "Finnmarking vant 29 millioner i Eurojackpot: – Å fy faen",
+     "url": "https://www.ifinnmark.no/finnmarking-vant-29-millioner-i-eurojackpot-a-fy-faen/s/80-81-88189",
+     "source": "iFinnmark"
     },
     {
      "title": "Mann fra Tana vant 29 millioner",
      "url": "https://www.altaposten.no/nyheter/n/xJ4qL8/mann-fra-tana-vant-29-millioner",
      "source": "altaposten.no"
-    },
-    {
-     "title": "Lokal spelar vann ein million kroner",
-     "url": "https://www.setesdolen.no/nytt/n/dJm1d1/lokal-spelar-vann-ein-million-kroner",
-     "source": "setesdolen.no"
-    }
-   ]
-  },
-  {
-   "term": "ally pally",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "World Darts Championship LIVE! Latest scores, highlights with Luke Littler, Beau Greaves and Michael van Gerwen in action at Alexandra Palace",
-     "url": "https://www.skysports.com/darts/live-blog/13627295/world-darts-championship-live-latest-scores-highlights-with-michael-van-gerwen-beau-greaves-and-luke-littler-in-action-at-alexandra-palace",
-     "source": "Sky Sports"
-    },
-    {
-     "title": "PDC World Darts Championship results: Bunting beats Van Barneveld; Chisnall and Crabtree win",
-     "url": "https://www.bbc.com/sport/darts/articles/c9zrrnp8zl7yo",
-     "source": "BBC"
-    },
-    {
-     "title": "Bunting's Full English recipe for success at the Ally Pally",
-     "url": "https://oche180.com/news/bunting-s-full-english-recipe-for-success-at-the-ally-pally-0d875577-41de-4722-8fe4-a7eca6510a43",
-     "source": "Oche180"
     }
    ]
   },
@@ -595,182 +663,230 @@
      "source": "BBC"
     },
     {
-     "title": "American-Born Boy, 11, Becomes Mongolia’s New Spiritual Leader Following Years-Long Search",
-     "url": "https://www.yahoo.com/news/world/articles/american-born-boy-11-becomes-220634156.html",
+     "title": "U.S.-born boy, 11, becomes Buddhist leader in Mongolia",
+     "url": "https://www.yahoo.com/news/world/articles/u-born-boy-11-becomes-231431707.html",
      "source": "Yahoo"
     },
     {
-     "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China’s criticism",
-     "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-     "source": "NPR"
+     "title": "China urges Mongolia to heed its views on Dalai Lama",
+     "url": "https://www.reuters.com/world/china/china-urges-mongolia-heed-its-views-dalai-lama-2026-12-29/",
+     "source": "Reuters"
     }
    ]
   },
   {
-   "term": "cor dekker",
+   "term": "liverpool f.c.",
    "countries": [
     "Denmark"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Norway's warehouse worker earns a clash with Littler",
-     "url": "https://www.flashscore.com/news/darts-pdc-world-championship-norwegian-warehouse-worker-the-sheriff-gearing-up-for-clash-with-luke-littler/AsrGg1Bm/",
-     "source": "Flashscore.com"
+     "title": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
+     "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa",
+     "source": "Liverpool FC"
     },
     {
-     "title": "Luke Littler’s route to the Paddy Power World Darts Championship final",
-     "url": "https://news.paddypower.com/darts/2026/12/29/luke-littler-route-to-paddy-power-world-darts-championship-final/",
-     "source": "Paddy Power News"
+     "title": "Team news for Liverpool encounter",
+     "url": "https://www.avfc.co.uk/news/2026/december/29/prematch-team-news-for-liverpool-encounter/",
+     "source": "Aston Villa"
     },
     {
-     "title": "Highlights: Littler wins battle of the showboaters! Beats Scott Williams 4-2",
-     "url": "https://www.skysports.com/watch/video/13627975/highlights-littler-wins-battle-of-the-showboaters-beats-scott-williams-4-2",
-     "source": "Sky Sports"
+     "title": "Sky Bet Enhanced Odds Offer: Get 50/1 for A Goal To Be Scored in Aston Villa v Liverpool",
+     "url": "https://andysbetclub.co.uk/news/sky-bet-50-1-enhanced-odds-aston-villa-v-liverpool-sign-up-offer/",
+     "source": "Andy's Bet Club"
     }
    ]
   },
   {
-   "term": "is it going to snow in toronto this year",
+   "term": "rockstar games",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Rockstar Games Sued By Actor Who Claims His Likeness Was Used in 'GTA 6'",
+     "url": "https://www.tmz.com/2026/12/28/rockstar-games-sued-by-actor-over-gta-vi/",
+     "source": "TMZ"
+    },
+    {
+     "title": "Rockstar Games Sued by ‘GTA 6’ Actor Who Swears a Character Is Wearing His Face",
+     "url": "https://parade.com/news/gta-6-boobie-ike-lawsuit-george-anthony-richardson",
+     "source": "Parade Magazine"
+    },
+    {
+     "title": "Rockstar Games faces a GTA 6 likeness suit after earlier GTA cases",
+     "url": "https://qz.com/a-timeline-of-gta-likeness-lawsuits",
+     "source": "qz.com"
+    }
+   ]
+  },
+  {
+   "term": "2027 housing interest rate predictions",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Snowless season so far a strange drag on winter fun, winter business",
-     "url": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-no-snow-winter-2026-9.7475918",
-     "source": "CBC"
+     "title": "Home sales could fall next year. That doesn't mean prices will too.",
+     "url": "https://finance.yahoo.com/markets/article/home-sales-could-fall-next-year-that-doesnt-mean-prices-will-too-100000397.html",
+     "source": "Yahoo Finance"
     },
     {
-     "title": "Where's the snow? Toronto on the verge of making winter history",
-     "url": "https://www.theweathernetwork.com/en/news/weather/forecasts/wheres-the-snow-toronto-on-the-verge-of-making-winter-history",
-     "source": "The Weather Network"
+     "title": "How to prevent theft and vandalism for commercial properties",
+     "url": "https://thefranklinnewspost.com/news/nation-world/article_5abed64d-bac7-53fc-bb1b-1e26c206f7d4.html",
+     "source": "The Franklin News Post"
     },
     {
-     "title": "The growing cost of not knowing Canada’s snow water reserves",
-     "url": "https://www.hilltimes.com/2026/12/21/the-growing-cost-of-not-knowing-canadas-snow-water-reserves/531050/",
-     "source": "The Hill Times"
+     "title": "These Metro Areas Are About to Become the Country’s Top Housing Markets Next Year",
+     "url": "https://www.bhg.com/realtorcom-top-markets-12352354",
+     "source": "Better Homes & Gardens"
     }
    ]
   },
   {
-   "term": "classement everton – manchester city",
+   "term": "predators vs lightning",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Avec Donnarumma sur le banc, Manchester City concède un nul logique face à Everton",
-     "url": "https://www.lequipe.fr/Football/Actualites/Avec-donnarumma-sur-le-banc-manchester-city-concede-un-nul-logique-face-a-everton/1753779",
-     "source": "L'Équipe"
+     "title": "Predators at Lightning projected lineups",
+     "url": "https://www.nhl.com/news/nashville-predators-tampa-bay-lightning-game-preview-december-29-2026",
+     "source": "NHL.com"
     },
     {
-     "title": "Suivez Everton - Manchester City en DIRECT, Premier League, saison 2026/2027, 18e journée",
-     "url": "https://www.eurosport.fr/football/premier-league/2026-2027/everton-manchester-city_mtc21883355/live-commentary.shtml",
-     "source": "Eurosport"
+     "title": "Nashville Predators vs Tampa Bay Lightning Prediction, Picks & Odds | 29 Dec 2026",
+     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/nashville-predators-vs-tampa-bay-lightning-prediction-odds-2026-12-29/",
+     "source": "Sportsgambler"
     },
     {
-     "title": "Football: avec City, Iliman Ndiaye retrouve un Everton qui ne s’est pas remis de son départ",
-     "url": "https://www.rfi.fr/fr/afrique-foot/20261229-football-avec-city-iliman-ndiaye-retrouve-un-everton-qui-ne-s-est-pas-remis-de-son-d%C3%A9part",
-     "source": "RFI"
+     "title": "Lightning look to snap four-game losing streak as injury concerns mount",
+     "url": "https://www.tampabay28.com/sports/hockey/lightning/lightning-look-to-snap-four-game-losing-streak-as-injury-concerns-mount",
+     "source": "Tampa Bay 28"
     }
    ]
   },
   {
-   "term": "s&p/tsx composite index",
+   "term": "bulls vs hawks",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "TSX Today: What to Watch for in Stocks on Tuesday, December 29",
-     "url": "https://ca.finance.yahoo.com/news/tsx-today-watch-stocks-tuesday-140000277.html",
-     "source": "Yahoo! Finance Canada"
+     "title": "Chicago Bulls at Atlanta Hawks odds, picks and predictions",
+     "url": "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/28/bulls-at-hawks-odds-picks-and-predictions/93404491007/",
+     "source": "Sportsbook Wire"
     },
     {
-     "title": "S&P/TSX composite index edges slightly higher as U.S. markets lose ground",
-     "url": "https://www.cp24.com/news/money/2026/12/29/sptsx-composite-index-edges-slightly-higher-as-us-markets-lose-ground/",
-     "source": "CP24"
+     "title": "Hawks - Bulls Preview: Injuries, Score Prediction, Odds & Projected Starters For Tuesday's Game",
+     "url": "https://www.si.com/nba/hawks/onsi/hawks-bulls-preview-injuries-score-prediction-odds-projected-starters-for-tuesday-s-game-01mazzmtyfpw",
+     "source": "Sports Illustrated"
     },
     {
-     "title": "Before the Bell: What every Canadian investor needs to know today",
-     "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1632/",
-     "source": "The Globe and Mail"
+     "title": "Where to Watch Bulls vs. Hawks: TV Channel, Live Stream & Start Time (December 29, 2026)",
+     "url": "https://basketball.realgm.com/wiretap/watch-live-stream-bulls-hawks-dec-29",
+     "source": "RealGM"
     }
    ]
   },
   {
-   "term": "premier league standings",
+   "term": "championnat mondial junior hockey 2027",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Pochettino admits he 'didn't want to see' Premier League table amid Man United struggles",
-     "url": "https://www.dazn.com/en-CA/news/soccer/pochettino-premier-league-table-manchester-united/1702k6cddtf1y1hu9h4ujdw81a",
-     "source": "DAZN"
+     "title": "Lettonie vs Tchéquie",
+     "url": "https://www.rds.ca/videos/2026/12/28/lettonie-vs-tchequie/",
+     "source": "RDS"
     },
     {
-     "title": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
-     "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-     "source": "The Guardian"
+     "title": "CMJ : Résumé des matchs du jour 2",
+     "url": "https://www.nhl.com/fr/news/championnat-mondial-junior-resume-jour-2",
+     "source": "NHL.com"
     },
     {
-     "title": "'I didn't want to see it' - Mauricio Pochettino reveals he deliberately avoided looking at the Premier League table during Manchester United's relegation battle and warns 'one victory' changes little ahead of Sunderland clash",
-     "url": "https://ca.sports.yahoo.com/news/didnt-want-see-mauricio-pochettino-181609660.html",
-     "source": "Yahoo Sports"
+     "title": "Championnat mondial junior | La Tchéquie écrase la Norvège lors du premier match",
+     "url": "https://www.lapresse.ca/sports/hockey/2026-12-26/championnat-mondial-junior/la-tchequie-ecrase-la-norvege-lors-du-premier-match.php",
+     "source": "La Presse"
     }
    ]
   },
   {
-   "term": "jack nicklaus",
+   "term": "russie",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Jack Nicklaus had one bugbear with Augusta National despite his Masters success, 'I never liked it'",
-     "url": "https://www.thegolfinggazette.com/throwbacks/jack-nicklaus-had-one-bugbear-with-augusta-national-despite-his-masters-success-i-never-liked-it/",
-     "source": "The Golfing Gazette"
+     "title": "Guerre en Ukraine | Zelensky alerte de nouveau sur une possible « attaque massive » russe",
+     "url": "https://www.lapresse.ca/international/europe/2026-12-29/guerre-en-ukraine/zelensky-alerte-de-nouveau-sur-une-possible-attaque-massive-russe.php",
+     "source": "La Presse"
     },
     {
-     "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
-     "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
-     "source": "CNBC"
+     "title": "Au moins quatre morts dans une attaque russe à Zaporijjia",
+     "url": "https://www.ledevoir.com/monde/europe/1035293/morts-attaque-russe-zaporijjia-echange-prisonniers",
+     "source": "Le Devoir"
     },
     {
-     "title": "Clint Eastwood’s daughter shares last photo she took of her dad: ‘Still a twinkle in his eye’",
-     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/clint-eastwoods-daughter-shares-last-photo-took-dad-still-twinkle-eye-rcna616941",
-     "source": "NBC News"
+     "title": "Ukraine: trois morts dans une frappe russe à Zaporijjia",
+     "url": "https://www.journaldemontreal.com/2026/12/28/ukraine-trois-morts-dans-une-frappe-russe-a-zaporijjia",
+     "source": "Le Journal de Montréal"
     }
    ]
   },
   {
-   "term": "darts",
+   "term": "hurricanes vs penguins",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Projected Lineup: December 29 at Pittsburgh",
+     "url": "https://www.nhl.com/hurricanes/news/projected-lineup-december-29-at-pittsburgh",
+     "source": "NHL.com"
+    },
+    {
+     "title": "Carolina Hurricanes @ Pittsburgh Penguins: Lineups, Game Preview and How to Watch",
+     "url": "https://ca.sports.yahoo.com/news/carolina-hurricanes-pittsburgh-penguins-lineups-180235773.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Hiller on OT-loss to Habs: 'Probably the most competitive we've been in quite some time'",
+     "url": "https://www.tsn.ca/nhl/video/2026/12/27/hiller-on-ot-loss-to-habs-probably-the-most-competitive-weve-been-in-quite-some-time/",
+     "source": "TSN"
+    }
+   ]
+  },
+  {
+   "term": "darts world championship 2027",
    "countries": [
     "Australia"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "PDC World Darts last 16: Greaves v Cross after Joyce knocks out Van Gerwen – live",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Beau Greaves vs Rob Cross - World Darts Championship highlights",
-     "url": "https://www.skysports.com/darts/video/13628478/beau-greaves-vs-rob-cross-world-darts-championship-highlights",
-     "source": "Sky Sports"
-    },
-    {
-     "title": "Beau Greaves: I need 'A-game' to set up dream Luke Littler clash",
-     "url": "https://www.espn.com.au/darts/story/_/id/50907444/beau-greaves-rob-cross-luke-littler-darts",
+     "title": "World Darts Championship LIVE: Updates, scores as Beau Greaves, Luke Littler take to the stage",
+     "url": "https://www.espn.com.au/darts/story/_/id/50910525/world-darts-championship-live-luke-littler-beau-greaves-fourth-round",
      "source": "ESPN"
+    },
+    {
+     "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+     "url": "https://www.pdc.tv/news/2026/december/29/2026-27-paddy-power-world-darts-championship---day-16-latest",
+     "source": "PDC"
+    },
+    {
+     "title": "2027 PDC Darts World Championship fourth round predictions and previews: Picking winners in all 8 matches",
+     "url": "https://www.sportingnews.com/au/darts/news/2027-pdc-darts-world-championship-fourth-round-prediction-preview/8ca68c4a14f54c67af80a8ea",
+     "source": "Sporting News AU"
     }
    ]
   },
@@ -782,9 +898,9 @@
    "traffic": 100,
    "news": [
     {
-     "title": "Ricky Morton Shares Health Update From Hospital: \"It's My Turn To Listen To That Advice\"",
-     "url": "https://www.sescoops.com/article/ricky-morton-shares-health-update-hospital-its-my-turn",
-     "source": "SEScoops"
+     "title": "Pro wrestler Ricky Morton recovering after experiencing dizziness, shortness of breath",
+     "url": "https://www.boston25news.com/news/trending/pro-wrestler-ricky-morton-recovering-after-experiencing-dizziness-shortness-breath/SA24VOXA7RCAZPIU6YHD24XXME/",
+     "source": "Boston 25 News"
     },
     {
      "title": "WWE Hall Of Famer Provides An Update After Hospitalization",
@@ -792,249 +908,105 @@
      "source": "TJR Wrestling"
     },
     {
-     "title": "Ricky Morton Now At Home Resting After Brief Hospitalization",
-     "url": "https://www.fightful.com/uncategorized/ricky-morton-now-at-home-resting-after-brief-hospitalization/",
-     "source": "Fightful"
+     "title": "Ricky Morton Shares Health Update From Hospital: \"It's My Turn To Listen To That Advice\"",
+     "url": "https://www.sescoops.com/article/ricky-morton-shares-health-update-hospital-its-my-turn",
+     "source": "SEScoops"
     }
    ]
   },
   {
-   "term": "gerónimo rulli",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Gianluigi Donnarumma dropped by Enzo Maresca for Man City clash vs. Everton",
-     "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
-     "source": "ESPN"
-    },
-    {
-     "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
-     "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Rulli set for Premier League debut as City make four changes for Toffees",
-     "url": "https://www.mancity.com/news/mens/everton-v-city-team-news-december-29-63934163",
-     "source": "Manchester City FC"
-    }
-   ]
-  },
-  {
-   "term": "birmingham vs cardiff city",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Birmingham City vs Cardiff City: Championship stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cjlyyvqvnylkt",
-     "source": "BBC"
-    },
-    {
-     "title": "Birmingham-Cardiff on Tuesday: Birmingham, fifth, without Leonard",
-     "url": "https://www.tufutbolero.com/en/news/birmingham-cardiff-on-tuesday-birmingham-fifth-without-93804f",
-     "source": "Tu Futbolero"
-    },
-    {
-     "title": "Birmingham 3-4 Cardiff: Jack Moylan scores hat-trick in thrilling Bluebirds win",
-     "url": "https://www.skysports.com/football/news/13621980/birmingham-3-4-cardiff-jack-moylan-scores-hat-trick-in-thrilling-bluebirds-win",
-     "source": "Sky Sports"
-    }
-   ]
-  },
-  {
-   "term": "derby county vs sheffield united",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "SUTV - Derby County",
-     "url": "https://www.sufc.co.uk/news/2026/december/27/sutv-live-derby-county-away/",
-     "source": "Sheffield United FC"
-    },
-    {
-     "title": "Derby vs Sheffield United: Confirmed Lineups & Match Prediction",
-     "url": "https://www.oddschecker.com/insight/football/cng102-20261229-derby-vs-sheffield-united-confirmed-lineups-match-prediction",
-     "source": "Oddschecker"
-    },
-    {
-     "title": "FANS' GUIDE: Sheffield United (H)",
-     "url": "https://www.dcfc.co.uk/news/2026/12/fans-guide-sheffield-united-h",
-     "source": "Derby County"
-    }
-   ]
-  },
-  {
-   "term": "millwall vs portsmouth",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Millwall 4-2 Portsmouth: Lions stun sloppy Pompey with comeback win",
-     "url": "https://www.bbc.com/sport/football/live/c6grr070xyjyt",
-     "source": "BBC"
-    },
-    {
-     "title": "Millwall 4-2 Portsmouth: Jake Cooper and Tairyk Arconte fire Lions to comeback win",
-     "url": "https://www.skysports.com/football/news/13621969/millwall-4-2-portsmouth-jake-cooper-and-tairyk-arconte-fire-lions-to-comeback-win",
-     "source": "Sky Sports"
-    },
-    {
-     "title": "Millwall vs Portsmouth: Confirmed Lineups & Match Prediction",
-     "url": "https://www.oddschecker.com/insight/football/cng102-20261229-millwall-vs-portsmouth-confirmed-lineups-match-prediction",
-     "source": "Oddschecker"
-    }
-   ]
-  },
-  {
-   "term": "swansea vs qpr",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Swansea City 2-2 Queens Park Rangers: Harvey Vale denies Freyr Alexandersson a first home win",
-     "url": "https://www.bbc.com/sport/football/live/cj1ddp1png5wt",
-     "source": "BBC"
-    },
-    {
-     "title": "Swansea vs QPR Lineups, Prediction, Betting Picks & Odds",
-     "url": "https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261229-swansea-vs-qpr-lineups-prediction-betting-picks-odds",
-     "source": "Oddschecker"
-    },
-    {
-     "title": "Read our free digital Queens Park Rangers matchday programme",
-     "url": "https://www.swanseacity.com/news/read-our-free-digital-queens-park-rangers-matchday-programme-5",
-     "source": "Swansea City"
-    }
-   ]
-  },
-  {
-   "term": "west brom vs preston",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "West Brom 0-6 Preston: Lowly North End rip high-flying Albion apart at Hawthorns",
-     "url": "https://www.bbc.com/sport/football/live/cx5yyp0p9vdyt",
-     "source": "BBC"
-    },
-    {
-     "title": "Albion 0-6 Preston North End",
-     "url": "https://www.wba.co.uk/news/albion-0-6-preston-north-end",
-     "source": "West Bromwich Albion"
-    },
-    {
-     "title": "Match Report: West Brom 0-6 PNE",
-     "url": "https://www.pnefc.net/news/2026/december/29/match-report--west-brom-0-6-pne/",
-     "source": "Preston North End FC"
-    }
-   ]
-  },
-  {
-   "term": "nico o'reilly",
+   "term": "darts rankings",
    "countries": [
     "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Man City January Transfer Window Preview: Will Donnarumma be replaced? What does Maresca need?",
-     "url": "https://www.tntsports.co.uk/football/transfers/2026-2027/manchester-city-january-window-new-signings-enzo-maresca-premier-league-charges-erling-haaland-future-gianluigi-donnarumma-mistakes-malo-gusto-target_sto23366962/story.shtml",
-     "source": "TNT Sports"
-    },
-    {
-     "title": "Man City appeal verdict faces delay amid pressure on January deadline",
-     "url": "https://talksport.com/football/4788723/man-city-appeal-verdict-delay-january-deadline/",
-     "source": "talkSPORT"
-    },
-    {
-     "title": "Man City lawyer confirms appeal hearing is over",
-     "url": "https://www.thetimes.com/sport/football/article/its-finished-man-city-lawyer-confirms-appeal-over-km2b2z5rf",
-     "source": "The Times"
-    }
-   ]
-  },
-  {
-   "term": "bobby george",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Bobby George: Darts legend auctions amputated toe for £5,000",
-     "url": "https://www.bbc.co.uk/sport/darts/articles/crp33yqqpx5yo",
-     "source": "BBC"
-    },
-    {
-     "title": "Darts legend Bobby George's amputated TOE that he kept in jar of vodka sells for eye-watering price at auction",
-     "url": "https://www.thesun.co.uk/sport/41539355/darts-bobby-george-amputated-toe-sold-auction/",
+     "title": "Chisnall blames Emmerdale for horror form as he vows to treat darts like a job",
+     "url": "https://www.thesun.co.uk/sport/41543819/dave-chisnall-blames-emmerdale-darts-slump-world-championship/",
      "source": "The Sun"
     },
     {
-     "title": "Bobby George built incredible 18-bed dart-shaped mansion before selling amputated toe",
-     "url": "https://www.mirror.co.uk/sport/bobby-george-amputated-toe-house-37984173",
-     "source": "The Mirror"
+     "title": "World Darts Championship: Luke Littler reaches fourth round after Beau Greaves' historic win and Martin Schindler's nine-darter",
+     "url": "https://www.skysports.com/darts/news/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "Martin Schindler hits first World Darts Championship nine-darter for two years",
+     "url": "https://www.espn.co.uk/darts/story/_/id/50893639/martin-schindler-nine-darter-world-darts-championship",
+     "source": "ESPN"
     }
    ]
   },
   {
-   "term": "january uk border changes ireland",
+   "term": "christian bale",
    "countries": [
     "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "'No basis' for border poll, reiterate UK officials, as Irish plans continue",
-     "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o",
-     "source": "BBC"
+     "title": "Christian Bale’s Sci-Fi Thriller Masterpiece Is Disappearing From Netflix This Week",
+     "url": "https://screenrant.com/christian-bale-the-prestige-leave-netflix-january-2027/",
+     "source": "ScreenRant"
     },
     {
-     "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
-     "source": "The Guardian"
+     "title": "The Prestige Leaves Netflix Before Its 2027 Theater Return",
+     "url": "https://beritajejaring.co.id/en/prestige-netflix-theater-return",
+     "source": "BeritaJejaring.co.id"
     },
     {
-     "title": "Planning for united Ireland to be stepped up, says deputy Irish PM",
-     "url": "https://www.ft.com/content/5b59d993-82f9-491d-b553-8d6a9f703b22?syn-25a6b1a6=1",
-     "source": "Financial Times"
+     "title": "Christopher Nolan's Sci-Fi Masterpiece Is Leaving Netflix Ahead of Historic Theatrical Release",
+     "url": "https://www.cbr.com/christopher-nolan-the-prestige-leaving-netflix-december-2026/",
+     "source": "Comic Book Resources"
     }
    ]
   },
   {
-   "term": "littler vs dekker",
+   "term": "match of the day",
    "countries": [
-    "Norway"
+    "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Norway's warehouse worker earns a clash with Littler",
-     "url": "https://www.flashscore.com/news/darts-pdc-world-championship-norwegian-warehouse-worker-the-sheriff-gearing-up-for-clash-with-luke-littler/AsrGg1Bm/",
-     "source": "Flashscore.com"
+     "title": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
+     "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
+     "source": "Liverpool FC"
     },
     {
-     "title": "Luke Littler’s route to the Paddy Power World Darts Championship final",
-     "url": "https://news.paddypower.com/darts/2026/12/29/luke-littler-route-to-paddy-power-world-darts-championship-final/",
-     "source": "Paddy Power News"
+     "title": "Matchday Guide: Leeds United (H)",
+     "url": "https://www.wearehullcity.co.uk/news/2026/december/28/matchday-guide-leeds-united-h/",
+     "source": "www.wearehullcity.co.uk"
     },
     {
-     "title": "Highlights: Littler wins battle of the showboaters! Beats Scott Williams 4-2",
-     "url": "https://www.skysports.com/watch/video/13627975/highlights-littler-wins-battle-of-the-showboaters-beats-scott-williams-4-2",
-     "source": "Sky Sports"
+     "title": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
+     "url": "https://www.bbc.co.uk/sport/football/live/cw33gzx0yv51t",
+     "source": "BBC"
+    }
+   ]
+  },
+  {
+   "term": "charlize theron",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Charlize Theron’s ‘John Wick’ Replacement Hits Netflix in Very Early 2027",
+     "url": "https://www.imdb.com/news/ni66171203/?ref_=nmnw_art_perm",
+     "source": "IMDb"
+    },
+    {
+     "title": "Charlize Theron's Hard R-Rated John Wick-Like Action Movie Still Deserves A Sequel",
+     "url": "https://screenrant.com/charlize-theron-atomic-blonde-2-deserve-sequel/",
+     "source": "ScreenRant"
+    },
+    {
+     "title": "Charlize Theron’s Blistering Graphic Novel Action Thriller Is Heading to Netflix Very Soon",
+     "url": "https://comicbook.com/movies/news/charlize-therons-blistering-graphic-novel-action-thriller-is-heading-to-netflix-very-soon/",
+     "source": "ComicBook.com"
     }
    ]
   },
@@ -1070,62 +1042,62 @@
      "source": "Ekstra Bladet"
     },
     {
-     "title": "Trænerfyring på vej: Her er den mulige afløser",
-     "url": "https://www.plbold.dk/nyhed/traenerfyring-paa-vej-her-er-den-mulige-afloeser/",
-     "source": "PLBOLD"
+     "title": "Arbeloa meldes på vippen",
+     "url": "https://bold.dk/fodbold/klubber/fulham/nyheder/arbeloa-meldes-pa-vippen",
+     "source": "Bold"
     },
     {
      "title": "Fulham vs Brighton - Gratis odds forslag og eksperttips",
-     "url": "https://www.spilxperten.com/tips/fulham-vs-brighton-26-dec-1600-3/",
+     "url": "https://www.spilxperten.com/tips/fulham-vs-brighton-26-dec-1600-2/",
      "source": "SpilXperten"
     }
    ]
   },
   {
-   "term": "novak djokovic",
+   "term": "wjc 2027",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Djokovic Dominates World No. 1 Zverev And Will Play For $6 Million Prize In Six Kings Slam Final",
-     "url": "https://www.forbes.com/sites/adamzagoria/2026/12/28/djokovic-dominates-world-no-1-zverev-will-play-for-6m-prize-in-six-kings-slam-final/",
-     "source": "Forbes"
+     "title": "On Tap: Day 4 of 2027 World Junior Championship",
+     "url": "https://www.nhl.com/news/topic/world-junior-championship/on-tap-world-junior-championship-news-and-notes-december-29-2026",
+     "source": "NHL.com"
     },
     {
-     "title": "Six Kings Slam 2026 Quarterfinals Scores, Bracket, Results, Highlights, Semis Schedule",
-     "url": "https://bleacherreport.com/articles/25549568-six-kings-slam-2026-quarterfinals-scores-bracket-results-highlights-semis-schedule",
-     "source": "Bleacher Report"
+     "title": "AHL’ers past, present and future hit ice at World Juniors",
+     "url": "https://theahl.com/news/ahl-past-present-future-world-juniors",
+     "source": "The American Hockey League"
     },
     {
-     "title": "Novak Djokovic and Lorenzo Musetti's full head-to-head record ahead of $6 million final in Saudi Arabia",
-     "url": "https://tennishead.net/novak-djokovic-and-lorenzo-musettis-full-head-to-head-record-ahead-of-6-million-final-in-saudi-arabia/",
-     "source": "Tennishead"
+     "title": "Today’s World Juniors Referees and Linespersons – 12/29/26",
+     "url": "https://scoutingtherefs.com/2026/12/56839/todays-world-juniors-referees-and-linespersons-12-29-26/",
+     "source": "Scouting The Refs"
     }
    ]
   },
   {
-   "term": "ctv news ottawa",
+   "term": "quinte news",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Ottawa supermarket works to keep unsold food out of landfills",
-     "url": "https://www.ctvnews.ca/ottawa/article/ottawa-supermarket-works-to-keep-unsold-food-out-of-landfills/",
-     "source": "CTV News"
+     "title": "Two Belleville women charged in separate incidents of assaulting police officers",
+     "url": "https://www.quintenews.com/2026/12/29/two-belleville-women-charged-in-separate-incidents-of-assaulting-police-officers/",
+     "source": "Quinte News"
     },
     {
-     "title": "How an Ottawa supermarket keeps unsold food out of landfills",
-     "url": "https://www.ctvnews.ca/ottawa/video/2026/12/27/how-an-ottawa-supermarket-keeps-unsold-food-out-of-landfills/",
-     "source": "CTV News"
+     "title": "Serious collision closes Highway 7",
+     "url": "https://www.quintenews.com/2026/12/29/serious-collision-closes-highway-7-2/",
+     "source": "Quinte News"
     },
     {
-     "title": "Ottawa supermarket works to keep unsold food out of landfills",
-     "url": "https://www.cp24.com/news/canada/2026/12/27/ottawa-supermarket-works-to-keep-unsold-food-out-of-landfills/",
-     "source": "CP24"
+     "title": "Two People Injured In Serious Collision On Highway 7",
+     "url": "https://www.kawartha411.ca/2026/12/29/two-people-injured-in-serious-collision-on-highway-7/",
+     "source": "Kawartha 411"
     }
    ]
   }
