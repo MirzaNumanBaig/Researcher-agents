@@ -1,9 +1,9 @@
-# Publish report 2026-12-29 01:47 UTC
+# Publish report 2026-12-29 04:42 UTC
 
 Published 0, rejected 2.
 
 ## Published
 
 ## Rejected
-- Amanda Seyfried's Paris premiere sweater has a $19 lookalike: rule 8, outside the posting slots [11, 13, 15, 17, 19] UTC (now 1:00 UTC); retried in the next slot
-- Ryan Reynolds and Jason Momoa's Animal Friends Pulled From Calendar: rule 8, outside the posting slots [11, 13, 15, 17, 19] UTC (now 1:00 UTC); retried in the next slot
+- Amanda Seyfried's Paris premiere sweater has a $19 lookalike: rule 8, outside the posting slots [11, 13, 15, 17, 19] UTC (now 4:00 UTC); retried in the next slot
+- Ryan Reynolds and Jason Momoa's Animal Friends Pulled From Calendar: rule 8, outside the posting slots [11, 13, 15, 17, 19] UTC (now 4:00 UTC); retried in the next slot
