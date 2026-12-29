@@ -5,7 +5,7 @@ seo_title: "Dune: Part Three IMAX Record: US$116m in Ten Days"
 seo_description: "Dune: Part Three IMAX takings hit US$116 million in ten days, a franchise first, but the second weekend fell 51%. See the full numbers."
 focus_keyword: "Dune: Part Three IMAX"
 permalink: "dune-part-three-imax-record"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-29 09:00"
 celebrity: "Dune: Part Three"
@@ -24,6 +24,10 @@ sources:
   - "https://ixbt.games/en/news/2026/12/28/denis-villeneuve-fans-choose-premium-box-office-data-for-dune-part-three-over-its-second-weekend-has-emerged.html"
   - "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
 outlets_n: 13
+wp_id: 6178
+wp_link: "https://moduscarry.com/?p=6178"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**
