@@ -1,5 +1,25 @@
 [
   {
+    "path": "articles/2026-12-31-09-00-robbie-williams.md",
+    "title": "Robbie Williams pays tribute to Denosh Bennett, 'a lioness'",
+    "description": "Robbie Williams has remembered backing singer Denosh Bennett, who died aged 50 on Christmas Day, and the family has lost its dog Mr Showbiz OBE.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-31 09:00",
+    "celebrity": "Robbie Williams",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'Work followed with Missy Elliott, Aaliyah, Jay-Z and Justin Timberlake'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Music"
+    ],
+    "slug": "robbie-williams-denosh-bennett"
+  },
+  {
     "path": "articles/2026-12-31-00-00-joseph-zada.md",
     "title": "Joseph Zada dating rumours: McKenna Grace quits X and Letterboxd",
     "description": "Joseph Zada's name is caught up in fan gossip after McKenna Grace's X and Letterboxd accounts vanished on 30 December. Here is what is confirmed.",
@@ -22,22 +42,14 @@
   {
     "path": "articles/2026-12-31-00-00-michael-j-fox.md",
     "title": "Michael J. Fox: Parkinson's Is 'Not a Big Thing' at Home",
-    "description": "Michael J. Fox tells Esquire how his family handles Parkinson's, and a 2022 idea about a girl as Marty McFly is back in the conversation.",
-    "status": "rewrite",
+    "status": "skipped",
     "wp_status": "publish",
-    "wp_synced": "",
     "batch": "2026-12-31 00:00",
     "celebrity": "Michael J. Fox",
-    "wp_link": "",
-    "wp_id": null,
-    "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'He added, with some humour: \"I don't even think she knows I have Parki'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "skip_reason": "publish gate rule 4: already published as 'Alan Ruck on How Michael J. Fox Went Public With Parkinson's' (WordPress #4159): same focus keyword 'michael j. fox parkinson's'",
     "image": "",
-    "categories": [
-      "Celebrities",
-      "Actors"
-    ],
-    "slug": "michael-j-fox-parkinsons"
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-12-31-00-00-pamela-anderson.md",
@@ -67,16 +79,16 @@
     "path": "articles/2026-12-30-12-00-seth-rogen.md",
     "title": "Seth Rogen's Mum Hits Back at Joyce Carol Oates Over The Invite",
     "description": "Author Joyce Carol Oates called Seth Rogen 'thoroughly unattractive' on X, and his mother Sandy replied. Here is how the spat unfolded.",
-    "status": "approved",
+    "status": "sent",
     "wp_status": "publish",
-    "wp_synced": "",
+    "wp_synced": "publish",
     "batch": "2026-12-30 12:00",
     "celebrity": "Seth Rogen",
-    "wp_link": "",
-    "wp_id": null,
+    "wp_link": "https://moduscarry.com/seth-rogen-joyce-carol-oates/",
+    "wp_id": 6249,
     "skip_reason": "",
     "rewrite_note": "",
-    "image": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-30-12-00-seth-rogen-768x432.webp",
     "categories": [
       "Celebrities",
       "Movies"
