@@ -5,7 +5,7 @@ seo_title: "Pamela Anderson Dylan Birthday: The Rare Photo and Note"
 seo_description: "Pamela Anderson Dylan birthday: she shared a rare baby beach photo and a heartfelt note for his golden 29th on 29 December. Read what she wrote."
 focus_keyword: "Pamela Anderson Dylan birthday"
 permalink: "pamela-anderson-dylan-birthday"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-30 08:00"
 celebrity: "Pamela Anderson"
@@ -23,6 +23,12 @@ outlets_n: 6
 image: "images/2026-12-30-08-00-pamela-anderson.webp"
 image_alt: "Pamela Anderson: Actress Pamela Anderson at the 2026 Berlin International Film Festival"
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson-69699.jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson-69699.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 6245
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-30-08-00-pamela-anderson-768x432.webp"
+wp_id: 6246
+wp_link: "https://moduscarry.com/pamela-anderson-dylan-birthday/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
