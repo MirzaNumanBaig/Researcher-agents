@@ -5,7 +5,7 @@ seo_title: "Culkin O'Hara reunion: the favour he 'owed her one'"
 seo_description: "The Culkin O'Hara reunion explained: Macaulay Culkin on losing touch with Catherine O'Hara, her Walk of Fame speech and his Emmys tribute."
 focus_keyword: "Culkin O'Hara reunion"
 permalink: "culkin-ohara-reunion"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-29 18:00"
 celebrity: "Catherine O'Hara"
@@ -25,6 +25,12 @@ outlets_n: 5
 image: "images/2026-12-29-18-00-catherine-o-hara.webp"
 image_alt: "Catherine O'Hara: Catherine O'Hara, actor in 'The Wild Robot', at the 2024 Toronto International Film Festival"
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg\" rel=\"noopener\">John Sears</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 6196
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-29-18-00-catherine-o-hara-768x432.webp"
+wp_id: 6197
+wp_link: "https://moduscarry.com/culkin-ohara-reunion/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
