@@ -5,7 +5,7 @@ seo_title: "Stallone Rocky Fight Choreography: The 'Ballet' Story"
 seo_description: "Stallone Rocky fight choreography took months, says brother Frank, after the fight co-ordinator quit. Here is what he told Boxing News."
 focus_keyword: "Stallone Rocky fight choreography"
 permalink: "stallone-rocky-fight-choreography"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-29 21:00"
 celebrity: "Sylvester Stallone"
@@ -23,6 +23,12 @@ outlets_n: 4
 image: "images/2026-12-29-21-00-sylvester-stallone.webp"
 image_alt: "Sylvester Stallone: Sylvester Stallone"
 image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/4840620570\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/4840620570\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 6199
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-29-21-00-sylvester-stallone-768x432.webp"
+wp_id: 6200
+wp_link: "https://moduscarry.com/stallone-rocky-fight-choreography/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
