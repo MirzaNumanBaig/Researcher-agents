@@ -35,8 +35,9 @@ image_alt: "Catherine O'Hara: Catherine O'Hara, actor in 'The Wild Robot', at th
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg\" rel=\"noopener\">John Sears</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 updates: 1
 updated_at: 2026-12-30T07:54:57Z
-update_pending: "1"
+update_pending: 0
 embed_checked: 1
+seo_synced: 1
 ---
 
 **Quick summary**
