@@ -1,5 +1,25 @@
 [
   {
+    "path": "articles/2026-12-30-12-00-seth-rogen.md",
+    "title": "Seth Rogen's Mum Hits Back at Joyce Carol Oates Over The Invite",
+    "description": "Author Joyce Carol Oates called Seth Rogen 'thoroughly unattractive' on X, and his mother Sandy replied. Here is how the spat unfolded.",
+    "status": "approved",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-30 12:00",
+    "celebrity": "Seth Rogen",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Movies"
+    ],
+    "slug": "seth-rogen-joyce-carol-oates"
+  },
+  {
     "path": "articles/2026-12-30-08-00-cate-blanchett.md",
     "title": "Cate Blanchett",
     "status": "skipped",
@@ -59,16 +79,16 @@
     "path": "articles/2026-12-30-01-00-james-blunt.md",
     "title": "Clarkson shoots James Blunt albums in pub beer feud",
     "description": "Jeremy Clarkson used copies of James Blunt's Airplane Mode for shooting practice in a clip, the latest twist in a beer feud over Hawkstone lager.",
-    "status": "approved",
+    "status": "sent",
     "wp_status": "publish",
-    "wp_synced": "",
+    "wp_synced": "publish",
     "batch": "2026-12-30 01:00",
     "celebrity": "James Blunt",
-    "wp_link": "",
-    "wp_id": null,
+    "wp_link": "https://moduscarry.com/james-blunt-clarkson-feud/",
+    "wp_id": 6202,
     "skip_reason": "",
     "rewrite_note": "",
-    "image": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-30-01-00-james-blunt-768x432.webp",
     "categories": [
       "Music",
       "Celebrities"
