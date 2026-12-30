@@ -31,6 +31,7 @@ wp_id: 6197
 wp_link: "https://moduscarry.com/culkin-ohara-reunion/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
