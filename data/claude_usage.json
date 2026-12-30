@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T12:08:59+00:00",
-   "batch": "2026-11-27 22:00",
-   "celebrity": "James Blunt",
-   "article": "2026-11-27-22-00-james-blunt.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3959,
-   "cache_read_tokens": 124477,
-   "cache_write_tokens": 29152,
-   "turns": 7,
-   "seconds": 28,
-   "cost_usd": 0.1688
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T12:10:34+00:00",
    "batch": "2026-11-27 22:00",
    "celebrity": "Jim Carrey",
@@ -23999,6 +23983,22 @@
    "turns": 3,
    "seconds": 31,
    "cost_usd": 0.2302
+  },
+  {
+   "date": "2026-12-30",
+   "time": "2026-12-30T07:25:00+00:00",
+   "batch": "2026-12-30 08:00",
+   "celebrity": "Seth Rogen",
+   "article": "2026-12-30-08-00-seth-rogen.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4792,
+   "cache_read_tokens": 74777,
+   "cache_write_tokens": 55562,
+   "turns": 2,
+   "seconds": 31,
+   "cost_usd": 0.282
   }
  ]
 }
