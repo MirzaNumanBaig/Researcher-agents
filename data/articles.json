@@ -1,23 +1,34 @@
 [
   {
-    "path": "articles/2026-12-30-20-00-michael-j-fox.md",
-    "title": "Michael J. Fox: Parkinson's is 'not a big thing' at home",
-    "description": "Michael J. Fox tells Esquire that Parkinson's is rarely a topic in his family home, and explains why going public in 1998 changed everything.",
+    "path": "articles/2026-12-31-00-00-pamela-anderson.md",
+    "title": "Pamela Anderson Marks Son Dylan's 29th Birthday With Beach Throwback",
+    "description": "Pamela Anderson marked son Dylan's 29th birthday on 29 December with a baby beach photo and a note on his marriage and business.",
     "status": "rewrite",
     "wp_status": "publish",
     "wp_synced": "",
-    "batch": "2026-12-30 20:00",
-    "celebrity": "Michael J. Fox",
+    "batch": "2026-12-31 00:00",
+    "celebrity": "Pamela Anderson",
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'His children, he suggested, did not grow up with the diagnosis as the '. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'She went on to say his \"level head, creativity and gentle wisdom are a'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
     "image": "",
     "categories": [
-      "Celebrities",
-      "Actors"
+      "Celebrities"
     ],
-    "slug": "michael-j-fox-parkinsons-family-life"
+    "slug": "pamela-anderson-dylan-birthday"
+  },
+  {
+    "path": "articles/2026-12-30-20-00-michael-j-fox.md",
+    "title": "Michael J. Fox: Parkinson's is 'not a big thing' at home",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-30 20:00",
+    "celebrity": "Michael J. Fox",
+    "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: 'By his telling, it began narrowly. \"We started this foundation strictl'",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-12-30-12-00-seth-rogen.md",
