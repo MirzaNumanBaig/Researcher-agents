@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson James Bond Odds: Now Neck and Neck"
 seo_description: "Robert Pattinson James Bond odds hit 32% on Kalshi, just behind Callum Turner at 34%, after a reported screen test. See who else is in the race."
 focus_keyword: "Robert Pattinson James Bond odds"
 permalink: "robert-pattinson-james-bond-odds"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-13 04:00"
 celebrity: "Robert Pattinson"

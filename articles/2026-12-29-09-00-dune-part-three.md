@@ -25,10 +25,15 @@ sources:
   - "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
 outlets_n: 13
 wp_id: 6178
-wp_link: "https://moduscarry.com/?p=6178"
-wp_synced: pending
+wp_link: "https://moduscarry.com/dune-part-three-imax-record/"
+wp_synced: publish
 seo_synced: 1
 embed_checked: 1
+image: "images/2026-12-29-09-00-dune-part-three.webp"
+image_alt: "Denis Villeneuve: Denis Villeneuve speaking at the 2017 San Diego Comic-Con International in San Diego, California."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\">CC BY-SA 3.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_by_Gage_Skidmore.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 6194
+wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-29-09-00-dune-part-three-768x432.webp"
 ---
 
 **Quick summary**

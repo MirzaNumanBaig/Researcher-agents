@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Bond: Director Won't Discuss Pattinson"
 seo_description: "Denis Villeneuve Bond comments: the director would not discuss reports that Robert Pattinson screen tested for 007, saying he is having a great time."
 focus_keyword: "Denis Villeneuve Bond"
 permalink: "denis-villeneuve-bond-pattinson"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-11 16:00"
 celebrity: "Denis Villeneuve"

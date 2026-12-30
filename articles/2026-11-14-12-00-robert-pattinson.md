@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Bond frontrunner: what is reported"
 seo_description: "Robert Pattinson is reported as the Bond frontrunner after a Puck scoop on his test deal. See what is confirmed, what is not, and what happens next."
 focus_keyword: "Robert Pattinson Bond frontrunner"
 permalink: "robert-pattinson-bond-frontrunner"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-14 12:00"
 celebrity: "Robert Pattinson"

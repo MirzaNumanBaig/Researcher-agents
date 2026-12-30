@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Bond: Why a 'Weird' 007 Divides Fans"
 seo_description: "Robert Pattinson Bond casting has split fans, with Australian critics backing a stranger 007. See what he said about the role in 2010 and 2012."
 focus_keyword: "Robert Pattinson Bond"
 permalink: "robert-pattinson-bond-weird-007"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-17 12:00"
 celebrity: "Robert Pattinson"

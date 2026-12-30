@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Bond Screen Test: Who Is in the Race"
 seo_description: "The Robert Pattinson Bond screen test puts him against Callum Turner and Jack Lowden for 007. See the odds, the shortlist and what is unconfirmed."
 focus_keyword: "Robert Pattinson Bond screen test"
 permalink: "robert-pattinson-bond-screen-test"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-13 10:00"
 celebrity: "Robert Pattinson"

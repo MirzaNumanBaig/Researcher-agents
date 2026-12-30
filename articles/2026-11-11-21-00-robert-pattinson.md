@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson James Bond Screen Test Reports Explained"
 seo_description: "Robert Pattinson is reportedly among the actors screen-tested for James Bond, and The Drama is trending on Prime Video. Here is what is confirmed."
 focus_keyword: "Robert Pattinson James Bond"
 permalink: "robert-pattinson-james-bond-drama"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-11 21:00"
 celebrity: "Robert Pattinson"

@@ -5,7 +5,7 @@ seo_title: "Denis Villeneuve Bond: Why He Chose Robert Pattinson"
 seo_description: "Denis Villeneuve Bond update: the director explains why Robert Pattinson is the new 007 in Bond 26, who missed out and when filming starts."
 focus_keyword: "Denis Villeneuve Bond"
 permalink: "denis-villeneuve-bond-robert-pattinson-007"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-17 04:00"
 celebrity: "Denis Villeneuve"

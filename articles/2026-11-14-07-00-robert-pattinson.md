@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Bond deal: three films, bigger fee"
 seo_description: "The Robert Pattinson Bond deal is reportedly three films and a bigger fee, against four for rivals. Here is what the report says and what is unconfirmed."
 focus_keyword: "Robert Pattinson Bond deal"
 permalink: "robert-pattinson-bond-deal"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-14 07:00"
 celebrity: "Robert Pattinson"

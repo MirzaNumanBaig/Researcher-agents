@@ -1,9 +1,10 @@
-# Publish report 2026-12-30 04:51 UTC
+# Publish report 2026-12-30 07:25 UTC
 
-Published 0, rejected 2.
+Published 1, rejected 2.
 
 ## Published
+- Macaulay Culkin Says He 'Owed' Catherine O'Hara a Tribute (WordPress #6197)
 
 ## Rejected
-- Macaulay Culkin Says He 'Owed' Catherine O'Hara a Tribute: rule 8, outside the posting slots [11, 13, 15, 17, 19] UTC (now 4:00 UTC); retried in the next slot
-- Stallone spent months choreographing the Rocky fight, says brother: rule 8, outside the posting slots [11, 13, 15, 17, 19] UTC (now 4:00 UTC); retried in the next slot
+- Stallone spent months choreographing the Rocky fight, says brother: rule 8, the 7:00 UTC slot already has its post; retried in the next slot
+- Seth Rogen's Mum Fires Back; Joyce Carol Oates Walks It Back: rule 6, a figure or quote has no source link in its paragraph: '- Rogen's mother, Sandy, replied: "You are not a nice person!"'

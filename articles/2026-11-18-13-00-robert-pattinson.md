@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Bond Casting: How Amazon Chose 007"
 seo_description: "Jeff Bezos explains the Robert Pattinson Bond casting: five finalists, three scenes each, full costume, and a Friday decision. Here is what he said."
 focus_keyword: "Robert Pattinson Bond casting"
 permalink: "robert-pattinson-bond-casting-bezos-screen-tests"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-18 13:00"
 celebrity: "Robert Pattinson"

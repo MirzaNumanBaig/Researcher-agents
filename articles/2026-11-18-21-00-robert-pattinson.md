@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Bond Reaction: Fans Split, Bezos Explains"
 seo_description: "Robert Pattinson Bond reaction is mixed: Guardian readers split, Elizabeth Debicki cheers, and Jeff Bezos explains the screen tests."
 focus_keyword: "Robert Pattinson Bond reaction"
 permalink: "robert-pattinson-bond-reaction"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-18 21:00"
 celebrity: "Robert Pattinson"
