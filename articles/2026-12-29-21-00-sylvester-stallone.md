@@ -29,6 +29,7 @@ wp_id: 6200
 wp_link: "https://moduscarry.com/stallone-rocky-fight-choreography/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
