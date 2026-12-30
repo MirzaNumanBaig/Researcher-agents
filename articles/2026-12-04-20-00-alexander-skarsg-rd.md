@@ -5,7 +5,7 @@ seo_title: "Alexander Skarsgård Wicker Suit: Bugs Moved In, Makeup Team Says"
 seo_description: "The Alexander Skarsgård Wicker suit took 18 months to build and looked so real bugs nested in it, the film's makeup team told TheWrap. Here is how it was made."
 focus_keyword: "Alexander Skarsgård Wicker suit"
 permalink: "alexander-skarsgard-wicker-suit"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-04 20:00"
 celebrity: "Alexander Skarsgård"

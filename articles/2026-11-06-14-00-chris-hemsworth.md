@@ -5,7 +5,7 @@ seo_title: "Chris Hemsworth Korea Visit: Avengers: Doomsday Dec. 7"
 seo_description: "Chris Hemsworth Korea visit confirmed: Thor star joins Chris Evans and Kevin Feige on Dec. 7 for Avengers: Doomsday events. Here are the details."
 focus_keyword: "Chris Hemsworth Korea visit"
 permalink: "chris-hemsworth-korea-visit"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-06 14:00"
 celebrity: "Chris Hemsworth"

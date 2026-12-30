@@ -5,7 +5,7 @@ seo_title: "Alexander Skarsgård Wicker Suit: 18 Months of Work"
 seo_description: "The Alexander Skarsgård Wicker suit took Wētā Workshop 18 months to develop. See how the 3D-printed basket prosthetic worked on set."
 focus_keyword: "Alexander Skarsgård Wicker suit"
 permalink: "alexander-skarsgard-wicker-suit"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-06 06:00"
 celebrity: "Alexander Skarsgård"

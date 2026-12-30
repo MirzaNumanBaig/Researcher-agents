@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson The Take Teaser: Netflix Heist Film"
 seo_description: "Netflix has shared the official Robert Pattinson The Take teaser. See the heist plot, the full cast and when the film arrives in January 2027."
 focus_keyword: "Robert Pattinson The Take"
 permalink: "robert-pattinson-the-take-teaser"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-03 03:00"
 celebrity: "Robert Pattinson"

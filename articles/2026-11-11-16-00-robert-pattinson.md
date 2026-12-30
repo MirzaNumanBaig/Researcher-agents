@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson James Bond Screen Test: What We Know"
 seo_description: "Robert Pattinson reportedly screen tested for James Bond. See who else is in the running, what Amazon MGM has said and what happens next."
 focus_keyword: "Robert Pattinson James Bond"
 permalink: "robert-pattinson-james-bond"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-11 16:00"
 celebrity: "Robert Pattinson"

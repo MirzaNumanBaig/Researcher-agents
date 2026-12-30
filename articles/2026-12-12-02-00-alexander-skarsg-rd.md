@@ -5,7 +5,7 @@ seo_title: "Alexander Skarsgård Wicker Makeup: The 90-Minute Build"
 seo_description: "Alexander Skarsgård Wicker makeup took 18 months of R&D with Wētā Workshop and a 90-minute daily application. See how the basket hottie was made."
 focus_keyword: "Alexander Skarsgård Wicker makeup"
 permalink: "alexander-skarsgard-wicker-makeup"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-12-12 02:00"
 celebrity: "Alexander Skarsgård"

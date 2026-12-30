@@ -5,7 +5,7 @@ seo_title: "Elizabeth Debicki Karen Crosby: Cliff Booth Review"
 seo_description: "Elizabeth Debicki Karen Crosby gets the best notices in a Fort Worth Report review of David Fincher's Cliff Booth sequel. Here is what it says."
 focus_keyword: "Elizabeth Debicki Karen Crosby"
 permalink: "elizabeth-debicki-karen-crosby"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-30 12:00"
 celebrity: "Elizabeth Debicki"

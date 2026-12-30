@@ -5,7 +5,7 @@ seo_title: "Alexander Skarsgård Wicker: Costume Took 2 Hours a Day"
 seo_description: "Alexander Skarsgård Wicker costume details: a 50-piece suit built over 18 months, and the film is now on digital. Here is what we know."
 focus_keyword: "Alexander Skarsgård Wicker"
 permalink: "alexander-skarsgard-wicker"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-27 06:00"
 celebrity: "Alexander Skarsgård"

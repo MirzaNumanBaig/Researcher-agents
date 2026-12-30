@@ -5,7 +5,7 @@ seo_title: "Robert Pattinson Bond Screen Test: Cost and Calendar"
 seo_description: "The Robert Pattinson Bond screen test cost Amazon up to US$500,000, Variety reports. See how it won him 007 and what he films next."
 focus_keyword: "Robert Pattinson Bond screen test"
 permalink: "robert-pattinson-bond-screen-test"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-21 11:00"
 celebrity: "Robert Pattinson"

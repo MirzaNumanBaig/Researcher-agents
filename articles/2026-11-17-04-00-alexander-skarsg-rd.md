@@ -5,7 +5,7 @@ seo_title: "Alexander Skarsgård Wicker: Why Playing Good Was Scary"
 seo_description: "Alexander Skarsgård explains why his gentle husband in Wicker scared him, from the glued-on reed mask to working beside Olivia Colman."
 focus_keyword: "Alexander Skarsgård Wicker"
 permalink: "alexander-skarsgard-wicker-sweet-role"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-17 04:00"
 celebrity: "Alexander Skarsgård"

@@ -5,7 +5,7 @@ seo_title: "Alexander Skarsgård Wicker Sequel Corduroy Joke Explained"
 seo_description: "Alexander Skarsgård jokes that a Wicker sequel called Corduroy is being pitched around Hollywood. Here is what he said and how critics rate the film."
 focus_keyword: "Alexander Skarsgård Wicker sequel"
 permalink: "alexander-skarsgard-wicker-sequel"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-12 05:00"
 celebrity: "Alexander Skarsgård"

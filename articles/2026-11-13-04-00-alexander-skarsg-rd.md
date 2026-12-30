@@ -5,7 +5,7 @@ seo_title: "Alexander Skarsgård Wicker Makeup: How the Look Was Built"
 seo_description: "Alexander Skarsgård's Wicker makeup used about 50 body pieces and took 90 minutes a day to apply. Here is how it was made, and True Blood's Hulu exit."
 focus_keyword: "Alexander Skarsgård Wicker makeup"
 permalink: "alexander-skarsgard-wicker-makeup"
-status: sent
+status: removed
 wp_status: publish
 batch: "2026-11-13 04:00"
 celebrity: "Alexander Skarsgård"
