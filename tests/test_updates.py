@@ -128,6 +128,23 @@ class FollowupTests(unittest.TestCase):
         self.assertEqual(upd["batch"], "2026-12-06 07:00")
         self.assertEqual([s["url"] for s in briefs["articles/2026-12-06-10-00-zed-star.md"]["stories"]], ["https://d.test/4"])
 
+    def test_same_event_in_other_words_updates_the_post_whose_headline_was_rewritten(self):
+        # Dec 27: #5862 went live as "...The Rock's Blunt Moment Goes Viral"; the same clip told as "Dwayne Johnson uses racial slur" became #5870
+        self.TITLE = "Zed Star clip goes viral"
+        live = live_article("2026-12-06 07:00", 2).replace('title: "Live"', f'title: "{self.TITLE}"')
+        with tempfile.TemporaryDirectory() as tmp:
+            # one batch back: the live post's batch has left the search window, as #5862's had by the midnight slot
+            root = workspace(tmp, {**self.CFG, "article_batches_back": 1}, {
+                "2026-12-06-07-00/zed-star.json": {"batch": "2026-12-06 07:00", "celebrity": "Zed Star",
+                                                   "stories": [self.st("Zed Star surprises Kay Lee with on-air slur", "https://a.test/1", "https://f.test/9")]},
+                "2026-12-06-10-00/zed-star.json": {"batch": "2026-12-06 10:00", "celebrity": "Zed Star",
+                                                   "stories": [self.st("On-air slur by Zed Star surprises Kay Lee", "https://b.test/2", "https://c.test/3")]}},
+                {"2026-12-06-07-00-zed-star.md": live})
+            (root / "data" / "published.json").write_text(json.dumps({"posts": [{"slug": "zed-star-clip", "title": self.TITLE, "entity": "Zed Star",
+                "sources": ["https://a.test/1"], "wp_id": 77, "time": "2026-12-06T07:00:00Z"}]}))
+            q = queue(root)
+        self.assertEqual([(x["article"], x["update"]) for x in q], [("articles/2026-12-06-07-00-zed-star.md", "1")])
+
     def test_after_24_hours_it_is_not_an_update(self):
         q, _ = self.run_case(new_batch="2026-12-07 10:00")
         self.assertEqual([x["update"] for x in q], [""])  # the sequel story is covered by the post: dropped, the Netflix story is new
