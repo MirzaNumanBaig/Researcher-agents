@@ -351,9 +351,12 @@ class Gate:
         return ""
 
     def count_today(self):
-        day = self.now.strftime("%Y-%m-%dT00:00:00")
-        _, headers = self.site.get(f"posts?after={day}&status={self.site.statuses()}&per_page=1&_fields=id")
-        site_n = int(next((v for k, v in headers.items() if k.lower() == "x-wp-total"), 0))
+        # WordPress reads `after` in the site's own time zone (Asia/Karachi, UTC+5), so "after 00:00" also took in the previous
+        # evening's midnight-PKT post and filled the 5-a-day cap one slot early (Dec 26). Ask a day wider, then count by date_gmt (UTC).
+        day = self.now.strftime("%Y-%m-%d")
+        wide = (self.now - timedelta(days=1)).strftime("%Y-%m-%dT00:00:00")
+        res, _ = self.site.get(f"posts?after={wide}&status={self.site.statuses()}&per_page=100&_fields=id,date_gmt")
+        site_n = sum(1 for p in res or [] if str(p.get("date_gmt") or "").startswith(day))
         log_n = sum(1 for p in self.log if str(p.get("time", "")).startswith(self.now.strftime("%Y-%m-%d")) and p.get("slug"))
         return max(site_n, log_n)
 

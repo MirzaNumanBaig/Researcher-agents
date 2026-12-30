@@ -26,6 +26,7 @@ WIKIDATA = os.environ.get("WIKIDATA_API_URL", "https://www.wikidata.org/w/api.ph
 UA = {"User-Agent": "Researcher-agents/1.0 (news site photo credits; https://github.com/MirzaNumanBaig/Researcher-agents)"}
 PAUSE = float(os.environ.get("COMMONS_PAUSE", "1.5"))
 IMG_PAUSE = float(os.environ.get("COMMONS_IMG_PAUSE", "0.6"))  # between picture downloads  # seconds between requests: Wikimedia asks automated clients to be gentle
+YEAR_HUBS = 1  # year folders ("Name by year") are read; people marked no_free_photo before this are searched again
 VERSION = 3  # bump to make character_sheet.py search everyone again with a better method
 KEEP, MIN_WIDTH, MIN_HEIGHT, THUMB_WIDTH = 20, 1200, 700, 1920
 FACE_MIN, FACE_SECOND, CHECK, CHECK_WIDTH = 0.12, 0.45, 24, 500  # 500 is one of Wikimedia's fixed thumbnail sizes (other widths return HTTP 400)  # face >= 12% of width; 2nd face < 45% of the biggest's area; how many candidates to look at
@@ -249,6 +250,11 @@ def sub_categories(cat, name, limit=8):
     titles = [m["title"].split(":", 1)[1] for m in d.get("query", {}).get("categorymembers", [])]
     last = name.split()[-1].lower()
     mine = [t for t in titles if last in t.lower()]
+    # "Name by year" holds no files itself, only "Name in 2024", "Name in 2025"...: read one level further (Sydney Sweeney, Dec 2026)
+    for hub in [t for t in mine if re.search(r"\bby (year|event)\b", t, re.I)]:
+        dd = api(COMMONS, action="query", list="categorymembers", cmtitle="Category:" + hub, cmtype="subcat", cmlimit=200)
+        mine += [m["title"].split(":", 1)[1] for m in dd.get("query", {}).get("categorymembers", []) if last in m["title"].lower()]
+    mine = [t for t in dict.fromkeys(mine) if not re.search(r"\bby (year|event)\b", t, re.I)]
 
     def year(t):
         m = re.search(r"(20\d{2}|19\d{2})", t)

@@ -45,6 +45,12 @@
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYTY2VnFmdkRvWkdBanlEM2hYbnpHWnFIU1dXNjc2VUFIUTVkaXhRQjdnX0ctNHdfeEJuNDNoOGtId1czQ1Rza3NpLUc0dlBGOHhnSzVxdTZieldvMkNfWnRTM2ZUelBZLUNJcDNlVGJOeTNFaUo0cnBqeGlUZzc2Zkt1NXU0bDR1ZFZOeUFnVVFQYmFILW05ekRqYw?oc=5",
           "article_url": "",
           "image": ""
+        },
+        {
+          "source": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNVZPSlpSN3JPTFRsdWlIcU4zYmMxSWF0Z1JuR1JqSTBSNzktYWo1cFBCckFDLUZ5OXJQU2UwTGw5TEVqOVl3NS1xM0wxV2RrVXd4VXB6QjRLWjFJTlQ5QmgyRmJDOHpYZzJuXzlkVW1nNFR1dVRfSTNLcWdKcVBORzVwT0x1eFdHSk1DTVcxSjhON1RTVDJ0Yzk1YjJHS0hiM0xr?oc=5",
+          "article_url": "",
+          "image": ""
         }
       ],
       "image": "",
@@ -104,5 +110,31 @@
       "image": "https://s.yimg.com/lo/mysterio/api/441d651bafa2255219ee466345578512526de80cb07ca64bcf43e200ec2fecde/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fok_magazine_ca_677%2F519a7181c3a57cf50a3b3ff1442a5a46.jpg",
       "image_source": "https://ca.style.yahoo.com/katy-perry-cozies-boyfriend-justin-121629036.html"
     }
-  ]
+  ],
+  "google_trends": {
+    "searches": [
+      "katy perry justin trudeau"
+    ],
+    "countries": [
+      "Canada"
+    ],
+    "approx_searches": 1000,
+    "headlines": [
+      {
+        "title": "Katy Perry ‘Feeling Very Happy About Life’ as She Spends Christmas Week with Justin Trudeau: Source (Exclusive)",
+        "url": "https://people.com/katy-perry-very-happy-spends-christmas-justin-trudeau-source-exclusive-12423974",
+        "source": "People.com"
+      },
+      {
+        "title": "Exclusive | Katy Perry and Justin Trudeau eye big next step in romance: source",
+        "url": "https://pagesix.com/2026/12/28/celebrity-news/katy-perry-and-justin-trudeau-eye-big-next-step-in-romance-source/",
+        "source": "Page Six"
+      },
+      {
+        "title": "Katy Perry and Justin Trudeau Look So in Love While Celebrating Christmas Together in Matching Flannel Pajamas",
+        "url": "https://www.instyle.com/katy-perry-justin-trudeau-christmas-2026-photos-12426921",
+        "source": "InStyle"
+      }
+    ]
+  }
 }
