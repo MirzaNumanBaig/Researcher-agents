@@ -45,5 +45,31 @@
         "wikipedia": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
       }
     }
-  ]
+  ],
+  "google_trends": {
+    "searches": [
+      "joseph zada"
+    ],
+    "countries": [
+      "UK"
+    ],
+    "approx_searches": 100,
+    "headlines": [
+      {
+        "title": "Joseph Zada: Where You’ve Seen the New Haymitch Before",
+        "url": "https://adigitalboom.com/culture/joseph-zada/",
+        "source": "Digital Boom"
+      },
+      {
+        "title": "Mckenna Grace Found a Friend in Her ‘Hunger Games’ Co-Star",
+        "url": "https://www.imdb.com/news/ni66170194/?ref_=nmnw_art_perm",
+        "source": "IMDb"
+      },
+      {
+        "title": "Mckenna Grace and Joseph Zada Form Friendship on Hunger Games Set",
+        "url": "https://beritajejaring.co.id/en/grace-zada-hunger-games-friendship",
+        "source": "BeritaJejaring.co.id"
+      }
+    ]
+  }
 }
