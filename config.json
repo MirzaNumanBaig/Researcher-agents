@@ -447,16 +447,17 @@
     "max_per_article": 0
   },
   "max_articles_per_run": 50,
-  "max_new_per_run": 2,
-  "spare_articles": 1,
+  "max_new_per_run": 3,
+  "spare_articles": 2,
   "gate": {
-    "daily_cap": 5,
+    "daily_cap": 6,
     "slots_utc": [
+      3,
+      7,
       11,
-      13,
       15,
-      17,
-      19
+      19,
+      23
     ],
     "min_gap_items": 2,
     "fact_links": true,
