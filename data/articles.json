@@ -1,22 +1,35 @@
 [
   {
-    "path": "articles/2026-12-31-00-00-pamela-anderson.md",
-    "title": "Pamela Anderson Marks Son Dylan's 29th Birthday With Beach Throwback",
-    "description": "Pamela Anderson marked son Dylan's 29th birthday on 29 December with a baby beach photo and a note on his marriage and business.",
-    "status": "rewrite",
+    "path": "articles/2026-12-31-00-00-joseph-zada.md",
+    "title": "Joseph Zada dating rumours: McKenna Grace quits X and Letterboxd",
+    "description": "Joseph Zada's name is caught up in fan gossip after McKenna Grace's X and Letterboxd accounts vanished on 30 December. Here is what is confirmed.",
+    "status": "approved",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2026-12-31 00:00",
-    "celebrity": "Pamela Anderson",
+    "celebrity": "Joseph Zada",
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'She went on to say his \"level head, creativity and gentle wisdom are a'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "rewrite_note": "",
     "image": "",
     "categories": [
-      "Celebrities"
+      "Celebrities",
+      "Movies"
     ],
-    "slug": "pamela-anderson-dylan-birthday"
+    "slug": "joseph-zada-dating-rumours"
+  },
+  {
+    "path": "articles/2026-12-31-00-00-pamela-anderson.md",
+    "title": "Pamela Anderson Marks Son Dylan's 29th Birthday With Beach Throwback",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-31 00:00",
+    "celebrity": "Pamela Anderson",
+    "skip_reason": "publish gate rule 1: same batch as 'Pamela Anderson Marks Son Dylan's 29th Birthday With Rare Photo': slugs differ only by a numeric ending",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-12-30-20-00-michael-j-fox.md",
@@ -66,16 +79,16 @@
     "path": "articles/2026-12-30-08-00-pamela-anderson.md",
     "title": "Pamela Anderson Marks Son Dylan's 29th Birthday With Rare Photo",
     "description": "Pamela Anderson shared a baby beach photo and a heartfelt note for son Dylan's golden 29th birthday, a year that included his July wedding.",
-    "status": "approved",
+    "status": "sent",
     "wp_status": "publish",
-    "wp_synced": "",
+    "wp_synced": "publish",
     "batch": "2026-12-30 08:00",
     "celebrity": "Pamela Anderson",
-    "wp_link": "",
-    "wp_id": null,
+    "wp_link": "https://moduscarry.com/pamela-anderson-dylan-birthday/",
+    "wp_id": 6246,
     "skip_reason": "",
     "rewrite_note": "",
-    "image": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-30-08-00-pamela-anderson-768x432.webp",
     "categories": [
       "Celebrities",
       "Actors"
