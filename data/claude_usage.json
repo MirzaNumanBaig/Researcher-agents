@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T12:34:07+00:00",
-   "batch": "2026-11-27 22:00",
-   "celebrity": "Ryan Reynolds",
-   "article": "2026-11-27-22-00-ryan-reynolds.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 18,
-   "output_tokens": 6420,
-   "cache_read_tokens": 432957,
-   "cache_write_tokens": 43528,
-   "turns": 15,
-   "seconds": 42,
-   "cost_usd": 0.2818
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T12:36:25+00:00",
    "batch": "2026-11-27 22:00",
    "celebrity": "The Hunger Games: Sunrise on the Reaping",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 33,
    "cost_usd": 0.1626
+  },
+  {
+   "date": "2026-12-30",
+   "time": "2026-12-30T19:56:15+00:00",
+   "batch": "2026-12-30 08:00",
+   "celebrity": "Pamela Anderson",
+   "article": "2026-12-30-08-00-pamela-anderson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 4791,
+   "cache_read_tokens": 109948,
+   "cache_write_tokens": 38805,
+   "turns": 3,
+   "seconds": 28,
+   "cost_usd": 0.2171
   }
  ]
 }
