@@ -29,6 +29,7 @@ wp_id: 6246
 wp_link: "https://moduscarry.com/pamela-anderson-dylan-birthday/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
