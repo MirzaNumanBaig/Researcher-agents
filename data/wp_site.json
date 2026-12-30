@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1823,
+      "count": 1812,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -45,7 +45,7 @@
     {
       "id": 29,
       "name": "Movies",
-      "count": 1088,
+      "count": 1078,
       "link": "https://moduscarry.com/category/movies/"
     },
     {
@@ -107,19 +107,19 @@
     {
       "id": 383,
       "name": "Robert Pattinson",
-      "count": 158,
+      "count": 148,
       "link": "https://moduscarry.com/tag/robert-pattinson/"
     },
     {
       "id": 108,
       "name": "James Bond",
-      "count": 148,
+      "count": 138,
       "link": "https://moduscarry.com/tag/james-bond/"
     },
     {
       "id": 111,
       "name": "Denis Villeneuve",
-      "count": 125,
+      "count": 116,
       "link": "https://moduscarry.com/tag/denis-villeneuve/"
     },
     {
@@ -339,12 +339,6 @@
       "link": "https://moduscarry.com/tag/inde-navarrette/"
     },
     {
-      "id": 109,
-      "name": "Callum Turner",
-      "count": 45,
-      "link": "https://moduscarry.com/tag/callum-turner/"
-    },
-    {
       "id": 191,
       "name": "Pamela Anderson",
       "count": 45,
@@ -381,22 +375,28 @@
       "link": "https://moduscarry.com/tag/kai-widdrington/"
     },
     {
-      "id": 107,
-      "name": "Jacob Elordi",
-      "count": 40,
-      "link": "https://moduscarry.com/tag/jacob-elordi/"
-    },
-    {
       "id": 453,
       "name": "Bob Dylan",
       "count": 40,
       "link": "https://moduscarry.com/tag/bob-dylan/"
     },
     {
+      "id": 109,
+      "name": "Callum Turner",
+      "count": 39,
+      "link": "https://moduscarry.com/tag/callum-turner/"
+    },
+    {
       "id": 452,
       "name": "Keira Knightley",
       "count": 39,
       "link": "https://moduscarry.com/tag/keira-knightley/"
+    },
+    {
+      "id": 107,
+      "name": "Jacob Elordi",
+      "count": 38,
+      "link": "https://moduscarry.com/tag/jacob-elordi/"
     },
     {
       "id": 297,
@@ -453,16 +453,16 @@
       "link": "https://moduscarry.com/tag/ben-whishaw/"
     },
     {
-      "id": 466,
-      "name": "Druski",
-      "count": 28,
-      "link": "https://moduscarry.com/tag/druski/"
-    },
-    {
       "id": 182,
       "name": "Martin Short",
       "count": 27,
       "link": "https://moduscarry.com/tag/martin-short/"
+    },
+    {
+      "id": 466,
+      "name": "Druski",
+      "count": 27,
+      "link": "https://moduscarry.com/tag/druski/"
     },
     {
       "id": 472,
@@ -782,18 +782,6 @@
       "tags": [
         140,
         274
-      ]
-    },
-    {
-      "title": "Dwayne Johnson and Druski: Christmas Special Clip Draws Debate",
-      "link": "https://moduscarry.com/dwayne-johnson-druski/",
-      "categories": [
-        31
-      ],
-      "tags": [
-        466,
-        1119,
-        1120
       ]
     },
     {
@@ -1948,6 +1936,19 @@
         73,
         196,
         201
+      ]
+    },
+    {
+      "title": "Robert Pattinson Batman pick draws Chalamet’s ‘ego’ jab",
+      "link": "https://moduscarry.com/robert-pattinson-batman-chalamet-ego/",
+      "categories": [
+        1103,
+        29
+      ],
+      "tags": [
+        331,
+        73,
+        383
       ]
     }
   ]
