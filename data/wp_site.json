@@ -3,7 +3,7 @@
     {
       "id": 1103,
       "name": "Actors",
-      "count": 41,
+      "count": 42,
       "link": "https://moduscarry.com/category/celebrity-profiles/actors/"
     },
     {
@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1793,
+      "count": 1794,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -321,6 +321,12 @@
       "link": "https://moduscarry.com/tag/strictly-come-dancing/"
     },
     {
+      "id": 191,
+      "name": "Pamela Anderson",
+      "count": 46,
+      "link": "https://moduscarry.com/tag/pamela-anderson/"
+    },
+    {
       "id": 507,
       "name": "Tom Hardy",
       "count": 46,
@@ -337,12 +343,6 @@
       "name": "Delta Goodrem",
       "count": 45,
       "link": "https://moduscarry.com/tag/delta-goodrem/"
-    },
-    {
-      "id": 191,
-      "name": "Pamela Anderson",
-      "count": 45,
-      "link": "https://moduscarry.com/tag/pamela-anderson/"
     },
     {
       "id": 486,
@@ -694,6 +694,17 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Pamela Anderson Marks Son Dylan’s 29th Birthday With Rare Photo",
+      "link": "https://moduscarry.com/pamela-anderson-dylan-birthday/",
+      "categories": [
+        1103,
+        31
+      ],
+      "tags": [
+        191
+      ]
+    },
     {
       "title": "Clarkson shoots James Blunt albums in pub beer feud",
       "link": "https://moduscarry.com/james-blunt-clarkson-feud/",
@@ -1937,20 +1948,6 @@
         486,
         431,
         487
-      ]
-    },
-    {
-      "title": "Johnny Depp Netflix docuseries: Allen Hughes says ‘nothing was off limits’",
-      "link": "https://moduscarry.com/johnny-depp-netflix-docuseries/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        39,
-        479,
-        478,
-        70
       ]
     }
   ]
