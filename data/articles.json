@@ -1,5 +1,25 @@
 [
   {
+    "path": "articles/2026-12-30-08-00-seth-rogen.md",
+    "title": "Seth Rogen's Mum Fires Back; Joyce Carol Oates Walks It Back",
+    "description": "Joyce Carol Oates called Seth Rogen 'thoroughly unattractive' in The Invite. His mother replied, and Oates has now said he is very attractive in private life.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-30 08:00",
+    "celebrity": "Seth Rogen",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: '- Rogen's mother, Sandy, replied: \"You are not a nice person!\"'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Movies"
+    ],
+    "slug": "seth-rogen-joyce-carol-oates"
+  },
+  {
     "path": "articles/2026-12-29-21-00-sylvester-stallone.md",
     "title": "Stallone spent months choreographing the Rocky fight, says brother",
     "description": "Frank Stallone says Sylvester Stallone took over the Rocky ring fight himself after the fight co-ordinator quit, rehearsing for months with Carl Weathers.",
@@ -23,16 +43,16 @@
     "path": "articles/2026-12-29-18-00-catherine-o-hara.md",
     "title": "Macaulay Culkin Says He 'Owed' Catherine O'Hara a Tribute",
     "description": "Macaulay Culkin explains how he lost touch with Catherine O'Hara, how a Walk of Fame speech reunited them, and why he felt he owed her one.",
-    "status": "approved",
+    "status": "sent",
     "wp_status": "publish",
-    "wp_synced": "",
+    "wp_synced": "publish",
     "batch": "2026-12-29 18:00",
     "celebrity": "Catherine O'Hara",
-    "wp_link": "",
-    "wp_id": null,
+    "wp_link": "https://moduscarry.com/culkin-ohara-reunion/",
+    "wp_id": 6197,
     "skip_reason": "",
     "rewrite_note": "",
-    "image": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-29-18-00-catherine-o-hara-768x432.webp",
     "categories": [
       "Celebrities",
       "Actors"
@@ -65,14 +85,14 @@
     "description": "Dune: Part Three has taken US$116 million on IMAX screens in ten days, the fastest in the franchise, even as its second weekend fell 51%.",
     "status": "sent",
     "wp_status": "publish",
-    "wp_synced": "pending",
+    "wp_synced": "publish",
     "batch": "2026-12-29 09:00",
     "celebrity": "Dune: Part Three",
-    "wp_link": "https://moduscarry.com/?p=6178",
+    "wp_link": "https://moduscarry.com/dune-part-three-imax-record/",
     "wp_id": 6178,
     "skip_reason": "",
     "rewrite_note": "",
-    "image": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-29-09-00-dune-part-three-768x432.webp",
     "categories": [
       "Movies",
       "News"
@@ -286,21 +306,16 @@
   {
     "path": "articles/2026-12-27-15-00-druski.md",
     "title": "Dwayne Johnson and Druski: Christmas Special Clip Draws Debate",
-    "description": "Dwayne Johnson used the N-word on camera in Druski's Christmas Day Coulda Been Records special, and neither has addressed the clip.",
-    "status": "sent",
+    "status": "removed",
     "wp_status": "publish",
     "wp_synced": "publish",
     "batch": "2026-12-27 15:00",
     "celebrity": "Druski",
-    "wp_link": "https://moduscarry.com/dwayne-johnson-druski/",
     "wp_id": 5870,
-    "skip_reason": "",
-    "rewrite_note": "",
-    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-27-15-00-druski-768x432.webp",
-    "categories": [
-      "Celebrities"
-    ],
-    "slug": "dwayne-johnson-druski"
+    "wp_link": "https://moduscarry.com/dwayne-johnson-druski/",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-12-27-15-00-jason-statham.md",
@@ -35864,22 +35879,16 @@
   {
     "path": "articles/2026-11-18-21-00-robert-pattinson.md",
     "title": "Robert Pattinson Bond Reaction: Readers Split as Bezos Explains",
-    "description": "Readers are divided over Robert Pattinson as James Bond, Elizabeth Debicki is delighted, and Jeff Bezos describes the screen tests that decided it.",
-    "status": "sent",
+    "status": "removed",
     "wp_status": "publish",
     "wp_synced": "publish",
     "batch": "2026-11-18 21:00",
     "celebrity": "Robert Pattinson",
-    "wp_link": "https://moduscarry.com/robert-pattinson-bond-reaction/",
     "wp_id": 2929,
-    "skip_reason": "",
-    "rewrite_note": "",
-    "image": "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-18-21-00-robert-pattinson-768x432.webp",
-    "categories": [
-      "Movies",
-      "Celebrities"
-    ],
-    "slug": "robert-pattinson-bond-reaction"
+    "wp_link": "https://moduscarry.com/robert-pattinson-bond-reaction/",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-11-18-21-00-russell-brand.md",
@@ -36496,22 +36505,16 @@
   {
     "path": "articles/2026-11-18-13-00-robert-pattinson.md",
     "title": "Robert Pattinson Bond Casting: Bezos on the Screen Tests",
-    "description": "Jeff Bezos says five actors screen-tested for 007 and Robert Pattinson stood out at once, despite early worries that he is already too famous.",
-    "status": "sent",
+    "status": "removed",
     "wp_status": "publish",
     "wp_synced": "publish",
     "batch": "2026-11-18 13:00",
     "celebrity": "Robert Pattinson",
-    "wp_link": "https://moduscarry.com/robert-pattinson-bond-casting-bezos-screen-tests/",
     "wp_id": 2901,
-    "skip_reason": "",
-    "rewrite_note": "",
-    "image": "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-18-13-00-robert-pattinson-768x432.webp",
-    "categories": [
-      "Celebrities",
-      "Movies"
-    ],
-    "slug": "robert-pattinson-bond-casting-bezos-screen-tests"
+    "wp_link": "https://moduscarry.com/robert-pattinson-bond-casting-bezos-screen-tests/",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-11-18-13-00-russell-brand.md",
@@ -38541,22 +38544,16 @@
   {
     "path": "articles/2026-11-17-12-00-robert-pattinson.md",
     "title": "Robert Pattinson Bond Debate: Is a 'Weird' 007 Coming?",
-    "description": "Australian critics say Robert Pattinson's Bond could be a stranger 007, while fans split. Here is what he said about the role years ago.",
-    "status": "sent",
+    "status": "removed",
     "wp_status": "publish",
     "wp_synced": "publish",
     "batch": "2026-11-17 12:00",
     "celebrity": "Robert Pattinson",
-    "wp_link": "https://moduscarry.com/robert-pattinson-bond-weird-007/",
     "wp_id": 2752,
-    "skip_reason": "",
-    "rewrite_note": "",
-    "image": "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-17-12-00-robert-pattinson-768x432.webp",
-    "categories": [
-      "Celebrities",
-      "Movies"
-    ],
-    "slug": "robert-pattinson-bond-weird-007"
+    "wp_link": "https://moduscarry.com/robert-pattinson-bond-weird-007/",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-11-17-12-00-russell-brand.md",
@@ -38868,22 +38865,16 @@
   {
     "path": "articles/2026-11-17-04-00-denis-villeneuve.md",
     "title": "Denis Villeneuve Explains Why Pattinson Is His Bond",
-    "description": "Denis Villeneuve says Robert Pattinson has the timeless soul of 007. Here is what the director said, who missed out and when Bond 26 starts shooting.",
-    "status": "sent",
+    "status": "removed",
     "wp_status": "publish",
     "wp_synced": "publish",
     "batch": "2026-11-17 04:00",
     "celebrity": "Denis Villeneuve",
-    "wp_link": "https://moduscarry.com/denis-villeneuve-bond-robert-pattinson-007/",
     "wp_id": 2672,
-    "skip_reason": "",
-    "rewrite_note": "",
-    "image": "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-17-04-00-denis-villeneuve-768x432.webp",
-    "categories": [
-      "Movies",
-      "Celebrities"
-    ],
-    "slug": "denis-villeneuve-bond-robert-pattinson-007"
+    "wp_link": "https://moduscarry.com/denis-villeneuve-bond-robert-pattinson-007/",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-11-17-04-00-druski.md",
@@ -43037,22 +43028,16 @@
   {
     "path": "articles/2026-11-14-12-00-robert-pattinson.md",
     "title": "Robert Pattinson Named Bond Frontrunner as Doubts Grow",
-    "description": "Puck's Matthew Belloni calls Robert Pattinson the James Bond frontrunner. Here is what is reported, what is unconfirmed, and why some critics say no.",
-    "status": "sent",
+    "status": "removed",
     "wp_status": "publish",
     "wp_synced": "publish",
     "batch": "2026-11-14 12:00",
     "celebrity": "Robert Pattinson",
-    "wp_link": "https://moduscarry.com/robert-pattinson-bond-frontrunner/",
     "wp_id": 2207,
-    "skip_reason": "",
-    "rewrite_note": "",
-    "image": "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-14-12-00-robert-pattinson-768x432.webp",
-    "categories": [
-      "Celebrities",
-      "Movies"
-    ],
-    "slug": "robert-pattinson-bond-frontrunner"
+    "wp_link": "https://moduscarry.com/robert-pattinson-bond-frontrunner/",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-11-14-12-00-russell-brand.md",
@@ -43785,22 +43770,16 @@
   {
     "path": "articles/2026-11-14-07-00-robert-pattinson.md",
     "title": "Robert Pattinson Bond Deal: Three Films, Bigger Fee",
-    "description": "Robert Pattinson reportedly got a three-film, higher-paid Bond test deal while rivals were asked for four. Here is what Puck's report says and what is unconfirmed.",
-    "status": "sent",
+    "status": "removed",
     "wp_status": "publish",
     "wp_synced": "publish",
     "batch": "2026-11-14 07:00",
     "celebrity": "Robert Pattinson",
-    "wp_link": "https://moduscarry.com/robert-pattinson-bond-deal/",
     "wp_id": 2177,
-    "skip_reason": "",
-    "rewrite_note": "",
-    "image": "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-14-07-00-robert-pattinson-768x432.webp",
-    "categories": [
-      "Celebrities",
-      "Movies"
-    ],
-    "slug": "robert-pattinson-bond-deal"
+    "wp_link": "https://moduscarry.com/robert-pattinson-bond-deal/",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-11-14-07-00-russell-brand.md",
@@ -45318,22 +45297,16 @@
   {
     "path": "articles/2026-11-13-10-00-robert-pattinson.md",
     "title": "Robert Pattinson Bond Screen Test Puts Him in 007 Race",
-    "description": "Robert Pattinson reportedly screen tested for James Bond. Here is who else is in the running, what the bookmakers say and why it is still unconfirmed.",
-    "status": "sent",
+    "status": "removed",
     "wp_status": "publish",
     "wp_synced": "publish",
     "batch": "2026-11-13 10:00",
     "celebrity": "Robert Pattinson",
-    "wp_link": "https://moduscarry.com/robert-pattinson-bond-screen-test/",
     "wp_id": 2074,
-    "skip_reason": "",
-    "rewrite_note": "",
-    "image": "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-13-10-00-robert-pattinson-768x432.webp",
-    "categories": [
-      "Celebrities",
-      "Movies"
-    ],
-    "slug": "robert-pattinson-bond-screen-test"
+    "wp_link": "https://moduscarry.com/robert-pattinson-bond-screen-test/",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-11-13-10-00-russell-brand.md",
@@ -46017,22 +45990,16 @@
   {
     "path": "articles/2026-11-13-04-00-robert-pattinson.md",
     "title": "Robert Pattinson Bond Odds Close In on Callum Turner",
-    "description": "Robert Pattinson sits at 32% in the Kalshi James Bond casting market, two points behind Callum Turner, after reports of a screen test.",
-    "status": "sent",
+    "status": "removed",
     "wp_status": "publish",
     "wp_synced": "publish",
     "batch": "2026-11-13 04:00",
     "celebrity": "Robert Pattinson",
-    "wp_link": "https://moduscarry.com/robert-pattinson-james-bond-odds/",
     "wp_id": 2032,
-    "skip_reason": "",
-    "rewrite_note": "",
-    "image": "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-13-04-00-robert-pattinson-768x432.webp",
-    "categories": [
-      "Movies",
-      "Celebrities"
-    ],
-    "slug": "robert-pattinson-james-bond-odds"
+    "wp_link": "https://moduscarry.com/robert-pattinson-james-bond-odds/",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-11-13-04-00-russell-brand.md",
@@ -48311,22 +48278,16 @@
   {
     "path": "articles/2026-11-11-21-00-robert-pattinson.md",
     "title": "Robert Pattinson Reportedly Tests for Bond as The Drama Climbs",
-    "description": "Robert Pattinson is reportedly among the actors screen-tested for James Bond, while The Drama is trending on Prime Video.",
-    "status": "sent",
+    "status": "removed",
     "wp_status": "publish",
     "wp_synced": "publish",
     "batch": "2026-11-11 21:00",
     "celebrity": "Robert Pattinson",
-    "wp_link": "https://moduscarry.com/robert-pattinson-james-bond-drama/",
     "wp_id": 1882,
-    "skip_reason": "",
-    "rewrite_note": "",
-    "image": "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-11-21-00-robert-pattinson-768x432.webp",
-    "categories": [
-      "Celebrities",
-      "Movies"
-    ],
-    "slug": "robert-pattinson-james-bond-drama"
+    "wp_link": "https://moduscarry.com/robert-pattinson-james-bond-drama/",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-11-11-21-00-russell-brand.md",
@@ -48596,22 +48557,16 @@
   {
     "path": "articles/2026-11-11-16-00-denis-villeneuve.md",
     "title": "Denis Villeneuve Keeps Quiet on Robert Pattinson Bond Talk",
-    "description": "Denis Villeneuve declined to comment on reports that Robert Pattinson screen tested for James Bond, saying only that he is having a great time.",
-    "status": "sent",
+    "status": "removed",
     "wp_status": "publish",
     "wp_synced": "publish",
     "batch": "2026-11-11 16:00",
     "celebrity": "Denis Villeneuve",
-    "wp_link": "https://moduscarry.com/denis-villeneuve-bond-pattinson/",
     "wp_id": 2575,
-    "skip_reason": "",
-    "rewrite_note": "",
-    "image": "https://moduscarry.com/wp-content/uploads/2026/11/2026-11-11-16-00-denis-villeneuve-768x432.webp",
-    "categories": [
-      "Movies",
-      "Celebrities"
-    ],
-    "slug": "denis-villeneuve-bond-pattinson"
+    "wp_link": "https://moduscarry.com/denis-villeneuve-bond-pattinson/",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-11-11-16-00-druski.md",
