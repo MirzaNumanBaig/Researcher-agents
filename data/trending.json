@@ -1,7 +1,236 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "pageview_days": 7,
  "hot_now": [
+  {
+   "qid": "Q1320494",
+   "name": "Scott Eastwood",
+   "description": "American actor (born 1986)",
+   "roles": [
+    "actor",
+    "producer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Scott_Eastwood",
+   "views_7d": 665670,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q348533",
+   "name": "Nick Cannon",
+   "description": "American rapper, actor, and comedian (born 1980)",
+   "roles": [
+    "actor",
+    "producer",
+    "director",
+    "comedian",
+    "writer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Nick_Cannon",
+   "views_7d": 569053,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q5362676",
+   "name": "Elizabeth Debicki",
+   "description": "France born Australian actress (born 1990)",
+   "roles": [
+    "actor"
+   ],
+   "australian": true,
+   "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_Debicki",
+   "views_7d": 503123,
+   "views_month": 298035,
+   "trend": 7.23,
+   "tracked": true,
+   "films": [
+    {
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "qid": "Q134236545",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "qid": "Q4881743",
+   "name": "Bel Powley",
+   "description": "British actress (born 1992)",
+   "roles": [
+    "actor"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Bel_Powley",
+   "views_7d": 502003,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q103578",
+   "name": "Macaulay Culkin",
+   "description": "American actor and singer (born 1980)",
+   "roles": [
+    "actor",
+    "musician"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Macaulay_Culkin",
+   "views_7d": 500881,
+   "views_month": 550492,
+   "trend": 3.9,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q134589306",
+   "name": "Arabella Stanton",
+   "description": "English actress (born 2014)",
+   "roles": [
+    "actor"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Arabella_Stanton",
+   "views_7d": 432424,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q35011",
+   "name": "Frances Fisher",
+   "description": "American actress (born 1952)",
+   "roles": [
+    "actor"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Frances_Fisher",
+   "views_7d": 429938,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q41076",
+   "name": "Mariah Carey",
+   "description": "American singer-songwriter (born 1969)",
+   "roles": [
+    "musician",
+    "singer",
+    "actor"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Mariah_Carey",
+   "views_7d": 418362,
+   "views_month": 322507,
+   "trend": 5.56,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q5479089",
+   "name": "Francesca Eastwood",
+   "description": "American actress",
+   "roles": [
+    "actor"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Francesca_Eastwood",
+   "views_7d": 412710,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q311271",
+   "name": "John Lithgow",
+   "description": "American actor (born 1945)",
+   "roles": [
+    "actor",
+    "musician"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Lithgow",
+   "views_7d": 395340,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q20826736",
+   "name": "Robert Eggers",
+   "description": "American filmmaker (born 1983)",
+   "roles": [
+    "director",
+    "writer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Robert_Eggers",
+   "views_7d": 368654,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q134593275",
+   "name": "Dominic McLaughlin",
+   "description": "Scottish actor (born 2014)",
+   "roles": [
+    "actor"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Dominic_McLaughlin",
+   "views_7d": 360760,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q23882712",
+   "name": "Paapa Essiedu",
+   "description": "British actor",
+   "roles": [
+    "actor"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Paapa_Essiedu",
+   "views_7d": 354197,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q40026",
+   "name": "Sylvester Stallone",
+   "description": "American actor and filmmaker (born 1946)",
+   "roles": [
+    "actor",
+    "producer",
+    "director",
+    "writer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Sylvester_Stallone",
+   "views_7d": 343842,
+   "views_month": 1029215,
+   "trend": 1.43,
+   "tracked": true,
+   "films": []
+  },
   {
    "qid": "Q20882479",
    "name": "Anya Taylor-Joy",
@@ -11,9 +240,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy",
-   "views_7d": 450963,
+   "views_7d": 339908,
    "views_month": 266999,
-   "trend": 7.24,
+   "trend": 5.46,
    "tracked": false,
    "films": [
     {
@@ -22,6 +251,21 @@
      "date": "2026-12-18"
     }
    ]
+  },
+  {
+   "qid": "Q232292",
+   "name": "Janet McTeer",
+   "description": "British actress",
+   "roles": [
+    "actor"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Janet_McTeer",
+   "views_7d": 335155,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
   },
   {
    "qid": "Q22277803",
@@ -33,16 +277,144 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Florence_Pugh",
-   "views_7d": 399880,
+   "views_7d": 334098,
    "views_month": 555318,
-   "trend": 3.09,
+   "trend": 2.58,
    "tracked": true,
    "films": [
     {
      "title": "Avengers: Doomsday",
      "qid": "Q113244839",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     },
+    {
+     "title": "Dune: Part Three",
+     "qid": "Q124714245",
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "qid": "Q363400",
+   "name": "Nick Frost",
+   "description": "English actor",
+   "roles": [
+    "comedian",
+    "writer",
+    "actor"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Nick_Frost",
+   "views_7d": 331150,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q446468",
+   "name": "Alison Eastwood",
+   "description": "American actress",
+   "roles": [
+    "actor",
+    "director",
+    "producer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Alison_Eastwood",
+   "views_7d": 329865,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q134836814",
+   "name": "Lox Pratt",
+   "description": "British actor",
+   "roles": [
+    "actor"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Lox_Pratt",
+   "views_7d": 303874,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q19877770",
+   "name": "Timothée Chalamet",
+   "description": "French-American actor (born 1995)",
+   "roles": [
+    "actor"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Timothée_Chalamet",
+   "views_7d": 291909,
+   "views_month": 312656,
+   "trend": 4.0,
+   "tracked": false,
+   "films": [
+    {
+     "title": "Dune: Part Three",
+     "qid": "Q124714245",
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "qid": "Q229184",
+   "name": "Lily Collins",
+   "description": "British-American actress (born 1989)",
+   "roles": [
+    "actor"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Lily_Collins",
+   "views_7d": 291539,
+   "views_month": 292644,
+   "trend": 4.27,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q6159535",
+   "name": "Vanessa Kirby",
+   "description": "British actress (born 1987)",
+   "roles": [
+    "actor"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Vanessa_Kirby",
+   "views_7d": 283365,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": [
+    {
+     "title": "Avengers: Doomsday",
+     "qid": "Q113244839",
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "qid": "Q189489",
+   "name": "Zendaya",
+   "description": "American actress and singer (born 1996)",
+   "roles": [
+    "actor",
+    "singer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Zendaya",
+   "views_7d": 275346,
+   "views_month": 513918,
+   "trend": 2.3,
+   "tracked": false,
+   "films": [
     {
      "title": "Dune: Part Three",
      "qid": "Q124714245",
@@ -63,610 +435,116 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Robert_Downey_Jr.",
-   "views_7d": 398908,
+   "views_7d": 246867,
    "views_month": 277831,
-   "trend": 6.15,
+   "trend": 3.81,
    "tracked": false,
    "films": [
     {
      "title": "Avengers: Doomsday",
      "qid": "Q113244839",
-     "date": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "qid": "Q348533",
-   "name": "Nick Cannon",
-   "description": "American rapper, actor, and comedian (born 1980)",
-   "roles": [
-    "actor",
-    "producer",
-    "director",
-    "comedian",
-    "writer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Nick_Cannon",
-   "views_7d": 378225,
-   "views_month": 0,
-   "trend": null,
-   "tracked": false,
-   "films": []
-  },
-  {
-   "qid": "Q40026",
-   "name": "Sylvester Stallone",
-   "description": "American actor and filmmaker (born 1946)",
-   "roles": [
-    "actor",
-    "producer",
-    "director",
-    "writer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Sylvester_Stallone",
-   "views_7d": 358588,
-   "views_month": 1029215,
-   "trend": 1.49,
-   "tracked": true,
-   "films": []
-  },
-  {
-   "qid": "Q19877770",
-   "name": "Timothée Chalamet",
-   "description": "French-American actor (born 1995)",
-   "roles": [
-    "actor"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Timothée_Chalamet",
-   "views_7d": 332312,
-   "views_month": 312656,
-   "trend": 4.56,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Dune: Part Three",
-     "qid": "Q124714245",
      "date": "2026-12-18"
     }
    ]
   },
   {
-   "qid": "Q43432",
-   "name": "Justin Timberlake",
-   "description": "American singer and actor (born 1981)",
-   "roles": [
-    "actor"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Justin_Timberlake",
-   "views_7d": 310133,
-   "views_month": 0,
-   "trend": null,
-   "tracked": false,
-   "films": []
-  },
-  {
-   "qid": "Q6159535",
-   "name": "Vanessa Kirby",
-   "description": "British actress (born 1987)",
-   "roles": [
-    "actor"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Vanessa_Kirby",
-   "views_7d": 299627,
-   "views_month": 0,
-   "trend": null,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Avengers: Doomsday",
-     "qid": "Q113244839",
-     "date": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "qid": "Q189489",
-   "name": "Zendaya",
-   "description": "American actress and singer (born 1996)",
-   "roles": [
-    "actor",
-    "singer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Zendaya",
-   "views_7d": 293218,
-   "views_month": 513918,
-   "trend": 2.45,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Dune: Part Three",
-     "qid": "Q124714245",
-     "date": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "qid": "Q41076",
-   "name": "Mariah Carey",
-   "description": "American singer-songwriter (born 1969)",
-   "roles": [
-    "musician",
-    "singer",
-    "actor"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Mariah_Carey",
-   "views_7d": 285286,
-   "views_month": 322507,
-   "trend": 3.79,
-   "tracked": false,
-   "films": []
-  },
-  {
-   "qid": "Q170510",
-   "name": "Ian McKellen",
-   "description": "British actor (born 1939)",
-   "roles": [
-    "actor",
-    "musician",
-    "writer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Ian_McKellen",
-   "views_7d": 248174,
-   "views_month": 424674,
-   "trend": 2.5,
-   "tracked": true,
-   "films": [
-    {
-     "title": "Ebenezer",
-     "qid": "Q136650058",
-     "date": "2026-11-13"
-    },
-    {
-     "title": "Avengers: Doomsday",
-     "qid": "Q113244839",
-     "date": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "qid": "Q103578",
-   "name": "Macaulay Culkin",
-   "description": "American actor and singer (born 1980)",
-   "roles": [
-    "actor",
-    "musician"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Macaulay_Culkin",
-   "views_7d": 244003,
-   "views_month": 550492,
-   "trend": 1.9,
-   "tracked": false,
-   "films": []
-  },
-  {
-   "qid": "Q178348",
-   "name": "Chris Evans",
-   "description": "American actor (born 1981)",
-   "roles": [
-    "actor",
-    "producer",
-    "director"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Chris_Evans_(actor)",
-   "views_7d": 239166,
-   "views_month": 0,
-   "trend": null,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Avengers: Doomsday",
-     "qid": "Q113244839",
-     "date": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "qid": "Q54314",
-   "name": "Chris Hemsworth",
-   "description": "Australian actor (born 1983)",
-   "roles": [
-    "actor"
-   ],
-   "australian": true,
-   "wikipedia": "https://en.wikipedia.org/wiki/Chris_Hemsworth",
-   "views_7d": 234888,
-   "views_month": 249750,
-   "trend": 4.03,
-   "tracked": true,
-   "films": [
-    {
-     "title": "Avengers: Doomsday",
-     "qid": "Q113244839",
-     "date": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "qid": "Q315271",
-   "name": "Jason Momoa",
-   "description": "American actor (born 1979)",
+   "qid": "Q314673",
+   "name": "Scott Caan",
+   "description": "American actor (born 1976)",
    "roles": [
     "actor",
     "director",
-    "producer",
     "writer"
    ],
    "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Jason_Momoa",
-   "views_7d": 232942,
-   "views_month": 227449,
-   "trend": 4.39,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Street Fighter",
-     "qid": "Q130345436",
-     "date": "2026-10-16"
-    },
-    {
-     "title": "Dune: Part Three",
-     "qid": "Q124714245",
-     "date": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "qid": "Q14752155",
-   "name": "Pedro Pascal",
-   "description": "Chilean and American actor (born 1975)",
-   "roles": [
-    "actor"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Pedro_Pascal",
-   "views_7d": 226701,
-   "views_month": 379104,
-   "trend": 2.56,
-   "tracked": true,
-   "films": [
-    {
-     "title": "Behemoth!",
-     "qid": "Q136706560",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "Avengers: Doomsday",
-     "qid": "Q113244839",
-     "date": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "qid": "Q31970512",
-   "name": "Jonathan Majors",
-   "description": "American actor (born 1989)",
-   "roles": [
-    "actor"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Jonathan_Majors",
-   "views_7d": 218188,
+   "wikipedia": "https://en.wikipedia.org/wiki/Scott_Caan",
+   "views_7d": 246705,
    "views_month": 0,
    "trend": null,
    "tracked": false,
    "films": [
     {
-     "title": "Run Hide Fight: Infidels",
-     "qid": "Q140930829",
-     "date": "2026-09-16"
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "qid": "Q134236545",
+     "date": "2026-11-26"
     }
    ]
   },
   {
-   "qid": "Q163249",
-   "name": "Jessica Biel",
-   "description": "American actress (born 1982)",
-   "roles": [
-    "actor"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Jessica_Biel",
-   "views_7d": 212764,
-   "views_month": 0,
-   "trend": null,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Matchbox: The Movie",
-     "qid": "Q131872896",
-     "date": "2026-10-09"
-    }
-   ]
-  },
-  {
-   "qid": "Q548823",
-   "name": "Denis Villeneuve",
-   "description": "Canadian film director and screenwriter (born 1967)",
-   "roles": [
-    "director",
-    "writer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Denis_Villeneuve",
-   "views_7d": 198811,
-   "views_month": 341915,
-   "trend": 2.49,
-   "tracked": true,
-   "films": [
-    {
-     "title": "Dune: Part Three",
-     "qid": "Q124714245",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "Rendezvous with Rama",
-     "qid": "Q104895986",
-     "date": "2027-01-01"
-    }
-   ]
-  },
-  {
-   "qid": "Q59830990",
-   "name": "Lewis Pullman",
-   "description": "American actor (born 1993)",
-   "roles": [
-    "actor"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Lewis_Pullman",
-   "views_7d": 196742,
-   "views_month": 0,
-   "trend": null,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Avengers: Doomsday",
-     "qid": "Q113244839",
-     "date": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "qid": "Q44380",
-   "name": "Cameron Diaz",
-   "description": "American actress and model (born 1972)",
-   "roles": [
-    "producer",
-    "actor"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Cameron_Diaz",
-   "views_7d": 189981,
-   "views_month": 0,
-   "trend": null,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Bad Day",
-     "qid": "Q136410908",
-     "date": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "qid": "Q36767",
-   "name": "Robert Pattinson",
-   "description": "English actor and film producer (born 1986)",
-   "roles": [
-    "actor"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Robert_Pattinson",
-   "views_7d": 189826,
-   "views_month": 3650631,
-   "trend": 0.22,
-   "tracked": true,
-   "films": [
-    {
-     "title": "Primetime",
-     "qid": "Q133273688",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Dune: Part Three",
-     "qid": "Q124714245",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "The Take",
-     "qid": "Q136231215",
-     "date": "2027-01-15"
-    }
-   ]
-  },
-  {
-   "qid": "Q196560",
-   "name": "Kelsey Grammer",
-   "description": "American actor",
-   "roles": [
-    "actor",
-    "director",
-    "producer",
-    "comedian",
-    "writer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Kelsey_Grammer",
-   "views_7d": 183946,
-   "views_month": 0,
-   "trend": null,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Avengers: Doomsday",
-     "qid": "Q113244839",
-     "date": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "qid": "Q485901",
-   "name": "James Marsden",
-   "description": "American actor (born 1973)",
-   "roles": [
-    "actor",
-    "musician",
-    "singer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/James_Marsden",
-   "views_7d": 173891,
-   "views_month": 0,
-   "trend": null,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Avengers: Doomsday",
-     "qid": "Q113244839",
-     "date": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "qid": "Q24004849",
-   "name": "Simu Liu",
-   "description": "Chinese-born Canadian actor (born 1989)",
-   "roles": [
-    "actor",
-    "writer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Simu_Liu",
-   "views_7d": 172003,
-   "views_month": 0,
-   "trend": null,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Avengers: Doomsday",
-     "qid": "Q113244839",
-     "date": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "qid": "Q2023710",
-   "name": "Tom Holland",
-   "description": "British actor (born 1996)",
-   "roles": [
-    "actor"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Tom_Holland",
-   "views_7d": 171992,
-   "views_month": 417734,
-   "trend": 1.76,
-   "tracked": false,
-   "films": []
-  },
-  {
-   "qid": "Q20752077",
-   "name": "Mckenna Grace",
-   "description": "American actress and singer (born 2006)",
-   "roles": [
-    "actor",
-    "singer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Mckenna_Grace",
-   "views_7d": 168120,
-   "views_month": 1192454,
-   "trend": 0.6,
-   "tracked": true,
-   "films": [
-    {
-     "title": "The Last Kiss",
-     "qid": "Q141430687",
-     "date": "2026-09-15"
-    },
-    {
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "qid": "Q126390739",
-     "date": "2026-11-20"
-    }
-   ]
-  },
-  {
-   "qid": "Q310295",
-   "name": "Dick Van Dyke",
-   "description": "American actor and comedian (born 1925)",
+   "qid": "Q2680",
+   "name": "Bruce Willis",
+   "description": "American actor (born 1955)",
    "roles": [
     "actor",
     "producer",
     "musician",
-    "comedian",
     "singer",
     "writer"
    ],
    "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Dick_Van_Dyke",
-   "views_7d": 164296,
-   "views_month": 289753,
-   "trend": 2.43,
+   "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Willis",
+   "views_7d": 244877,
+   "views_month": 408356,
+   "trend": 2.57,
    "tracked": false,
    "films": []
   },
   {
-   "qid": "Q316629",
-   "name": "Alan Cumming",
-   "description": "British actor (born 1965)",
+   "qid": "Q35332",
+   "name": "Brad Pitt",
+   "description": "American actor (born 1963)",
    "roles": [
     "actor",
-    "producer",
-    "director",
-    "comedian",
-    "writer"
+    "producer"
    ],
    "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Alan_Cumming",
-   "views_7d": 158240,
-   "views_month": 265183,
-   "trend": 2.56,
+   "wikipedia": "https://en.wikipedia.org/wiki/Brad_Pitt",
+   "views_7d": 234310,
+   "views_month": 446138,
+   "trend": 2.25,
    "tracked": false,
    "films": [
     {
-     "title": "Avengers: Doomsday",
-     "qid": "Q113244839",
-     "date": "2026-12-17"
+     "title": "Heart of the Beast",
+     "qid": "Q131900904",
+     "date": "2026-09-25"
+    },
+    {
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "qid": "Q134236545",
+     "date": "2026-11-26"
     }
    ]
   },
   {
-   "qid": "Q34436",
-   "name": "Scarlett Johansson",
-   "description": "American actress (born 1984)",
+   "qid": "Q5218579",
+   "name": "Daniel Rigby",
+   "description": "British actor",
    "roles": [
-    "actor",
-    "producer",
-    "director",
-    "singer"
+    "actor"
    ],
    "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Scarlett_Johansson",
-   "views_7d": 156704,
-   "views_month": 451145,
-   "trend": 1.49,
-   "tracked": true,
+   "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Rigby",
+   "views_7d": 228979,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q45923",
+   "name": "Aaron Taylor-Johnson",
+   "description": "English actor (born 1990)",
+   "roles": [
+    "actor",
+    "producer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Aaron_Taylor-Johnson",
+   "views_7d": 227801,
+   "views_month": 258187,
+   "trend": 3.78,
+   "tracked": false,
    "films": []
   }
  ],
@@ -684,9 +562,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Russell_Brand",
-   "views_7d": 7215,
+   "views_7d": 0,
    "views_month": 4366461,
-   "trend": 0.01,
+   "trend": 0.0,
    "tracked": true,
    "films": []
   },
@@ -699,7 +577,7 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Robert_Pattinson",
-   "views_7d": 189826,
+   "views_7d": 187092,
    "views_month": 3650631,
    "trend": 0.22,
    "tracked": true,
@@ -749,25 +627,25 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Suki_Waterhouse",
-   "views_7d": 73827,
+   "views_7d": 45889,
    "views_month": 1282436,
-   "trend": 0.25,
+   "trend": 0.15,
    "tracked": false,
    "films": []
   },
   {
    "qid": "Q20752077",
    "name": "Mckenna Grace",
-   "description": "American actress and singer (born 2006)",
+   "description": "American actress and singer",
    "roles": [
     "actor",
     "singer"
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Mckenna_Grace",
-   "views_7d": 168120,
+   "views_7d": 137498,
    "views_month": 1192454,
-   "trend": 0.6,
+   "trend": 0.49,
    "tracked": true,
    "films": [
     {
@@ -794,9 +672,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Sylvester_Stallone",
-   "views_7d": 358588,
+   "views_7d": 343842,
    "views_month": 1029215,
-   "trend": 1.49,
+   "trend": 1.43,
    "tracked": true,
    "films": []
   },
@@ -807,21 +685,21 @@
    "roles": [
     "actor",
     "director",
+    "writer",
     "producer",
-    "comedian",
-    "writer"
+    "comedian"
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Nathan_Fielder",
-   "views_7d": 108661,
+   "views_7d": 105084,
    "views_month": 965936,
-   "trend": 0.48,
+   "trend": 0.47,
    "tracked": true,
    "films": [
     {
      "title": "You Can See Everything",
      "qid": "Q141336617",
-     "date": "2026-12-03"
+     "date": "2026-11-12"
     }
    ]
   },
@@ -835,30 +713,30 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Hunter_Schafer",
-   "views_7d": 87976,
+   "views_7d": 108465,
    "views_month": 960524,
-   "trend": 0.39,
+   "trend": 0.48,
    "tracked": true,
    "films": []
   },
   {
    "qid": "Q134079852",
    "name": "Joseph Zada",
-   "description": "Australian actor (born 2005)",
+   "description": "Australian actor",
    "roles": [
     "actor"
    ],
    "australian": true,
    "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Zada",
-   "views_7d": 66164,
+   "views_7d": 20451,
    "views_month": 921761,
-   "trend": 0.31,
+   "trend": 0.1,
    "tracked": true,
    "films": [
     {
      "title": "The Hunger Games: Sunrise on the Reaping",
      "qid": "Q126390739",
-     "date": "2026-10-28"
+     "date": "2026-11-20"
     }
    ]
   },
@@ -871,9 +749,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Sara_Boustany",
-   "views_7d": 92744,
+   "views_7d": 53346,
    "views_month": 875004,
-   "trend": 0.45,
+   "trend": 0.26,
    "tracked": false,
    "films": []
   },
@@ -888,9 +766,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Flynn",
-   "views_7d": 50572,
+   "views_7d": 211949,
    "views_month": 764542,
-   "trend": 0.28,
+   "trend": 1.19,
    "tracked": true,
    "films": [
     {
@@ -909,9 +787,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Inde_Navarrette",
-   "views_7d": 93835,
+   "views_7d": 121832,
    "views_month": 734860,
-   "trend": 0.55,
+   "trend": 0.71,
    "tracked": true,
    "films": []
   },
@@ -925,22 +803,32 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Amanda_Seyfried",
-   "views_7d": 117208,
+   "views_7d": 112649,
    "views_month": 722145,
-   "trend": 0.7,
+   "trend": 0.67,
    "tracked": true,
    "films": [
     {
+     "title": "The Life and Deaths of Wilson Shedd",
+     "qid": "Q134704469",
+     "date": "2026-09-13"
+    },
+    {
      "title": "You Can See Everything",
      "qid": "Q141336617",
-     "date": "2026-12-03"
+     "date": "2026-11-12"
+    },
+    {
+     "title": "Octet",
+     "qid": "Q139374442",
+     "date": "2027-02-05"
     }
    ]
   },
   {
    "qid": "Q189490",
    "name": "Jennifer Lawrence",
-   "description": "American actress and producer (born 1990)",
+   "description": "American actress, singer and producer",
    "roles": [
     "actor",
     "producer",
@@ -948,11 +836,17 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Jennifer_Lawrence",
-   "views_7d": 88769,
+   "views_7d": 100064,
    "views_month": 706509,
-   "trend": 0.54,
+   "trend": 0.61,
    "tracked": true,
-   "films": []
+   "films": [
+    {
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "qid": "Q126390739",
+     "date": "2026-11-20"
+    }
+   ]
   },
   {
    "qid": "Q42493",
@@ -965,9 +859,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Katy_Perry",
-   "views_7d": 8373,
+   "views_7d": 0,
    "views_month": 674581,
-   "trend": 0.05,
+   "trend": 0.0,
    "tracked": true,
    "films": []
   },
@@ -983,9 +877,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Miley_Cyrus",
-   "views_7d": 0,
+   "views_7d": 8626,
    "views_month": 637252,
-   "trend": 0.0,
+   "trend": 0.06,
    "tracked": false,
    "films": []
   },
@@ -999,25 +893,25 @@
    ],
    "australian": true,
    "wikipedia": "https://en.wikipedia.org/wiki/Kristina_Bogic",
-   "views_7d": 68538,
+   "views_7d": 8512,
    "views_month": 629570,
-   "trend": 0.47,
+   "trend": 0.06,
    "tracked": false,
    "films": []
   },
   {
    "qid": "Q18162913",
    "name": "Callum Turner",
-   "description": "English actor (born 1990)",
+   "description": "British actor (born 1990)",
    "roles": [
     "actor",
     "director"
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Callum_Turner",
-   "views_7d": 99898,
+   "views_7d": 171265,
    "views_month": 609274,
-   "trend": 0.7,
+   "trend": 1.2,
    "tracked": true,
    "films": []
   },
@@ -1030,9 +924,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Craig",
-   "views_7d": 54757,
+   "views_7d": 75320,
    "views_month": 608692,
-   "trend": 0.39,
+   "trend": 0.53,
    "tracked": true,
    "films": []
   },
@@ -1063,9 +957,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Pierce_Brosnan",
-   "views_7d": 56421,
+   "views_7d": 74013,
    "views_month": 585436,
-   "trend": 0.41,
+   "trend": 0.54,
    "tracked": true,
    "films": []
   },
@@ -1081,9 +975,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Rob_Lowe",
-   "views_7d": 76453,
+   "views_7d": 62568,
    "views_month": 577009,
-   "trend": 0.57,
+   "trend": 0.46,
    "tracked": false,
    "films": [
     {
@@ -1109,9 +1003,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Tom_Hardy",
-   "views_7d": 76645,
+   "views_7d": 66371,
    "views_month": 573255,
-   "trend": 0.57,
+   "trend": 0.5,
    "tracked": true,
    "films": []
   },
@@ -1126,9 +1020,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Keira_Knightley",
-   "views_7d": 97965,
+   "views_7d": 121625,
    "views_month": 572107,
-   "trend": 0.73,
+   "trend": 0.91,
    "tracked": true,
    "films": []
   },
@@ -1141,9 +1035,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Manni_L._Perez",
-   "views_7d": 104921,
+   "views_7d": 80313,
    "views_month": 571375,
-   "trend": 0.79,
+   "trend": 0.6,
    "tracked": false,
    "films": []
   },
@@ -1157,15 +1051,15 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Florence_Pugh",
-   "views_7d": 399880,
+   "views_7d": 334098,
    "views_month": 555318,
-   "trend": 3.09,
+   "trend": 2.58,
    "tracked": true,
    "films": [
     {
      "title": "Avengers: Doomsday",
      "qid": "Q113244839",
-     "date": "2026-12-17"
+     "date": "2026-12-18"
     },
     {
      "title": "Dune: Part Three",
@@ -1184,9 +1078,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Macaulay_Culkin",
-   "views_7d": 244003,
+   "views_7d": 500881,
    "views_month": 550492,
-   "trend": 1.9,
+   "trend": 3.9,
    "tracked": false,
    "films": []
   },
@@ -1200,9 +1094,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Leighton_Meester",
-   "views_7d": 63212,
+   "views_7d": 57234,
    "views_month": 547540,
-   "trend": 0.49,
+   "trend": 0.45,
    "tracked": false,
    "films": [
     {
@@ -1224,9 +1118,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Phil_Collins",
-   "views_7d": 74748,
+   "views_7d": 132162,
    "views_month": 547274,
-   "trend": 0.59,
+   "trend": 1.03,
    "tracked": false,
    "films": []
   },
@@ -1239,9 +1133,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Ben_Whishaw",
-   "views_7d": 0,
+   "views_7d": 17186,
    "views_month": 540016,
-   "trend": 0.0,
+   "trend": 0.14,
    "tracked": true,
    "films": []
   }
@@ -1260,10 +1154,45 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Russell_Brand",
-   "views_7d": 7215,
+   "views_7d": 0,
    "views_month": 4366461,
-   "trend": 0.01,
+   "trend": 0.0,
    "tracked": true,
+   "films": []
+  },
+  {
+   "qid": "Q1320494",
+   "name": "Scott Eastwood",
+   "description": "American actor (born 1986)",
+   "roles": [
+    "actor",
+    "producer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Scott_Eastwood",
+   "views_7d": 665670,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q348533",
+   "name": "Nick Cannon",
+   "description": "American rapper, actor, and comedian (born 1980)",
+   "roles": [
+    "actor",
+    "producer",
+    "director",
+    "comedian",
+    "writer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Nick_Cannon",
+   "views_7d": 569053,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
    "films": []
   },
   {
@@ -1285,44 +1214,16 @@
    "films": []
   },
   {
-   "qid": "Q165219",
-   "name": "Robert Downey Jr.",
-   "description": "American actor (born 1965)",
+   "qid": "Q20826736",
+   "name": "Robert Eggers",
+   "description": "American filmmaker (born 1983)",
    "roles": [
-    "actor",
-    "producer",
     "director",
-    "musician",
     "writer"
    ],
    "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Robert_Downey_Jr.",
-   "views_7d": 398908,
-   "views_month": 277831,
-   "trend": 6.15,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Avengers: Doomsday",
-     "qid": "Q113244839",
-     "date": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "qid": "Q348533",
-   "name": "Nick Cannon",
-   "description": "American rapper, actor, and comedian (born 1980)",
-   "roles": [
-    "actor",
-    "producer",
-    "director",
-    "comedian",
-    "writer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Nick_Cannon",
-   "views_7d": 378225,
+   "wikipedia": "https://en.wikipedia.org/wiki/Robert_Eggers",
+   "views_7d": 368654,
    "views_month": 0,
    "trend": null,
    "tracked": false,
@@ -1340,39 +1241,112 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Sylvester_Stallone",
-   "views_7d": 358588,
+   "views_7d": 343842,
    "views_month": 1029215,
-   "trend": 1.49,
+   "trend": 1.43,
    "tracked": true,
    "films": []
   },
   {
-   "qid": "Q170510",
-   "name": "Ian McKellen",
-   "description": "British actor (born 1939)",
+   "qid": "Q363400",
+   "name": "Nick Frost",
+   "description": "English actor",
+   "roles": [
+    "comedian",
+    "writer",
+    "actor"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Nick_Frost",
+   "views_7d": 331150,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q446468",
+   "name": "Alison Eastwood",
+   "description": "American actress",
    "roles": [
     "actor",
+    "director",
+    "producer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Alison_Eastwood",
+   "views_7d": 329865,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q165219",
+   "name": "Robert Downey Jr.",
+   "description": "American actor (born 1965)",
+   "roles": [
+    "actor",
+    "producer",
+    "director",
     "musician",
     "writer"
    ],
    "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Ian_McKellen",
-   "views_7d": 248174,
-   "views_month": 424674,
-   "trend": 2.5,
-   "tracked": true,
+   "wikipedia": "https://en.wikipedia.org/wiki/Robert_Downey_Jr.",
+   "views_7d": 246867,
+   "views_month": 277831,
+   "trend": 3.81,
+   "tracked": false,
    "films": [
-    {
-     "title": "Ebenezer",
-     "qid": "Q136650058",
-     "date": "2026-11-13"
-    },
     {
      "title": "Avengers: Doomsday",
      "qid": "Q113244839",
-     "date": "2026-12-16"
+     "date": "2026-12-18"
     }
    ]
+  },
+  {
+   "qid": "Q314673",
+   "name": "Scott Caan",
+   "description": "American actor (born 1976)",
+   "roles": [
+    "actor",
+    "director",
+    "writer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Scott_Caan",
+   "views_7d": 246705,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": [
+    {
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "qid": "Q134236545",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "qid": "Q2680",
+   "name": "Bruce Willis",
+   "description": "American actor (born 1955)",
+   "roles": [
+    "actor",
+    "producer",
+    "musician",
+    "singer",
+    "writer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Bruce_Willis",
+   "views_7d": 244877,
+   "views_month": 408356,
+   "trend": 2.57,
+   "tracked": false,
+   "films": []
   },
   {
    "qid": "Q16207915",
@@ -1381,21 +1355,21 @@
    "roles": [
     "actor",
     "director",
+    "writer",
     "producer",
-    "comedian",
-    "writer"
+    "comedian"
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Nathan_Fielder",
-   "views_7d": 108661,
+   "views_7d": 105084,
    "views_month": 965936,
-   "trend": 0.48,
+   "trend": 0.47,
    "tracked": true,
    "films": [
     {
      "title": "You Can See Everything",
      "qid": "Q141336617",
-     "date": "2026-12-03"
+     "date": "2026-11-12"
     }
    ]
   },
@@ -1409,359 +1383,69 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Hunter_Schafer",
-   "views_7d": 87976,
+   "views_7d": 108465,
    "views_month": 960524,
-   "trend": 0.39,
+   "trend": 0.48,
    "tracked": true,
    "films": []
   },
   {
-   "qid": "Q178348",
-   "name": "Chris Evans",
-   "description": "American actor (born 1981)",
+   "qid": "Q35332",
+   "name": "Brad Pitt",
+   "description": "American actor (born 1963)",
    "roles": [
     "actor",
-    "producer",
-    "director"
+    "producer"
    ],
    "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Chris_Evans_(actor)",
-   "views_7d": 239166,
-   "views_month": 0,
-   "trend": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Brad_Pitt",
+   "views_7d": 234310,
+   "views_month": 446138,
+   "trend": 2.25,
    "tracked": false,
    "films": [
     {
-     "title": "Avengers: Doomsday",
-     "qid": "Q113244839",
-     "date": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "qid": "Q315271",
-   "name": "Jason Momoa",
-   "description": "American actor (born 1979)",
-   "roles": [
-    "actor",
-    "director",
-    "producer",
-    "writer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Jason_Momoa",
-   "views_7d": 232942,
-   "views_month": 227449,
-   "trend": 4.39,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Street Fighter",
-     "qid": "Q130345436",
-     "date": "2026-10-16"
+     "title": "Heart of the Beast",
+     "qid": "Q131900904",
+     "date": "2026-09-25"
     },
     {
-     "title": "Dune: Part Three",
-     "qid": "Q124714245",
-     "date": "2026-12-18"
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "qid": "Q134236545",
+     "date": "2026-11-26"
     }
    ]
   },
   {
-   "qid": "Q548823",
-   "name": "Denis Villeneuve",
-   "description": "Canadian film director and screenwriter (born 1967)",
-   "roles": [
-    "director",
-    "writer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Denis_Villeneuve",
-   "views_7d": 198811,
-   "views_month": 341915,
-   "trend": 2.49,
-   "tracked": true,
-   "films": [
-    {
-     "title": "Dune: Part Three",
-     "qid": "Q124714245",
-     "date": "2026-12-18"
-    },
-    {
-     "title": "Rendezvous with Rama",
-     "qid": "Q104895986",
-     "date": "2027-01-01"
-    }
-   ]
-  },
-  {
-   "qid": "Q44380",
-   "name": "Cameron Diaz",
-   "description": "American actress and model (born 1972)",
-   "roles": [
-    "producer",
-    "actor"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Cameron_Diaz",
-   "views_7d": 189981,
-   "views_month": 0,
-   "trend": null,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Bad Day",
-     "qid": "Q136410908",
-     "date": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "qid": "Q196560",
-   "name": "Kelsey Grammer",
-   "description": "American actor",
-   "roles": [
-    "actor",
-    "director",
-    "producer",
-    "comedian",
-    "writer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Kelsey_Grammer",
-   "views_7d": 183946,
-   "views_month": 0,
-   "trend": null,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Avengers: Doomsday",
-     "qid": "Q113244839",
-     "date": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "qid": "Q189490",
-   "name": "Jennifer Lawrence",
-   "description": "American actress and producer (born 1990)",
-   "roles": [
-    "actor",
-    "producer",
-    "director"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Jennifer_Lawrence",
-   "views_7d": 88769,
-   "views_month": 706509,
-   "trend": 0.54,
-   "tracked": true,
-   "films": []
-  },
-  {
-   "qid": "Q24004849",
-   "name": "Simu Liu",
-   "description": "Chinese-born Canadian actor (born 1989)",
-   "roles": [
-    "actor",
-    "writer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Simu_Liu",
-   "views_7d": 172003,
-   "views_month": 0,
-   "trend": null,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Avengers: Doomsday",
-     "qid": "Q113244839",
-     "date": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "qid": "Q310295",
-   "name": "Dick Van Dyke",
-   "description": "American actor and comedian (born 1925)",
-   "roles": [
-    "actor",
-    "producer",
-    "musician",
-    "comedian",
-    "singer",
-    "writer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Dick_Van_Dyke",
-   "views_7d": 164296,
-   "views_month": 289753,
-   "trend": 2.43,
-   "tracked": false,
-   "films": []
-  },
-  {
-   "qid": "Q4235",
-   "name": "Miley",
-   "description": "American singer, actress, and television personality (born 1992)",
-   "roles": [
-    "actor",
-    "musician",
-    "producer",
-    "singer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Miley_Cyrus",
-   "views_7d": 0,
-   "views_month": 637252,
-   "trend": 0.0,
-   "tracked": false,
-   "films": []
-  },
-  {
-   "qid": "Q316629",
-   "name": "Alan Cumming",
-   "description": "British actor (born 1965)",
-   "roles": [
-    "actor",
-    "producer",
-    "director",
-    "comedian",
-    "writer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Alan_Cumming",
-   "views_7d": 158240,
-   "views_month": 265183,
-   "trend": 2.56,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Avengers: Doomsday",
-     "qid": "Q113244839",
-     "date": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "qid": "Q34436",
-   "name": "Scarlett Johansson",
-   "description": "American actress (born 1984)",
-   "roles": [
-    "actor",
-    "producer",
-    "director",
-    "singer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Scarlett_Johansson",
-   "views_7d": 156704,
-   "views_month": 451145,
-   "trend": 1.49,
-   "tracked": true,
-   "films": []
-  },
-  {
-   "qid": "Q18162913",
-   "name": "Callum Turner",
+   "qid": "Q45923",
+   "name": "Aaron Taylor-Johnson",
    "description": "English actor (born 1990)",
    "roles": [
     "actor",
-    "director"
+    "producer"
    ],
    "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Callum_Turner",
-   "views_7d": 99898,
-   "views_month": 609274,
-   "trend": 0.7,
-   "tracked": true,
+   "wikipedia": "https://en.wikipedia.org/wiki/Aaron_Taylor-Johnson",
+   "views_7d": 227801,
+   "views_month": 258187,
+   "trend": 3.78,
+   "tracked": false,
    "films": []
   },
   {
-   "qid": "Q81520",
-   "name": "Pierce Brosnan",
-   "description": "Irish actor (born 1953)",
+   "qid": "Q39476",
+   "name": "Emma Watson",
+   "description": "English actress (born 1990)",
    "roles": [
     "actor",
-    "producer",
-    "musician",
-    "singer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Pierce_Brosnan",
-   "views_7d": 56421,
-   "views_month": 585436,
-   "trend": 0.41,
-   "tracked": true,
-   "films": []
-  },
-  {
-   "qid": "Q212064",
-   "name": "Channing Tatum",
-   "description": "American actor, dancer and model (born 1980)",
-   "roles": [
-    "actor",
-    "producer",
     "director"
    ],
    "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Channing_Tatum",
-   "views_7d": 145745,
-   "views_month": 248724,
-   "trend": 2.51,
+   "wikipedia": "https://en.wikipedia.org/wiki/Emma_Watson",
+   "views_7d": 217581,
+   "views_month": 271915,
+   "trend": 3.43,
    "tracked": false,
-   "films": [
-    {
-     "title": "Avengers: Doomsday",
-     "qid": "Q113244839",
-     "date": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "qid": "Q296505",
-   "name": "Rob Lowe",
-   "description": "American actor (born 1964)",
-   "roles": [
-    "actor",
-    "producer",
-    "director",
-    "writer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Rob_Lowe",
-   "views_7d": 76453,
-   "views_month": 577009,
-   "trend": 0.57,
-   "tracked": false,
-   "films": [
-    {
-     "title": "Confession",
-     "qid": "Q141727664",
-     "date": "2026-11-11"
-    },
-    {
-     "title": "In a Holidaze",
-     "qid": "Q141967110",
-     "date": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "qid": "Q208026",
-   "name": "Tom Hardy",
-   "description": "British actor (born 1977)",
-   "roles": [
-    "actor",
-    "producer",
-    "writer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Tom_Hardy",
-   "views_7d": 76645,
-   "views_month": 573255,
-   "trend": 0.57,
-   "tracked": true,
    "films": []
   },
   {
@@ -1776,9 +1460,9 @@
    ],
    "australian": false,
    "wikipedia": "https://en.wikipedia.org/wiki/Alan_Ritchson",
-   "views_7d": 138673,
+   "views_7d": 197206,
    "views_month": 358305,
-   "trend": 1.66,
+   "trend": 2.36,
    "tracked": false,
    "films": [
     {
@@ -1794,41 +1478,269 @@
    ]
   },
   {
-   "qid": "Q232414",
-   "name": "Lisa Bonet",
-   "description": "American actress",
+   "qid": "Q170510",
+   "name": "Ian McKellen",
+   "description": "British actor (born 1939)",
    "roles": [
     "actor",
-    "director"
+    "musician",
+    "writer"
    ],
    "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Lisa_Bonet",
-   "views_7d": 138016,
-   "views_month": 0,
-   "trend": null,
-   "tracked": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Ian_McKellen",
+   "views_7d": 193979,
+   "views_month": 424674,
+   "trend": 1.96,
+   "tracked": true,
+   "films": [
+    {
+     "title": "Ebenezer",
+     "qid": "Q136650058",
+     "date": "2026-11-13"
+    },
+    {
+     "title": "Avengers: Doomsday",
+     "qid": "Q113244839",
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "qid": "Q34436",
+   "name": "Scarlett Johansson",
+   "description": "American actress (born 1984)",
+   "roles": [
+    "actor",
+    "producer",
+    "director",
+    "singer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Scarlett_Johansson",
+   "views_7d": 192691,
+   "views_month": 451145,
+   "trend": 1.83,
+   "tracked": true,
    "films": []
   },
   {
-   "qid": "Q165524",
-   "name": "Tobey Maguire",
-   "description": "American actor and film producer (born 1975)",
+   "qid": "Q189490",
+   "name": "Jennifer Lawrence",
+   "description": "American actress, singer and producer",
+   "roles": [
+    "actor",
+    "producer",
+    "director"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Jennifer_Lawrence",
+   "views_7d": 100064,
+   "views_month": 706509,
+   "trend": 0.61,
+   "tracked": true,
+   "films": [
+    {
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "qid": "Q126390739",
+     "date": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "qid": "Q44380",
+   "name": "Cameron Diaz",
+   "description": "American actress and model (born 1972)",
    "roles": [
     "actor",
     "producer"
    ],
    "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Tobey_Maguire",
-   "views_7d": 137588,
+   "wikipedia": "https://en.wikipedia.org/wiki/Cameron_Diaz",
+   "views_7d": 171521,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": [
+    {
+     "title": "Bad Day",
+     "qid": "Q136410908",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "qid": "Q18162913",
+   "name": "Callum Turner",
+   "description": "British actor (born 1990)",
+   "roles": [
+    "actor",
+    "director"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Callum_Turner",
+   "views_7d": 171265,
+   "views_month": 609274,
+   "trend": 1.2,
+   "tracked": true,
+   "films": []
+  },
+  {
+   "qid": "Q228871",
+   "name": "Carla Gugino",
+   "description": "American actress (born 1971)",
+   "roles": [
+    "producer",
+    "musician",
+    "singer",
+    "actor"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Carla_Gugino",
+   "views_7d": 164929,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": [
+    {
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "qid": "Q134236545",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "qid": "Q4235",
+   "name": "Miley",
+   "description": "American singer, actress, and television personality (born 1992)",
+   "roles": [
+    "actor",
+    "musician",
+    "producer",
+    "singer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Miley_Cyrus",
+   "views_7d": 8626,
+   "views_month": 637252,
+   "trend": 0.06,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q379811",
+   "name": "Daniel Stern",
+   "description": "American actor, artist, director and screenwriter",
+   "roles": [
+    "actor",
+    "director",
+    "producer",
+    "comedian",
+    "writer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Daniel_Stern_(actor)",
+   "views_7d": 159256,
    "views_month": 0,
    "trend": null,
    "tracked": false,
    "films": []
   },
   {
-   "qid": "Q144622",
-   "name": "Phil Collins",
-   "description": "English drummer, singer, and songwriter (born 1951)",
+   "qid": "Q315271",
+   "name": "Jason Momoa",
+   "description": "American actor (born 1979)",
+   "roles": [
+    "actor",
+    "director",
+    "producer",
+    "writer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Jason_Momoa",
+   "views_7d": 152778,
+   "views_month": 227449,
+   "trend": 2.88,
+   "tracked": false,
+   "films": [
+    {
+     "title": "Street Fighter",
+     "qid": "Q130345436",
+     "date": "2026-10-16"
+    },
+    {
+     "title": "Dune: Part Three",
+     "qid": "Q124714245",
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "qid": "Q24335412",
+   "name": "Taylor Sheridan",
+   "description": "American producer, screenwriter and director (born 1970)",
+   "roles": [
+    "actor",
+    "director",
+    "writer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Taylor_Sheridan",
+   "views_7d": 150880,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": []
+  },
+  {
+   "qid": "Q231237",
+   "name": "Karen Gillan",
+   "description": "Scottish actress and filmmaker (born 1987)",
+   "roles": [
+    "actor",
+    "director",
+    "writer"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Karen_Gillan",
+   "views_7d": 150127,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": [
+    {
+     "title": "Jumanji: Open World",
+     "qid": "Q136766457",
+     "date": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "qid": "Q178348",
+   "name": "Chris Evans",
+   "description": "American actor (born 1981)",
+   "roles": [
+    "actor",
+    "producer",
+    "director"
+   ],
+   "australian": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Chris_Evans_(actor)",
+   "views_7d": 148603,
+   "views_month": 0,
+   "trend": null,
+   "tracked": false,
+   "films": [
+    {
+     "title": "Avengers: Doomsday",
+     "qid": "Q113244839",
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "qid": "Q81520",
+   "name": "Pierce Brosnan",
+   "description": "Irish actor (born 1953)",
    "roles": [
     "actor",
     "producer",
@@ -1836,86 +1748,42 @@
     "singer"
    ],
    "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Phil_Collins",
-   "views_7d": 74748,
-   "views_month": 547274,
-   "trend": 0.59,
-   "tracked": false,
+   "wikipedia": "https://en.wikipedia.org/wiki/Pierce_Brosnan",
+   "views_7d": 74013,
+   "views_month": 585436,
+   "trend": 0.54,
+   "tracked": true,
    "films": []
-  },
-  {
-   "qid": "Q193815",
-   "name": "Ryan Gosling",
-   "description": "Canadian actor (born 1980)",
-   "roles": [
-    "actor",
-    "producer",
-    "director",
-    "musician",
-    "singer",
-    "writer"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Ryan_Gosling",
-   "views_7d": 135048,
-   "views_month": 307291,
-   "trend": 1.88,
-   "tracked": true,
-   "films": [
-    {
-     "title": "Love of Your Life",
-     "qid": "Q136428318",
-     "date": "2026-10-07"
-    }
-   ]
-  },
-  {
-   "qid": "Q37175",
-   "name": "Johnny Depp",
-   "description": "American actor (born 1963)",
-   "roles": [
-    "actor",
-    "director",
-    "producer",
-    "musician"
-   ],
-   "australian": false,
-   "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Depp",
-   "views_7d": 82753,
-   "views_month": 527926,
-   "trend": 0.67,
-   "tracked": true,
-   "films": [
-    {
-     "title": "Ebenezer",
-     "qid": "Q136650058",
-     "date": "2026-11-13"
-    }
-   ]
   }
  ],
  "not_tracked": [
-  "Anya Taylor-Joy",
-  "Robert Downey Jr.",
+  "Scott Eastwood",
   "Nick Cannon",
+  "Bel Powley",
+  "Macaulay Culkin",
+  "Arabella Stanton",
+  "Frances Fisher",
+  "Mariah Carey",
+  "Francesca Eastwood",
+  "John Lithgow",
+  "Robert Eggers",
+  "Dominic McLaughlin",
+  "Paapa Essiedu",
+  "Anya Taylor-Joy",
+  "Janet McTeer",
+  "Nick Frost",
+  "Alison Eastwood",
+  "Lox Pratt",
   "Timothée Chalamet",
-  "Justin Timberlake",
+  "Lily Collins",
   "Vanessa Kirby",
   "Zendaya",
-  "Mariah Carey",
-  "Macaulay Culkin",
-  "Chris Evans",
-  "Jason Momoa",
-  "Jonathan Majors",
-  "Jessica Biel",
-  "Lewis Pullman",
-  "Cameron Diaz",
-  "Kelsey Grammer",
-  "James Marsden",
-  "Simu Liu",
-  "Tom Holland",
-  "Dick Van Dyke",
-  "Alan Cumming",
+  "Robert Downey Jr.",
+  "Scott Caan",
+  "Bruce Willis",
+  "Brad Pitt",
+  "Daniel Rigby",
+  "Aaron Taylor-Johnson",
   "Suki Waterhouse",
   "Sara Boustany",
   "Miley",
@@ -1925,9 +1793,14 @@
   "Manni L. Perez",
   "Leighton Meester",
   "Phil Collins",
-  "Channing Tatum",
+  "Emma Watson",
   "Alan Ritchson",
-  "Lisa Bonet",
-  "Tobey Maguire"
+  "Cameron Diaz",
+  "Carla Gugino",
+  "Daniel Stern",
+  "Jason Momoa",
+  "Taylor Sheridan",
+  "Karen Gillan",
+  "Chris Evans"
  ]
 }

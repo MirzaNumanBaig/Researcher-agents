@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "films": [
+  {
+   "qid": "Q124714245",
+   "title": "Dune: Part Three",
+   "release": "2026-12-02",
+   "director": [
+    "Denis Villeneuve"
+   ],
+   "cast": [
+    "Timothée Chalamet",
+    "Zendaya",
+    "Jason Momoa",
+    "Robert Pattinson",
+    "Anya Taylor-Joy"
+   ],
+   "producers": [
+    "Cale Boyter",
+    "Mary Parent",
+    "Tanya Lapointe"
+   ],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States",
+    "Canada",
+    "Hungary",
+    "United Arab Emirates"
+   ],
+   "genres": [
+    "epic film",
+    "science fiction film"
+   ],
+   "budget": 250000000,
+   "gross": 357000000,
+   "wikipedia": "Dune: Part Three",
+   "critics": {
+    "rotten_tomatoes": "77%",
+    "metacritic": "67/100 from 61 critics",
+    "consensus": "A sobering spectacle that cuts like a crysknife, Dune: Part Three follows through on Frank Herbert's subversion of the hero's journey with a contemplative conclusion that still makes room for awe-inspiring set pieces.",
+    "overview": "On December 16, 2026, its opening day in France, it sold 225,874 seats (including 95,592 seats in previews) on 750 screens throughout the country. This was Denis Villeneuve's best Paris opening (to date) on initial screenings (4,960 admissions over 32 film prints)."
+   },
+   "scale": "Blockbuster",
+   "verdict": "Weak",
+   "multiple": 1.43,
+   "people": [
+    "Anya Taylor-Joy",
+    "Florence Pugh",
+    "Jason Momoa",
+    "Robert Pattinson",
+    "Timothée Chalamet",
+    "Zendaya"
+   ],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q124714245",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+   }
+  },
   {
    "qid": "Q113244839",
    "title": "Avengers: Doomsday",
@@ -11,8 +68,7 @@
    ],
    "cast": [
     "Chris Hemsworth",
-    "Sebastian Stan",
-    "Paul Rudd"
+    "Sebastian Stan"
    ],
    "producers": [
     "Kevin Feige"
@@ -29,30 +85,22 @@
     "adventure film"
    ],
    "budget": 400000000,
-   "gross": 1080000000,
+   "gross": 1592000000,
    "wikipedia": "Avengers: Doomsday",
    "critics": {
     "rotten_tomatoes": "39%",
     "metacritic": "38/100 from 58 critics",
     "consensus": "While Robert Downey Jr. cuts a fittingly menacing figure as Doctor Doom, this apocalyptic Avengers entry buckles under the weight of trying to reassemble an MCU that's become too cluttered for its own good.",
-    "overview": "It was the top film in all territories, with 28 having the highest opening weekend ever and 17 more having the second-highest opening weekend ever. Several other territories had the second-highest opening day ever."
+    "overview": "It was the top film in all territories, with 28 having the highest opening weekend ever and 17 more having the second-highest opening weekend ever. Some other territories had the second-highest opening day ever."
    },
    "scale": "Blockbuster",
    "verdict": "Too early",
-   "multiple": 2.7,
+   "multiple": 3.98,
    "people": [
-    "Alan Cumming",
-    "Channing Tatum",
     "Chris Evans",
-    "Chris Hemsworth",
     "Florence Pugh",
     "Ian McKellen",
-    "James Marsden",
-    "Kelsey Grammer",
-    "Lewis Pullman",
-    "Pedro Pascal",
     "Robert Downey Jr.",
-    "Simu Liu",
     "Vanessa Kirby"
    ],
    "sources": {
@@ -61,105 +109,54 @@
    }
   },
   {
-   "qid": "Q124714245",
-   "title": "Dune: Part Three",
-   "release": "2026-12-02",
+   "qid": "Q134236545",
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "release": "2026-11-25",
    "director": [
-    "Denis Villeneuve"
+    "David Fincher"
    ],
    "cast": [
-    "Timothée Chalamet",
-    "Zendaya",
-    "Jason Momoa",
-    "Robert Pattinson",
-    "Anya Taylor-Joy"
+    "Brad Pitt",
+    "Scott Caan",
+    "Elizabeth Debicki",
+    "Yahya Abdul-Mateen II",
+    "Carla Gugino",
+    "Holt McCallany"
    ],
-   "producers": [],
+   "producers": [
+    "Quentin Tarantino"
+   ],
    "language": [
     "English"
    ],
    "countries": [
-    "United States",
-    "Canada",
-    "Hungary",
-    "United Arab Emirates"
-   ],
-   "genres": [
-    "epic film",
-    "science fiction film"
-   ],
-   "budget": 250000000,
-   "gross": 203700000,
-   "wikipedia": "Dune: Part Three",
-   "critics": {
-    "rotten_tomatoes": "78%",
-    "metacritic": "67/100 from 60 critics",
-    "consensus": "A sobering spectacle that cuts like a crysknife, Dune: Part Three follows through on Frank Herbert's subversion of the hero's journey with a contemplative conclusion that still makes room for awe-inspiring set pieces.",
-    "overview": "On December 16, 2026, its opening day in France, it sold 225,874 seats (including 95,592 seats in previews) on 750 screens throughout the country. This was Denis Villeneuve's best Paris opening (to date) on initial screenings (4,960 admissions over 32 film prints)."
-   },
-   "scale": "Blockbuster",
-   "verdict": "Weak",
-   "multiple": 0.81,
-   "people": [
-    "Anya Taylor-Joy",
-    "Denis Villeneuve",
-    "Florence Pugh",
-    "Jason Momoa",
-    "Robert Pattinson",
-    "Timothée Chalamet",
-    "Zendaya"
-   ],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q124714245",
-    "wikipedia": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
-   }
-  },
-  {
-   "qid": "Q136650058",
-   "title": "Ebenezer",
-   "release": "2026-11-01",
-   "director": [
-    "Ti West"
-   ],
-   "cast": [
-    "Johnny Depp",
-    "Andrea Riseborough",
-    "Tramell Tillman",
-    "Ian McKellen",
-    "Rupert Grint",
-    "Daisy Ridley"
-   ],
-   "producers": [],
-   "language": [
-    "English"
-   ],
-   "countries": [
-    "United Kingdom",
     "United States"
    ],
    "genres": [
-    "fantasy film",
-    "Christmas film"
+    "comedy drama",
+    "crime drama film"
    ],
-   "budget": 38000000,
-   "gross": 151000000,
-   "wikipedia": "Ebenezer (2026 film)",
+   "budget": null,
+   "gross": 9900000,
+   "wikipedia": "The Further Mis-Adventures of Cliff Booth",
    "critics": {
-    "metacritic": "46/100 from 38 critics",
-    "rotten_tomatoes": "55%",
-    "consensus": "Decking its halls with evocative production design while Johnny Depp is filled with the 'bah humbug!' spirit, Ebenezer doesn't scrooge Dickens' classic tale up but plays things too safe to stand out amongst its long line of remakes.",
-    "overview": "Peter Bradshaw, in a review for The Guardian, gave the film 3 out of 5 stars, calling it a \"perfectly serviceable, faithful adaptation... as Scrooge himself, Depp is pretty good.\" Brandon Wu of The New York Times called the film bland and said of Depp's performance, \"at his worst, Depp appears as if he is in a Scrooge costume in a Christmas-season ad campaign for Verizon."
+    "rotten_tomatoes": "78%",
+    "metacritic": "68/100 from 54 critics",
+    "consensus": "A shaggy dog story with a sharp bite, these Further Mis-Adventures marry Quentin Tarantino's zigzagging storytelling with David Fincher's laser-like precision to deliver a raucous vehicle for Brad Pitt to flex his legendary star power.",
+    "overview": "Peter Bradshaw of The Guardian gave the film 4/5 stars and said the film worked due to Pitt's performance which was \"endlessly watchable and entertaining\". Owen Gleiberman of Variety praised the film saying it \"gives you a highly pleasurable, shaggy heat-of-the-moment buzz\"."
    },
-   "scale": "Mid-budget",
-   "verdict": "Hit",
-   "multiple": 3.97,
+   "scale": "",
+   "verdict": "Grossed $9.9M",
+   "multiple": null,
    "people": [
-    "Ian McKellen",
-    "Johnny Depp"
+    "Brad Pitt",
+    "Carla Gugino",
+    "Elizabeth Debicki",
+    "Scott Caan"
    ],
    "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q136650058",
-    "wikipedia": "https://en.wikipedia.org/wiki/Ebenezer_(2026_film)"
+    "wikidata": "https://www.wikidata.org/wiki/Q134236545",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
    }
   },
   {
@@ -173,7 +170,9 @@
     "Joseph Zada",
     "Whitney Peak",
     "Mckenna Grace",
-    "Ben Wang"
+    "Ben Wang",
+    "Molly McCann",
+    "Iona Bell"
    ],
    "producers": [
     "Nina Jacobson",
@@ -191,7 +190,7 @@
     "adventure film"
    ],
    "budget": 150000000,
-   "gross": 587100000,
+   "gross": 597400000,
    "wikipedia": "The Hunger Games: Sunrise on the Reaping",
    "critics": {
     "metacritic": "55/100 from 43 critics",
@@ -201,8 +200,9 @@
    },
    "scale": "Blockbuster",
    "verdict": "Hit",
-   "multiple": 3.91,
+   "multiple": 3.98,
    "people": [
+    "Jennifer Lawrence",
     "Joseph Zada",
     "Mckenna Grace"
    ],
@@ -240,7 +240,7 @@
     "documentary film"
    ],
    "budget": 7000000,
-   "gross": 137200000,
+   "gross": 138600000,
    "wikipedia": "You Can See Everything",
    "critics": {
     "metacritic": "97/100 from 53 critics",
@@ -250,7 +250,7 @@
    },
    "scale": "Indie / low budget",
    "verdict": "Hit",
-   "multiple": 19.6,
+   "multiple": 19.8,
    "people": [
     "Amanda Seyfried",
     "Nathan Fielder"
@@ -258,6 +258,93 @@
    "sources": {
     "wikidata": "https://www.wikidata.org/wiki/Q141336617",
     "wikipedia": "https://en.wikipedia.org/wiki/You_Can_See_Everything"
+   }
+  },
+  {
+   "qid": "Q136766457",
+   "title": "Jumanji: Open World",
+   "release": "2026-12-23",
+   "director": [
+    "Jake Kasdan"
+   ],
+   "cast": [
+    "Jack Black",
+    "Kevin Hart",
+    "Karen Gillan",
+    "Nick Jonas",
+    "Awkwafina"
+   ],
+   "producers": [
+    "Dany Garcia",
+    "Matt Tolmach"
+   ],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "adventure film",
+    "comedy film"
+   ],
+   "budget": 150000000,
+   "gross": 122200000,
+   "wikipedia": "Jumanji: Open World",
+   "critics": {
+    "rotten_tomatoes": "44%",
+    "metacritic": "43/100 from 24 critics",
+    "consensus": "While Jumanji: Open World still has some charm thanks to its quartet of appealing stars, this franchise's formula is beginning to feel like replaying the same video game level all over again.",
+    "overview": "^ D'Alessandro, Anthony (December 26, 2026)."
+   },
+   "scale": "Blockbuster",
+   "verdict": "Too early",
+   "multiple": 0.81,
+   "people": [
+    "Karen Gillan"
+   ],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q136766457",
+    "wikipedia": "https://en.wikipedia.org/wiki/Jumanji:_Open_World"
+   }
+  },
+  {
+   "qid": "Q136231215",
+   "title": "The Take",
+   "release": "2027-01-15",
+   "director": [
+    "Fernando Meirelles"
+   ],
+   "cast": [
+    "Robert Pattinson",
+    "Daisy Edgar-Jones",
+    "Danai Gurira",
+    "Sean Harris",
+    "Moisés Arias"
+   ],
+   "producers": [],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "heist film"
+   ],
+   "budget": null,
+   "gross": null,
+   "wikipedia": "The Take (2027 film)",
+   "critics": {},
+   "scale": "",
+   "verdict": "Upcoming",
+   "multiple": null,
+   "people": [
+    "Robert Pattinson"
+   ],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q136231215",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Take_(2027_film)"
    }
   },
   {
@@ -304,6 +391,44 @@
    }
   },
   {
+   "qid": "Q139374442",
+   "title": "Octet",
+   "release": "2027-01-23",
+   "director": [
+    "Lin-Manuel Miranda"
+   ],
+   "cast": [
+    "Amanda Seyfried",
+    "Rachel Zegler",
+    "Sheryl Lee Ralph",
+    "Phillipa Soo",
+    "Gaten Matarazzo",
+    "Jonathan Groff"
+   ],
+   "producers": [],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [],
+   "budget": null,
+   "gross": null,
+   "wikipedia": "Octet (film)",
+   "critics": {},
+   "scale": "",
+   "verdict": "Upcoming",
+   "multiple": null,
+   "people": [
+    "Amanda Seyfried"
+   ],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q139374442",
+    "wikipedia": "https://en.wikipedia.org/wiki/Octet_(film)"
+   }
+  },
+  {
    "qid": "Q129998561",
    "title": "The Man with the Bag",
    "release": "2026-12-02",
@@ -338,6 +463,7 @@
    "critics": {
     "rotten_tomatoes": "24%",
     "metacritic": "36/100 from 14 critics",
+    "consensus": "As a fish-out-of-water Santa, Arnold Schwarzenegger brings much-needed warmth to The Man with the Bag, but listless pacing and a predictable story make it a Christmas comedy you'll forget by New Year's.",
     "overview": "Josh Bate of Screen Rant found the film more enjoyable. While conceding it wouldn't become a Christmas classic, Bate said it was worth a watch."
    },
    "scale": "",
@@ -376,7 +502,9 @@
    "budget": null,
    "gross": null,
    "wikipedia": "In a Holidaze",
-   "critics": {},
+   "critics": {
+    "rotten_tomatoes": "36%"
+   },
    "scale": "",
    "verdict": "No figures yet",
    "multiple": null,
@@ -386,45 +514,6 @@
    "sources": {
     "wikidata": "https://www.wikidata.org/wiki/Q141967110",
     "wikipedia": "https://en.wikipedia.org/wiki/In_a_Holidaze"
-   }
-  },
-  {
-   "qid": "Q136231215",
-   "title": "The Take",
-   "release": "2027-01-15",
-   "director": [
-    "Fernando Meirelles"
-   ],
-   "cast": [
-    "Robert Pattinson",
-    "Daisy Edgar-Jones",
-    "Danai Gurira",
-    "Sean Harris",
-    "Moisés Arias"
-   ],
-   "producers": [],
-   "language": [
-    "English"
-   ],
-   "countries": [
-    "United States"
-   ],
-   "genres": [
-    "heist film"
-   ],
-   "budget": null,
-   "gross": null,
-   "wikipedia": "The Take (2027 film)",
-   "critics": {},
-   "scale": "",
-   "verdict": "Upcoming",
-   "multiple": null,
-   "people": [
-    "Robert Pattinson"
-   ],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q136231215",
-    "wikipedia": "https://en.wikipedia.org/wiki/The_Take_(2027_film)"
    }
   },
   {
@@ -473,6 +562,53 @@
    "sources": {
     "wikidata": "https://www.wikidata.org/wiki/Q141189422",
     "wikipedia": "https://en.wikipedia.org/wiki/Guarding_Stars"
+   }
+  },
+  {
+   "qid": "Q136650058",
+   "title": "Ebenezer",
+   "release": "2026-11-01",
+   "director": [
+    "Ti West"
+   ],
+   "cast": [
+    "Johnny Depp",
+    "Andrea Riseborough",
+    "Tramell Tillman",
+    "Ian McKellen",
+    "Rupert Grint",
+    "Daisy Ridley"
+   ],
+   "producers": [],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United Kingdom",
+    "United States"
+   ],
+   "genres": [
+    "fantasy film",
+    "Christmas film"
+   ],
+   "budget": 38000000,
+   "gross": 159900000,
+   "wikipedia": "Ebenezer (2026 film)",
+   "critics": {
+    "metacritic": "46/100 from 38 critics",
+    "rotten_tomatoes": "55%",
+    "consensus": "Decking its halls with evocative production design while Johnny Depp is filled with the 'bah humbug!' spirit, Ebenezer doesn't scrooge Dickens' classic tale up but plays things too safe to stand out amongst its long line of remakes.",
+    "overview": "Peter Bradshaw, in a review for The Guardian, gave the film 3 out of 5 stars, calling it a \"perfectly serviceable, faithful adaptation... as Scrooge himself, Depp is pretty good.\" Brandon Wu of The New York Times called the film bland and said of Depp's performance, \"at his worst, Depp appears as if he is in a Scrooge costume in a Christmas-season ad campaign for Verizon."
+   },
+   "scale": "Mid-budget",
+   "verdict": "Hit",
+   "multiple": 4.21,
+   "people": [
+    "Ian McKellen"
+   ],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q136650058",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ebenezer_(2026_film)"
    }
   },
   {
@@ -561,25 +697,22 @@
    }
   },
   {
-   "qid": "Q131872896",
-   "title": "Matchbox: The Movie",
-   "release": "2026-10-05",
+   "qid": "Q131900904",
+   "title": "Heart of the Beast",
+   "release": "2026-09-24",
    "director": [
-    "Sam Hargrave"
+    "David Ayer"
    ],
    "cast": [
-    "John Cena",
-    "Jessica Biel",
-    "Sam Richardson",
-    "Arturo Castro",
-    "Teyonah Parris",
-    "Randeep Hooda"
+    "Brad Pitt",
+    "J. K. Simmons",
+    "Anna Lambe"
    ],
    "producers": [
-    "David Ellison",
-    "Dana Goldberg",
-    "Don Granger",
-    "Robbie Brenner"
+    "Brad Pitt",
+    "Damien Chazelle",
+    "Olivia Hamilton",
+    "David Ayer"
    ],
    "language": [
     "English"
@@ -588,117 +721,26 @@
     "United States"
    ],
    "genres": [
-    "action comedy film"
+    "action-adventure film"
    ],
-   "budget": null,
-   "gross": null,
-   "wikipedia": "Matchbox: The Movie",
+   "budget": 82000000,
+   "gross": 196000000,
+   "wikipedia": "Heart of the Beast",
    "critics": {
-    "metacritic": "34/100 from 12 critics",
-    "rotten_tomatoes": "30%",
-    "overview": "You can help by adding missing information. Matchbox: The Movie ranked first on Apple TV viewing chart in the United States within the first 24 hours of its release, surpassing Mayday and F1, and ranked in the top 10 in 23 countries."
+    "metacritic": "66/100 from 32 critics",
+    "rotten_tomatoes": "84%",
+    "consensus": "A rigorously entertaining adventure story told through a spartan script and memorable set pieces, Heart of the Beast pays rousing tribute to man's best friend.",
+    "overview": "^ Cite error: The named reference NUM was invoked but never defined (see the help page). ^ Cite error: The named reference BOM was invoked but never defined (see the help page)."
    },
-   "scale": "",
-   "verdict": "No figures yet",
-   "multiple": null,
+   "scale": "Big studio",
+   "verdict": "Modest",
+   "multiple": 2.39,
    "people": [
-    "Jessica Biel"
+    "Brad Pitt"
    ],
    "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q131872896",
-    "wikipedia": "https://en.wikipedia.org/wiki/Matchbox:_The_Movie"
-   }
-  },
-  {
-   "qid": "Q136706560",
-   "title": "Behemoth!",
-   "release": "2026-10-02",
-   "director": [
-    "Tony Gilroy"
-   ],
-   "cast": [
-    "Will Arnett",
-    "Eva Victor",
-    "Olivia Wilde",
-    "Matthew Lillard",
-    "Alexa Swinton"
-   ],
-   "producers": [
-    "Tony Gilroy",
-    "Sanne Wohlenberg",
-    "John Gilroy"
-   ],
-   "language": [
-    "English"
-   ],
-   "countries": [
-    "United States"
-   ],
-   "genres": [
-    "drama film"
-   ],
-   "budget": 36000000,
-   "gross": 9000000,
-   "wikipedia": "Behemoth!",
-   "critics": {
-    "metacritic": "71/100 from 48 critics",
-    "rotten_tomatoes": "79%",
-    "consensus": "As much a tribute to Hollywood musicians as it is a reverie for lost love, Behemoth! doesn't quite reach a thunderous crescendo due to its passive protagonist, but is swept along by a commanding, innovative musical score.",
-    "overview": "The website’s consensus reads: \"As much a tribute to Hollywood musicians as it is a reverie for lost love, Behemoth! TheWrap's Zachary Lee declared the film \"a love letter not just to film music, but to the complicated and passionate musicians who bring it to life\"."
-   },
-   "scale": "Mid-budget",
-   "verdict": "Weak",
-   "multiple": 0.25,
-   "people": [
-    "Pedro Pascal"
-   ],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q136706560",
-    "wikipedia": "https://en.wikipedia.org/wiki/Behemoth!"
-   }
-  },
-  {
-   "qid": "Q140930829",
-   "title": "Run Hide Fight: Infidels",
-   "release": "2026-09-16",
-   "director": [
-    "Kyle Rankin"
-   ],
-   "cast": [
-    "Jonathan Majors",
-    "Jason Gray-Stanford",
-    "Erin Davie"
-   ],
-   "producers": [
-    "Ben Shapiro",
-    "Dallas Sonnier"
-   ],
-   "language": [
-    "English"
-   ],
-   "countries": [
-    "United States"
-   ],
-   "genres": [
-    "action film",
-    "thriller film"
-   ],
-   "budget": 5000000,
-   "gross": null,
-   "wikipedia": "Run Hide Fight: Infidels",
-   "critics": {
-    "rotten_tomatoes": "27%",
-    "overview": "The 128-minute feature, which took me three tries to finish, plays like a PragerU student film.\" In a review by Joseph Holmes for Religion Unplugged, he wrote: \"the movie routinely shows more contempt for Western progressives than its Islamist villains. The filmmakers spend lengthy time allowing the Islamists to murder, humiliate and torture American progressives in ways that often feel gleeful."
-   },
-   "scale": "Indie / low budget",
-   "verdict": "No figures yet",
-   "multiple": null,
-   "people": [
-    "Jonathan Majors"
-   ],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q140930829",
-    "wikipedia": "https://en.wikipedia.org/wiki/Run_Hide_Fight:_Infidels"
+    "wikidata": "https://www.wikidata.org/wiki/Q131900904",
+    "wikipedia": "https://en.wikipedia.org/wiki/Heart_of_the_Beast"
    }
   },
   {
@@ -738,24 +780,21 @@
    }
   },
   {
-   "qid": "Q136428318",
-   "title": "Love of Your Life",
+   "qid": "Q134704469",
+   "title": "The Life and Deaths of Wilson Shedd",
    "release": "2026-09-13",
    "director": [
-    "Rachel Morrison"
+    "Tim Blake Nelson"
    ],
    "cast": [
-    "Margaret Qualley",
-    "Patrick Schwarzenegger",
-    "Aaron Pierre",
-    "Gabriel Basso",
-    "Catherine Keener",
-    "Tamara Lawrance"
+    "Amanda Seyfried",
+    "Scoot McNairy",
+    "Missi Pyle",
+    "William Jackson Harper",
+    "Elizabeth Marvel",
+    "Grant Harvey"
    ],
-   "producers": [
-    "Ryan Gosling",
-    "Jessie Henderson"
-   ],
+   "producers": [],
    "language": [
     "English"
    ],
@@ -763,25 +802,26 @@
     "United States"
    ],
    "genres": [
-    "romantic drama film"
+    "prison film",
+    "drama film",
+    "thriller film"
    ],
    "budget": null,
    "gross": null,
-   "wikipedia": "Love of Your Life (film)",
+   "wikipedia": "The Life and Deaths of Wilson Shedd",
    "critics": {
-    "metacritic": "62/100 from 14 critics",
-    "rotten_tomatoes": "79% from 58 reviews",
-    "consensus": "A winsome travelogue enlivened by Margaret Qualley's terrific performance, Love of Your Life is an attractive drama that finds the grace notes in heartbreak."
+    "rotten_tomatoes": "81% from 16 reviews",
+    "metacritic": "74/100 from 8 critics"
    },
    "scale": "",
    "verdict": "No figures yet",
    "multiple": null,
    "people": [
-    "Ryan Gosling"
+    "Amanda Seyfried"
    ],
    "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q136428318",
-    "wikipedia": "https://en.wikipedia.org/wiki/Love_of_Your_Life_(film)"
+    "wikidata": "https://www.wikidata.org/wiki/Q134704469",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Life_and_Deaths_of_Wilson_Shedd"
    }
   },
   {
@@ -865,7 +905,7 @@
     "crime thriller film"
    ],
    "budget": 14500000,
-   "gross": 65500000,
+   "gross": 65599999,
    "wikipedia": "Primetime (film)",
    "critics": {
     "metacritic": "68/100 from 54 critics",
@@ -932,6 +972,42 @@
    }
   },
   {
+   "qid": "Q136656975",
+   "title": "Painter",
+   "release": "2027-01-15",
+   "director": [],
+   "cast": [
+    "Amber Midthunder",
+    "Walton Goggins",
+    "Florian Munteanu",
+    "Daniel Bernhardt",
+    "Ving Rhames",
+    "Claes Bang"
+   ],
+   "producers": [],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "action film"
+   ],
+   "budget": null,
+   "gross": null,
+   "wikipedia": "Painter (2027 film)",
+   "critics": {},
+   "scale": "",
+   "verdict": "Upcoming",
+   "multiple": null,
+   "people": [],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q136656975",
+    "wikipedia": "https://en.wikipedia.org/wiki/Painter_(2027_film)"
+   }
+  },
+  {
    "qid": "Q140694627",
    "title": "Brave New Love",
    "release": "2026-12-10",
@@ -966,6 +1042,36 @@
    }
   },
   {
+   "qid": "Q142456943",
+   "title": "Violence Violence (film)",
+   "release": "2027-01-23",
+   "director": [
+    "Antonia Campbell-Hughes"
+   ],
+   "cast": [
+    "Raffey Cassidy",
+    "Andrea Riseborough",
+    "Alessandro Nivola",
+    "Guy Pearce"
+   ],
+   "producers": [],
+   "language": [],
+   "countries": [],
+   "genres": [],
+   "budget": null,
+   "gross": null,
+   "wikipedia": "Violence Violence (film)",
+   "critics": {},
+   "scale": "",
+   "verdict": "Upcoming",
+   "multiple": null,
+   "people": [],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q142456943",
+    "wikipedia": "https://en.wikipedia.org/wiki/Violence_Violence_(film)"
+   }
+  },
+  {
    "qid": "Q136108814",
    "title": "Violent Night 2",
    "release": "2026-12-03",
@@ -994,7 +1100,7 @@
     "Christmas film"
    ],
    "budget": 25000000,
-   "gross": 25400000,
+   "gross": 25800000,
    "wikipedia": "Violent Night 2",
    "critics": {
     "rotten_tomatoes": "42%",
@@ -1003,8 +1109,8 @@
     "overview": "Jesse Hassenger of The Guardian gave the film 2/5 stars and criticized the film's running time and the \"impotently edgy\" violence. Archived from the original on December 7, 2026."
    },
    "scale": "Mid-budget",
-   "verdict": "Too early",
-   "multiple": 1.02,
+   "verdict": "Weak",
+   "multiple": 1.03,
    "people": [],
    "sources": {
     "wikidata": "https://www.wikidata.org/wiki/Q136108814",
@@ -1042,103 +1148,20 @@
     "Bible film"
    ],
    "budget": 17500000,
-   "gross": 23900000,
+   "gross": 28100000,
    "wikipedia": "Zero A.D.: The Birth of Christ",
    "critics": {
-    "rotten_tomatoes": "43%",
-    "metacritic": "30/100",
-    "overview": "In the United States and Canada, Zero A.D. Advance sales were boosted by Angel Studios' Pay It Forward program, which allows fans to buy tickets for people who cannot afford them."
+    "rotten_tomatoes": "42%",
+    "metacritic": "29/100",
+    "overview": "It was the most viewed film in the Croatian theatres in the debut weekend. In the United States and Canada, Zero A.D."
    },
    "scale": "Mid-budget",
-   "verdict": "Weak",
-   "multiple": 1.37,
+   "verdict": "Modest",
+   "multiple": 1.61,
    "people": [],
    "sources": {
     "wikidata": "https://www.wikidata.org/wiki/Q131144618",
     "wikipedia": "https://en.wikipedia.org/wiki/Zero_A.D.:_The_Birth_of_Christ"
-   }
-  },
-  {
-   "qid": "Q136656975",
-   "title": "Painter",
-   "release": "2027-01-15",
-   "director": [],
-   "cast": [
-    "Amber Midthunder",
-    "Walton Goggins",
-    "Florian Munteanu",
-    "Daniel Bernhardt",
-    "Ving Rhames",
-    "Claes Bang"
-   ],
-   "producers": [],
-   "language": [
-    "English"
-   ],
-   "countries": [
-    "United States"
-   ],
-   "genres": [
-    "action film"
-   ],
-   "budget": null,
-   "gross": null,
-   "wikipedia": "Painter (2027 film)",
-   "critics": {},
-   "scale": "",
-   "verdict": "Upcoming",
-   "multiple": null,
-   "people": [],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q136656975",
-    "wikipedia": "https://en.wikipedia.org/wiki/Painter_(2027_film)"
-   }
-  },
-  {
-   "qid": "Q134236545",
-   "title": "The Further Mis-Adventures of Cliff Booth",
-   "release": "2026-11-25",
-   "director": [
-    "David Fincher"
-   ],
-   "cast": [
-    "Brad Pitt",
-    "Scott Caan",
-    "Elizabeth Debicki",
-    "Yahya Abdul-Mateen II",
-    "Carla Gugino",
-    "Holt McCallany"
-   ],
-   "producers": [
-    "Quentin Tarantino"
-   ],
-   "language": [
-    "English"
-   ],
-   "countries": [
-    "United States",
-    "United Kingdom"
-   ],
-   "genres": [
-    "comedy drama",
-    "crime drama film"
-   ],
-   "budget": null,
-   "gross": 9900000,
-   "wikipedia": "The Further Mis-Adventures of Cliff Booth",
-   "critics": {
-    "rotten_tomatoes": "77%",
-    "metacritic": "68/100 from 51 critics",
-    "consensus": "A shaggy dog story with a sharp bite, these Further Mis-Adventures marry Quentin Tarantino's zigzagging storytelling with David Fincher's laser-like precision to deliver a raucous vehicle for Brad Pitt to flex his legendary star power.",
-    "overview": "Peter Bradshaw of The Guardian gave the film 4/5 stars and said the film worked due to Pitt's performance which was \"endlessly watchable and entertaining\". Owen Gleiberman of Variety praised the film saying it \"gives you a highly pleasurable, shaggy heat-of-the-moment buzz\"."
-   },
-   "scale": "",
-   "verdict": "Grossed $9.9M",
-   "multiple": null,
-   "people": [],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q134236545",
-    "wikipedia": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
    }
   },
   {
@@ -1356,6 +1379,51 @@
    }
   },
   {
+   "qid": "Q136428318",
+   "title": "Love of Your Life",
+   "release": "2026-09-13",
+   "director": [
+    "Rachel Morrison"
+   ],
+   "cast": [
+    "Margaret Qualley",
+    "Patrick Schwarzenegger",
+    "Aaron Pierre",
+    "Gabriel Basso",
+    "Catherine Keener",
+    "Tamara Lawrance"
+   ],
+   "producers": [
+    "Ryan Gosling",
+    "Jessie Henderson"
+   ],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "romantic drama film"
+   ],
+   "budget": null,
+   "gross": null,
+   "wikipedia": "Love of Your Life (film)",
+   "critics": {
+    "metacritic": "62/100 from 14 critics",
+    "rotten_tomatoes": "79% from 58 reviews",
+    "consensus": "A winsome travelogue enlivened by Margaret Qualley's terrific performance, Love of Your Life is an attractive drama that finds the grace notes in heartbreak."
+   },
+   "scale": "",
+   "verdict": "No figures yet",
+   "multiple": null,
+   "people": [],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q136428318",
+    "wikipedia": "https://en.wikipedia.org/wiki/Love_of_Your_Life_(film)"
+   }
+  },
+  {
    "qid": "Q137380437",
    "title": "Babies",
    "release": "2026-09-12",
@@ -1475,150 +1543,6 @@
    }
   },
   {
-   "qid": "Q136391219",
-   "title": "Ink",
-   "release": "2026-09-02",
-   "director": [
-    "Danny Boyle"
-   ],
-   "cast": [
-    "Guy Pearce",
-    "Jack O'Connell",
-    "Claire Foy",
-    "Blake Harrison",
-    "Patrick Kennedy",
-    "Angus Imrie"
-   ],
-   "producers": [
-    "Tessa Ross",
-    "Danny Boyle"
-   ],
-   "language": [
-    "English"
-   ],
-   "countries": [
-    "United Kingdom"
-   ],
-   "genres": [
-    "biographical film",
-    "drama film"
-   ],
-   "budget": 651683,
-   "gross": 651683,
-   "wikipedia": "Ink (2026 film)",
-   "critics": {
-    "metacritic": "71/100 from 36 critics",
-    "rotten_tomatoes": "72%",
-    "consensus": "Capturing the amoral thrill of",
-    "overview": "In a positive review David Rooney of The Hollywood Reporter described the film as \"a rise-and-fall story, played with aggressive self-determination but not monomaniacal monstrousness by O’Connell\", praising the film's nature in reporting \"a chronicle of the degradation of what passes for news reporting\". Award Date of ceremony Category Recipient(s) Result Ref."
-   },
-   "scale": "Indie / low budget",
-   "verdict": "Grossed $652k",
-   "multiple": 1.0,
-   "people": [],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q136391219",
-    "wikipedia": "https://en.wikipedia.org/wiki/Ink_(2026_film)"
-   }
-  },
-  {
-   "qid": "Q131901398",
-   "title": "Practical Magic 2",
-   "release": "2026-08-26",
-   "director": [
-    "Susanne Bier"
-   ],
-   "cast": [
-    "Sandra Bullock",
-    "Nicole Kidman",
-    "Stockard Channing",
-    "Dianne Wiest",
-    "Joey King",
-    "Xolo Maridueña"
-   ],
-   "producers": [
-    "Denise Di Novi",
-    "Sandra Bullock",
-    "Nicole Kidman"
-   ],
-   "language": [
-    "English"
-   ],
-   "countries": [
-    "United States"
-   ],
-   "genres": [
-    "romance film",
-    "fantasy film"
-   ],
-   "budget": 75000000,
-   "gross": 106000000,
-   "wikipedia": "Practical Magic 2",
-   "critics": {
-    "metacritic": "44/100 from 41 critics",
-    "rotten_tomatoes": "35%",
-    "consensus": "Nostalgic and inert, Practical Magic 2 has charms thanks to Sandra Bullock and Nicole Kidman's sisterly rapport, but its mechanical plotting is a whole lot of toil that's not worth the trouble.",
-    "overview": "Despite its moderate production and marketing costs, Variety wrongly estimated the film would lose Warner Bros. The film ranked first in HBO Max's most-watched filmlist worldwide."
-   },
-   "scale": "Big studio",
-   "verdict": "Weak",
-   "multiple": 1.41,
-   "people": [],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q131901398",
-    "wikipedia": "https://en.wikipedia.org/wiki/Practical_Magic_2"
-   }
-  },
-  {
-   "qid": "Q132256832",
-   "title": "The Dog Stars",
-   "release": "2026-08-26",
-   "director": [
-    "Ridley Scott"
-   ],
-   "cast": [
-    "Jacob Elordi",
-    "Margaret Qualley",
-    "Josh Brolin",
-    "Guy Pearce",
-    "Benedict Wong",
-    "Allison Janney"
-   ],
-   "producers": [
-    "Scott Aversano",
-    "Peter Heller"
-   ],
-   "language": [
-    "English"
-   ],
-   "countries": [
-    "United Kingdom",
-    "United States"
-   ],
-   "genres": [
-    "post-apocalyptic film",
-    "science fiction film",
-    "drama film"
-   ],
-   "budget": 70000000,
-   "gross": 39000000,
-   "wikipedia": "The Dog Stars (film)",
-   "critics": {
-    "metacritic": "49/100 from 46 critics",
-    "rotten_tomatoes": "41%",
-    "consensus": "A derivative and drowsy tour through the post-apocalypse, The Dog Stars' lush visuals can't compensate for its listless narrative and underpowered pacing.",
-    "overview": "In the United States and Canada, The Dog Stars was released alongside Buddy, Coyote vs. Robert Daniels of RogerEbert.com gave the film one and a half out of four stars, writing, \"It probably takes more effort to make a boring post-apocalyptic survivalist action film than to make a good one."
-   },
-   "scale": "Big studio",
-   "verdict": "Weak",
-   "multiple": 0.56,
-   "people": [],
-   "sources": {
-    "wikidata": "https://www.wikidata.org/wiki/Q132256832",
-    "wikipedia": "https://en.wikipedia.org/wiki/The_Dog_Stars_(film)"
-   }
-  },
-  {
    "qid": "Q123367920",
    "title": "The Legend of Zelda",
    "release": "2027-04-28",
@@ -1662,6 +1586,53 @@
    "sources": {
     "wikidata": "https://www.wikidata.org/wiki/Q123367920",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)"
+   }
+  },
+  {
+   "qid": "Q136391219",
+   "title": "Ink",
+   "release": "2026-09-02",
+   "director": [
+    "Danny Boyle"
+   ],
+   "cast": [
+    "Guy Pearce",
+    "Jack O'Connell",
+    "Claire Foy",
+    "Blake Harrison",
+    "Patrick Kennedy",
+    "Angus Imrie"
+   ],
+   "producers": [
+    "Tessa Ross",
+    "Danny Boyle"
+   ],
+   "language": [
+    "English"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "genres": [
+    "biographical film",
+    "drama film"
+   ],
+   "budget": 748781,
+   "gross": 748781,
+   "wikipedia": "Ink (2026 film)",
+   "critics": {
+    "metacritic": "71/100 from 37 critics",
+    "rotten_tomatoes": "74%",
+    "consensus": "Capturing the amoral thrill of",
+    "overview": "In a positive review David Rooney of The Hollywood Reporter described the film as \"a rise-and-fall story, played with aggressive self-determination but not monomaniacal monstrousness by O’Connell\", praising the film's nature in reporting \"a chronicle of the degradation of what passes for news reporting\". d=== Accolades === Award Date of ceremony Category Recipient(s) Result Ref."
+   },
+   "scale": "Indie / low budget",
+   "verdict": "Grossed $749k",
+   "multiple": 1.0,
+   "people": [],
+   "sources": {
+    "wikidata": "https://www.wikidata.org/wiki/Q136391219",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ink_(2026_film)"
    }
   }
  ]
