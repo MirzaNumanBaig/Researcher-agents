@@ -33,9 +33,10 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-29-18-00-ca
 image: "images/2026-12-29-18-00-catherine-o-hara.webp"
 image_alt: "Catherine O'Hara: Catherine O'Hara, actor in 'The Wild Robot', at the 2024 Toronto International Film Festival"
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg\" rel=\"noopener\">John Sears</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
-update_pending: 1
 updates: 1
 updated_at: 2026-12-30T07:54:57Z
+update_pending: "1"
+embed_checked: 1
 ---
 
 **Quick summary**
@@ -68,6 +69,7 @@ The pair had played mother and son in [Home Alone](https://en.wikipedia.org/wiki
 According to [Female First](https://www.femalefirst.co.uk/celebrity/macaulay-culkin-lost-touch-catherine-ohara-emotional-reunion-1455767.html), she recalled a "beautiful 10-year-old boy" who was called a superstar and a moneymaker. "How does anyone survive that?" she asked. Her answer was that he had a quality the writer John Hughes recognised, and a sense of humour he brought to everything.
 
 <!-- photo: Catherine O'Hara -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Catherine_O%27Hara-63919_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Catherine O&#x27;Hara" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Catherine O&#x27;Hara. Photo: <a href="https://www.wikidata.org/wiki/Q640" rel="noopener">Harald Krichel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara-63919_(cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The two also talked about working together as adults. "Even (if) we just did one thing as adults, I thought that would have been a lot of fun," Culkin said, [according to Rova](https://www.rova.nz/articles/macaulay-culkin-lost-touch-with-catherine-ohara-before-walk-of-fame-ceremony). [Variety Australia](https://au.variety.com/2026/film/global/macaulay-culkin-catherine-ohara-home-alone-reunion-44072/) frames that as a possible first on-screen reunion in more than 30 years.
 
