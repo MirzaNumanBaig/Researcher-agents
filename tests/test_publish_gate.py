@@ -385,3 +385,24 @@ class BodyImageRule(unittest.TestCase):
         body = BODY + '\n\n<figure class="mc-person"><img src="x"></figure>\n'
         self.assertTrue(gate(gate={"min_body_images": 1}).can_publish(post("Kylie Minogue open to a stadium tour", "kylie-minogue-stadium-tour", body=body)).ok)
         self.assertTrue(gate(gate={"min_body_images": 1}).can_publish(post("Kylie Minogue open to a stadium tour", "kylie-minogue-stadium-tour", embed='{"kind": "x"}')).ok)
+
+
+class NetworkRetry(unittest.TestCase):
+    def test_a_short_network_outage_is_waited_out(self):
+        from unittest import mock
+        import io, urllib.error
+
+        class Resp(io.BytesIO):
+            headers = {"X-WP-Total": "0"}
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+        calls = []
+
+        def fake(req, timeout=0):
+            calls.append(1)
+            if len(calls) < 3:
+                raise urllib.error.URLError("[Errno 101] Network is unreachable")
+            return Resp(b"[]")
+        with mock.patch.object(g.urllib.request, "urlopen", fake), mock.patch.object(g.time, "sleep", lambda s: None):
+            self.assertEqual(g.Site("https://example.test", "u", "p").get("posts")[0], [])
+        self.assertEqual(len(calls), 3)

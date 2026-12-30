@@ -26,6 +26,7 @@ import re
 import sys
 import urllib.error
 import urllib.parse
+import time
 import urllib.request
 from collections import namedtuple
 from datetime import datetime, timedelta, timezone
@@ -203,8 +204,16 @@ class Site:
         headers = {"User-Agent": "researcher-agents"}
         if not self.partial:
             headers["Authorization"] = "Basic " + base64.b64encode(f"{self.user}:{self.pw}".encode()).decode()
-        with urllib.request.urlopen(urllib.request.Request(f"{self.url}/wp-json/wp/v2/{path}", headers=headers), timeout=60) as r:
-            return json.loads(r.read()), dict(r.headers)
+        for wait in (15, 30, 60, None):  # Dec 29 4 PM PKT slot: the runner briefly had no network and the slot was lost
+            try:
+                with urllib.request.urlopen(urllib.request.Request(f"{self.url}/wp-json/wp/v2/{path}", headers=headers), timeout=60) as r:
+                    return json.loads(r.read()), dict(r.headers)
+            except urllib.error.HTTPError:
+                raise  # the site answered: not a network outage
+            except (urllib.error.URLError, OSError):
+                if wait is None:
+                    raise
+                time.sleep(wait)
 
     def statuses(self):
         return "publish" if self.partial else ALL_STATUSES

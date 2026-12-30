@@ -252,6 +252,27 @@ if __name__ == "__main__":
     unittest.main()
 
 
+class FilmFallback(unittest.TestCase):
+    def test_a_film_with_no_photo_uses_the_person_the_article_names_most(self):
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "data").mkdir()
+            (root / "articles").mkdir()
+            (root / "data" / "character-sheet.json").write_text(json.dumps({"Keanu Reeves": {"photos": PHOTOS}, "Big Film": {"photos": []}}))
+            (root / "config.json").write_text(json.dumps({"image_pipeline": {"real_photos": True}}))
+            seen = []
+            old, gi.ROOT = gi.ROOT, root
+            try:
+                with mock.patch.object(gi, "pick_latest", lambda pool, *a, **k: seen.append(pool) or None):
+                    gi.real_photo('title: "Big Film breaks a record"\ncelebrity: "Big Film"\n', "Keanu Reeves stars. Reeves said... Keanu Reeves again.")
+                    gi.real_photo('title: "Big Film breaks a record"\ncelebrity: "Big Film"\n', "Nobody tracked is named.")
+            finally:
+                gi.ROOT = old
+            self.assertEqual(seen[0], PHOTOS)  # the named person's photos
+            self.assertEqual(seen[1], [])  # no one named: still no photo, the post waits as before
+
+
 class YearHubTests(unittest.TestCase):
     def test_by_year_folder_is_opened_one_level(self):
         from unittest import mock
