@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T12:14:13+00:00",
-   "batch": "2026-11-27 22:00",
-   "celebrity": "Justine Lupe",
-   "article": "2026-11-27-22-00-justine-lupe.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 10,
-   "output_tokens": 1382,
-   "cache_read_tokens": 162661,
-   "cache_write_tokens": 25938,
-   "turns": 8,
-   "seconds": 11,
-   "cost_usd": 0.134
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T12:14:52+00:00",
    "batch": "2026-11-27 22:00",
    "celebrity": "Keanu Reeves",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 30,
    "cost_usd": 0.192
+  },
+  {
+   "date": "2026-12-30",
+   "time": "2026-12-30T08:02:50+00:00",
+   "batch": "2026-12-30 08:00",
+   "celebrity": "Cate Blanchett",
+   "article": "2026-12-30-08-00-cate-blanchett.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 633,
+   "cache_read_tokens": 46575,
+   "cache_write_tokens": 19768,
+   "turns": 2,
+   "seconds": 6,
+   "cost_usd": 0.0915
   }
  ]
 }
