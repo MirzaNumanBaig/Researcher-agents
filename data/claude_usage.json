@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T12:39:28+00:00",
-   "batch": "2026-11-27 06:00",
-   "celebrity": "Joseph Zada",
-   "article": "2026-11-27-06-00-joseph-zada.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 14,
-   "output_tokens": 3249,
-   "cache_read_tokens": 188884,
-   "cache_write_tokens": 24858,
-   "turns": 9,
-   "seconds": 30,
-   "cost_usd": 0.1524
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T12:40:27+00:00",
    "batch": "2026-11-24 14:00",
    "celebrity": "Cate Blanchett",
@@ -23999,6 +23983,22 @@
    "turns": 3,
    "seconds": 26,
    "cost_usd": 0.1964
+  },
+  {
+   "date": "2026-12-30",
+   "time": "2026-12-30T23:12:29+00:00",
+   "batch": "2026-12-31 09:00",
+   "celebrity": "Robbie Williams",
+   "article": "2026-12-31-09-00-robbie-williams.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4465,
+   "cache_read_tokens": 75580,
+   "cache_write_tokens": 52299,
+   "turns": 2,
+   "seconds": 27,
+   "cost_usd": 0.2657
   }
  ]
 }
