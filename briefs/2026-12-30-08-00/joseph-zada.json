@@ -40,18 +40,18 @@
         {
           "source": "IMDb",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqNWRIMk53cXZNa1ZMcEFmZ2kzSGdVaXZSeEs1eXBmdXljTk1sRW5xR2p5bl9laXhqSGFfd0EzTEpFdjNYaFNfajhLdHVhR0duc3pyRzBMS3hNMmNfcnc5bzZXVGptbXM?oc=5",
-          "article_url": "",
+          "article_url": "https://www.imdb.com/news/ni66171119/?ref_=nmnw_art_perm",
           "image": ""
         },
         {
           "source": "Vital Thrills",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGx4aUluc2FmejVJejg4YnhRWFB2SHUwVjd4QnA1V2ZLaWh3c01lMnB0Y25IdnVrM0FWbDVHaGxfME1ReWZtQ2p1bTZiWFhQSWlPdGNjSFpjYmJUVWcweVM3d3VsdXp6OVNRWDZKLVY4ckJ0eDQ0OER2ODAySHNvMjgzYzBhVDlkOW13cEFlaERiY2xPbTNhTkxGamE?oc=5",
-          "article_url": "",
-          "image": ""
+          "article_url": "https://www.vitalthrills.com/the-hunger-games-sunrise-on-the-reaping-4k-uhd-and-blu-ray-details/",
+          "image": "https://www.vitalthrills.com/wp-content/uploads/2026/12/sunrisereapingbluray1.jpg"
         }
       ],
-      "image": "",
-      "image_source": ""
+      "image": "https://www.vitalthrills.com/wp-content/uploads/2026/12/sunrisereapingbluray1.jpg",
+      "image_source": "https://www.vitalthrills.com/the-hunger-games-sunrise-on-the-reaping-4k-uhd-and-blu-ray-details/"
     },
     {
       "title": "Joseph Zada excites fans for 'perfect role' in upcoming movie adaptation",
@@ -96,5 +96,31 @@
         "wikipedia": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
       }
     }
-  ]
+  ],
+  "google_trends": {
+    "searches": [
+      "joseph zada"
+    ],
+    "countries": [
+      "UK"
+    ],
+    "approx_searches": 100,
+    "headlines": [
+      {
+        "title": "Joseph Zada: Where You’ve Seen the New Haymitch Before",
+        "url": "https://adigitalboom.com/culture/joseph-zada/",
+        "source": "Digital Boom"
+      },
+      {
+        "title": "Mckenna Grace Found a Friend in Her ‘Hunger Games’ Co-Star",
+        "url": "https://www.imdb.com/news/ni66170194/?ref_=nmnw_art_perm",
+        "source": "IMDb"
+      },
+      {
+        "title": "Mckenna Grace and Joseph Zada Form Friendship on Hunger Games Set",
+        "url": "https://beritajejaring.co.id/en/grace-zada-hunger-games-friendship",
+        "source": "BeritaJejaring.co.id"
+      }
+    ]
+  }
 }
