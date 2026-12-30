@@ -5,7 +5,7 @@ seo_title: "Pamela Anderson Dylan Birthday: The Rare Photo and Note"
 seo_description: "Pamela Anderson Dylan birthday: she shared a rare baby beach photo and a heartfelt note for his golden 29th on 29 December. Read what she wrote."
 focus_keyword: "Pamela Anderson Dylan birthday"
 permalink: "pamela-anderson-dylan-birthday"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-12-30 08:00"
 celebrity: "Pamela Anderson"
@@ -20,6 +20,9 @@ sources:
   - "https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html"
   - "https://www.nickiswift.com/2348571/over-a-decade-ago-pamela-anderson-traded-her-signature-long-locks-for-a-rocking-pixie-cut/"
 outlets_n: 6
+image: "images/2026-12-30-08-00-pamela-anderson.webp"
+image_alt: "Pamela Anderson: Actress Pamela Anderson at the 2026 Berlin International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson-69699.jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson-69699.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 ---
 
 **Quick summary**
@@ -36,6 +39,7 @@ The note is more than a greeting. It reads like a year in review for a son who c
 ## Pamela Anderson Dylan birthday: what she wrote
 
 <!-- photo: Pamela Anderson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Pamela_Anderson_at_Berlin_Film_Festival_2026%2C_%28P1230509%29.jpg/1920px-Pamela_Anderson_at_Berlin_Film_Festival_2026%2C_%28P1230509%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Pamela Anderson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Pamela Anderson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Celestinesucess" rel="noopener">User:Celestinesucess</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Pamela_Anderson_at_Berlin_Film_Festival_2026,_(P1230509).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 Anderson told Dylan that [he is "married now to your soul mate"](https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html) and has helped build a business that is "thriving and purposeful and full of hope". She credited his dedication and belief in it.
 
@@ -60,6 +64,7 @@ Speaking to Today in 2023, Anderson said she thought she would "rewrite my life"
 ## A fresh start she has talked about before
 
 <!-- photo: Pamela Anderson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Pamela_Anderson_at_WWD_Style_Awards_2026.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Pamela Anderson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Pamela Anderson. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Pamela_Anderson_at_WWD_Style_Awards_2026.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The idea of starting over is a theme in her own words. [Nicki Swift recalls](https://www.nickiswift.com/2348571/over-a-decade-ago-pamela-anderson-traded-her-signature-long-locks-for-a-rocking-pixie-cut/) that she debuted a pixie cut at the 2013 New York Marathon and told The Ellen DeGeneres Show she wanted to put her hair's "life" behind her and "start fresh".
 
