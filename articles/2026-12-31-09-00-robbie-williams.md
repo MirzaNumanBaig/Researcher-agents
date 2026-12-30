@@ -5,7 +5,7 @@ seo_title: "Robbie Williams Denosh Bennett Tribute: 'A Lioness'"
 seo_description: "Robbie Williams Denosh Bennett tribute: the singer called his backing vocalist a lioness after her death at 50. Read his words and what comes next."
 focus_keyword: "Robbie Williams Denosh Bennett"
 permalink: "robbie-williams-denosh-bennett"
-status: pending
+status: rewrite
 wp_status: publish
 batch: "2026-12-31 09:00"
 celebrity: "Robbie Williams"
@@ -25,6 +25,8 @@ sources:
   - "https://www.mirror.co.uk/3am/celebrity-news/robbie-williams-devastated-beloved-pet-38023213"
   - "https://www.ticketnews.com/2026/10/robbie-williams-the-neighbourhood-and-sombr-announced-for-lollapalooza-berlin-2027/"
 outlets_n: 26
+embed: [{"kind": "instagram", "url": "https://www.instagram.com/p/DhlMEOel4hK/", "who": "Robbie Williams"}, {"kind": "instagram", "url": "https://www.instagram.com/p/Dhf0YJoh__a/", "who": "Robbie Williams"}]
+rewrite_note: "The publisher refused this article: a figure or quote has no source link in its paragraph: 'Work followed with Missy Elliott, Aaliyah, Jay-Z and Justin Timberlake'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states."
 ---
 
 **Quick summary**
@@ -52,9 +54,10 @@ Most reports describe her mainly as a former reality contestant. [Noise11](https
 
 Work followed with Missy Elliott, Aaliyah, Jay-Z and Justin Timberlake. She auditioned for MTV's Making The Band in 2005 but did not make the group, and rejoined Timberlake on tour in 2006.
 
-With Williams, she performed on the Swings Both Ways Live tour in 2014 and at the Under The Radar shows in London in 2019, Noise11 said. Her husband of 17 years, Greg Sieradzan, wrote that she died peacefully at about 6.20am CET.
+With Williams, she performed on the Swings Both Ways Live tour in 2014 and at the Under The Radar shows in London in 2019, [Noise11](https://www.noise11.com/news/robbie-williams-denosh-bennett-tribute-20261231) said. Her husband of 17 years, Greg Sieradzan, wrote that she died peacefully at about 6.20am CET.
 
 <!-- photo: Robbie Williams -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Robbie_Williams_%28190454730%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Robbie Williams" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Robbie Williams. Photo: <a href="https://www.flickr.com/people/50504967@N00" rel="noopener">gwelt</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Robbie_Williams_(190454730).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## A second loss for the Williams family
 
