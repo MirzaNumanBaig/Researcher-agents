@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T12:19:14+00:00",
-   "batch": "2026-11-27 22:00",
-   "celebrity": "Mckenna Grace",
-   "article": "2026-11-27-22-00-mckenna-grace.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3653,
-   "cache_read_tokens": 119287,
-   "cache_write_tokens": 25679,
-   "turns": 7,
-   "seconds": 25,
-   "cost_usd": 0.1513
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T12:20:43+00:00",
    "batch": "2026-11-27 22:00",
    "celebrity": "Miranda Kerr",
@@ -23999,6 +23983,22 @@
    "turns": 3,
    "seconds": 25,
    "cost_usd": 0.2316
+  },
+  {
+   "date": "2026-12-30",
+   "time": "2026-12-30T11:10:44+00:00",
+   "batch": "2026-12-30 08:00",
+   "celebrity": "Pamela Anderson",
+   "article": "2026-12-30-08-00-pamela-anderson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4083,
+   "cache_read_tokens": 55293,
+   "cache_write_tokens": 31816,
+   "turns": 2,
+   "seconds": 27,
+   "cost_usd": 0.1759
   }
  ]
 }

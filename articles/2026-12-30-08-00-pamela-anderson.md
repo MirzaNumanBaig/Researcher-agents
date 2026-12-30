@@ -1,0 +1,85 @@
+---
+title: "Pamela Anderson Marks Son Dylan's 29th Birthday With Rare Photo"
+description: "Pamela Anderson shared a baby beach photo and a heartfelt note for son Dylan's golden 29th birthday, a year that included his July wedding."
+seo_title: "Pamela Anderson Dylan Birthday: The Rare Photo and Note"
+seo_description: "Pamela Anderson Dylan birthday: she shared a rare baby beach photo and a heartfelt note for his golden 29th on 29 December. Read what she wrote."
+focus_keyword: "Pamela Anderson Dylan birthday"
+permalink: "pamela-anderson-dylan-birthday"
+status: pending
+wp_status: publish
+batch: "2026-12-30 08:00"
+celebrity: "Pamela Anderson"
+categories: ["Celebrities", "Actors"]
+tags: ["Pamela Anderson"]
+image_prompt: "A quiet empty beach at golden hour with a birthday cake and a single candle on a driftwood log, soft waves in the background."
+gap_items:
+  - "Background: the seven-acre Vancouver Island property she bought from her grandparents in the 1990s and renovated for $750,000 | https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html"
+  - "Timeline: Dylan's July wedding in St. Tropez and Brandon's age, set beside the birthday post | https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html"
+  - "Her own words on why she cut her hair in 2013 and her 2026 view of beauty | https://www.nickiswift.com/2348571/over-a-decade-ago-pamela-anderson-traded-her-signature-long-locks-for-a-rocking-pixie-cut/"
+sources:
+  - "https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html"
+  - "https://www.nickiswift.com/2348571/over-a-decade-ago-pamela-anderson-traded-her-signature-long-locks-for-a-rocking-pixie-cut/"
+outlets_n: 6
+---
+
+**Quick summary**
+
+- [Pamela Anderson](https://en.wikipedia.org/wiki/Pamela_Anderson) posted an Instagram Stories tribute to her youngest son, Dylan, on 29 December, [according to Yahoo News Singapore](https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html).
+- The photo is a rare snapshot of the two of them on a beach when Dylan was a baby.
+- Dylan turned 29 on the 29th, which Anderson called a golden birthday, and [married in St. Tropez in July](https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html).
+- Anderson, 59, lives on a Vancouver Island property she [spent $750,000 renovating](https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html).
+
+On 29 December, the Pamela Anderson Dylan birthday post landed on Instagram Stories: a throwback beach photo of the actress with her youngest son as a baby, captioned "Happy Birthday my beautiful Dylan", [as reported by Yahoo News Singapore](https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html). Anderson rarely posts family photos, so the image drew quick attention.
+
+The note is more than a greeting. It reads like a year in review for a son who changed a lot in twelve months.
+
+## Pamela Anderson Dylan birthday: what she wrote
+
+<!-- photo: Pamela Anderson -->
+
+Anderson told Dylan that [he is "married now to your soul mate"](https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html) and has helped build a business that is "thriving and purposeful and full of hope". She credited his dedication and belief in it.
+
+She also praised his character. In the same post she wrote that [his "level head, creativity and gentle wisdom are a guiding light"](https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html), and signed off with blessings for what she called a golden birthday, 29 on the 29th.
+
+The report doesn't name the business. It does say Dylan married his longtime girlfriend, Paula Bruss, in St. Tropez in July, which is the wedding Anderson's note refers to.
+
+## The family behind the post
+
+Dylan is one of two sons Anderson has with her ex-husband, the drummer [Tommy Lee](https://en.wikipedia.org/wiki/Tommy_Lee). [Yahoo News Singapore reports](https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html) that the couple were married from 1995 to 1998 and that their older son, Brandon, is 30.
+
+So the family has had a busy year, with a wedding in the south of France in July and a birthday tribute to close out December. Where Anderson spends her quieter days is a different story.
+
+## Life on Vancouver Island
+
+Last month Anderson gave fans a look at her rural Canadian life, [Yahoo News Singapore says](https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html). In an Instagram Stories clip she filled a bird feeder in a chunky black sweater, white pants and rain boots, then harvested carrots and fed them to her three dogs.
+
+The seven-acre property was bought from her grandparents in the 1990s, per the New York Post as cited by Yahoo, but she didn't move in until 2020. After selling her Malibu home, she spent $750,000 renovating the British Columbia land, [the same report says](https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html).
+
+Speaking to Today in 2023, Anderson said she thought she would "rewrite my life" starting with the property, and that it became "like an art project", [according to the Yahoo report](https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html).
+
+## A fresh start she has talked about before
+
+<!-- photo: Pamela Anderson -->
+
+The idea of starting over is a theme in her own words. [Nicki Swift recalls](https://www.nickiswift.com/2348571/over-a-decade-ago-pamela-anderson-traded-her-signature-long-locks-for-a-rocking-pixie-cut/) that she debuted a pixie cut at the 2013 New York Marathon and told The Ellen DeGeneres Show she wanted to put her hair's "life" behind her and "start fresh".
+
+She told The Cut that she "hid behind my hair", and joked to Elle that her first reaction was that she looked like CNN's [Anderson Cooper](https://en.wikipedia.org/wiki/Anderson_Cooper), per the same Nicki Swift piece. In 2026 she told People, [Nicki Swift reports](https://www.nickiswift.com/2348571/over-a-decade-ago-pamela-anderson-traded-her-signature-long-locks-for-a-rocking-pixie-cut/), "I will not be told what beautiful is."
+
+## What happens next
+
+No new public event is confirmed in the sources. Anderson's Instagram Stories are where the birthday note appeared, and you can follow her [official Instagram](https://www.instagram.com/pamelaanderson/) for updates. For more, see our [Pamela Anderson coverage](https://moduscarry.com/tag/pamela-anderson/) and our earlier story on her [chin-length bob in Toronto](https://moduscarry.com/pamela-anderson-bob/).
+
+## Frequently asked questions
+
+### How old is Pamela Anderson's son Dylan?
+
+Dylan turned 29 on 29 December, [according to Yahoo News Singapore](https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html), which Pamela Anderson called a golden birthday.
+
+### When did Dylan get married?
+
+He married longtime girlfriend Paula Bruss in St. Tropez in July, [the same report says](https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html).
+
+## Sources
+
+- [Yahoo News Singapore: Pamela Anderson Celebrates Her Son's Golden Birthday](https://sg.news.yahoo.com/pamela-anderson-celebrates-her-son-002846172.html)
+- [Nicki Swift: Pamela Anderson's pixie cut](https://www.nickiswift.com/2348571/over-a-decade-ago-pamela-anderson-traded-her-signature-long-locks-for-a-rocking-pixie-cut/)
