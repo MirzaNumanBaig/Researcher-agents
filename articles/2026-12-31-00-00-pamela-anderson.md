@@ -5,7 +5,7 @@ seo_title: "Pamela Anderson Dylan Birthday: Throwback Beach Photo"
 seo_description: "Pamela Anderson Dylan birthday: she marked his 29th with a baby beach photo and a note about his marriage and business. See what she wrote."
 focus_keyword: "Pamela Anderson Dylan birthday"
 permalink: "pamela-anderson-dylan-birthday"
-status: pending
+status: skipped
 wp_status: publish
 batch: "2026-12-31 00:00"
 celebrity: "Pamela Anderson"
@@ -21,6 +21,10 @@ sources:
   - "https://www.hellomagazine.com/us/943606/pamela-anderson-shares-beach-photo-with-son-dylan-on-special-day/"
   - "https://www.yahoo.com/entertainment/celebrity/articles/pamela-anderson-celebrates-son-dylans-065630024.html"
 outlets_n: 4
+image: "images/2026-12-31-00-00-pamela-anderson.webp"
+image_alt: "Pamela Anderson: Actress Pamela Anderson at the 2026 Berlin International Film Festival"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson-69699.jpg\" rel=\"noopener\">Harald Krichel</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Pamela_Anderson-69699.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+skip_reason: "publish gate rule 1: same batch as 'Pamela Anderson Marks Son Dylan's 29th Birthday With Rare Photo': slugs differ only by a numeric ending"
 ---
 
 **Quick summary**
@@ -35,6 +39,7 @@ The Pamela Anderson Dylan birthday post landed on 29 December, when she shared a
 ## What the photo and message showed
 
 <!-- photo: Pamela Anderson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Pamela_Anderson_at_Berlin_Film_Festival_2026%2C_%28P1230509%29.jpg/1920px-Pamela_Anderson_at_Berlin_Film_Festival_2026%2C_%28P1230509%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Pamela Anderson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Pamela Anderson. Photo: <a href="https://commons.wikimedia.org/wiki/User:Celestinesucess" rel="noopener">User:Celestinesucess</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Pamela_Anderson_at_Berlin_Film_Festival_2026,_(P1230509).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The throwback shows Anderson sitting on the sand with baby Dylan wrapped in a green towel. She wears a white t-shirt, matching pants and black sunglasses, with her blonde hair down, [HELLO! reported](https://www.hellomagazine.com/us/943606/pamela-anderson-shares-beach-photo-with-son-dylan-on-special-day/).
 
@@ -55,6 +60,7 @@ Dylan has also worked as a model and musician, according to [Yahoo](https://www.
 ## June or July? Where the outlets disagree
 
 <!-- photo: Pamela Anderson -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Pamela_Anderson_at_WWD_Style_Awards_2026.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Pamela Anderson" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Pamela Anderson. Photo: <a href="https://commons.wikimedia.org/wiki/User:PaulLim11" rel="noopener">Kevin Paul</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Pamela_Anderson_at_WWD_Style_Awards_2026.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 [HELLO!](https://www.hellomagazine.com/us/943606/pamela-anderson-shares-beach-photo-with-son-dylan-on-special-day/) says Dylan married Paula Bruss on 26 June at a private villa in Les Parcs, Saint-Tropez. The couple had got engaged in Saint-Tropez in July 2024 and chose to return there.
 
