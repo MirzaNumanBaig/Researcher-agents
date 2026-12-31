@@ -5,7 +5,7 @@ seo_title: "Robbie Williams Denosh Bennett Tribute: 'A Lioness'"
 seo_description: "Robbie Williams Denosh Bennett tribute: the singer called his backing vocalist a lioness after her death at 50. Read his words and what comes next."
 focus_keyword: "Robbie Williams Denosh Bennett"
 permalink: "robbie-williams-denosh-bennett"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-31 09:00"
 celebrity: "Robbie Williams"
@@ -24,6 +24,11 @@ sources:
   - "https://www.mirror.co.uk/3am/celebrity-news/robbie-williams-devastated-beloved-pet-38023213"
   - "https://www.ticketnews.com/2026/10/robbie-williams-the-neighbourhood-and-sombr-announced-for-lollapalooza-berlin-2027/"
 outlets_n: 26
+embed: [{"kind": "instagram", "url": "https://www.instagram.com/p/DhlMEOel4hK/", "who": "Robbie Williams"}, {"kind": "instagram", "url": "https://www.instagram.com/p/Dhf0YJoh__a/", "who": "Robbie Williams"}]
+wp_id: 6254
+wp_link: "https://moduscarry.com/?p=6254"
+wp_synced: pending
+seo_synced: 1
 ---
 
 **Quick summary**
