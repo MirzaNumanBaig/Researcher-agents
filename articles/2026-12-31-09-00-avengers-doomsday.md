@@ -5,7 +5,7 @@ seo_title: "Hugh Jackman Wolverine Doomsday: Who Was 'The Other One'?"
 seo_description: "Hugh Jackman Wolverine Doomsday: the actor's costume selfie jokes about 'the other one' roaming the lot, and a Russo commentary arrives 1 January."
 focus_keyword: "Hugh Jackman Wolverine Doomsday"
 permalink: "hugh-jackman-wolverine-doomsday"
-status: approved
+status: sent
 wp_status: publish
 batch: "2026-12-31 09:00"
 celebrity: "Avengers: Doomsday"
@@ -27,6 +27,13 @@ outlets_n: 9
 image: "images/2026-12-31-09-00-avengers-doomsday.webp"
 image_alt: "Hugh Jackman: Hugh Jackman at the 63rd annual New York Film Festival at Lincoln Center in 2025 for the film Is This Thing On?"
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-69.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-69.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+embed: [{"kind": "instagram", "url": "https://www.instagram.com/p/DhlNgxxsyto/", "who": "@thehughjackman"}]
+wp_media_id: 6264
+wp_image: "https://moduscarry.com/wp-content/uploads/2027/01/2026-12-31-09-00-avengers-doomsday-768x432.webp"
+wp_id: 6265
+wp_link: "https://moduscarry.com/hugh-jackman-wolverine-doomsday/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
