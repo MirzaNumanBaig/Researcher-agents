@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T20:53:24+00:00",
-   "batch": "2026-11-28 07:00",
-   "celebrity": "Connor Storrie",
-   "article": "2026-11-28-07-00-connor-storrie.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 1513,
-   "cache_read_tokens": 199824,
-   "cache_write_tokens": 25351,
-   "turns": 9,
-   "seconds": 15,
-   "cost_usd": 0.1367
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T20:55:03+00:00",
    "batch": "2026-11-28 07:00",
    "celebrity": "Dane Cook",
@@ -23998,6 +23982,22 @@
    "cache_write_tokens": 0,
    "turns": 1,
    "seconds": 1,
+   "cost_usd": 0.0
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T07:43:09+00:00",
+   "batch": "2026-12-31 00:00",
+   "celebrity": "Joseph Zada",
+   "article": "2026-12-31-00-00-joseph-zada.md",
+   "writer": "claude1",
+   "ok": false,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 0,
+   "turns": 1,
+   "seconds": 0,
    "cost_usd": 0.0
   }
  ]
