@@ -51,6 +51,23 @@ jobs:
             if [ "$m" -ge 5 ] && [[ "$SLOTS" == *" $h "* ]] && [[ "$done " != *" $key "* ]]; then
               echo "slot $h:00 UTC: starting the writer"; gh workflow run write-articles.yml --ref main || true; done="$done $key"
             fi
+            # owner 2026-12-31: if the slot is still empty (the writer's Claude account stopped, or every article was refused),
+            # try again 30 minutes in and 60 minutes in. slot_retry_due.py says no once the slot has its post or the day is full.
+            for r in 1 2; do
+              ok=""
+              if [ "$r" = 1 ]; then s=$h; if [ "$m" -ge 35 ]; then ok=1; fi; else s=$(( (h + 23) % 24 )); if [ "$m" -ge 5 ]; then ok=1; fi; fi
+              rkey="$(date -u +%F)-$s-r$r"
+              if [ -n "$ok" ] && [[ "$SLOTS" == *" $s "* ]] && [[ "$done " != *" $rkey "* ]]; then
+                done="$done $rkey"
+                busy=$(gh run list --workflow write-articles.yml --limit 5 --json status --jq '[.[]|select(.status!="completed")]|length' 2>/dev/null || echo 0)
+                need=$(gh api -H "Accept: application/vnd.github.raw" "repos/$GITHUB_REPOSITORY/contents/data/published.json?ref=main" 2>/dev/null | python3 agents/slot_retry_due.py "$s" || echo no)
+                if [ "$busy" = 0 ] && [ "$need" = yes ]; then
+                  echo "slot $s:00 UTC still has no post: retry $r of the writer"; gh workflow run write-articles.yml --ref main || true
+                else
+                  echo "slot $s:00 UTC retry $r not needed (busy=$busy need=$need)"
+                fi
+              fi
+            done
             sleep 60
           done
       - name: Start the next copy
