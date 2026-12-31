@@ -5,7 +5,7 @@ seo_title: "Hugh Jackman Wolverine Doomsday: Who Was 'The Other One'?"
 seo_description: "Hugh Jackman Wolverine Doomsday: the actor's costume selfie jokes about 'the other one' roaming the lot, and a Russo commentary arrives 1 January."
 focus_keyword: "Hugh Jackman Wolverine Doomsday"
 permalink: "hugh-jackman-wolverine-doomsday"
-status: pending
+status: rewrite
 wp_status: publish
 batch: "2026-12-31 09:00"
 celebrity: "Avengers: Doomsday"
@@ -24,6 +24,11 @@ sources:
   - "https://thecosmiccircus.com/avengers-doomsday-and-secret-wars-december-2026-qa-1/"
   - "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
 outlets_n: 9
+image: "images/2026-12-31-09-00-avengers-doomsday.webp"
+image_alt: "Hugh Jackman: Hugh Jackman at the 63rd annual New York Film Festival at Lincoln Center in 2025 for the film Is This Thing On?"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-69.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-69.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+embed: [{"kind": "instagram", "url": "https://www.instagram.com/p/DhlNgxxsyto/", "who": "@thehughjackman"}]
+rewrite_note: "The publisher refused this article: a figure or quote has no source link in its paragraph: 'But who is \"the other one\"?'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states."
 ---
 
 **Quick summary**
@@ -44,6 +49,7 @@ Jackman wrote that he was "hidden away in my trailer" while "the other one … h
 ScreenRant says the target is likely [Ryan Reynolds](https://en.wikipedia.org/wiki/Ryan_Reynolds), who plays [Wade Wilson](https://en.wikipedia.org/wiki/Deadpool), given the pair's comic rapport. [Cinema Express](https://www.cinemaexpress.com/english/news/2026/Dec/30/hugh-jackman-shares-bts-from-avengers-doomsday-return-as-wolverine) states it outright. SuperHeroHype notes some commenters guessed at a double or another version of the character, so the reading is an inference, not a confirmation.
 
 <!-- photo: Hugh Jackman -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Hugh_Jackman_Is_This_Thing_On-68.jpg/1920px-Hugh_Jackman_Is_This_Thing_On-68.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Hugh Jackman" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Hugh Jackman. Photo: <a href="https://commons.wikimedia.org/wiki/User:Berlination" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-68.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 Fans also picked over the suit itself. SuperHeroHype says they discussed the Canadian flag detail, tied to Logan's roots in Cold Lake, Alberta, and the mask's white eyes. The post follows an earlier stunt in which Jackman and Reynolds wore each other's costumes in Times Square.
 
@@ -53,11 +59,12 @@ Jackman's version of Wolverine was left off the cast list announced in early 202
 
 In that opening, Wolverine and Deadpool cross from Earth-10005 to Earth-1127 on a one-way mission to detonate an antimatter bomb. Magneto sets it off. Instead of dying, the pair were later revealed to have been taken by [Doctor Doom](https://en.wikipedia.org/wiki/Doctor_Doom) and kept among his collection of beings from across the multiverse.
 
-Doomsday is the last of three Jackman films in 2026, after The Sheep Detectives and The Death of Robin Hood, ScreenRant adds. He first played the character in 2000's X-Men and retired from it in 2017's Logan, before returning for 2024's Deadpool & Wolverine.
+Doomsday is the last of three Jackman films in 2026, after The Sheep Detectives and The Death of Robin Hood, [ScreenRant](https://screenrant.com/avengers-doomsday-hugh-jackman-wolverine-return-comments/) adds. He first played the character in 2000's X-Men and retired from it in 2017's Logan, before returning for 2024's Deadpool & Wolverine.
 
 ## A divided reception, and a commentary on the way
 
 <!-- photo: Ryan Reynolds -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ryan_Reynolds_at_the_2025_Toronto_International_Film_Festival.jpg/1920px-Ryan_Reynolds_at_the_2025_Toronto_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Ryan Reynolds" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Ryan Reynolds. Photo: <a href="https://commons.wikimedia.org/wiki/User:Gabriel_Hutchinson" rel="noopener">Gabriel Hutchinson</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ryan_Reynolds_at_the_2025_Toronto_International_Film_Festival.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The film's critical standing is shaky. [Wikipedia](https://en.wikipedia.org/wiki/Avengers:_Doomsday) lists a 39% Rotten Tomatoes score and a Metacritic score of 38 from 58 critics, against a reported US$400 million budget and a US$1.592 billion worldwide gross. The Direct also puts the Rotten Tomatoes figure at 39% and calls it one of the most polarising [Marvel Cinematic Universe](https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe) receptions yet. Cinema Express's own review called it the weakest recent Marvel film.
 
@@ -69,7 +76,7 @@ Our earlier coverage looks at how [Chris Hemsworth's Thor steps up as Avengers l
 
 ## What happens next
 
-Avengers: Secret Wars closes the Multiverse Saga on 17 December 2027, SuperHeroHype and ScreenRant both report. Whether Jackman and Reynolds return is unconfirmed, though SuperHeroHype says the Battleworld storyline leaves room.
+Avengers: Secret Wars closes the Multiverse Saga on 17 December 2027, [SuperHeroHype](https://www.superherohype.com/movies/721507-hugh-jackman-avengers-doomsday-wolverine-costume-photo) and ScreenRant both report. Whether Jackman and Reynolds return is unconfirmed, though SuperHeroHype says the Battleworld storyline leaves room.
 
 [Kevin Feige](https://en.wikipedia.org/wiki/Kevin_Feige) has said Secret Wars will reset the MCU into a "streamlined, simplified, single universe," per ScreenRant, with an X-Men reboot due in 2028.
 
