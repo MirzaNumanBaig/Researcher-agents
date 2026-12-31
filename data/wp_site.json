@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1796,
+      "count": 1797,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -51,7 +51,7 @@
     {
       "id": 30,
       "name": "Music",
-      "count": 166,
+      "count": 167,
       "link": "https://moduscarry.com/category/music/"
     },
     {
@@ -579,16 +579,16 @@
       "link": "https://moduscarry.com/tag/steve-martin/"
     },
     {
+      "id": 509,
+      "name": "Zara Larsson",
+      "count": 17,
+      "link": "https://moduscarry.com/tag/zara-larsson/"
+    },
+    {
       "id": 743,
       "name": "Street Fighter",
       "count": 17,
       "link": "https://moduscarry.com/tag/street-fighter/"
-    },
-    {
-      "id": 509,
-      "name": "Zara Larsson",
-      "count": 16,
-      "link": "https://moduscarry.com/tag/zara-larsson/"
     },
     {
       "id": 200,
@@ -694,6 +694,17 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Zara Larsson Bus Fight Claim Unverified After Older Clip Found",
+      "link": "https://moduscarry.com/zara-larsson-fight-video/",
+      "categories": [
+        31,
+        30
+      ],
+      "tags": [
+        509
+      ]
+    },
     {
       "title": "Joseph Zada dating rumours: McKenna Grace quits X and Letterboxd",
       "link": "https://moduscarry.com/joseph-zada-dating-rumours/",
@@ -1937,20 +1948,6 @@
         383,
         500,
         195
-      ]
-    },
-    {
-      "title": "Pedro Pascal’s Mandalorian gets own Disney sub-brand after film",
-      "link": "https://moduscarry.com/pedro-pascal-mandalorian-sub-brand/",
-      "categories": [
-        1103,
-        29
-      ],
-      "tags": [
-        331,
-        73,
-        552,
-        200
       ]
     }
   ]
