@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T21:54:41+00:00",
-   "batch": "2026-11-28 07:00",
-   "celebrity": "Sylvester Stallone",
-   "article": "2026-11-28-07-00-sylvester-stallone.md",
-   "writer": "claude1",
-   "ok": false,
-   "input_tokens": 0,
-   "output_tokens": 0,
-   "cache_read_tokens": 0,
-   "cache_write_tokens": 0,
-   "turns": 1,
-   "seconds": 1,
-   "cost_usd": 0.0
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T21:55:52+00:00",
    "batch": "2026-11-28 07:00",
    "celebrity": "The Hunger Games: Sunrise on the Reaping",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 33,
    "cost_usd": 0.2628
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T23:09:10+00:00",
+   "batch": "2026-12-31 17:00",
+   "celebrity": "Zara Larsson",
+   "article": "2026-12-31-17-00-zara-larsson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 2,
+   "output_tokens": 641,
+   "cache_read_tokens": 50697,
+   "cache_write_tokens": 0,
+   "turns": 1,
+   "seconds": 6,
+   "cost_usd": 0.0147
   }
  ]
 }
