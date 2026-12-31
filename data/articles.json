@@ -23,7 +23,7 @@
     "path": "articles/2026-12-31-09-00-avengers-doomsday.md",
     "title": "Hugh Jackman breaks silence on Wolverine in Avengers: Doomsday",
     "description": "Hugh Jackman posted a Wolverine set photo from Avengers: Doomsday with a joke about 'the other one', as the Russos add a theatre commentary on 1 January.",
-    "status": "rewrite",
+    "status": "approved",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2026-12-31 09:00",
@@ -31,13 +31,33 @@
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'But who is \"the other one\"?'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "rewrite_note": "",
     "image": "",
     "categories": [
       "Movies",
       "Actors"
     ],
     "slug": "hugh-jackman-wolverine-doomsday"
+  },
+  {
+    "path": "articles/2026-12-31-09-00-johnny-depp.md",
+    "title": "Johnny Depp in talks to return as Jack Sparrow in Pirates 6",
+    "description": "Johnny Depp is reportedly in talks to play Jack Sparrow again in a smaller role, with Margot Robbie attached to lead the sixth Pirates film.",
+    "status": "approved",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-31 09:00",
+    "celebrity": "Johnny Depp",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Movies",
+      "Actors"
+    ],
+    "slug": "johnny-depp-pirates-return"
   },
   {
     "path": "articles/2026-12-31-09-00-pedro-pascal.md",
@@ -82,6 +102,45 @@
     "image": "",
     "description": "",
     "categories": []
+  },
+  {
+    "path": "articles/2026-12-31-03-00-jim-carrey.md",
+    "title": "Jim Carrey's Hawaii House: Inside the 5-Bedroom Maui Estate",
+    "description": "Robb Report's photo tour of Jim Carrey's Hawaii house shows a thatched-roof home, a guesthouse and 170 feet of Maui shoreline.",
+    "status": "approved",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-31 03:00",
+    "celebrity": "Jim Carrey",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities"
+    ],
+    "slug": "jim-carrey-hawaii-house"
+  },
+  {
+    "path": "articles/2026-12-31-03-00-russell-crowe.md",
+    "title": "Russell Crowe's son Tennyson joins him in sci-fi film Bluefly",
+    "description": "Tennyson Crowe, 20, has joined his father in the cast of the sci-fi thriller Bluefly, which has wrapped filming on Australia's Gold Coast.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2026-12-31 03:00",
+    "celebrity": "Russell Crowe",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'The report says Tennyson, who is 20, appears alongside his father and '. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Actors",
+      "Movies"
+    ],
+    "slug": "russell-crowe-bluefly"
   },
   {
     "path": "articles/2026-12-31-00-00-joseph-zada.md",
