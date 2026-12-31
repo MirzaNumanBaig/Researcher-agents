@@ -5,7 +5,7 @@ seo_title: "Hugh Jackman Wolverine Doomsday: Who Was 'The Other One'?"
 seo_description: "Hugh Jackman Wolverine Doomsday: the actor's costume selfie jokes about 'the other one' roaming the lot, and a Russo commentary arrives 1 January."
 focus_keyword: "Hugh Jackman Wolverine Doomsday"
 permalink: "hugh-jackman-wolverine-doomsday"
-status: pending
+status: approved
 wp_status: publish
 batch: "2026-12-31 09:00"
 celebrity: "Avengers: Doomsday"
@@ -24,6 +24,9 @@ sources:
   - "https://thecosmiccircus.com/avengers-doomsday-and-secret-wars-december-2026-qa-1/"
   - "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
 outlets_n: 9
+image: "images/2026-12-31-09-00-avengers-doomsday.webp"
+image_alt: "Hugh Jackman: Hugh Jackman at the 63rd annual New York Film Festival at Lincoln Center in 2025 for the film Is This Thing On?"
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-69.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-69.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 ---
 
 **Quick summary**
@@ -42,6 +45,7 @@ Jackman wrote that he was "hidden away in my trailer" while "the other one … h
 ScreenRant says the target is likely [Ryan Reynolds](https://en.wikipedia.org/wiki/Ryan_Reynolds), who plays [Wade Wilson](https://en.wikipedia.org/wiki/Deadpool), given the pair's comic rapport. [Cinema Express](https://www.cinemaexpress.com/english/news/2026/Dec/30/hugh-jackman-shares-bts-from-avengers-doomsday-return-as-wolverine) states it outright. SuperHeroHype adds that some commenters guessed at a double or another version of the character, so the reading is an inference, not a confirmation.
 
 <!-- photo: Hugh Jackman -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Hugh_Jackman_Is_This_Thing_On-68.jpg/1920px-Hugh_Jackman_Is_This_Thing_On-68.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Hugh Jackman" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Hugh Jackman. Photo: <a href="https://commons.wikimedia.org/wiki/User:Berlination" rel="noopener">Bryan Berlin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-68.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 Fans also picked over the suit. SuperHeroHype says they discussed the Canadian flag detail, tied to Logan's roots in Cold Lake, Alberta, and the mask's white eyes. The post follows an earlier stunt in which Jackman and Reynolds wore each other's costumes in Times Square.
 
@@ -56,6 +60,7 @@ Doomsday is the last of three Jackman films in 2026, after The Sheep Detectives 
 ## A divided reception and a commentary on the way
 
 <!-- photo: Ryan Reynolds -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ryan_Reynolds_at_the_2025_Toronto_International_Film_Festival.jpg/1920px-Ryan_Reynolds_at_the_2025_Toronto_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Ryan Reynolds" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Ryan Reynolds. Photo: <a href="https://commons.wikimedia.org/wiki/User:Gabriel_Hutchinson" rel="noopener">Gabriel Hutchinson</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ryan_Reynolds_at_the_2025_Toronto_International_Film_Festival.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 The film's critical standing is shaky. [Wikipedia](https://en.wikipedia.org/wiki/Avengers:_Doomsday) lists a 39% Rotten Tomatoes score and a Metacritic score of 38 from 58 critics, against a US$400 million budget and a US$1.592 billion worldwide gross. [The Direct](https://thedirect.com/article/avengers-doomsday-new-version-film-biggest-questions) also puts the Rotten Tomatoes figure at 39% and calls the response one of the most polarising in the [Marvel Cinematic Universe](https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe). Cinema Express's own review called it the weakest recent Marvel film.
 
