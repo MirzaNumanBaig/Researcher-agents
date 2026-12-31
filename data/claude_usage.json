@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T20:42:21+00:00",
-   "batch": "2026-11-28 07:00",
-   "celebrity": "Ben Whishaw",
-   "article": "2026-11-28-07-00-ben-whishaw.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 16,
-   "output_tokens": 4433,
-   "cache_read_tokens": 231285,
-   "cache_write_tokens": 27925,
-   "turns": 13,
-   "seconds": 47,
-   "cost_usd": 0.1948
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T20:45:30+00:00",
    "batch": "2026-11-28 07:00",
    "celebrity": "Bob Dylan",
@@ -23999,6 +23983,22 @@
    "turns": 1,
    "seconds": 4,
    "cost_usd": 0.017
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T03:08:11+00:00",
+   "batch": "2026-12-30 12:00",
+   "celebrity": "Seth Rogen",
+   "article": "2026-12-30-12-00-seth-rogen.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 2,
+   "output_tokens": 492,
+   "cache_read_tokens": 66337,
+   "cache_write_tokens": 0,
+   "turns": 1,
+   "seconds": 5,
+   "cost_usd": 0.0163
   }
  ]
 }
