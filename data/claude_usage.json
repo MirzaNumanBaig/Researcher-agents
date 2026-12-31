@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T21:30:43+00:00",
-   "batch": "2026-11-28 07:00",
-   "celebrity": "Mckenna Grace",
-   "article": "2026-11-28-07-00-mckenna-grace.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 4400,
-   "cache_read_tokens": 212531,
-   "cache_write_tokens": 31215,
-   "turns": 9,
-   "seconds": 32,
-   "cost_usd": 0.1903
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T21:31:54+00:00",
    "batch": "2026-11-28 07:00",
    "celebrity": "Michael J. Fox",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 27,
    "cost_usd": 0.2317
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T15:17:06+00:00",
+   "batch": "2026-12-31 09:00",
+   "celebrity": "Avengers: Doomsday",
+   "article": "2026-12-31-09-00-avengers-doomsday.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4950,
+   "cache_read_tokens": 64161,
+   "cache_write_tokens": 41358,
+   "turns": 2,
+   "seconds": 31,
+   "cost_usd": 0.2245
   }
  ]
 }
