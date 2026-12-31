@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T21:25:57+00:00",
-   "batch": "2026-11-28 07:00",
-   "celebrity": "Keira Knightley",
-   "article": "2026-11-28-07-00-keira-knightley.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 14,
-   "output_tokens": 1707,
-   "cache_read_tokens": 233449,
-   "cache_write_tokens": 24934,
-   "turns": 10,
-   "seconds": 17,
-   "cost_usd": 0.1403
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T21:28:06+00:00",
    "batch": "2026-11-28 07:00",
    "celebrity": "Martin McDonagh",
@@ -23999,6 +23983,22 @@
    "turns": 3,
    "seconds": 29,
    "cost_usd": 0.2187
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T15:11:54+00:00",
+   "batch": "2026-12-31 09:00",
+   "celebrity": "Pedro Pascal",
+   "article": "2026-12-31-09-00-pedro-pascal.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 5067,
+   "cache_read_tokens": 140810,
+   "cache_write_tokens": 54404,
+   "turns": 3,
+   "seconds": 27,
+   "cost_usd": 0.2868
   }
  ]
 }
