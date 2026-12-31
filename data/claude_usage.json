@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T21:31:54+00:00",
-   "batch": "2026-11-28 07:00",
-   "celebrity": "Michael J. Fox",
-   "article": "2026-11-28-07-00-michael-j-fox.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 1105,
-   "cache_read_tokens": 79911,
-   "cache_write_tokens": 21165,
-   "turns": 6,
-   "seconds": 10,
-   "cost_usd": 0.1039
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T21:34:27+00:00",
    "batch": "2026-11-28 07:00",
    "celebrity": "Nicole Kidman",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 31,
    "cost_usd": 0.2245
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T15:20:13+00:00",
+   "batch": "2026-12-31 17:00",
+   "celebrity": "Zara Larsson",
+   "article": "2026-12-31-17-00-zara-larsson.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3387,
+   "cache_read_tokens": 50785,
+   "cache_write_tokens": 26518,
+   "turns": 2,
+   "seconds": 23,
+   "cost_usd": 0.1469
   }
  ]
 }
