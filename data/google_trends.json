@@ -1,95 +1,22 @@
 {
- "updated": "2026-12-31T00:19:02+00:00",
+ "updated": "2026-12-31T01:53:28+00:00",
  "terms": [
   {
-   "term": "premier league",
+   "term": "kings honours list",
    "countries": [
-    "Norway",
-    "Denmark"
+    "UK"
    ],
    "traffic": 10000,
    "news": [
     {
-     "title": "Fulham vs Arsenal: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cqj66z19e67gt",
+     "title": "New Year Honours 2027: Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead list",
+     "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go",
      "source": "BBC"
     },
-    {
-     "title": "Fulham 1-2 Arsenal: Gunners go six points clear at top of Premier League as pressure mounts on Alvaro Arbeloa",
-     "url": "https://www.skysports.com/football/news/13626749/fulham-1-2-arsenal-gunners-go-six-points-clear-at-top-of-premier-league-as-pressure-mounts-on-alvaro-arbeloa",
-     "source": "Sky Sports"
-    },
-    {
-     "title": "Team news: Guimaraes returns to face Fulham",
-     "url": "https://www.arsenal.com/news/team-news-guimaraes-returns-to-face-fulham-a3S1o4G6jSyE",
-     "source": "Arsenal.com"
-    }
-   ]
-  },
-  {
-   "term": "equifax",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 5000,
-   "news": [
-    {
-     "title": "Consumers urged to check credit scores after Equifax breach",
-     "url": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-    },
-    {
-     "title": "Three-day window: Fraudsters breach loan provider to access customers’ credit data",
-     "url": "https://www.theage.com.au/business/consumer-affairs/three-day-window-fraudsters-breach-loan-provider-to-access-customers-credit-data-20261231-p61phb.html",
-     "source": "The Age"
-    },
-    {
-     "title": "Gina thought she dodged the hacks. Then came a $1000 loan alert",
-     "url": "https://www.smh.com.au/business/consumer-affairs/gina-thought-she-dodged-the-hacks-then-came-a-1000-loan-alert-20261229-p61p2b.html",
-     "source": "SMH.com.au"
-    }
-   ]
-  },
-  {
-   "term": "new year honours list 2027 full list pdf",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 5000,
-   "news": [
-    {
-     "title": "Cricketer Woakes among New Year Honours recipients",
-     "url": "https://www.bbc.co.uk/news/articles/c67998qeree2o",
-     "source": "BBC"
-    },
-    {
-     "title": "The Military and Civilian Divisions of the New Year Honours 2027",
-     "url": "https://www.gov.uk/government/news/the-military-and-civilian-divisions-of-the-new-year-honours-2027",
-     "source": "GOV.UK"
-    },
-    {
-     "title": "Meet the 23 Oxfordshire residents recognised in the New Year Honours list",
-     "url": "https://www.oxfordmail.co.uk/news/26854919.oxfordshire-residents-honoured-2027-new-year-honours/",
-     "source": "Oxford Mail"
-    }
-   ]
-  },
-  {
-   "term": "lando norris",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 5000,
-   "news": [
     {
      "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
      "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
      "source": "The Guardian"
-    },
-    {
-     "title": "New Year's Honours: Queen's teapot cleaner appointed MBE",
-     "url": "https://www.bbc.co.uk/news/articles/crp33ygpxpxxo",
-     "source": "BBC"
     },
     {
      "title": "Knighthood for Wallace And Gromit creator in New Year Honours - as Lando Norris and Shirley Ballas made MBEs",
@@ -99,50 +26,74 @@
    ]
   },
   {
-   "term": "ginny weasley harry potter series",
+   "term": "aston villa mot liverpool",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 10000,
+   "news": [
+    {
+     "title": "Aston Villa vs Liverpool: Visitors storm back to win 5-2",
+     "url": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt",
+     "source": "BBC"
+    },
+    {
+     "title": "Premier League: Liverpool fight back to hit five at Villa, Chelsea thrash Ipswich",
+     "url": "https://www.bbc.co.uk/sport/football/live/c34gn2wljzwdt?page=2",
+     "source": "BBC"
+    },
+    {
+     "title": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
+     "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win",
+     "source": "Sky Sports"
+    }
+   ]
+  },
+  {
+   "term": "premier league",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 5000,
+   "news": [
+    {
+     "title": "Aston Villa vs Liverpool: Visitors storm back to win 5-2",
+     "url": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt",
+     "source": "BBC"
+    },
+    {
+     "title": "Premier League: Liverpool fight back to hit five at Villa, Chelsea thrash Ipswich",
+     "url": "https://www.bbc.co.uk/sport/football/live/c34gn2wljzwdt?page=2",
+     "source": "BBC"
+    },
+    {
+     "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+     "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+     "source": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "catherine, princess of wales",
    "countries": [
     "Australia"
    ],
    "traffic": 2000,
    "news": [
     {
-     "title": "Who Is Bonnie Hill? Meet the New Ginny Weasley Actress in HBO’s ‘Harry Potter’ Series & Find Out Why She’s Replacing Gracie Cochrane",
-     "url": "https://www.imdb.com/news/ni66171571/?ref_=nwc_art_perm",
-     "source": "IMDb"
+     "title": "Why Princess Kate didn't wear Princess Diana's engagement ring on Christmas Day",
+     "url": "https://www.hellomagazine.com/royalty/943616/kate-middleton-spotted-without-engagement-ring-christmas/",
+     "source": "HELLO!"
     },
     {
-     "title": "‘Harry Potter’ Season 2 Already Has Two Cast Replacements After Season 1",
-     "url": "https://www.justjared.com/2026/12/29/harry-potter-season-2-cast-replacements/",
-     "source": "Just Jared"
+     "title": "Princess Kate Broke One of Queen Elizabeth's Biggest Royal Style and Beauty Rules on Christmas Day",
+     "url": "https://www.marieclaire.com/celebrity/royals/princess-kate-broke-queen-elizabeth-royal-beauty-style-rules/",
+     "source": "Marie Claire"
     },
     {
-     "title": "'Harry Potter' show actor replaced – Ginny Weasley recast for Season 2",
-     "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/30/harry-potter-show-actor-replaced-ginny-weasley-season-2/93421427007/",
-     "source": "USA Today"
-    }
-   ]
-  },
-  {
-   "term": "darts live",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "World Darts Championship LIVE! Latest scores, highlights with Ross Smith, Luke Humphries, Dave Chisnall in action at Alexandra Palace",
-     "url": "https://www.skysports.com/darts/live-blog/13628306/world-darts-championship-latest-scores-highlights-with-martin-schindler-daryl-gurney-and-gary-anderson-in-action-at-alexandra-palace",
-     "source": "Sky Sports"
-    },
-    {
-     "title": "2027 World Darts Championship day 17 predictions, betting tips and odds",
-     "url": "https://www.racingpost.com/sport/darts-tips/pdc-world-darts-championships/2027-world-darts-championship-day-17-predictions-betting-tips-and-odds-aP3f84g8HAiy/",
-     "source": "Racing Post"
-    },
-    {
-     "title": "World Darts Championship Day 17 Tips: Back stats bet for Gurney v Anderson & big 36/1 Wednesday Acca",
-     "url": "https://betting.betfair.com/other-sports/darts/2027-world-darts-championship-betting-tips-predictions-day-17-day-preview-wednesday-best-bets-281226-1063.html",
-     "source": "Betfair"
+     "title": "Kate Middleton's Bright Red Manicure Turns Heads—And Raises Royal Protocol Questions",
+     "url": "https://www.vanityfair.com/story/kate-middleton-manicure-controversy",
+     "source": "Vanity Fair"
     }
    ]
   },
@@ -154,14 +105,14 @@
    "traffic": 2000,
    "news": [
     {
-     "title": "Ipswich Town vs Chelsea: Premier League preview, team news, stats & head-to-head",
+     "title": "Ipswich 0-4 Chelsea: Moises Caicedo scores twice as Chelsea win first Premier League game at Portman Road",
      "url": "https://www.bbc.com/sport/football/live/cwq662m0lmplt",
      "source": "BBC"
     },
     {
-     "title": "Rogers and João Pedro seal dominant Chelsea win at Ipswich after Caicedo double",
-     "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
-     "source": "The Guardian"
+     "title": "Ipswich 0 Chelsea 4 – How good were the Rogers and Caicedo goals? Who is teen striker Ezenwata?",
+     "url": "https://www.nytimes.com/athletic/7896088/2026/12/30/chelsea-ipswich-premier-league-result-analysis/",
+     "source": "The New York Times"
     },
     {
      "title": "Ipswich 0-4 Chelsea (Dec 30, 2026) Game Analysis",
@@ -183,14 +134,14 @@
      "source": "BBC"
     },
     {
-     "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
-     "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
-     "source": "The Guardian"
-    },
-    {
      "title": "Team news for Man Utd v Sunderland",
      "url": "https://www.manutd.com/en/news/team-news-for-united-v-sunderland-30-dec-2026",
      "source": "Manchester United"
+    },
+    {
+     "title": "Man Utd 2-0 Sunderland: Bruno Fernandes scores after penalty miss as United ease relegation fears with back-to-back wins",
+     "url": "https://www.skysports.com/football/news/13626750/man-utd-2-0-sunderland-bruno-fernandes-scores-after-penalty-miss-as-united-ease-relegation-fears-with-back-to-back-wins",
+     "source": "Sky Sports"
     }
    ]
   },
@@ -213,200 +164,221 @@
     },
     {
      "title": "Udsigt til fint nytårsvejr: Men ét problem kan drille | Vejret | Nyheder",
-     "url": "https://www.bt.dk/vejret/udsigt-til-fint-nytaarsvejr-men-et-problem-kan-drille?gaa_at=eafs&gaa_n=AWgc1ePeF5KQO4r_y3Q4Zz_t6SHGXXkm0C_o7p0xDixVlUmXAGocFrV3httS&gaa_ts=6b35a2fa&gaa_sig=8tEZrC0BBh1oylgHDdJrH0fHAFv9aVILtwrsJEICZZttQi1SLUATt2Igzkh3s6e61hnUYwEuStddQcmTnEn2_w%3D%3D",
+     "url": "https://www.bt.dk/vejret/udsigt-til-fint-nytaarsvejr-men-et-problem-kan-drille?gaa_at=eafs&gaa_n=AWgc1eN6-3RIDeraj_AfZioH1ImGUUvgvkUi9vT6AAGKU3tAxZmmMJNK2y4a&gaa_ts=6b35b6a9&gaa_sig=xGdc5dVDk5VuTFxhjF_Anhyvoh61f-sc_C1X9ZBt5t4LLjN52eq9Pc1e1z7FMeAbJshfSFPWfP46j63mQ_6_Lw%3D%3D",
      "source": "B.T."
     }
    ]
   },
   {
-   "term": "oilers vs bruins",
+   "term": "the secret genius of the traitors",
    "countries": [
-    "Canada"
+    "UK"
    ],
-   "traffic": 2000,
+   "traffic": 1000,
    "news": [
     {
-     "title": "NHL On Tap: McDavid puts 17-game point streak with Oilers on line at Bruins",
-     "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-30-2026",
-     "source": "NHL.com"
+     "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+     "source": "The Guardian"
     },
     {
-     "title": "Bruins and Oilers take the ice for non-conference matchup",
-     "url": "https://globalnews.ca/news/12208811/bruins-and-oilers-take-the-ice-for-non-conference-matchup/",
-     "source": "Global News"
+     "title": "Inside Professor Hannah Fry's life after cancer treatment and 'gold-star' divorce",
+     "url": "https://metro.co.uk/2026/12/30/inside-professor-hannah-frys-life-cancer-treatment-gold-star-divorce-29866997/",
+     "source": "Metro.co.uk"
     },
     {
-     "title": "Edmonton Oilers vs Boston Bruins Prediction, Picks & Odds | 30 Dec 2026",
-     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/edmonton-oilers-vs-boston-bruins-prediction-odds-2026-12-30/",
-     "source": "Sportsgambler"
+     "title": "Traitors star Hannah Fry: 'I have an inner monologue called Colin'",
+     "url": "https://www.bigissue.com/culture/tv/professor-hannah-fry-letter-to-my-younger-self/",
+     "source": "Big Issue"
     }
    ]
   },
   {
-   "term": "wizards vs raptors",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Raptors look to get rolling at home with Wizards in town",
-     "url": "https://www.tsn.ca/nba/video/2026/12/30/raptors-look-to-get-rolling-at-home-with-wizards-in-town/",
-     "source": "TSN"
-    },
-    {
-     "title": "Raptors vs. Wizards Injury Report: Three Out, Two Questionable",
-     "url": "https://ca.sports.yahoo.com/news/raptors-vs-wizards-injury-report-224639925.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Washington Wizards vs Toronto Raptors Prediction, Picks & Odds | NBA Wednesday",
-     "url": "https://www.sportsgambler.com/betting-tips/basketball/washington-wizards-vs-toronto-raptors-prediction-odds-6020046/",
-     "source": "Sportsgambler"
-    }
-   ]
-  },
-  {
-   "term": "anita anand",
+   "term": "justin brazeau",
    "countries": [
     "Canada"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
-     "url": "https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump",
-     "source": "CNN"
+     "title": "No suspect has been identified in alleged $360,000 scam of Burlington woman",
+     "url": "https://www.thespec.com/news/hamilton-region/no-suspect-in-alleged-360-000-scam-of-burlington-woman/article_db0aeff2-0e0f-513c-8852-b5ce23e91bd3.html",
+     "source": "The Spec"
     },
     {
-     "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
-     "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a",
-     "source": "AP News"
+     "title": "McDavid on importance of making traded players and families feel welcome",
+     "url": "https://www.sportsnet.ca/nhl/video/mcdavid-on-importance-of-making-brazeau-and-family-feel-welcome-right-away/",
+     "source": "Sportsnet.ca"
     },
     {
-     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-     "url": "https://www.bbc.com/news/articles/c5y448l1mv9ko",
-     "source": "BBC"
+     "title": "Oilers Have A Plan for Justin Brazeau, Raising Questions About Zach Hyman",
+     "url": "https://thehockeynews.com/nhl/edmonton-oilers/latest-news/oilers-have-a-plan-for-justin-brazeau-raising-questions-about-zach-hyman",
+     "source": "The Hockey News"
     }
    ]
   },
   {
-   "term": "sabres vs panthers",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Sabres at Panthers projected lineups",
-     "url": "https://www.nhl.com/news/buffalo-sabres-florida-panthers-game-preview-december-30-2026",
-     "source": "NHL.com"
-    },
-    {
-     "title": "Surging Panthers Wrap Up Holiday Homestand With Divisional Matchup Against Buffalo",
-     "url": "https://ca.sports.yahoo.com/news/surging-panthers-wrap-holiday-homestand-160335291.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Buffalo Sabres vs Florida Panthers Prediction, Picks & Odds | 30 Dec 2026",
-     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/buffalo-sabres-vs-florida-panthers-prediction-odds-2026-12-30/",
-     "source": "Sportsgambler"
-    }
-   ]
-  },
-  {
-   "term": "pistons vs pelicans",
+   "term": "lottery",
    "countries": [
     "Australia"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "[#!LIVESTREAMs!]™Detroit Pistons vs New Orleans Pelicans Live FREE NBA Match In 31 December 2026",
-     "url": "https://steady.page/en/allsportsneworks/posts/1a89f69d-048b-4788-95eb-085ac4a47380",
-     "source": "Steady"
+     "title": "“My babies are going to be so happy!”: Dromana great-grandmother’s $2.1 million TattsLotto joy",
+     "url": "https://www.thelott.com/real-winners/saturday-lotto/dromana-great-grandmother-2-million-tattslotto-joy",
+     "source": "The Lott"
     },
     {
-     "title": "New Orleans Pelicans vs Detroit Pistons Prediction, Picks & Odds | NBA Wednesday",
-     "url": "https://www.sportsgambler.com/betting-tips/basketball/new-orleans-pelicans-vs-detroit-pistons-prediction-odds-6020045/",
-     "source": "Sportsgambler"
+     "title": "West Aussie wins incredible $2m in Christmas Lotto draw",
+     "url": "https://www.perthnow.com.au/lifestyle/lotto/lotto-draw-4741-west-aussie-wins-incredible-212-million-in-saturday-lotto-draw-c-23344211",
+     "source": "PerthNow"
     },
     {
-     "title": "NBA Matchups: December 30",
-     "url": "https://establishtherun.com/nba-matchups-december-30-4/",
-     "source": "Establish The Run"
+     "title": "Hobart man wins $2.1 million with TattsLotto numbers he has played for decades",
+     "url": "https://pulsetasmania.com.au/news/hobart-man-wins-2-1-million-with-tattslotto-numbers-he-has-played-for-decades/",
+     "source": "Pulse Tasmania"
     }
    ]
   },
   {
-   "term": "maggie oliver",
+   "term": "australia fourth test team news",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Aussie cricket’s looming captaincy crisis",
+     "url": "https://www.theaustralian.com.au/sport/cricket/australia-faces-test-skipper-shortage-as-ageing-squad-clouds-pat-cummins-succession-plan/news-story/e67f89b4eec86196a1f39cf1861e47bb",
+     "source": "The Australian"
+    },
+    {
+     "title": "Australia Faces Captaincy Crisis as New Zealand Leads Test Series",
+     "url": "https://www.suaralandak.co.id/en/australia-test-captaincy-crisis",
+     "source": "www.suaralandak.co.id"
+    },
+    {
+     "title": "LEGACIES ON THE LINE | Huge day for Cummins awaits, all eyes on Smith + Carey's brilliance",
+     "url": "https://www.codesports.com.au/cricket/legacies-on-the-line-huge-day-for-cummins-awaits-all-eyes-on-smith-careys-brilliance/video/0237e5d8d0910cc2589721b11236f1af",
+     "source": "CODE Sports"
+    }
+   ]
+  },
+  {
+   "term": "ball drop",
    "countries": [
     "UK"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "‘I am the enemy to many in power’, says honoured grooming gangs whistleblower",
-     "url": "https://www.itv.com/news/2027-12-30/i-am-the-enemy-to-many-in-power-says-honoured-grooming-gangs-whistleblower",
-     "source": "ITVX"
+     "title": "Times Square tests confetti ahead of New Year’s Eve celebration",
+     "url": "https://edition.cnn.com/2026/12/29/us/video/times-square-confetti-test-new-years-eve-digvid",
+     "source": "CNN"
     },
     {
-     "title": "Grooming gangs whistleblower Maggie Oliver honoured in New Year list for tireless fight for victims",
-     "url": "https://www.gbnews.com/news/grooming-gangs-whistleblower-maggie-oliver-honoured-new-year-list-fight-victims",
-     "source": "GB News"
+     "title": "Times Square Constellation Ball successfully tested ahead of New Year's Eve 2027",
+     "url": "https://www.foxnews.com/video/6410324222112",
+     "source": "Fox News"
     },
     {
-     "title": "Former detective and grooming gangs campaigner given prestigious honour",
-     "url": "https://www.express.co.uk/news/uk/2278066/former-detective-grooming-gangs-campaigner",
-     "source": "Daily Express"
+     "title": "Photo: Large Crowds of People Gather in Times Square - NYP20261229116",
+     "url": "https://www.upi.com/News_Photos/view/upi/a742aa7c8bec62d3be9a64674dc6d51c/Large-Crowds-of-People-Gather-in-Times-Square/",
+     "source": "UPI.com"
     }
    ]
   },
   {
-   "term": "united",
+   "term": "new year's eve",
+   "countries": [
+    "Norway",
+    "Denmark"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "OPINION | Gwen Rockwood: New Year’s Eve hype versus reality",
+     "url": "https://www.nwaonline.com/news/2026/dec/30/opinion-gwen-rockwood-new-years-eve-hype-versus/",
+     "source": "Northwest Arkansas Democrat-Gazette"
+    },
+    {
+     "title": "Taking the pressure off the new year",
+     "url": "https://shorelocalnews.com/taking-the-pressure-off-the-new-year/",
+     "source": "Shore Local Newsmagazine"
+    },
+    {
+     "title": "The quintessential party girl’s advice for New Year’s Eve and beyond",
+     "url": "https://tanzaniatimes.net/the-quintessential-party-girls-advice-for-new-years-eve-and-beyond/",
+     "source": "The Tanzania Times"
+    }
+   ]
+  },
+  {
+   "term": "frederik x",
    "countries": [
     "Norway"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Ipswich 0-4 Chelsea, Man Utd 2-0 Sunderland, Fulham 1-2 Arsenal: Premier League – as it happened",
-     "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
-     "source": "The Guardian"
+     "title": "‘Hitting her hard’: Queen Mary’s quiet Christmas heartache revealed",
+     "url": "https://www.news24.com.au/lifestyle/celebrity-life/hitting-her-harder-than-expected-queen-mary-of-denmarks-christmas-heartache-revealed-as-close-friend-shares-poignant-reason-shes-worried-about-her-aussie-family/news-story/1e994b8a00b56e75d00cab22bfee6d37",
+     "source": "News24"
     },
     {
-     "title": "Man Utd 2-0 Sunderland: Marcus Rashford and Bruno Fernandes on target",
-     "url": "https://www.bbc.com/sport/football/live/cm6227gd9776t",
-     "source": "BBC"
-    },
-    {
-     "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
-     "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
-     "source": "The Guardian"
+     "title": "King Frederik’s New Year’s speech starts at midnight in Thailand",
+     "url": "https://scandasia.com/king-frederiks-new-years-speech-starts-at-midnight-in-thailand/",
+     "source": "Scandasia"
     }
    ]
   },
   {
    "term": "aston villa vs liverpool",
    "countries": [
+    "Norway",
     "Denmark"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
-     "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa",
+     "title": "Aston Villa vs Liverpool LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+     "url": "https://www.skysports.com/football/live-blog/13610577/aston-villa-vs-liverpool-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "Team news: Confirmed Liverpool line-up v Aston Villa",
+     "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa",
      "source": "Liverpool FC"
     },
     {
      "title": "Why Victor Munoz Is Not in Liverpool Squad to Play Aston Villa",
      "url": "https://www.thisisanfield.com/2026/12/why-victor-munoz-is-not-in-liverpool-squad-to-play-aston-villa/",
      "source": "This Is Anfield"
+    }
+   ]
+  },
+  {
+   "term": "samliv",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Er dere egentlig kjærester? Norske forskere har identifisert tolv kjennetegn.",
+     "url": "https://www.aftenposten.no/sex-og-samliv/i/QrmLoW/er-dere-egentlig-kjaerester-test-deg-selv",
+     "source": "Aftenposten"
     },
     {
-     "title": "Team news: Confirmed Liverpool line-up v Aston Villa",
-     "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa",
-     "source": "Liverpool FC"
+     "title": "Hvor seriøst er egentlig forholdet ditt?",
+     "url": "https://www.forskning.no/kjaerlighet-ntnu-partner/hvor-seriost-er-egentlig-forholdet-ditt/2752015",
+     "source": "Forskning.no"
+    },
+    {
+     "title": "Mariann (47) og Bjarne (51) tok et avgjørende grep i en travel hverdag: – Vi har kommet nærmere hverandre",
+     "url": "https://www.tb.no/mariann-47-og-bjarne-51-tok-et-avgjorende-grep-i-en-travel-hverdag-vi-har-kommet-narmere-hverandre/s/80-76-118138",
+     "source": "Tønsbergs Blad"
     }
    ]
   },
@@ -418,13 +390,13 @@
    "traffic": 500,
    "news": [
     {
-     "title": "Ipswich Town vs Chelsea: Premier League preview, team news, stats & head-to-head",
+     "title": "Ipswich 0-4 Chelsea: Moises Caicedo scores twice as Chelsea win first Premier League game at Portman Road",
      "url": "https://www.bbc.com/sport/football/live/cwq662m0lmplt",
      "source": "BBC"
     },
     {
-     "title": "Ipswich 0-4 Chelsea: Blues thrash managerless strugglers as Moises Caicedo nets first career brace",
-     "url": "https://www.skysports.com/football/news/13626735/ipswich-0-4-chelsea-blues-thrash-managerless-strugglers-as-moises-caicedo-nets-first-career-brace",
+     "title": "Ipswich vs Chelsea LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+     "url": "https://www.skysports.com/football/live-blog/13610581/ipswich-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
      "source": "Sky Sports"
     },
     {
@@ -450,9 +422,9 @@
    "traffic": 500,
    "news": [
     {
-     "title": "Beast Games Season 3 Just Revealed Its Top 10 Remaining Countries & Players (Photos)",
-     "url": "https://thedirect.com/article/beast-games-season-3-top-ten-countries-players",
-     "source": "The Direct"
+     "title": "Pacific reps in top 24 at Beast Games",
+     "url": "https://www.rnz.co.nz/news/pacific/3336095/pacific-reps-in-top-24-at-beast-games",
+     "source": "RNZ"
     },
     {
      "title": "Barab is RMI’s Beast",
@@ -460,64 +432,184 @@
      "source": "The Marshall Islands Journal"
     },
     {
-     "title": "Pacific reps in top 24 at Beast Games",
-     "url": "https://www.rnz.co.nz/news/pacific/3336095/pacific-reps-in-top-24-at-beast-games",
-     "source": "RNZ"
+     "title": "Josh Holloway’s 36-Episode Prime Video Sci-Fi Thriller Deserves Its 92% Rotten Tomatoes Score",
+     "url": "https://screenrant.com/prime-video-colony-josh-holloway-36-episode-sci-fi-thriller-rotten-tomatoes/",
+     "source": "ScreenRant"
     }
    ]
   },
   {
-   "term": "coventry - brentford",
+   "term": "jazz vs knicks",
    "countries": [
-    "Denmark"
+    "Australia"
    ],
-   "traffic": 500,
+   "traffic": 200,
    "news": [
     {
-     "title": "Coventry City 1-3 Brentford: Jaidon Anthony, Igor Thiago and Fabio Carvalho goals as Bees beat 10-man Sky Blues",
-     "url": "https://www.bbc.com/sport/football/live/cw077gd59gryt",
+     "title": "Knicks vs. Jazz Prediction, Odds and Best NBA Prop Bets for Wednesday, Dec. 30",
+     "url": "https://www.si.com/betting/knicks-vs-jazz-prediction-odds-and-best-nba-prop-bets-for-wednesday-dec-30-2026",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "Knicks upcoming road trip could spark long-awaited season breakthrough",
+     "url": "https://nypost.com/2026/12/28/sports/knicks-upcoming-road-trip-could-spark-long-awaited-breakthrough/",
+     "source": "New York Post"
+    },
+    {
+     "title": "Ace Bailey helps deliver a Christmas present for the Utah Jazz in win over Knicks",
+     "url": "https://www.sltrib.com/sports/jazz/2026/12/24/ace-baileys-late-game-takeover/",
+     "source": "The Salt Lake Tribune"
+    }
+   ]
+  },
+  {
+   "term": "suns vs 76ers",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
+     "url": "https://www.espn.com.au/nba/story/_/id/50922635/76ers-rule-lebron-embiid-wednesday-night-vs-suns",
+     "source": "ESPN"
+    },
+    {
+     "title": "LeBron James (back) ruled out Wednesday",
+     "url": "https://www.fantasypros.com/nba/news/630222/lebron-james-back-ruled-out-wednesday.php",
+     "source": "FantasyPros"
+    },
+    {
+     "title": "Is Dillon Brooks playing tonight? Suns vs. 76ers injury report",
+     "url": "https://sports.yahoo.com/nba/articles/dillon-brooks-playing-tonight-suns-163715274.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "term": "tom burgess",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Tom Burgess: Warrington Wolves sign veteran prop on one-year deal",
+     "url": "https://www.bbc.com/sport/rugby-league/articles/c893347r6pyxo",
      "source": "BBC"
     },
     {
-     "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
-     "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
-     "source": "The Guardian"
+     "title": "Thomas Burgess confirms new club to finish career",
+     "url": "https://www.zerotackle.com/thomas-burgess-confirms-new-club-to-finish-career-262679/",
+     "source": "Zero Tackle"
     },
     {
-     "title": "Coventry vs Brentford LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-     "url": "https://www.skysports.com/football/live-blog/13610537/coventry-vs-brentford-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-     "source": "Sky Sports"
+     "title": "Thomas Burgess joins the Wire",
+     "url": "https://warringtonwolves.com/news/2026/december/Thomas-Burgess-joins-the-Wire/",
+     "source": "Warrington Wolves"
     }
    ]
   },
   {
-   "term": "stick season 3",
+   "term": "altona",
    "countries": [
-    "Canada"
+    "Australia"
    ],
-   "traffic": 500,
+   "traffic": 200,
    "news": [
     {
-     "title": "Rhea Seehorn’s Season 3 Return In Hit Apple TV Series Gets New Update From Creator",
-     "url": "https://screenrant.com/stick-season-3-rhea-seehorn-amanda-return-future-update-jason-keller/",
-     "source": "ScreenRant"
+     "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+     "source": "The Guardian"
     },
     {
-     "title": "‘Stick’ Season 2 Ending Explained and Finale Recap: Will There Be A Season 3?",
-     "url": "https://www.imdb.com/news/ni66171557/?ref_=ttnw_art_perm",
-     "source": "IMDb"
+     "title": "Police blame 'antisocial jet ski behaviour' for deaths as victim remembered",
+     "url": "https://www.abc.net.au/news/2026-12-29/vic-altona-beach-pier-fatal-jetski-crash-police/107542622",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
-     "title": "Owen Wilson’s ‘Stick’ Finale Sets Up a US Open Showdown Nobody Expected",
-     "url": "https://www.mensjournal.com/entertainment/exclusive-stick-season-2-finale-preview-owen-wislon-us-open",
-     "source": "Men's Journal"
+     "title": "Kennett: Lives matter more than toys — ban jet skis from Port Phillip Bay now",
+     "url": "https://www.heraldsun.com.au/news/opinion/kennett-ban-jet-skis-from-port-phillip-bay-vale-jarman-impey-and-make-2027-the-year-governments-learn-to-live-within-their-means/news-story/a23b8f7e82983c1f5b5b0e415c28eb11",
+     "source": "Herald Sun"
+    }
+   ]
+  },
+  {
+   "term": "gta 6 relationship update",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "A ‘GTA 6’ Patch Made Something Players Already Hate Even Worse",
+     "url": "https://www.forbes.com/sites/paultassi/2026/12/30/a-gta-6-patch-made-something-players-already-hate-even-worse/",
+     "source": "Forbes"
+    },
+    {
+     "title": "GTA 6 quietly adjusts relationship system as players brand the update 'disappointing' and 'wild work'",
+     "url": "https://www.gamingbible.com/news/gta-6-adjusts-relationship-system-players-brand-update-disappointing-787392-20261230",
+     "source": "GAMINGbible"
+    },
+    {
+     "title": "GTA 6 LIVE: Rockstar Games makes major change to relationship system",
+     "url": "https://www.indy100.com/gaming/gta-6-live-relationship-jason-lucia",
+     "source": "Indy100"
+    }
+   ]
+  },
+  {
+   "term": "new year's eve 2027",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "America 250 Objects New Year's Glasses",
+     "url": "https://www.dailyrecordnews.com/ap_news/us/america-250-objects-new-years-glasses/image_9d212318-9add-550c-9214-fdbf2b10b04f.html",
+     "source": "dailyrecordnews.com"
+    },
+    {
+     "title": "America 250 Objects NYE Glasses",
+     "url": "https://www.newsbreak.com/the-daily-sun-1591630/5099100629335-america-250-objects-nye-glasses",
+     "source": "NewsBreak: Local News & Alerts"
+    },
+    {
+     "title": "Squinting into 2027 through the frames of those New Year’s Eve glasses",
+     "url": "https://www.readingeagle.com/2026/12/30/new-years-eve-glasses-america-250/",
+     "source": "Reading Eagle"
+    }
+   ]
+  },
+  {
+   "term": "bulls vs celtics",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Celtics at Bulls: Boston looks to complete unbeaten month to close out 2026",
+     "url": "https://www.bostonglobe.com/2026/12/30/sports/celtics-bulls-december-30-preview/",
+     "source": "The Boston Globe"
+    },
+    {
+     "title": "12/30 Game Preview: Celtics at Bulls",
+     "url": "https://www.nba.com/celtics/news/gamepreview-20261230-boschi",
+     "source": "NBA.com"
+    },
+    {
+     "title": "[#!LIVESTREAMs!]™Boston Celtics vs Chicago Bulls Live FREE NBA Match In 31 December 2026",
+     "url": "https://steady.page/en/allsportsneworks/posts/18308026-ae20-41da-b48b-5d8412d5fadd",
+     "source": "Steady"
     }
    ]
   },
   {
    "term": "raptors vs wizards",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 200,
    "news": [
@@ -527,192 +619,62 @@
      "source": "Sportsgambler"
     },
     {
-     "title": "Raptors eye second straight home victory against Wizards",
-     "url": "https://sports.yahoo.com/nba/articles/raptors-eye-second-straight-home-150000818.html",
+     "title": "Raptors vs. Wizards Injury Report: Three Out, Two Questionable",
+     "url": "https://ca.sports.yahoo.com/news/raptors-vs-wizards-injury-report-224639925.html",
      "source": "Yahoo Sports"
     },
     {
-     "title": "Washington Wizards vs Toronto Raptors Prediction, Pick, NBA Odds -- Wednesday, December 30",
-     "url": "https://www.actionnetwork.com/nba/washington-wizards-vs-toronto-raptors-prediction-pick-odds-nba-wednesday-december-30",
-     "source": "Action Network"
+     "title": "In wake of reported Anthony Davis deal, Wizards visit Raptors",
+     "url": "https://www.westhawaiitoday.com/2026/12/30/sports/in-wake-of-reported-anthony-davis-deal-wizards-visit-raptors/",
+     "source": "West Hawaii Today"
     }
    ]
   },
   {
-   "term": "nikita kucherov",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Lightning suspend Kucherov until 'suitable trade' can be made",
-     "url": "https://www.espn.com.au/nhl/story/_/id/50922850/lightning-suspend-kucherov-suitable-trade-made",
-     "source": "ESPN"
-    },
-    {
-     "title": "Nikita Kucherov Suspended, Trade Being Pursued by Lightning After Jon Cooper Incident",
-     "url": "https://bleacherreport.com/articles/25550658-nikita-kucherov-suspended-trade-being-pursued-lightning-after-jon-cooper-incident",
-     "source": "Bleacher Report"
-    },
-    {
-     "title": "Lightning suspend Nikita Kucherov without pay, tell him to stay away until they can trade him",
-     "url": "https://apnews.com/article/nikita-kucherov-lightning-suspended-733595c294127e11289651cf4e6b9fd1",
-     "source": "AP News"
-    }
-   ]
-  },
-  {
-   "term": "airline",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "EgyptAir wants to fly to Australia. The airline’s not as bad as its reputation",
-     "url": "https://www.theage.com.au/traveller/reviews-and-advice/egyptair-wants-to-fly-to-australia-the-airline-s-not-as-bad-as-its-reputation-20261229-p61oyx.html",
-     "source": "The Age"
-    },
-    {
-     "title": "EgyptAir wants to fly to Australia. The airline’s not as bad as its reputation",
-     "url": "https://www.smh.com.au/traveller/reviews-and-advice/egyptair-wants-to-fly-to-australia-the-airline-s-not-as-bad-as-its-reputation-20261229-p61oyx.html",
-     "source": "SMH.com.au"
-    },
-    {
-     "title": "An Australian spent 18 months fighting SriLankan Airlines after his luggage disappeared during a Europe a",
-     "url": "https://timesofindia.indiatimes.com/world/australia/an-australian-spent-18-months-fighting-srilankan-airlines-after-his-luggage-disappeared-during-a-europe-and-us-trip-he-eventually-won-a2717-in-compensation/articleshow/137162726.cms",
-     "source": "The Times of India"
-    }
-   ]
-  },
-  {
-   "term": "paul rudd",
+   "term": "pistons vs pelicans",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Actor and ‘Big Slick’ host Paul Rudd shares his all-time favorite Chiefs moment",
-     "url": "https://sports.yahoo.com/nfl/articles/actor-big-slick-host-paul-160051820.html",
-     "source": "Yahoo Sports"
+     "title": "New Orleans Pelicans vs Detroit Pistons Prediction, Picks & Odds | NBA Wednesday",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/new-orleans-pelicans-vs-detroit-pistons-prediction-odds-6020045/",
+     "source": "Sportsgambler"
+    },
+    {
+     "title": "Pelicans Pistons Basketball",
+     "url": "https://www.corsicanadailysun.com/sports/national_sports/pelicans-pistons-basketball/image_bbb1e3f1-c292-59e3-a36d-106d9e02e39c.html",
+     "source": "Corsicana Daily Sun"
+    },
+    {
+     "title": "NBA Matchups: December 30",
+     "url": "https://establishtherun.com/nba-matchups-december-30-4/",
+     "source": "Establish The Run"
     }
    ]
   },
   {
-   "term": "camryn manheim",
+   "term": "dunnes stores",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Camryn Manheim Reveals 110-Pound Weight Loss via a GLP-1: ‘This Has Been a Miracle for Me’ (Exclusive)",
-     "url": "https://people.com/camryn-manheim-reveals-110-pound-weight-loss-with-glp1-12410124",
-     "source": "People.com"
+     "title": "Dunnes Stores data breach may have exposed card details",
+     "url": "https://www.rte.ie/news/2026/1229/1604258-dunnes-stores-data-breach/",
+     "source": "RTE.ie"
     },
     {
-     "title": "‘Law & Order’ Star Reveals ‘Mortifying’ Effect of 110-Pound Weight Loss",
-     "url": "https://www.yahoo.com/entertainment/celebrity/articles/law-order-star-reveals-mortifying-175654709.html",
-     "source": "Yahoo"
+     "title": "Dunnes Stores warns customers credit card details may have been compromised in cyberattack",
+     "url": "https://www.irishtimes.com/business/2026/12/29/dunnes-stores-customers-warned-of-data-breach-as-retailer-hit-by-cyberattack/",
+     "source": "The Irish Times"
     },
     {
-     "title": "Camryn Manheim, 65, reveals striking transformation in fitted jeans after 110-pound weight loss in new outing",
-     "url": "https://www.hellomagazine.com/us/943617/camryn-manheim-65-reveals-striking-transformation-in-fitted-jeans-after-110-pound-weight-loss-in-new-outing/",
-     "source": "HELLO!"
-    }
-   ]
-  },
-  {
-   "term": "lea seydoux",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Personne n’était préparé à cette choré enflammée de Léa Seydoux sur du Michael Jackson",
-     "url": "https://www.huffingtonpost.fr/divertissement/article/lea-seydoux-fait-une-choregraphie-sur-du-michael-jackson-et-personne-n-etait-prepare_380658.html",
-     "source": "Le HuffPost"
-    },
-    {
-     "title": "Cette incroyable vidéo de Léa Seydoux, qui fait sensation en dansant comme Michael Jackson sur Smooth Criminal",
-     "url": "https://madame.lefigaro.fr/celebrites/actu-people/cette-incroyable-video-de-lea-seydoux-qui-fait-sensation-en-dansant-comme-michael-jackson-sur-smooth-criminal-20261230",
-     "source": "Madame Figaro"
-    },
-    {
-     "title": "Léa Seydoux danse comme Michael Jackson et bluffe Marion Cotillard et Camille Lellouche",
-     "url": "https://fr.headtopics.com/news/lea-seydoux-danse-comme-michael-jackson-et-bluffe-marion-91156570",
-     "source": "Head Topics"
-    }
-   ]
-  },
-  {
-   "term": "new year's eve",
-   "countries": [
-    "Norway",
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "New Years Eve will be dry and mild, then rain and snow arrive this weekend",
-     "url": "https://www.kjct8.com/weather/new-years-eve-will-be-dry-and-mild-then-rain-and-snow-arrive-this-weekend",
-     "source": "KJCT News 8"
-    },
-    {
-     "title": "Denver weather: Mild and dry to close out 2026",
-     "url": "https://kdvr.com/weather/weather-forecast/denver-weather-mild-and-dry-to-close-out-2026/",
-     "source": "KDVR"
-    },
-    {
-     "title": "A few more beautiful days before a cooldown",
-     "url": "https://krdo.com/news/2026/12/30/a-few-more-beautiful-days-before-a-cooldown/",
-     "source": "KRDO"
-    }
-   ]
-  },
-  {
-   "term": "elon musk",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Elon Musk says Tesla signed a 'long-term' AI agreement with Anthropic after a brief dispute",
-     "url": "https://www.businessinsider.com/tesla-anthropic-dispute-ai-agreement-elon-musk-spacex-nyt-report-2026-12",
-     "source": "Business Insider"
-    },
-    {
-     "title": "Grok 4.8 and the Claude Training Report: What We Know",
-     "url": "https://www.orcarouter.ai/blog/grok-4-8-claude-training-leak",
-     "source": "OrcaRouter"
-    }
-   ]
-  },
-  {
-   "term": "frederik x",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "‘Hitting her hard’: Queen Mary’s quiet Christmas heartache revealed",
-     "url": "https://www.news24.com.au/lifestyle/celebrity-life/hitting-her-harder-than-expected-queen-mary-of-denmarks-christmas-heartache-revealed-as-close-friend-shares-poignant-reason-shes-worried-about-her-aussie-family/news-story/1e994b8a00b56e75d00cab22bfee6d37",
-     "source": "News24"
-    },
-    {
-     "title": "King Frederik’s New Year’s speech starts at midnight in Thailand",
-     "url": "https://scandasia.com/king-frederiks-new-years-speech-starts-at-midnight-in-thailand/",
-     "source": "Scandasia"
+     "title": "Dunnes Stores is latest retailer hit by cyber attack as Data Protection Commission launches investigation",
+     "url": "https://www.independent.ie/irish-news/dunnes-stores-is-latest-retailer-hit-by-cyber-attack-as-data-protection-commission-launches-investigation/a/166860258.html",
+     "source": "Irish Independent"
     }
    ]
   },
@@ -734,33 +696,9 @@
      "source": "Yahoo Sports"
     },
     {
-     "title": "Premier League table 2026: What the standings look like across the calendar year",
-     "url": "https://en.as.com/soccer/premier-league-table-2026-what-the-standings-look-like-across-the-calendar-year-f202612-n/",
-     "source": "Diario AS"
-    }
-   ]
-  },
-  {
-   "term": "aston villa",
-   "countries": [
-    "Norway"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
-     "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win",
-     "source": "Sky Sports"
-    },
-    {
-     "title": "Chiesa leads stunning Liverpool comeback victory as Mings red costs Aston Villa",
-     "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Aston Villa 2-5 Liverpool: Player Ratings",
-     "url": "https://www.thisisanfield.com/2026/12/aston-villa-2-5-liverpool-player-ratings/",
-     "source": "This Is Anfield"
+     "title": "Arsenal cruise to Premier League calendar year title as Blooming Leeds join B teams",
+     "url": "https://www.football365.com/news/arsenal-cruise-premier-league-cale",
+     "source": "Football365"
     }
    ]
   },
@@ -837,290 +775,357 @@
    ]
   },
   {
-   "term": "vancouver canucks news",
+   "term": "kraken vs canucks",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "'You don't quit': Malhotra's meteoric rise continuing with Canada at world juniors",
-     "url": "https://www.cbc.ca/sports/hockey/canada-caleb-malhotra-world-juniors-rise-9.7475434",
-     "source": "CBC"
-    },
-    {
-     "title": "Between Canucks games, Manny Malhotra makes whirlwind trip to see son Caleb represent Canada at World Juniors",
-     "url": "https://canucksarmy.com/news/between-vancouver-canucks-games-manny-malhotra-whirlwind-trip-see-son-caleb-represent-canada-world-juniors",
-     "source": "Canucks Army"
-    },
-    {
-     "title": "Canucks prospect Malhotra has solid start for Canada at World Juniors",
-     "url": "https://www.nhl.com/news/topic/world-junior-championship/vancouver-canucks-prospect-caleb-malhotra-has-solid-start-for-canada-at-wjc",
+     "title": "Kraken at Canucks projected lineups",
+     "url": "https://www.nhl.com/news/seattle-kraken-vancouver-canucks-game-preview-december-30-2026",
      "source": "NHL.com"
+    },
+    {
+     "title": "Canucks vs. Kraken Game Day: What happened to I-5 rivalry?",
+     "url": "https://theprovince.com/sports/hockey/vancouver-canucks/canucks-vs-kraken-game-day-what-happened-to-i-5-rivalry/",
+     "source": "The Province"
+    },
+    {
+     "title": "How to watch the Seattle Kraken vs. the Vancouver Canucks",
+     "url": "https://www.king5.com/article/sports/nhl/kraken/how-to-watch-seattle-kraken-vs-vancouver-canucks/281-c365f73d-3c03-4d77-8008-5a14bafc0d1c",
+     "source": "KING5.com"
     }
    ]
   },
   {
-   "term": "famille",
+   "term": "michael dipietro",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "DPJ | Deux jeunes frères à la recherche d’une famille d’accueil pour le Nouvel An",
-     "url": "https://www.lapresse.ca/actualites/2026-12-30/dpj/deux-jeunes-freres-a-la-recherche-d-une-famille-d-accueil-pour-le-nouvel-an.php",
-     "source": "La Presse"
+     "title": "Practice Report: DiPietro Prepares for Oilers, Swayman Gives Health Update | Boston Bruins",
+     "url": "https://www.nhl.com/bruins/news/practice-report-dipietro-prepares-for-oilers-swayman-gives-health-update",
+     "source": "NHL.com"
     },
     {
-     "title": "Recherche d'une famille d'accueil | La DPJ lance un appel urgent pour deux petits frères à besoins particuliers",
-     "url": "https://www.985fm.ca/audio/824580/dpj-appel-urgent-pour-deux-petits-freres-a-besoins-particuliers",
-     "source": "98.5 Montréal"
+     "title": "Bruins’ Michael DiPietro Shares Rare Feat With Calder Trophy Runner-Up",
+     "url": "https://sports.yahoo.com/nhl/articles/bruins-michael-dipietro-shares-rare-154551269.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "Pour les Fêtes, un appel à la solidarité : Deux jeunes enfants cherchent une famille d'accueil en Montérégie",
-     "url": "https://www.lesaffaires.com/communique-de-presse/pour-les-fetes-un-appel-a-la-solidarite-deux-jeunes-enfants-cherchent-une-famille-daccueil-en-monteregie/",
-     "source": "Les Affaires"
+     "title": "Bruins Show Confidence in DiPietro With Third Straight Start",
+     "url": "https://thehockeywriters.com/boston-bruins-michael-dipietro-confidence/",
+     "source": "The Hockey Writers"
     }
    ]
   },
   {
-   "term": "fernando mendoza",
+   "term": "tanner jeannot",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Raiders’ hope for future isn’t limited to Fernando Mendoza",
-     "url": "https://www.thestar.com/sports/nfl/raiders-hope-for-future-isn-t-limited-to-fernando-mendoza/article_c0a13404-ab54-52fd-9a6f-f560eb0d4eb3.html",
-     "source": "Toronto Star"
+     "title": "DiPietro, Bruins hand Devils 4th straight loss",
+     "url": "https://www.nhl.com/news/boston-bruins-new-jersey-devils-game-recap-december-27-2026",
+     "source": "NHL.com"
     },
     {
-     "title": "81192fc4cdae5342cda706dda97c59bdc162a6981399b1ba3bbccf8fc1ab0704",
-     "url": "https://medicinehatnews.com/sports/national-sports/2026/12/28/another-titans-loss-deepens-season-slide-to-3-12-with-grim-history-looming/attachment/81192fc4cdae5342cda706dda97c59bdc162a6981399b1ba3bbccf8fc1ab0704/",
-     "source": "Medicine Hat News"
+     "title": "Poitras, Khunsnutdinov lead Bruins to a victory over Devils",
+     "url": "https://www.tsn.ca/nhl/article/poitras-khunsnutdinov-lead-bruins-to-a-victory-over-devils/",
+     "source": "TSN"
     },
     {
-     "title": "Another Titans’ loss deepens season slide to 3-12 with grim history looming",
-     "url": "https://ca.sports.yahoo.com/news/another-titans-loss-deepens-season-191818112.html",
-     "source": "Yahoo"
+     "title": "Recap: Youths lead Bruins past Devils in 4-1 win",
+     "url": "https://www.stanleycupofchowder.com/26-27-game-coverage/60148/recap-youths-lead-bruins-past-devils-in-4-1-win",
+     "source": "Stanley Cup of Chowder"
     }
    ]
   },
   {
-   "term": "surfing",
+   "term": "gary ablett jr",
    "countries": [
     "Australia"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "‘Ritualistic Tendencies’ Wins 2026 Surf Film Of The Year",
-     "url": "https://stabmag.com/features/ritualistic-tendencies-wins-2026-surf-film-of-the-year/",
-     "source": "STAB"
+     "title": "Ablett’s son unresponsive, rushed to hospital",
+     "url": "https://www.news.com.au/sport/afl/gary-abletts-son-levi-rushed-to-hospital-after-afl-icon-found-him-unresponsive/news-story/9870f813948b39c8aeae7897db9fe324",
+     "source": "News.com.au"
     },
     {
-     "title": "18-Year-Old Steve Roberson Makes a Case For Ride of the Year at Jaws (Photos)",
-     "url": "https://www.surfer.com/news/18-year-old-steve-roberson-ride-of-the-year-jaws-photos",
-     "source": "SURFER Magazine"
+     "title": "‘Best Christmas gift’: Gary Ablett Jr’s son Levi recovers after unresponsive seizure",
+     "url": "https://www.heraldsun.com.au/health/health-issues/conditions/best-christmas-gift-gary-ablett-jrs-son-levi-recovers-after-unresponsive-seizure/news-story/f8b66e4d050eae307385a1cade55dc2d",
+     "source": "Herald Sun"
     },
     {
-     "title": "Surf lifesaving exchange a three-decade friendship built on saving lives",
-     "url": "https://www.abc.net.au/news/2026-12-31/sister-surf-clubs-japan-and-australia-shaping-surf-lifesaving/107535048",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+     "title": "'Totally unresponsive’: AFL great's son rushed to hospital",
+     "url": "https://www.news24.com.au/lifestyle/celebrity-life/footy-great-gary-ablett-jrs-son-levi-seven-rushed-to-hospital-after-being-found-totally-unresponsive/news-story/b5dbcce9054cd73cb34ad7aa586aa0ce",
+     "source": "Sky News Australia"
     }
    ]
   },
   {
-   "term": "debt",
+   "term": "2027 brisbane international",
    "countries": [
     "Australia"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Brookfield and CDK Reach Debt Revamp Deal Giving It More Time",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-30/brookfield-and-cdk-reach-debt-revamp-deal-giving-it-more-time",
-     "source": "Bloomberg"
+     "title": "‘Why not?’: Revamped plan could help end Demon’s slam woes",
+     "url": "https://www.nine.com.au/sport/tennis/news-alex-de-minaur-interview-brisbane-international-preparation-australian-open-katie-boulter-20261231-p61pf4.html",
+     "source": "Nine.com.au"
     },
     {
-     "title": "Brookfield and CDK reach debt revamp deal - Bloomberg News",
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N4850PZ:0-brookfield-and-cdk-reach-debt-revamp-deal-bloomberg-news/",
-     "source": "TradingView"
+     "title": "Why De Minaur’s new routine could unlock a slam title",
+     "url": "https://www.news.com.au/sport/tennis/alex-de-minaur-targets-grand-slam-breakthrough-after-returning-to-brisbane-international/news-story/b462ddf8d16b1d67738d5dc381240415",
+     "source": "News.com.au"
     },
     {
-     "title": "Brookfield agrees to subordinate $1.2 billion in CDK debt for maturity extension",
-     "url": "https://tradersunion.com/news/companies/show/4916090-brookfield-cdk-debt-maturity-extension/",
-     "source": "Traders Union"
+     "title": "De Minaur arrives in Brisbane with Boulter and a new Grand Slam plan",
+     "url": "https://www.tenniswatcher.com/en/news/de-minaur-opens-2027-season-in-brisbane-with-boulter",
+     "source": "www.tenniswatcher.com"
     }
    ]
   },
   {
-   "term": "arrest warrant",
+   "term": "bitcoin",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Sheriff: Man with felony warrant injured after jumping from burning home near Goddard",
-     "url": "https://www.kake.com/home/sheriff-man-with-felony-warrant-injured-after-jumping-from-burning-home-near-goddard/article_9baf62fb-145d-48e5-8b61-f8d57c7115af.html",
-     "source": "KAKE"
+     "title": "Glassnode: Bitcoin Tests $51K Ceiling as ETF Inflows Return",
+     "url": "https://bitbo.io/news/glassnode-bitcoin-tests-range-high/",
+     "source": "Bitbo"
     },
     {
-     "title": "1 critically injured in mobile home fire near Goddard",
-     "url": "https://www.kwch.com/2026/12/29/1-critically-injured-mobile-home-fire-near-goddard/",
-     "source": "KWCH"
+     "title": "Where do BTC, ETH, and XRP prices go from here?",
+     "url": "https://www.fxstreet.com/cryptocurrencies/news/top-3-price-predictions-bitcoin-ethereum-ripple-btc-eth-and-xrp-bulls-are-losing-steam-202612300449",
+     "source": "FXStreet"
     },
     {
-     "title": "1 critically injured in mobile home fire near Goddard",
-     "url": "https://dailydispatch.com/fire-news/kansas/1-critically-injured-in-mobile-home-fire-near-goddard/",
-     "source": "DailyDispatch.com"
+     "title": "Range High",
+     "url": "https://research.glassnode.com/the-week-onchain-week-52-2026/",
+     "source": "Glassnode Research"
     }
    ]
   },
   {
-   "term": "public holidays 2027",
+   "term": "kenny ortega",
    "countries": [
-    "Australia"
+    "UK"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "How to use 20 days of annual leave to get 51 days off in 2027",
-     "url": "https://www.smh.com.au/traveller/reviews-and-advice/how-to-use-20-days-of-annual-leave-to-get-51-days-off-in-2027-20261229-p61opn.html",
-     "source": "SMH.com.au"
+     "title": "Kenny Ortega on 'High School Musical's' impact: 'I saw my life in it'",
+     "url": "https://katu.com/news/entertainment/kenny-ortega-on-high-school-musicals-impact-i-saw-my-life-in-it",
+     "source": "KATU"
     },
     {
-     "title": "The coolest time to visit Paris is in winter – in both senses of the word",
-     "url": "https://www.theage.com.au/traveller/inspiration/the-coolest-time-to-visit-paris-is-in-winter-in-both-senses-of-the-word-20261226-p61b1e.html",
-     "source": "The Age"
+     "title": "Kenny Ortega Reflects on High School Musical Legacy",
+     "url": "https://beritajejaring.co.id/en/kenny-ortega-high-school-musical-legacy",
+     "source": "BeritaJejaring.co.id"
     },
     {
-     "title": "Make the most of Australia’s 2027 public holidays: Turn 20 days annual leave into 51 days off",
-     "url": "https://7news.com.au/lifestyle/make-the-most-of-australias-2027-public-holidays-turn-20-days-annual-leave-into-51-days-off-c-23348640",
+     "title": "Kenny Ortega on 'High School Musical's' impact: 'I saw my life in it'",
+     "url": "https://stl30.com/news/entertainment/kenny-ortega-on-high-school-musicals-impact-i-saw-my-life-in-it",
+     "source": "KDNL"
+    }
+   ]
+  },
+  {
+   "term": "politiloggen",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "To pågrepet etter slagsmålet på Nytorget",
+     "url": "https://www.aftenbladet.no/lokalt/i/Br38Ee/to-paagrepet-etter-slagsmaalet-paa-nytorget",
+     "source": "Stavanger Aftenblad"
+    },
+    {
+     "title": "Én pågrepet etter slagsmål på Nytorget – politiet leter etter flere",
+     "url": "https://www.rastavanger.no/politiet-rykker-ut-til-slagsmal-pa-nytorget/s/80-165-109768",
+     "source": "RA Stavanger"
+    },
+    {
+     "title": "Rykket ut til slagsmål mellom flere personer",
+     "url": "https://www.sandnesposten.no/rykket-ut-til-slagsmal-mellom-flere-personer/s/80-105-48709",
+     "source": "Sandnesposten"
+    }
+   ]
+  },
+  {
+   "term": "københavns vestegns politi",
+   "countries": [
+    "Denmark"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Politiet efterlyser mand mistænkt for to røverier",
+     "url": "https://politi.dk/koebenhavns-vestegns-politi/nyhedsliste/politiet-efterlyser/2026/12/30",
+     "source": "Politi"
+    },
+    {
+     "title": "Politiet efterlyser supermarkedsrøver med foto",
+     "url": "https://nyheder.tv2.dk/live/kort-nyt/politiet-efterlyser-supermarkedsroever-med-foto?entry=91e620ab-428d-496a-b88c-387b756e52ec",
+     "source": "tv2.dk"
+    },
+    {
+     "title": "Efterlyst for røverier: Mistænkt har 'markant næse'",
+     "url": "https://ekstrabladet.dk/krimi/efterlyst-for-roeverier-mistaenkt-har-markant-naese/11398036",
+     "source": "Ekstra Bladet"
+    }
+   ]
+  },
+  {
+   "term": "the are murders",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Netflix’s 11-Part Crime Thriller Based On Bestselling Novels Is The Perfect New Binge This Week",
+     "url": "https://screenrant.com/netflix-the-are-murders-season-2-new-crime-thriller-binge-watch/",
+     "source": "ScreenRant"
+    },
+    {
+     "title": "Stream It Or Skip It: ‘The Åre Murders’ Season 2 on Netflix, following killings in a Swedish ski resort town",
+     "url": "https://decider.com/2026/12/27/the-are-murders-season-2-netflix-review/",
+     "source": "Decider"
+    },
+    {
+     "title": "‘The Are Murders’ Season 2 Ending Explained: Who Killed Charlotte & Filippa?",
+     "url": "https://dmtalkies.com/the-are-murders-season-2-ending-explained-2026/",
+     "source": "Digital Mafia Talkies"
+    }
+   ]
+  },
+  {
+   "term": "fireworks",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "State by state: Australia’s national New Year’s Eve forecast brings heatwaves, storms and fire dangers",
+     "url": "https://7news.com.au/news/state-by-state-australias-national-new-years-eve-forecast-brings-heatwaves-storms-and-fire-dangers-c-23351883",
      "source": "7NEWS"
+    },
+    {
+     "title": "‘It’s not looking too good’: Thunderstorms for Brisbane on sweltering New Year’s Eve",
+     "url": "https://www.brisbanetimes.com.au/national/queensland/it-s-not-looking-too-good-thunderstorms-for-brisbane-on-sweltering-new-year-s-eve-20261231-p61pgt.html",
+     "source": "Brisbane Times"
+    },
+    {
+     "title": "Australia New Year’s Eve Fireworks: Times for Every Capital and Sydney’s Rain Outlook",
+     "url": "https://aroundprague.cz/en/news/world/australia-new-years-eve-fireworks-times-for-every-capital-and-sydneys-rain",
+     "source": "Around Prague"
     }
    ]
   },
   {
-   "term": "when is new years",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "New Year's Eve and the 'forced fun’ holiday",
-     "url": "https://www.usatoday.com/story/life/culture/2026/12/29/new-years-eve-anxiety-forced-fun/93359722007/",
-     "source": "USA Today"
-    },
-    {
-     "title": "How to stop New Year’s Eve from being the worst | Dave Schilling",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/27/new-years-eve-expectations",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Taking the pressure off the new year",
-     "url": "https://shorelocalnews.com/taking-the-pressure-off-the-new-year/",
-     "source": "Shore Local Newsmagazine"
-    }
-   ]
-  },
-  {
-   "term": "dunnes stores",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Dunnes Stores data breach may have exposed card details",
-     "url": "https://www.rte.ie/news/2026/1229/1604258-dunnes-stores-data-breach/",
-     "source": "RTE.ie"
-    },
-    {
-     "title": "Dunnes Stores warns customers credit card details may have been compromised in cyberattack",
-     "url": "https://www.irishtimes.com/business/2026/12/29/dunnes-stores-customers-warned-of-data-breach-as-retailer-hit-by-cyberattack/",
-     "source": "The Irish Times"
-    },
-    {
-     "title": "Dunnes Stores is latest retailer hit by cyber attack as Data Protection Commission launches investigation",
-     "url": "https://www.independent.ie/irish-news/dunnes-stores-is-latest-retailer-hit-by-cyber-attack-as-data-protection-commission-launches-investigation/a/166860258.html",
-     "source": "Irish Independent"
-    }
-   ]
-  },
-  {
-   "term": "fpl price changes",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "FPL Price Changes: De Cuyper, Havertz and Wirtz Fall",
-     "url": "https://www.fantasyfootballfix.com/blog-index/fpl-price-changes-30-dec/",
-     "source": "Fantasy Football Fix"
-    },
-    {
-     "title": "FPL player price changes - risers, fallers and top transfers for Gameweek 18",
-     "url": "https://www.premierleague.com/en/news/2884829/fpl-player-price-changes-risers-fallers-and-top-transfers-for-gameweek-18",
-     "source": "Premier League"
-    },
-    {
-     "title": "FPL Price Changes: Kayode Rises as Hughes and Gonzalo Fall",
-     "url": "https://www.fantasyfootballfix.com/blog-index/fpl-price-changes-29-dec/",
-     "source": "Fantasy Football Fix"
-    }
-   ]
-  },
-  {
-   "term": "조세",
+   "term": "guantánamo",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "1억 원 농지 사면 취득세 300만 원이 150만 원으로… 농어업인 감면 2029년까지 3년 더",
-     "url": "https://www.thetimesjindo.com/news/articleView.html?idxno=1531",
-     "source": "더 타임즈 진도"
+     "title": "“When Will This Nightmare End?” Former Gitmo Detainees Face Deportation to War-Torn Yemen",
+     "url": "https://www.democracynow.org/2026/12/30/guantanamo_yemenis_face_deportation_from_oman",
+     "source": "Democracy Now!"
     },
     {
-     "title": "임이자 국민의힘 정책위의장, 농어업 분야 지방세 감면 3년 연장",
-     "url": "http://www.dkitnews.com/534525",
-     "source": "다경뉴스"
-    },
-    {
-     "title": "김태선 의원 대표 발의 지방세법 등 5건 통과",
-     "url": "http://www.ulsanilbo.co.kr/news/articleView.html?idxno=124282",
-     "source": "울산일보"
+     "title": "Oman Threatens to Deport 11 Former Guantanamo Prisoners to Yemen",
+     "url": "https://cwibc.co.id/en/oman-deports-guantanamo-prisoners-yemen",
+     "source": "cwibc.co.id"
     }
    ]
   },
   {
-   "term": "john fetterman",
+   "term": "widows bay",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-     "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel",
-     "source": "Al Jazeera"
+     "title": "'Ted Lasso' & 'Silo' Are Good, But Apple's Near-Perfect 10-Part Thriller Beats Them Both on Streaming",
+     "url": "https://movieweb.com/widows-bay-biggest-streaming-series-apple-tv-2026/",
+     "source": "MovieWeb"
     },
     {
-     "title": "Senate Foreign Relations panel loses all Dem women",
-     "url": "https://thehill.com/homenews/senate/6306501-senate-foreign-relations-no-dem-women/",
-     "source": "The Hill"
+     "title": "5 Reasons to Watch Widow’s Bay",
+     "url": "https://ladygeeksmedia.com/2026/12/30/5-reasons-to-watch-widows-bay/",
+     "source": "Lady Geeks Media"
     },
     {
-     "title": "Schumer flummoxes Democrats with committee choices for Fetterman and El-Sayed: ‘Why?’",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/schumer-senate-democratic-committee-assignments-fetterman-el-sayed-b3110169.html",
-     "source": "The Independent"
+     "title": "Dale Dickey Gains Recognition Through Widows Bay in 2026",
+     "url": "https://www.limapagi.id/en/dale-dickey-widows-bay-recognition",
+     "source": "Limapagi"
+    }
+   ]
+  },
+  {
+   "term": "oilers lines",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "HIGHLIGHTS | McDavid Goal",
+     "url": "https://www.nhl.com/oilers/video/edm-wsh-mcdavid-scores-goal-against-logan-thompson-6410260758112",
+     "source": "NHL.com"
+    },
+    {
+     "title": "McDavid scores in OT, Oilers beat Blue Jackets 4-3 for fourth straight win",
+     "url": "https://globalnews.ca/news/12208403/edmonton-oilers-columbus-blue-jackets-december-27/",
+     "source": "Global News"
+    },
+    {
+     "title": "Gotta See It: Oilers’ McDavid makes slick move to fire home backhand OT-winner",
+     "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-oilers-mcdavid-makes-slick-move-to-fire-home-backhand-ot-winner/",
+     "source": "Sportsnet.ca"
+    }
+   ]
+  },
+  {
+   "term": "stetson bennett",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Rams' Stetson Bennett suspended by NFL for two games for PED policy violation",
+     "url": "https://www.espn.com/nfl/story/_/id/50922646/rams-qb-stetson-bennett-suspended-two-games-nfl",
+     "source": "ESPN"
+    },
+    {
+     "title": "Rams backup QB Bennett suspended two games for performance-enhancing substances violation",
+     "url": "https://www.sportsnet.ca/nfl/article/rams-backup-qb-bennett-suspended-two-games-for-performance-enhancing-substances-violation/",
+     "source": "Sportsnet.ca"
+    },
+    {
+     "title": "Rams QB Stetson Bennett suspended for remainder of regular season, Ty Simpson to become backup",
+     "url": "https://www.cbssports.com/nfl/news/rams-qb-stetson-bennett-suspended-two-games-performance-enhacing-substance/",
+     "source": "CBS Sports"
     }
    ]
   }
