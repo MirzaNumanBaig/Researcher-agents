@@ -1,23 +1,55 @@
 [
   {
-    "path": "articles/2026-12-31-09-00-pedro-pascal.md",
-    "title": "Pedro Pascal Behemoth reply: star hits back at box office trolls",
-    "description": "Pedro Pascal answered Instagram trolls who called Behemoth! a bomb, as the drama trails far behind his Marvel hit Avengers: Doomsday.",
+    "path": "articles/2026-12-31-17-00-zara-larsson.md",
+    "title": "Zara Larsson Bus Fight Claim Unverified After Older Clip Found",
+    "description": "A viral clip tied to Zara Larsson was on X months before the Facebook claim, and nobody in it has been identified.",
+    "status": "sent",
+    "wp_status": "publish",
+    "wp_synced": "publish",
+    "batch": "2026-12-31 17:00",
+    "celebrity": "Zara Larsson",
+    "wp_link": "https://moduscarry.com/zara-larsson-fight-video/",
+    "wp_id": 6257,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2026/12/2026-12-31-17-00-zara-larsson-768x432.webp",
+    "categories": [
+      "Celebrities",
+      "Music"
+    ],
+    "slug": "zara-larsson-fight-video"
+  },
+  {
+    "path": "articles/2026-12-31-09-00-avengers-doomsday.md",
+    "title": "Hugh Jackman breaks silence on Wolverine in Avengers: Doomsday",
+    "description": "Hugh Jackman posted a Wolverine set photo from Avengers: Doomsday with a joke about 'the other one', as the Russos add a theatre commentary on 1 January.",
     "status": "rewrite",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2026-12-31 09:00",
-    "celebrity": "Pedro Pascal",
+    "celebrity": "Avengers: Doomsday",
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'Pascal plays a cellist who returns to Los Angeles after 20 years on th'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'But who is \"the other one\"?'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
     "image": "",
     "categories": [
-      "Celebrities",
-      "Movies"
+      "Movies",
+      "Actors"
     ],
-    "slug": "pedro-pascal-behemoth-box-office-trolls"
+    "slug": "hugh-jackman-wolverine-doomsday"
+  },
+  {
+    "path": "articles/2026-12-31-09-00-pedro-pascal.md",
+    "title": "Pedro Pascal Behemoth reply: star hits back at box office trolls",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-31 09:00",
+    "celebrity": "Pedro Pascal",
+    "skip_reason": "publish gate rule 4: already published as 'Pedro Pascal teared up over Behemoth! ending, says Erik Griffin' (WordPress #5670): same focus keyword 'pedro pascal behemoth'",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-12-31-09-00-robbie-williams.md",
@@ -38,6 +70,18 @@
       "Music"
     ],
     "slug": "robbie-williams-denosh-bennett"
+  },
+  {
+    "path": "articles/2026-12-31-09-00-ryan-gosling.md",
+    "title": "Ryan Gosling's Ghost Rider Adds Connor Storrie as Villain",
+    "status": "skipped",
+    "wp_status": "publish",
+    "batch": "2026-12-31 09:00",
+    "celebrity": "Ryan Gosling",
+    "skip_reason": "publish gate rule 2: slug 'ryan-gosling-ghost-rider' already exists on the site",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2026-12-31-00-00-joseph-zada.md",
