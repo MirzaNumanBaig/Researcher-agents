@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1794,
+      "count": 1795,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -45,7 +45,7 @@
     {
       "id": 29,
       "name": "Movies",
-      "count": 1059,
+      "count": 1060,
       "link": "https://moduscarry.com/category/movies/"
     },
     {
@@ -275,7 +275,7 @@
     {
       "id": 206,
       "name": "Seth Rogen",
-      "count": 53,
+      "count": 54,
       "link": "https://moduscarry.com/tag/seth-rogen/"
     },
     {
@@ -694,6 +694,17 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Seth Rogen’s Mum Hits Back at Joyce Carol Oates Over The Invite",
+      "link": "https://moduscarry.com/seth-rogen-joyce-carol-oates/",
+      "categories": [
+        31,
+        29
+      ],
+      "tags": [
+        206
+      ]
+    },
     {
       "title": "Pamela Anderson Marks Son Dylan’s 29th Birthday With Rare Photo",
       "link": "https://moduscarry.com/pamela-anderson-dylan-birthday/",
@@ -1936,19 +1947,6 @@
         1104
       ],
       "tags": []
-    },
-    {
-      "title": "Martin McDonagh on How the Wild Horse Nine Ending Was Cut",
-      "link": "https://moduscarry.com/wild-horse-nine-ending/",
-      "categories": [
-        1105,
-        29
-      ],
-      "tags": [
-        486,
-        431,
-        487
-      ]
     }
   ]
 }
