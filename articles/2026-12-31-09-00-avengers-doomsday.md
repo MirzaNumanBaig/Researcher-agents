@@ -16,14 +16,19 @@ gap_items:
   - "What happens next: the Russos' in-theatre commentary track starts 1 January via the free TheaterEars app | https://thedirect.com/article/avengers-doomsday-new-version-film-biggest-questions"
   - "Where it goes from here: Secret Wars on 17 December 2027 and a 2028 X-Men reboot, per Kevin Feige | https://screenrant.com/avengers-doomsday-hugh-jackman-wolverine-return-comments/"
   - "Verified numbers: 39% Rotten Tomatoes score and US$400 million budget against US$1.592 billion gross | https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  - "Timeline: Marvel's Black Widow tribute video and fan calls for Scarlett Johansson, 30-31 December | https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/"
+  - "Verified numbers: fastest-tied US$700 million domestic gross with Spider-Man: Brand New Day | https://www.cbr.com/avengers-doomsday-box-office-record-spider-man-brand-new-day/"
 sources:
+  - "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/"
+  - "https://www.cbr.com/avengers-doomsday-box-office-record-spider-man-brand-new-day/"
+  - "https://screenrant.com/avengers-doomsday-dethrone-titanic-all-time-domestic-box-office-chart/"
   - "https://screenrant.com/avengers-doomsday-hugh-jackman-wolverine-return-comments/"
   - "https://www.superherohype.com/movies/721507-hugh-jackman-avengers-doomsday-wolverine-costume-photo"
   - "https://www.cinemaexpress.com/english/news/2026/Dec/30/hugh-jackman-shares-bts-from-avengers-doomsday-return-as-wolverine"
   - "https://thedirect.com/article/avengers-doomsday-new-version-film-biggest-questions"
   - "https://thecosmiccircus.com/avengers-doomsday-and-secret-wars-december-2026-qa-1/"
   - "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
-outlets_n: 9
+outlets_n: 40
 image: "images/2026-12-31-09-00-avengers-doomsday.webp"
 image_alt: "Hugh Jackman: Hugh Jackman at the 63rd annual New York Film Festival at Lincoln Center in 2025 for the film Is This Thing On?"
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-69.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-69.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
@@ -33,7 +38,9 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2027/01/2026-12-31-09-00-av
 wp_id: 6265
 wp_link: "https://moduscarry.com/hugh-jackman-wolverine-doomsday/"
 wp_synced: publish
-seo_synced: 1
+update_pending: 1
+updates: 1
+updated_at: 2027-01-01T00:22:32Z
 ---
 
 **Quick summary**
@@ -42,6 +49,9 @@ seo_synced: 1
 - His caption joked that he was hidden in his trailer while another person roamed the lot, which [Cinema Express](https://www.cinemaexpress.com/english/news/2026/Dec/30/hugh-jackman-shares-bts-from-avengers-doomsday-return-as-wolverine) reads as a nod to Ryan Reynolds' Deadpool.
 - The directors' in-theatre commentary track starts on 1 January, [The Direct reports](https://thedirect.com/article/avengers-doomsday-new-version-film-biggest-questions).
 - Avengers: Secret Wars is scheduled for 17 December 2027, [per SuperHeroHype](https://www.superherohype.com/movies/721507-hugh-jackman-avengers-doomsday-wolverine-costume-photo).
+- Marvel posted a Black Widow tribute video, and fans are asking for Scarlett Johansson's return, [Variety reports](https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/).
+
+*Updated 1 January 2027: Marvel's Black Widow tribute, fan calls for Scarlett Johansson, and a US$700 million domestic box-office mark.*
 
 [Hugh Jackman](https://en.wikipedia.org/wiki/Hugh_Jackman) has finally spoken about his Wolverine cameo in [Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers%3A_Doomsday), and he did it with a joke. The Hugh Jackman Wolverine Doomsday selfie, posted on Instagram, shows the Australian actor in the battered yellow and blue suit nearly two weeks after the film opened, [ScreenRant reports](https://screenrant.com/avengers-doomsday-hugh-jackman-wolverine-return-comments/). His caption left one question hanging.
 
@@ -75,6 +85,14 @@ The Russos' answer is an audio commentary. According to [The Direct](https://the
 
 Not everyone expects an extended cut. In a December Q&A, [Cosmic Circus](https://thecosmiccircus.com/avengers-doomsday-and-secret-wars-december-2026-qa-1/) writer Alex Perez rated the chances as "slim", because the team needs to finish Secret Wars.
 
+## Marvel's Black Widow tribute and a box-office milestone
+
+Marvel also posted a Black Widow tribute video online after the film, and fans answered by asking for [Scarlett Johansson](https://en.wikipedia.org/wiki/Scarlett_Johansson) to come back, [Variety reported](https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/). [People](https://news.google.com/rss/articles/CBMizwFBVV95cUxOeVM0eEVDTy1SWmNGMlRhMlBiQ2R0OF9zRFJwUmh5TDZJbzJIdjJ3SzE4VDllTVRIbk1QdlRmVzVXVFFJMFgzUGlOZFV3U0g0TDRhQ2dGWEFUaDJqOTNnb00ycXlkaGZTZ1BRdE5JdW9wQUN2enFtcGdYeVZvdmphektoQXBtYUNuOC13VXJONmlrOGZvMzBoOHNzaDNWVjhYaEdGOHAxY1hmM1p0WjVsTU1mS3hJNXIyMXcxQVBUMS15RnM2YTNsRWRQVk9uWVE?oc=5) and [ANI](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOV3ZjM1dFWXQ5QzdOT3gxci1yWFNiTDVId0swcmZRNUp4QklaWl9GS2dwMFl1YzhES05sVV9pZC1QMEhqY3dHZlFrbjlSdWhlS2Z0cV9wc19aSVA0TGEwenEwUVN1Wk1qVjVrbm9neTlQNEVRYW9FdTFuOEdjd3htdU1tdmJXTU1xUks3c3pSYjhBbkhYVzA5cXVqYkNlQ2U4LTBuVmllNFdPek9pbnJVa0NKU1U0SE5RbWVVcENTaWxoQjdyUXhwY3M0cTNJd3JNRGVRbUQyUnR3TjVZcWZVOXVnM2xOc09fS1V1MElvLS1QYjJwaEx6SFhMcTZMdE1kaTY0aVQ5blNLVFE?oc=5) tie the tribute to a reference to Natasha Romanoff in Doomsday, and the headlines at People and Variety note it comes years after Johansson's lawsuit against Disney. Marvel hasn't announced any return for the actor.
+
+The Direct says the tribute scene has been released online, and [GeekTyrant](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSlc4Y2lXdm5qclhfc29HazhCdVZUYURXNDFFZk44RmZHQndTMkxnUUxOaHc3TDJDUUNzWWxnVHdCQ09CVUZVekxrd3RwUGZvdVpZUzFtcFlrOHNrTDF3WlVmUWc0cXl6c2FrTEJic1hpbGFRLVdvUkN5eWlCNXU4aUJCdnpZVGFhZVYxcnVUWEdzWEhza1U4eWtCTEIySGRfS2trOTJNQWJscmdJT1ZmQlpxbVFnWktlcnBrdjczZGRjLS1NMVpNWlpEODNHMnlf?oc=5) calls the clip an emotional tribute.
+
+On the charts, [Comic Book Resources](https://www.cbr.com/avengers-doomsday-box-office-record-spider-man-brand-new-day/) reports that Doomsday has matched Spider-Man: Brand New Day as the fastest film to reach US$700 million at the domestic box office, a mark only one other film has hit. [ScreenRant](https://screenrant.com/avengers-doomsday-dethrone-titanic-all-time-domestic-box-office-chart/) adds that it has pushed a James Cameron film out of the all-time domestic top 10.
+
 Our earlier coverage looks at how [Chris Hemsworth's Thor steps up as Avengers leader](https://moduscarry.com/chris-hemsworth-thor-doomsday-2/), and more is in our [Movies](https://moduscarry.com/category/movies/) section.
 
 ## What happens next
@@ -100,4 +118,7 @@ The Russo brothers' commentary starts on 1 January via the TheaterEars app, acco
 - [Cinema Express](https://www.cinemaexpress.com/english/news/2026/Dec/30/hugh-jackman-shares-bts-from-avengers-doomsday-return-as-wolverine)
 - [The Direct](https://thedirect.com/article/avengers-doomsday-new-version-film-biggest-questions)
 - [Cosmic Circus](https://thecosmiccircus.com/avengers-doomsday-and-secret-wars-december-2026-qa-1/)
+- [Variety](https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/)
+- [Comic Book Resources](https://www.cbr.com/avengers-doomsday-box-office-record-spider-man-brand-new-day/)
+- [ScreenRant: box office](https://screenrant.com/avengers-doomsday-dethrone-titanic-all-time-domestic-box-office-chart/)
 - [Wikipedia: Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday)
