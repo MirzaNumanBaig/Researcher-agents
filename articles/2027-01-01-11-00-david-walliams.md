@@ -5,7 +5,7 @@ seo_title: "David Walliams Matt Richardson Dinner Claim Explained"
 seo_description: "David Walliams Matt Richardson: the comedian says an associate invited his wife for a drink at a BFI dinner. Here is what was said and what is known."
 focus_keyword: "David Walliams Matt Richardson"
 permalink: "david-walliams-matt-richardson"
-status: pending
+status: approved
 wp_status: publish
 batch: "2027-01-01 11:00"
 celebrity: "David Walliams"
@@ -20,6 +20,9 @@ sources:
   - "https://cwibc.co.id/en/richardson-walliams-dinner-incident"
   - "https://beritajejaring.co.id/en/richardson-walliams-dinner-incident"
 outlets_n: 3
+image: "images/2027-01-01-11-00-david-walliams.webp"
+image_alt: "David Walliams: David Walliams, actor, comedian, and writer, at the 2025 Jaipur Literature Festival in Jaipur, India."
+image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_at_the_2025_Jaipur_Literature_Festival.jpg\" rel=\"noopener\">Sriya Sarkar</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_at_the_2025_Jaipur_Literature_Festival.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
 ---
 
 **Quick summary**
@@ -40,6 +43,7 @@ He said a woman he dated before his marriage later went out with Walliams. He jo
 At the dinner, he said, he and his wife were at their table while Walliams sat on the other side of the room. A man came over and told her Walliams "would like to have a drink" with her, [BeritaJejaring reports](https://beritajejaring.co.id/en/richardson-walliams-dinner-incident).
 
 <!-- photo: David Walliams -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/David_Walliams_at_the_2025_Jaipur_Literature_Festival_%28cropped%29.jpg/1920px-David_Walliams_at_the_2025_Jaipur_Literature_Festival_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="David Walliams" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">David Walliams. Photo: <a href="https://commons.wikimedia.org/wiki/User:Jalapenopopperz4lyfe" rel="noopener">Sriya Sarkar</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:David_Walliams_at_the_2025_Jaipur_Literature_Festival_(cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## Who was in the room
 
@@ -50,6 +54,7 @@ His wife is [Sam Rollinson](https://en.wikipedia.org/wiki/Sam_Rollinson), a Brit
 Rollinson turned the invitation down, Richardson said, telling the messenger she was there with her boyfriend. Neither outlet names the messenger, and neither reports a comment from Walliams on the anecdote.
 
 <!-- photo: Cate Blanchett -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Cate_Blanchett_at_Cannes_Film_Festival_2026-4.jpg/1920px-Cate_Blanchett_at_Cannes_Film_Festival_2026-4.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Cate Blanchett" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Cate Blanchett. Photo: <a href="https://commons.wikimedia.org/wiki/User:CaseyJNewell" rel="noopener">CaseyJNewell</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Cate_Blanchett_at_Cannes_Film_Festival_2026-4.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 ## How the story sits with the wider allegations
 
