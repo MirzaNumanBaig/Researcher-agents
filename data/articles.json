@@ -3,7 +3,7 @@
     "path": "articles/2027-01-01-08-00-ian-mckellen.md",
     "title": "Andrew Scott visits Ian McKellen at Lear as London run nears end",
     "description": "Andrew Scott, who plays Ian Charleson in Elsinore, visited Ian McKellen after Lear at The Yard Theatre. The London run ends on 2 January 2027.",
-    "status": "rewrite",
+    "status": "approved",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2027-01-01 08:00",
@@ -11,13 +11,25 @@
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: '- Lear runs through 2 January 2027, and Elsinore is now in cinemas.'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "rewrite_note": "",
     "image": "",
     "categories": [
       "Actors",
       "Celebrities"
     ],
     "slug": "ian-mckellen-lear-andrew-scott"
+  },
+  {
+    "path": "articles/2027-01-01-03-00-florence-pugh.md",
+    "title": "Florence Pugh",
+    "status": "skipped",
+    "wp_status": "draft",
+    "batch": "2027-01-01 03:00",
+    "celebrity": "Florence Pugh",
+    "skip_reason": "no readable source text",
+    "image": "",
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2027-01-01-03-00-sydney-sweeney.md",
@@ -95,16 +107,16 @@
     "path": "articles/2026-12-31-09-00-johnny-depp.md",
     "title": "Johnny Depp in talks to return as Jack Sparrow in Pirates 6",
     "description": "Johnny Depp is reportedly in talks to play Jack Sparrow again in a smaller role, with Margot Robbie attached to lead the sixth Pirates film.",
-    "status": "approved",
+    "status": "sent",
     "wp_status": "publish",
-    "wp_synced": "",
+    "wp_synced": "publish",
     "batch": "2026-12-31 09:00",
     "celebrity": "Johnny Depp",
-    "wp_link": "",
-    "wp_id": null,
+    "wp_link": "https://moduscarry.com/johnny-depp-pirates-return/",
+    "wp_id": 6269,
     "skip_reason": "",
     "rewrite_note": "",
-    "image": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2027/01/2026-12-31-09-00-johnny-depp-768x432.webp",
     "categories": [
       "Movies",
       "Actors"
