@@ -37,9 +37,10 @@ wp_synced: publish
 embed_checked: 1
 updates: 3
 updated_at: 2027-01-01T11:07:02Z
-update_pending: 1
 
 
+update_pending: 0
+seo_synced: 1
 ---
 
 **Quick summary**
@@ -60,6 +61,7 @@ That detail changes how the story reads.
 The Instagram clip from Sweeney's brand shows an ultra-cropped red tee with "Marry Me" on top and "Fly Free" beneath it, [Page Six described](https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/). She wore it with high-rise white briefs, red athletic shorts and a beaded necklace, her hair in beachy waves.
 
 <!-- photo: Sydney Sweeney -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Sydney_Sweeney_at_Berlinale_2023.jpg/1280px-Sydney_Sweeney_at_Berlinale_2023.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Sydney Sweeney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Sydney Sweeney. Photo: <a href="https://www.wikidata.org/wiki/Q110906093" rel="noopener">Elena Ternovaja</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Sydney_Sweeney_at_Berlinale_2023.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 InStyle's report, carried by [Yahoo News UK](https://uk.news.yahoo.com/sydney-sweeney-bares-her-plunging-201438171.html), describes a plunging twist-front bralette and boxers from her own line, with a smoky eye and nude lip. The two accounts differ slightly on the bottoms (short-shorts versus boxers), which may reflect different moments in the same clip.
 
