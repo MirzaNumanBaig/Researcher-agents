@@ -3,7 +3,7 @@
     "path": "articles/2027-01-01-11-00-david-walliams.md",
     "title": "David Walliams: Matt Richardson Claims Drink Invite to Wife",
     "description": "Comedian Matt Richardson says a man approached his wife at a BFI dinner on David Walliams' behalf. Walliams has not commented on the anecdote.",
-    "status": "rewrite",
+    "status": "approved",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2027-01-01 11:00",
@@ -11,13 +11,33 @@
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'He said a woman he dated before his marriage later went out with Walli'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "rewrite_note": "",
     "image": "",
     "categories": [
       "Celebrities",
       "News"
     ],
     "slug": "david-walliams-matt-richardson"
+  },
+  {
+    "path": "articles/2027-01-01-11-00-russell-brand.md",
+    "title": "Russell Brand's cell searched, clock and lamp seized, says report",
+    "description": "Guards at HMP Littlehey reportedly took a clock, a lamp and unissued clothing from Russell Brand's cell on 30 December, according to The Sun.",
+    "status": "approved",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2027-01-01 11:00",
+    "celebrity": "Russell Brand",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "News"
+    ],
+    "slug": "russell-brand-prison-cell-raid"
   },
   {
     "path": "articles/2027-01-01-08-00-ian-mckellen.md",
@@ -55,16 +75,16 @@
     "path": "articles/2027-01-01-03-00-sydney-sweeney.md",
     "title": "Sydney Sweeney's 'Marry Me' Syrn video is a year-old clip",
     "description": "Sydney Sweeney's 'Marry Me, Fly Free' Syrn video went viral on 30 December, but Page Six says it is a January 2026 launch clip.",
-    "status": "approved",
+    "status": "sent",
     "wp_status": "publish",
-    "wp_synced": "",
+    "wp_synced": "publish",
     "batch": "2027-01-01 03:00",
     "celebrity": "Sydney Sweeney",
-    "wp_link": "",
-    "wp_id": null,
+    "wp_link": "https://moduscarry.com/sydney-sweeney-marry-me/",
+    "wp_id": 6273,
     "skip_reason": "",
     "rewrite_note": "",
-    "image": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2027/01/2027-01-01-03-00-sydney-sweeney-768x432.webp",
     "categories": [
       "Celebrities",
       "Fashion"
