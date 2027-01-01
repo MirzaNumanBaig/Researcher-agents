@@ -32,15 +32,17 @@ outlets_n: 40
 image: "images/2026-12-31-09-00-avengers-doomsday.webp"
 image_alt: "Hugh Jackman: Hugh Jackman at the 63rd annual New York Film Festival at Lincoln Center in 2025 for the film Is This Thing On?"
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-69.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-69.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
-embed: [{"kind": "instagram", "url": "https://www.instagram.com/p/DhlNgxxsyto/", "who": "@thehughjackman"}]
+embed: [{"kind": "instagram", "url": "https://www.instagram.com/p/DhlNgxxsyto/", "who": "@thehughjackman"}, {"kind": "x", "url": "https://x.com/MarvelStudios/status/2137958656637346150", "who": "Marvel Studios"}]
 wp_media_id: 6264
 wp_image: "https://moduscarry.com/wp-content/uploads/2027/01/2026-12-31-09-00-avengers-doomsday-768x432.webp"
 wp_id: 6265
 wp_link: "https://moduscarry.com/hugh-jackman-wolverine-doomsday/"
 wp_synced: publish
-update_pending: 1
+update_pending: 0
 updates: 1
 updated_at: 2027-01-01T00:22:32Z
+embed_checked: 1
+seo_synced: 1
 ---
 
 **Quick summary**
