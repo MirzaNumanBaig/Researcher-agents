@@ -35,9 +35,10 @@ wp_id: 6273
 wp_link: "https://moduscarry.com/sydney-sweeney-marry-me/"
 wp_synced: publish
 embed_checked: 1
-update_pending: 1
 updates: 1
 updated_at: 2027-01-01T10:43:08Z
+update_pending: 0
+seo_synced: 1
 ---
 
 **Quick summary**
@@ -74,6 +75,7 @@ So the headlines that treat it as a fresh signal are running ahead of the facts.
 Syrn has leaned on stunts since day one. [Total Pro Sports reported](https://www.newsbreak.com/total-pro-sports-313944020/5101372089825-sydney-sweeney-drops-bold-bridal-hint-for-her-boyfriend-in-heart-stopping-lingerie-shoot-video) that she opened the year by climbing the Hollywood Sign at night and hanging bras across its letters. The LAPD reported no crime, according to that account. She formally announced the label before January ended.
 
 <!-- photo: Sydney Sweeney -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sydney_Sweeney_2019_by_Glenn_Francis.jpg/1280px-Sydney_Sweeney_2019_by_Glenn_Francis.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Sydney Sweeney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Sydney Sweeney. Photo: <a href="https://commons.wikimedia.org/wiki/User:Toglenn" rel="noopener">Toglenn</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Sydney_Sweeney_2019_by_Glenn_Francis.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 [Page Six](https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/) adds that last month she posed in a red lace set with a sheer bridal veil, styled as [Corpse Bride](https://en.wikipedia.org/wiki/Corpse_Bride). Taken together, the marriage-themed imagery is a marketing pattern as much as a personal one. It is also why this repost drew so much attention.
 
