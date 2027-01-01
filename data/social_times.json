@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31 11:16",
+ "updated": "2027-01-01 11:27",
  "min_posts": 20,
  "platforms": {
   "pinterest": {
    "status": "ready",
-   "posts": 444,
+   "posts": 450,
    "hours": [
     0,
     1,
@@ -36,7 +36,7 @@
   },
   "threads": {
    "status": "ready",
-   "posts": 93,
+   "posts": 123,
    "hours": [
     0,
     1,
@@ -50,19 +50,19 @@
     23
    ],
    "best_first": [
+    2,
+    4,
     3,
     1,
-    4,
-    0,
     5
    ],
    "best_hour_by_weekday": {
-    "6": 3,
+    "4": 2,
     "3": 1,
-    "0": 4,
+    "6": 3,
+    "0": 23,
     "5": 4,
-    "1": 0,
-    "4": 23
+    "1": 0
    }
   }
  }
