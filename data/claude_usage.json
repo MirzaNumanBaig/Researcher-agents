@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T23:42:57+00:00",
-   "batch": "2026-11-28 10:00",
-   "celebrity": "Russell Brand",
-   "article": "2026-11-28-10-00-russell-brand.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 3660,
-   "cache_read_tokens": 125797,
-   "cache_write_tokens": 29317,
-   "turns": 7,
-   "seconds": 27,
-   "cost_usd": 0.1666
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T23:45:28+00:00",
    "batch": "2026-11-28 10:00",
    "celebrity": "Ryan Reynolds",
@@ -23999,6 +23983,22 @@
    "turns": 3,
    "seconds": 25,
    "cost_usd": 0.24
+  },
+  {
+   "date": "2027-01-01",
+   "time": "2027-01-01T16:01:26+00:00",
+   "batch": "2027-01-01 17:00",
+   "celebrity": "Druski",
+   "article": "2027-01-01-17-00-druski.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3547,
+   "cache_read_tokens": 56124,
+   "cache_write_tokens": 31986,
+   "turns": 2,
+   "seconds": 22,
+   "cost_usd": 0.1714
   }
  ]
 }
