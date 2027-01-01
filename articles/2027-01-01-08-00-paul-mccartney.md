@@ -31,6 +31,7 @@ wp_id: 6281
 wp_link: "https://moduscarry.com/paul-mccartney-days-we-left-behind/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**

@@ -1,9 +1,8 @@
-# Publish report 2027-01-01 19:06 UTC
+# Publish report 2027-01-01 20:55 UTC
 
-Published 1, rejected 2.
+Published 0, rejected 2.
 
 ## Published
-- Bob Iger signs off Disney with a Paul McCartney lyric (WordPress #6281)
 
 ## Rejected
 - Russell Brand's cell searched, clock and lamp seized, says report: rule 8, the 19:00 UTC slot already has its post; retried in the next slot
