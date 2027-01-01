@@ -39,9 +39,10 @@ updates: 5
 updated_at: 2027-01-01T15:56:13Z
 
 
-update_pending: 1
+update_pending: 0
 
 
+seo_synced: 1
 ---
 
 **Quick summary**
