@@ -5,7 +5,7 @@ seo_title: "Sydney Sweeney Marry Me: the Syrn Clip Explained"
 seo_description: "Sydney Sweeney Marry Me tee sparks engagement talk, but Page Six says the Syrn video is from January. Here is what is confirmed."
 focus_keyword: "Sydney Sweeney Marry Me"
 permalink: "sydney-sweeney-marry-me"
-status: pending
+status: approved
 wp_status: publish
 batch: "2027-01-01 03:00"
 celebrity: "Sydney Sweeney"
@@ -23,6 +23,9 @@ sources:
   - "https://www.newsbreak.com/total-pro-sports-313944020/5101372089825-sydney-sweeney-drops-bold-bridal-hint-for-her-boyfriend-in-heart-stopping-lingerie-shoot-video"
   - "https://www.yahoo.com/entertainment/celebrity/articles/sydney-sweeney-lingerie-photoshoot-not-172406184.html"
 outlets_n: 7
+image: "images/2027-01-01-03-00-sydney-sweeney.webp"
+image_alt: "Dacre Montgomery: Dacre Montgomery"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/82924988@N05/28750167272\" rel=\"noopener\">iDominick</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/82924988@N05/28750167272\" rel=\"noopener\">Flickr</a> (cropped)"
 ---
 
 **Quick summary**
@@ -41,6 +44,7 @@ That detail changes how the story reads.
 The Instagram clip from Sweeney's brand shows an ultra-cropped red tee with "Marry Me" on top and "Fly Free" beneath it, [Page Six described](https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/). She wore it with high-rise white briefs, red athletic shorts and a beaded necklace, her hair in beachy waves.
 
 <!-- photo: Sydney Sweeney -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sydney_Sweeney_2019_by_Glenn_Francis.jpg/1280px-Sydney_Sweeney_2019_by_Glenn_Francis.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Sydney Sweeney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Sydney Sweeney. Photo: <a href="https://commons.wikimedia.org/wiki/User:Toglenn" rel="noopener">Toglenn</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Sydney_Sweeney_2019_by_Glenn_Francis.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 Several outlets framed it as a message to Braun. Yahoo's entertainment desk said she [sent a note to her boyfriend](https://uk.news.yahoo.com/sydney-sweeney-bares-her-plunging-201438171.html) ahead of the new year, while The Big Lead called it [a "not-so-subtle message"](https://www.yahoo.com/entertainment/celebrity/articles/sydney-sweeney-lingerie-photoshoot-not-172406184.html). Those are the outlets' readings. Neither Sweeney nor Braun has said the shirt means anything.
 
@@ -55,8 +59,9 @@ So the headlines that treat it as a fresh signal are running ahead of the facts.
 Syrn has leaned on stunts since day one. [Total Pro Sports reported](https://www.newsbreak.com/total-pro-sports-313944020/5101372089825-sydney-sweeney-drops-bold-bridal-hint-for-her-boyfriend-in-heart-stopping-lingerie-shoot-video) that she opened the year by climbing the Hollywood Sign at night and hanging bras across its letters. The LAPD reported no crime, according to that account. She formally announced the label before January ended.
 
 <!-- photo: Sydney Sweeney -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Sydney_Sweeney_at_the_2024_Toronto_International_Film_Festival_02.jpg/1280px-Sydney_Sweeney_at_the_2024_Toronto_International_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Sydney Sweeney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Sydney Sweeney. Photo: <a href="https://commons.wikimedia.org/wiki/User:Jaydixit" rel="noopener">Jay Dixit</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Sydney_Sweeney_at_the_2024_Toronto_International_Film_Festival_02.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
-Page Six adds that last month she posed in a red lace set with a sheer bridal veil, styled as the "Corpse Bride". Taken together, the marriage-themed imagery is a marketing pattern as much as a personal one. It is also why this repost drew so much attention.
+[Page Six](https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/) adds that last month she posed in a red lace set with a sheer bridal veil, styled as the "Corpse Bride". Taken together, the marriage-themed imagery is a marketing pattern as much as a personal one. It is also why this repost drew so much attention.
 
 ## What is known about Sweeney and Braun
 
@@ -80,7 +85,7 @@ No engagement has been announced. An Us Weekly source said in October that they 
 
 ### Is the "Marry Me" video new?
 
-Page Six says the Syrn clip dates from the brand's January 2026 launch and was reshared on 30 December.
+[Page Six](https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/) says the Syrn clip dates from the brand's January 2026 launch and was reshared on 30 December.
 
 ## Sources
 
