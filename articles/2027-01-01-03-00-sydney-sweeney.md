@@ -5,7 +5,7 @@ seo_title: "Sydney Sweeney Marry Me: the Syrn Clip Explained"
 seo_description: "Sydney Sweeney Marry Me tee sparks engagement talk, but Page Six says the Syrn video is from January. Here is what is confirmed."
 focus_keyword: "Sydney Sweeney Marry Me"
 permalink: "sydney-sweeney-marry-me"
-status: approved
+status: sent
 wp_status: publish
 batch: "2027-01-01 03:00"
 celebrity: "Sydney Sweeney"
@@ -26,6 +26,12 @@ outlets_n: 7
 image: "images/2027-01-01-03-00-sydney-sweeney.webp"
 image_alt: "Dacre Montgomery: Dacre Montgomery"
 image_credit: "Photo: <a href=\"https://www.flickr.com/photos/82924988@N05/28750167272\" rel=\"noopener\">iDominick</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/82924988@N05/28750167272\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 6272
+wp_image: "https://moduscarry.com/wp-content/uploads/2027/01/2027-01-01-03-00-sydney-sweeney-768x432.webp"
+wp_id: 6273
+wp_link: "https://moduscarry.com/sydney-sweeney-marry-me/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
