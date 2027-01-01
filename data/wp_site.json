@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1801,
+      "count": 1802,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -51,7 +51,7 @@
     {
       "id": 30,
       "name": "Music",
-      "count": 167,
+      "count": 168,
       "link": "https://moduscarry.com/category/music/"
     },
     {
@@ -694,6 +694,17 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Bob Iger signs off Disney with a Paul McCartney lyric",
+      "link": "https://moduscarry.com/paul-mccartney-days-we-left-behind/",
+      "categories": [
+        31,
+        30
+      ],
+      "tags": [
+        1101
+      ]
+    },
     {
       "title": "David Walliams: Matt Richardson Claims Drink Invite to Wife",
       "link": "https://moduscarry.com/david-walliams-matt-richardson/",
@@ -1928,20 +1939,6 @@
       "tags": [
         39,
         48
-      ]
-    },
-    {
-      "title": "Kylie Minogue backs Delta Goodrem to win Strictly after rib injury",
-      "link": "https://moduscarry.com/delta-goodrem-strictly-kylie-minogue/",
-      "categories": [
-        31,
-        28
-      ],
-      "tags": [
-        104,
-        106,
-        112,
-        105
       ]
     }
   ]
