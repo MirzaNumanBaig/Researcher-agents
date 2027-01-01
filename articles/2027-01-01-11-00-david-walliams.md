@@ -29,6 +29,7 @@ wp_id: 6279
 wp_link: "https://moduscarry.com/david-walliams-matt-richardson/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
