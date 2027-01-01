@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T23:36:43+00:00",
-   "batch": "2026-11-28 10:00",
-   "celebrity": "Katy Perry",
-   "article": "2026-11-28-10-00-katy-perry.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 10,
-   "output_tokens": 4740,
-   "cache_read_tokens": 182084,
-   "cache_write_tokens": 35735,
-   "turns": 9,
-   "seconds": 33,
-   "cost_usd": 0.2087
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T23:38:30+00:00",
    "batch": "2026-11-28 10:00",
    "celebrity": "Rebel Wilson",
@@ -23999,6 +23983,22 @@
    "turns": 1,
    "seconds": 5,
    "cost_usd": 0.013
+  },
+  {
+   "date": "2027-01-01",
+   "time": "2027-01-01T15:11:42+00:00",
+   "batch": "2027-01-01 08:00",
+   "celebrity": "Paul McCartney",
+   "article": "2027-01-01-08-00-paul-mccartney.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 5031,
+   "cache_read_tokens": 61818,
+   "cache_write_tokens": 39030,
+   "turns": 2,
+   "seconds": 31,
+   "cost_usd": 0.2156
   }
  ]
 }
