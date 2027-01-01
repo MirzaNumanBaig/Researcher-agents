@@ -32,6 +32,7 @@ wp_id: 6273
 wp_link: "https://moduscarry.com/sydney-sweeney-marry-me/"
 wp_synced: publish
 seo_synced: 1
+embed_checked: 1
 ---
 
 **Quick summary**
