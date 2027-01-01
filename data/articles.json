@@ -1,5 +1,25 @@
 [
   {
+    "path": "articles/2027-01-02-05-00-evangeline-lilly.md",
+    "title": "Evangeline Lilly divorce: 'maddeningly harder' after 16 years",
+    "description": "Evangeline Lilly has confirmed her divorce from Norman Kali on Substack, saying they parted while kindness remained. Here is the timeline so far.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2027-01-02 05:00",
+    "celebrity": "Evangeline Lilly",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: '- **June:** she described a \"near constant state of heartbreak\" for th'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Actors"
+    ],
+    "slug": "evangeline-lilly-divorce"
+  },
+  {
     "path": "articles/2027-01-01-17-00-druski.md",
     "title": "Druski hosts Chicago for New Year's Rockin' Eve on ABC",
     "description": "Comedian Druski took charge of the Chicago countdown on Dick Clark's New Year's Rockin' Eve, alongside Ryan Seacrest. Here is who he is and what's next.",
@@ -43,16 +63,16 @@
     "path": "articles/2027-01-01-11-00-russell-brand.md",
     "title": "Russell Brand's cell searched, clock and lamp seized, says report",
     "description": "Guards at HMP Littlehey reportedly took a clock, a lamp and unissued clothing from Russell Brand's cell on 30 December, according to The Sun.",
-    "status": "approved",
+    "status": "sent",
     "wp_status": "publish",
-    "wp_synced": "",
+    "wp_synced": "publish",
     "batch": "2027-01-01 11:00",
     "celebrity": "Russell Brand",
-    "wp_link": "",
-    "wp_id": null,
+    "wp_link": "https://moduscarry.com/russell-brand-prison-cell-raid/",
+    "wp_id": 6284,
     "skip_reason": "",
     "rewrite_note": "",
-    "image": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2027/01/2027-01-01-11-00-russell-brand-768x432.webp",
     "categories": [
       "Celebrities",
       "News"
