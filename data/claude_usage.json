@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T23:26:25+00:00",
-   "batch": "2026-11-28 10:00",
-   "celebrity": "Denis Villeneuve",
-   "article": "2026-11-28-10-00-denis-villeneuve.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 1711,
-   "cache_read_tokens": 223731,
-   "cache_write_tokens": 31311,
-   "turns": 9,
-   "seconds": 15,
-   "cost_usd": 0.1649
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T23:28:13+00:00",
    "batch": "2026-11-28 10:00",
    "celebrity": "Hugh Jackman",
@@ -23999,6 +23983,22 @@
    "turns": 3,
    "seconds": 45,
    "cost_usd": 0.3169
+  },
+  {
+   "date": "2027-01-01",
+   "time": "2027-01-01T07:12:45+00:00",
+   "batch": "2027-01-01 11:00",
+   "celebrity": "David Walliams",
+   "article": "2027-01-01-11-00-david-walliams.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 3495,
+   "cache_read_tokens": 92767,
+   "cache_write_tokens": 28977,
+   "turns": 3,
+   "seconds": 19,
+   "cost_usd": 0.1622
   }
  ]
 }
