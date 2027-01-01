@@ -114,22 +114,14 @@
   {
     "path": "articles/2027-01-01-03-00-ryan-gosling.md",
     "title": "Ryan Gosling's Ghost Rider Adds Connor Storrie as Villain",
-    "description": "Heated Rivalry's Connor Storrie will play the villain opposite Ryan Gosling in Marvel's Ghost Rider, with a love interest still to be cast.",
-    "status": "rewrite",
+    "status": "skipped",
     "wp_status": "publish",
-    "wp_synced": "",
     "batch": "2027-01-01 03:00",
     "celebrity": "Ryan Gosling",
-    "wp_link": "",
-    "wp_id": null,
-    "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'Treat the July 2028 date as the outlet's listing rather than something'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "skip_reason": "publish gate rule 2: slug 'ryan-gosling-ghost-rider' already exists on the site",
     "image": "",
-    "categories": [
-      "Movies",
-      "Actors"
-    ],
-    "slug": "ryan-gosling-ghost-rider"
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2027-01-01-03-00-sydney-sweeney.md",
