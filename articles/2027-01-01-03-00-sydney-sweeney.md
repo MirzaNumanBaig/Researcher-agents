@@ -37,8 +37,9 @@ wp_synced: publish
 embed_checked: 1
 updates: 2
 updated_at: 2027-01-01T10:56:31Z
-update_pending: 1
+update_pending: 0
 
+seo_synced: 1
 ---
 
 **Quick summary**
