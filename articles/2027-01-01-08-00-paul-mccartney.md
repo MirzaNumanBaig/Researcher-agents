@@ -5,7 +5,7 @@ seo_title: "Paul McCartney Days We Left Behind: Iger's Disney goodbye"
 seo_description: "Bob Iger ended 52 years at Disney by quoting Paul McCartney Days We Left Behind. Here is the lyric, the reaction and what he does next."
 focus_keyword: "Paul McCartney Days We Left Behind"
 permalink: "paul-mccartney-days-we-left-behind"
-status: approved
+status: sent
 wp_status: publish
 batch: "2027-01-01 08:00"
 celebrity: "Paul McCartney"
@@ -25,6 +25,12 @@ outlets_n: 7
 image: "images/2027-01-01-08-00-paul-mccartney.webp"
 image_alt: "Paul McCartney: Paul McCartney"
 image_credit: "Photo: <a href=\"https://www.flickr.com/photos/40438341@N04/4713286870\" rel=\"noopener\">oliver.gill</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/40438341@N04/4713286870\" rel=\"noopener\">Flickr</a> (cropped)"
+wp_media_id: 6280
+wp_image: "https://moduscarry.com/wp-content/uploads/2027/01/2027-01-01-08-00-paul-mccartney-768x432.webp"
+wp_id: 6281
+wp_link: "https://moduscarry.com/paul-mccartney-days-we-left-behind/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
