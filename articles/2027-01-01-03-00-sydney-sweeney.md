@@ -16,13 +16,16 @@ gap_items:
   - "Where outlets disagree: most headlines treat the clip as new, but Page Six says it is a January 2026 launch video | https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/"
   - "Timeline: Syrn launch stunt in January, bridal veil set last month, Hanukkah dinner this month | https://www.newsbreak.com/total-pro-sports-313944020/5101372089825-sydney-sweeney-drops-bold-bridal-hint-for-her-boyfriend-in-heart-stopping-lingerie-shoot-video"
   - "Background: how Sweeney and Scooter Braun met and the October Us Weekly engagement-talk report | https://www.yahoo.com/entertainment/celebrity/articles/sydney-sweeney-sends-red-hot-160500820.html"
+  - "Background: the September People source on why Sweeney was not looking for a new relationship | https://uk.news.yahoo.com/sydney-sweeney-bares-her-plunging-201438171.html"
 sources:
   - "https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/"
   - "https://www.yahoo.com/entertainment/celebrity/articles/sydney-sweeney-sends-red-hot-160500820.html"
   - "https://uk.news.yahoo.com/sydney-sweeney-bares-her-plunging-201438171.html"
   - "https://www.newsbreak.com/total-pro-sports-313944020/5101372089825-sydney-sweeney-drops-bold-bridal-hint-for-her-boyfriend-in-heart-stopping-lingerie-shoot-video"
   - "https://www.yahoo.com/entertainment/celebrity/articles/sydney-sweeney-lingerie-photoshoot-not-172406184.html"
-outlets_n: 7
+  - "https://pagesix.com/video/sydney-sweeneys-most-controversial-moments-of-2026/"
+  - "https://www.thesun.co.uk/tv/41571243/sydney-sweeney-steamy-films-tv-shows"
+outlets_n: 6
 image: "images/2027-01-01-03-00-sydney-sweeney.webp"
 image_alt: "Dacre Montgomery: Dacre Montgomery"
 image_credit: "Photo: <a href=\"https://www.flickr.com/photos/82924988@N05/28750167272\" rel=\"noopener\">iDominick</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/82924988@N05/28750167272\" rel=\"noopener\">Flickr</a> (cropped)"
@@ -31,8 +34,10 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2027/01/2027-01-01-03-00-sy
 wp_id: 6273
 wp_link: "https://moduscarry.com/sydney-sweeney-marry-me/"
 wp_synced: publish
-seo_synced: 1
 embed_checked: 1
+update_pending: 1
+updates: 1
+updated_at: 2027-01-01T10:43:08Z
 ---
 
 **Quick summary**
@@ -41,6 +46,8 @@ embed_checked: 1
 - [Page Six reports](https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/) the clip is an old campaign from the brand's January 2026 launch.
 - Outlets linked it to her boyfriend, [Scooter Braun](https://en.wikipedia.org/wiki/Scooter_Braun), but neither has commented on marriage.
 - A source told Us Weekly in October the pair "aren't engaged yet but have talked about it", [Page Six reported](https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/).
+
+*Updated 1 January 2027: more outlets have covered the clip, adding details of the outfit, a September People source and Page Six's $13.5 million Florida home detail.*
 
 Sydney Sweeney's "Marry Me" T-shirt has fans guessing about a proposal, but the Syrn video behind the talk may not be new. The clip went around social media on 30 December, and [Page Six says](https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/) it first appeared when her lingerie label launched in January.
 
@@ -51,30 +58,32 @@ That detail changes how the story reads.
 The Instagram clip from Sweeney's brand shows an ultra-cropped red tee with "Marry Me" on top and "Fly Free" beneath it, [Page Six described](https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/). She wore it with high-rise white briefs, red athletic shorts and a beaded necklace, her hair in beachy waves.
 
 <!-- photo: Sydney Sweeney -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sydney_Sweeney_2019_by_Glenn_Francis.jpg/1280px-Sydney_Sweeney_2019_by_Glenn_Francis.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Sydney Sweeney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Sydney Sweeney. Photo: <a href="https://commons.wikimedia.org/wiki/User:Toglenn" rel="noopener">Toglenn</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Sydney_Sweeney_2019_by_Glenn_Francis.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
-Several outlets framed it as a message to Braun. Yahoo's entertainment desk said she [sent a note to her boyfriend](https://uk.news.yahoo.com/sydney-sweeney-bares-her-plunging-201438171.html) ahead of the new year, while The Big Lead called it [a "not-so-subtle message"](https://www.yahoo.com/entertainment/celebrity/articles/sydney-sweeney-lingerie-photoshoot-not-172406184.html). Those are the outlets' readings. Neither Sweeney nor Braun has said the shirt means anything.
+InStyle's report, carried by [Yahoo News UK](https://uk.news.yahoo.com/sydney-sweeney-bares-her-plunging-201438171.html), describes a plunging twist-front bralette and boxers from her own line, with a smoky eye and nude lip. The two accounts differ slightly on the bottoms (short-shorts versus boxers), which may reflect different moments in the same clip.
+
+Several outlets framed it as a message to Braun. Yahoo's entertainment desk said she sent a note to her boyfriend ahead of the new year, while The Big Lead called it [a "not-so-subtle message"](https://www.yahoo.com/entertainment/celebrity/articles/sydney-sweeney-lingerie-photoshoot-not-172406184.html). Those are the outlets' readings. Neither Sweeney nor Braun has said the shirt means anything.
 
 ## Why the date matters
 
-Page Six says the video was one of the label's initial offerings, shared nearly a year ago, a few months after the couple got together. Yahoo's copy of the same report [captions the clip](https://www.yahoo.com/entertainment/celebrity/articles/sydney-sweeney-sends-red-hot-160500820.html) as an old campaign from the January 2026 launch.
+Page Six says the video was one of the label's initial offerings, shared nearly a year ago, a few months after the couple got together. Yahoo's copy of the same report [captions the clip](https://www.yahoo.com/entertainment/celebrity/articles/sydney-sweeney-sends-red-hot-160500820.html) as an old campaign from the January 2026 Syrn launch.
 
-So the headlines that treat it as a fresh signal are running ahead of the facts. The brand may simply have reposted it at year's end.
+So the headlines that treat it as a fresh signal are running ahead of the facts. The brand may simply have reposted it at year's end. Page Six also ran a video list of [Sweeney's most controversial moments of 2026](https://pagesix.com/video/sydney-sweeneys-most-controversial-moments-of-2026/), and The Sun included her thriller in a [roundup of the sexiest films and shows for 2027](https://www.thesun.co.uk/tv/41571243/sydney-sweeney-steamy-films-tv-shows). We could not read either page in full, so we have not relied on them for detail.
 
 ## A year of marketing and a bridal veil
 
 Syrn has leaned on stunts since day one. [Total Pro Sports reported](https://www.newsbreak.com/total-pro-sports-313944020/5101372089825-sydney-sweeney-drops-bold-bridal-hint-for-her-boyfriend-in-heart-stopping-lingerie-shoot-video) that she opened the year by climbing the Hollywood Sign at night and hanging bras across its letters. The LAPD reported no crime, according to that account. She formally announced the label before January ended.
 
 <!-- photo: Sydney Sweeney -->
-<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Sydney_Sweeney_at_the_2024_Toronto_International_Film_Festival_02.jpg/1280px-Sydney_Sweeney_at_the_2024_Toronto_International_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Sydney Sweeney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#111;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Sydney Sweeney. Photo: <a href="https://commons.wikimedia.org/wiki/User:Jaydixit" rel="noopener">Jay Dixit</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Sydney_Sweeney_at_the_2024_Toronto_International_Film_Festival_02.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
-[Page Six](https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/) adds that last month she posed in a red lace set with a sheer bridal veil, styled as the "Corpse Bride". Taken together, the marriage-themed imagery is a marketing pattern as much as a personal one. It is also why this repost drew so much attention.
+[Page Six](https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/) adds that last month she posed in a red lace set with a sheer bridal veil, styled as [Corpse Bride](https://en.wikipedia.org/wiki/Corpse_Bride). Taken together, the marriage-themed imagery is a marketing pattern as much as a personal one. It is also why this repost drew so much attention.
 
 ## What is known about Sweeney and Braun
 
 The two were first linked in the summer of 2025 after meeting at Jeff Bezos and Lauren Sánchez's wedding in Venice, [per Page Six](https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/). It came after she ended her engagement to Jonathan Davino. Braun, 45, is a music executive; Sweeney is 29.
 
-An inside source told People in September that the relationship had become "very serious", [Yahoo reported](https://uk.news.yahoo.com/sydney-sweeney-bares-her-plunging-201438171.html). Earlier this month she decorated her Florida home for Christmas and Hanukkah, and hosted a Hanukkah dinner, per the same outlets.
+An inside source told People in September that the relationship had become "very serious", [Yahoo reported](https://uk.news.yahoo.com/sydney-sweeney-bares-her-plunging-201438171.html). The same source said Sweeney "wasn't looking for another relationship" when they met and wanted to "simplify her life".
+
+Earlier this month she decorated her Florida home for Christmas and Hanukkah and hosted a Hanukkah dinner. Page Six puts the [home's value at $13.5 million](https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/), and Yahoo says a gingerbread house carried the names of Braun's children.
 
 Engagement talk rests on an anonymous Us Weekly source. Treat it as a report, not a confirmation.
 
@@ -97,7 +106,9 @@ No engagement has been announced. An Us Weekly source said in October that they 
 ## Sources
 
 - [Page Six](https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/)
+- [Page Six video: most controversial moments of 2026](https://pagesix.com/video/sydney-sweeneys-most-controversial-moments-of-2026/)
 - [Yahoo (Page Six copy)](https://www.yahoo.com/entertainment/celebrity/articles/sydney-sweeney-sends-red-hot-160500820.html)
 - [Yahoo News UK](https://uk.news.yahoo.com/sydney-sweeney-bares-her-plunging-201438171.html)
+- [The Sun](https://www.thesun.co.uk/tv/41571243/sydney-sweeney-steamy-films-tv-shows)
 - [Total Pro Sports via NewsBreak](https://www.newsbreak.com/total-pro-sports-313944020/5101372089825-sydney-sweeney-drops-bold-bridal-hint-for-her-boyfriend-in-heart-stopping-lingerie-shoot-video)
 - [The Big Lead via Yahoo](https://www.yahoo.com/entertainment/celebrity/articles/sydney-sweeney-lingerie-photoshoot-not-172406184.html)
