@@ -3,7 +3,7 @@
     {
       "id": 1103,
       "name": "Actors",
-      "count": 43,
+      "count": 44,
       "link": "https://moduscarry.com/category/celebrity-profiles/actors/"
     },
     {
@@ -45,7 +45,7 @@
     {
       "id": 29,
       "name": "Movies",
-      "count": 1062,
+      "count": 1063,
       "link": "https://moduscarry.com/category/movies/"
     },
     {
@@ -291,21 +291,21 @@
       "link": "https://moduscarry.com/tag/rocky/"
     },
     {
+      "id": 81,
+      "name": "Margot Robbie",
+      "count": 51,
+      "link": "https://moduscarry.com/tag/margot-robbie/"
+    },
+    {
       "id": 62,
       "name": "Cate Blanchett",
       "count": 50,
       "link": "https://moduscarry.com/tag/cate-blanchett/"
     },
     {
-      "id": 81,
-      "name": "Margot Robbie",
-      "count": 50,
-      "link": "https://moduscarry.com/tag/margot-robbie/"
-    },
-    {
       "id": 478,
       "name": "Johnny Depp",
-      "count": 49,
+      "count": 50,
       "link": "https://moduscarry.com/tag/johnny-depp/"
     },
     {
@@ -694,6 +694,18 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Johnny Depp in talks to return as Jack Sparrow in Pirates 6",
+      "link": "https://moduscarry.com/johnny-depp-pirates-return/",
+      "categories": [
+        1103,
+        29
+      ],
+      "tags": [
+        478,
+        81
+      ]
+    },
     {
       "title": "Hugh Jackman breaks silence on Wolverine in Avengers: Doomsday",
       "link": "https://moduscarry.com/hugh-jackman-wolverine-doomsday/",
@@ -1932,19 +1944,6 @@
       "tags": [
         719,
         810
-      ]
-    },
-    {
-      "title": "The 15 Highest Paid TV Actors of All Time in 2026 and the Star Who Turned Down US$5 Million an Episode",
-      "link": "https://moduscarry.com/highest-paid-tv-actors-of-all-time/",
-      "categories": [
-        31
-      ],
-      "tags": [
-        606,
-        719,
-        222,
-        505
       ]
     }
   ]
