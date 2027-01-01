@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-27",
-   "time": "2026-11-27T23:19:11+00:00",
-   "batch": "2026-11-28 10:00",
-   "celebrity": "Amanda Seyfried",
-   "article": "2026-11-28-10-00-amanda-seyfried.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 10,
-   "output_tokens": 3731,
-   "cache_read_tokens": 166533,
-   "cache_write_tokens": 31477,
-   "turns": 8,
-   "seconds": 27,
-   "cost_usd": 0.18
-  },
-  {
-   "date": "2026-11-27",
    "time": "2026-11-27T23:19:56+00:00",
    "batch": "2026-11-28 10:00",
    "celebrity": "Ben Whishaw",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 26,
    "cost_usd": 0.1802
+  },
+  {
+   "date": "2027-01-01",
+   "time": "2027-01-01T03:13:33+00:00",
+   "batch": "2027-01-01 03:00",
+   "celebrity": "Florence Pugh",
+   "article": "2027-01-01-03-00-florence-pugh.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 528,
+   "cache_read_tokens": 46699,
+   "cache_write_tokens": 19789,
+   "turns": 2,
+   "seconds": 5,
+   "cost_usd": 0.0906
   }
  ]
 }
