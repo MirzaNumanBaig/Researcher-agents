@@ -5,7 +5,7 @@ seo_title: "Avengers Doomsday box office hits $700M in 13 days"
 seo_description: "Avengers Doomsday box office reaches US$700M domestic in 13 days, tying Spider-Man: Brand New Day. See the budget maths and what's next."
 focus_keyword: "Avengers Doomsday box office"
 permalink: "avengers-doomsday-box-office"
-status: approved
+status: skipped
 wp_status: publish
 batch: "2026-12-31 17:00"
 celebrity: "Avengers: Doomsday"
@@ -28,6 +28,7 @@ outlets_n: 20
 image: "images/2026-12-31-17-00-avengers-doomsday.webp"
 image_alt: "Pedro Pascal: Pedro Pascal at the 2026 New York Film Festival for Behemoth!"
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Pedro_Pascal_at_the_2026_New_York_Film_Festival-040.jpg\" rel=\"noopener\">Bryan Berlin</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\">CC BY-SA 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Pedro_Pascal_at_the_2026_New_York_Film_Festival-040.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+skip_reason: "publish gate rule 4: already published as 'Hugh Jackman breaks silence on Wolverine in Avengers: Doomsday' (WordPress #6265): same source cbr.com/avengers-doomsday-box-office-record-spider-man-brand-new-day"
 ---
 
 **Quick summary**
