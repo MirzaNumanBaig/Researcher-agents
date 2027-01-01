@@ -5,7 +5,7 @@ seo_title: "Paul McCartney Days We Left Behind: Iger's Disney goodbye"
 seo_description: "Bob Iger ended 52 years at Disney by quoting Paul McCartney Days We Left Behind. Here is the lyric, the reaction and what he does next."
 focus_keyword: "Paul McCartney Days We Left Behind"
 permalink: "paul-mccartney-days-we-left-behind"
-status: pending
+status: rewrite
 wp_status: publish
 batch: "2027-01-01 08:00"
 celebrity: "Paul McCartney"
@@ -22,6 +22,10 @@ sources:
   - "https://bleedingcool.com/tv/bob-iger-done-with-disney-quotes-paul-mccartney-on-his-way-out/"
   - "https://www.newsbreak.com/inquisitr-news-522568/5101319621154-bob-iger-ends-52-year-disney-run-with-a-paul-mccartney-lyric"
 outlets_n: 7
+image: "images/2027-01-01-08-00-paul-mccartney.webp"
+image_alt: "Paul McCartney: Paul McCartney"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/40438341@N04/4713286870\" rel=\"noopener\">oliver.gill</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/40438341@N04/4713286870\" rel=\"noopener\">Flickr</a> (cropped)"
+rewrite_note: "The publisher refused this article: a figure or quote has no source link in its paragraph: 'D'Amaro took over as CEO in March 2026, with Iger keeping his board se'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states."
 ---
 
 **Quick summary**
@@ -36,6 +40,7 @@ Bob Iger ended his time at Disney on New Year's Eve with a line borrowed from Pa
 ## Paul McCartney Days We Left Behind: the lyric Iger chose
 
 <!-- photo: Paul McCartney -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Paul_McCartney_with_Linda_McCartney_-_Wings_-_1976.jpg/1920px-Paul_McCartney_with_Linda_McCartney_-_Wings_-_1976.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Paul McCartney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Paul McCartney. Photo: <a href="http://www.jimsummariaphoto.com/" rel="noopener">Jim Summaria</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Paul_McCartney_with_Linda_McCartney_-_Wings_-_1976.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 Iger wrote that the day "marks the end of my 52 year journey" at Disney and that he was "filled with gratitude and optimism", [as quoted by Bleeding Cool](https://bleedingcool.com/tv/bob-iger-done-with-disney-quotes-paul-mccartney-on-his-way-out/). He then signed off with: "And nothing stays the same... No one needs to cry... Nothing can reclaim... The days we left behind."
 
@@ -60,6 +65,7 @@ D'Amaro took over as CEO in March 2026, with Iger keeping his board seat through
 ## What Iger does next
 
 <!-- photo: Paul McCartney -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Paul_McCartney_with_Linda_McCartney_-_Wings_-_1976_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Paul McCartney" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 10%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Paul McCartney. Photo: <a href="http://www.jimsummariaphoto.com/" rel="noopener">Jim Summaria</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Paul_McCartney_with_Linda_McCartney_-_Wings_-_1976_(cropped).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
 
 Iger isn't retiring quietly. [Deadline reported](https://deadline.com/2026/12/disney-bob-iger-era-ends-1237260913/) that he and Thrive Capital's Josh Kushner assembled a bid for the NBA's Los Angeles Lakers, valuing the team at a record US$12.5 billion. He also has a second book due out in 2027.
 
