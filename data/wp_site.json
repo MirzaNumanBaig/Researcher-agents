@@ -3,7 +3,7 @@
     {
       "id": 1103,
       "name": "Actors",
-      "count": 42,
+      "count": 43,
       "link": "https://moduscarry.com/category/celebrity-profiles/actors/"
     },
     {
@@ -45,7 +45,7 @@
     {
       "id": 29,
       "name": "Movies",
-      "count": 1061,
+      "count": 1062,
       "link": "https://moduscarry.com/category/movies/"
     },
     {
@@ -131,13 +131,13 @@
     {
       "id": 73,
       "name": "Marvel",
-      "count": 113,
+      "count": 114,
       "link": "https://moduscarry.com/tag/marvel/"
     },
     {
       "id": 196,
       "name": "Marvel Studios",
-      "count": 113,
+      "count": 114,
       "link": "https://moduscarry.com/tag/marvel-studios/"
     },
     {
@@ -155,7 +155,7 @@
     {
       "id": 48,
       "name": "Hugh Jackman",
-      "count": 90,
+      "count": 91,
       "link": "https://moduscarry.com/tag/hugh-jackman/"
     },
     {
@@ -173,7 +173,7 @@
     {
       "id": 201,
       "name": "Ryan Reynolds",
-      "count": 81,
+      "count": 82,
       "link": "https://moduscarry.com/tag/ryan-reynolds/"
     },
     {
@@ -694,6 +694,20 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Hugh Jackman breaks silence on Wolverine in Avengers: Doomsday",
+      "link": "https://moduscarry.com/hugh-jackman-wolverine-doomsday/",
+      "categories": [
+        1103,
+        29
+      ],
+      "tags": [
+        48,
+        73,
+        196,
+        201
+      ]
+    },
     {
       "title": "Jim Carrey’s Hawaii House: Inside the 5-Bedroom Maui Estate",
       "link": "https://moduscarry.com/jim-carrey-hawaii-house/",
@@ -1931,20 +1945,6 @@
         719,
         222,
         505
-      ]
-    },
-    {
-      "title": "Chris Hemsworth on Doomsday premiere: kids keep him grounded",
-      "link": "https://moduscarry.com/chris-hemsworth-doomsday-premiere/",
-      "categories": [
-        31,
-        29
-      ],
-      "tags": [
-        43,
-        73,
-        196,
-        147
       ]
     }
   ]
