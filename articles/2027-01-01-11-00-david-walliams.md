@@ -5,7 +5,7 @@ seo_title: "David Walliams Matt Richardson Dinner Claim Explained"
 seo_description: "David Walliams Matt Richardson: the comedian says an associate invited his wife for a drink at a BFI dinner. Here is what was said and what is known."
 focus_keyword: "David Walliams Matt Richardson"
 permalink: "david-walliams-matt-richardson"
-status: approved
+status: sent
 wp_status: publish
 batch: "2027-01-01 11:00"
 celebrity: "David Walliams"
@@ -23,6 +23,12 @@ outlets_n: 3
 image: "images/2027-01-01-11-00-david-walliams.webp"
 image_alt: "David Walliams: David Walliams, actor, comedian, and writer, at the 2025 Jaipur Literature Festival in Jaipur, India."
 image_credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_at_the_2025_Jaipur_Literature_Festival.jpg\" rel=\"noopener\">Sriya Sarkar</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\">CC BY 4.0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:David_Walliams_at_the_2025_Jaipur_Literature_Festival.jpg\" rel=\"noopener\">Wikimedia Commons</a> (cropped)"
+wp_media_id: 6278
+wp_image: "https://moduscarry.com/wp-content/uploads/2027/01/2027-01-01-11-00-david-walliams-768x432.webp"
+wp_id: 6279
+wp_link: "https://moduscarry.com/david-walliams-matt-richardson/"
+wp_synced: publish
+seo_synced: 1
 ---
 
 **Quick summary**
