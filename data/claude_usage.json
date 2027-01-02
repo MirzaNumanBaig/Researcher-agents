@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-28",
-   "time": "2026-11-28T00:00:40+00:00",
-   "batch": "2026-11-28 07:00",
-   "celebrity": "Tom Hardy",
-   "article": "2026-11-28-07-00-tom-hardy.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4079,
-   "cache_read_tokens": 125938,
-   "cache_write_tokens": 29140,
-   "turns": 7,
-   "seconds": 30,
-   "cost_usd": 0.1701
-  },
-  {
-   "date": "2026-11-28",
    "time": "2026-11-28T00:02:13+00:00",
    "batch": "2026-11-28 07:00",
    "celebrity": "Tommy Wirkola",
@@ -23999,6 +23983,22 @@
    "turns": 3,
    "seconds": 27,
    "cost_usd": 0.2561
+  },
+  {
+   "date": "2027-01-02",
+   "time": "2027-01-02T00:41:33+00:00",
+   "batch": "2027-01-01 11:00",
+   "celebrity": "Russell Brand",
+   "article": "2027-01-01-11-00-russell-brand.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 6958,
+   "cache_read_tokens": 140375,
+   "cache_write_tokens": 56153,
+   "turns": 3,
+   "seconds": 39,
+   "cost_usd": 0.3127
   }
  ]
 }
