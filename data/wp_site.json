@@ -21,7 +21,7 @@
     {
       "id": 31,
       "name": "Celebrities",
-      "count": 1803,
+      "count": 1804,
       "link": "https://moduscarry.com/category/celebrities/"
     },
     {
@@ -69,7 +69,7 @@
     {
       "id": 28,
       "name": "TV & Dramas",
-      "count": 340,
+      "count": 341,
       "link": "https://moduscarry.com/category/tv-dramas/"
     },
     {
@@ -95,7 +95,7 @@
     {
       "id": 70,
       "name": "Netflix",
-      "count": 237,
+      "count": 238,
       "link": "https://moduscarry.com/tag/netflix/"
     },
     {
@@ -447,6 +447,12 @@
       "link": "https://moduscarry.com/tag/ben-whishaw/"
     },
     {
+      "id": 466,
+      "name": "Druski",
+      "count": 28,
+      "link": "https://moduscarry.com/tag/druski/"
+    },
+    {
       "id": 472,
       "name": "James Blunt",
       "count": 28,
@@ -463,12 +469,6 @@
       "name": "Martin Short",
       "count": 27,
       "link": "https://moduscarry.com/tag/martin-short/"
-    },
-    {
-      "id": 466,
-      "name": "Druski",
-      "count": 27,
-      "link": "https://moduscarry.com/tag/druski/"
     },
     {
       "id": 415,
@@ -519,6 +519,12 @@
       "link": "https://moduscarry.com/tag/yaga/"
     },
     {
+      "id": 227,
+      "name": "The Studio",
+      "count": 21,
+      "link": "https://moduscarry.com/tag/the-studio/"
+    },
+    {
       "id": 268,
       "name": "The Hunger Games",
       "count": 21,
@@ -529,12 +535,6 @@
       "name": "Elizabeth Debicki",
       "count": 21,
       "link": "https://moduscarry.com/tag/elizabeth-debicki/"
-    },
-    {
-      "id": 227,
-      "name": "The Studio",
-      "count": 20,
-      "link": "https://moduscarry.com/tag/the-studio/"
     },
     {
       "id": 46,
@@ -694,6 +694,19 @@
     }
   ],
   "recent_posts": [
+    {
+      "title": "Druski hosts Chicago for New Year’s Rockin’ Eve on ABC",
+      "link": "https://moduscarry.com/druski-new-years-rockin-eve/",
+      "categories": [
+        31,
+        28
+      ],
+      "tags": [
+        466,
+        70,
+        227
+      ]
+    },
     {
       "title": "Russell Brand’s cell searched, clock and lamp seized, says report",
       "link": "https://moduscarry.com/russell-brand-prison-cell-raid/",
@@ -1924,20 +1937,6 @@
       ],
       "tags": [
         176
-      ]
-    },
-    {
-      "title": "Inde Navarrette: the Obsession audition she thought she’d blown",
-      "link": "https://moduscarry.com/inde-navarrette-obsession-audition/",
-      "categories": [
-        1103,
-        29
-      ],
-      "tags": [
-        331,
-        547,
-        73,
-        195
       ]
     }
   ]
