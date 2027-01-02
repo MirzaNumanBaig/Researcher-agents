@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-28",
-   "time": "2026-11-28T03:29:32+00:00",
-   "batch": "2026-11-28 14:00",
-   "celebrity": "Keira Knightley",
-   "article": "2026-11-28-14-00-keira-knightley.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 14,
-   "output_tokens": 4007,
-   "cache_read_tokens": 199304,
-   "cache_write_tokens": 28816,
-   "turns": 11,
-   "seconds": 40,
-   "cost_usd": 0.1898
-  },
-  {
-   "date": "2026-11-28",
    "time": "2026-11-28T03:31:12+00:00",
    "batch": "2026-11-28 14:00",
    "celebrity": "Margot Robbie",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 25,
    "cost_usd": 0.1698
+  },
+  {
+   "date": "2027-01-02",
+   "time": "2027-01-02T10:19:15+00:00",
+   "batch": "2027-01-02 12:00",
+   "celebrity": "Julia Roberts",
+   "article": "2027-01-02-12-00-julia-roberts.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 3576,
+   "cache_read_tokens": 54248,
+   "cache_write_tokens": 30083,
+   "turns": 2,
+   "seconds": 24,
+   "cost_usd": 0.1637
   }
  ]
 }
