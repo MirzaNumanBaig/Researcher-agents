@@ -34,8 +34,9 @@ image_alt: "Paul McCartney: Paul McCartney"
 image_credit: "Photo: <a href=\"https://www.flickr.com/photos/40438341@N04/4713286870\" rel=\"noopener\">oliver.gill</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/40438341@N04/4713286870\" rel=\"noopener\">Flickr</a> (cropped)"
 embed_checked: 1
 updates: 2
-update_pending: 1
+update_pending: 0
 updated_at: 2027-01-02T00:34:03Z
+seo_synced: 1
 ---
 
 **Quick summary**

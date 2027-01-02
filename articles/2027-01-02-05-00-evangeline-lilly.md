@@ -5,7 +5,7 @@ seo_title: "Evangeline Lilly divorce: why leaving 'good' was harder"
 seo_description: "Evangeline Lilly divorce confirmed on Substack after 16 years with Norman Kali. Read her own words and the timeline of what she has shared so far."
 focus_keyword: "Evangeline Lilly divorce"
 permalink: "evangeline-lilly-divorce"
-status: pending
+status: approved
 wp_status: publish
 batch: "2027-01-02 05:00"
 celebrity: "Evangeline Lilly"
@@ -25,6 +25,9 @@ sources:
   - "https://www.usmagazine.com/celebrity-news/news/evangeline-lilly-reveals-divorce-from-norman-kali/"
   - "https://www.dukagjini.com/en/2027/1/evangeline-lilly-says-split-from-norman-kali-after-16-years-was-maddeningly/"
 outlets_n: 13
+image: "images/2027-01-02-05-00-evangeline-lilly.webp"
+image_alt: "Evangeline Lilly: I swear that's Evangeline Lilly"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/41132143@N00/4188891059\" rel=\"noopener\">danoxster</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/41132143@N00/4188891059\" rel=\"noopener\">Flickr</a> (cropped)"
 ---
 
 **Quick summary**
@@ -41,6 +44,7 @@ What makes the story unusual is her explanation. Nothing went wrong in the usual
 ## What Evangeline Lilly said about the split
 
 <!-- photo: Evangeline Lilly -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/3852/14798760512_f2311f76bf_b.jpg" alt="Evangeline Lilly" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Evangeline Lilly. Photo: <a href="https://www.flickr.com/photos/22007612@N05" rel="noopener">Gage Skidmore</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/22007612@N05/14798760512" rel="noopener">Openverse</a></figcaption></figure>
 
 "The father of my children and I decided to part ways after sixteen beautiful years together," she wrote, as [quoted by AOL](https://www.aol.com/articles/lost-star-evangeline-lilly-splits-170336000.html). "We never fought, were always respectful and loving to one another and decided to break up before all of that changed."
 
@@ -64,6 +68,7 @@ The most personal detail came next.
 ## The adoption she wrote about
 
 <!-- photo: Evangeline Lilly -->
+<figure class="mc-person" style="margin:1em 0"><img src="https://live.staticflickr.com/5594/14796757204_91abfa18b8_b.jpg" alt="Evangeline Lilly" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 25%;border-radius:6px"><figcaption style="font-size:12px;color:#666">Evangeline Lilly. Photo: <a href="https://www.flickr.com/photos/22007612@N05" rel="noopener">Gage Skidmore</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener">CC BY-SA 2.0</a>, via <a href="https://www.flickr.com/photos/22007612@N05/14796757204" rel="noopener">Openverse</a></figcaption></figure>
 
 Shortly before Christmas, Lilly wrote that 13 years earlier she and Kali tried to adopt a child and, after two months of bonding, "lost him to corrupt, international politics", according to the [Daily Mail report](https://www.newsbreak.com/daily-mail-560402/5102591485167-marvel-star-evangeline-lilly-splits-from-partner-of-16-years-as-she-reveals-heartbreak-over-divorce).
 
