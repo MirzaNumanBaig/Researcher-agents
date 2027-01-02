@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-28",
-   "time": "2026-11-28T03:24:44+00:00",
-   "batch": "2026-11-28 14:00",
-   "celebrity": "Jacob Elordi",
-   "article": "2026-11-28-14-00-jacob-elordi.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4278,
-   "cache_read_tokens": 129771,
-   "cache_write_tokens": 30968,
-   "turns": 7,
-   "seconds": 31,
-   "cost_usd": 0.1798
-  },
-  {
-   "date": "2026-11-28",
    "time": "2026-11-28T03:27:28+00:00",
    "batch": "2026-11-28 14:00",
    "celebrity": "Katy Perry",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 5,
    "cost_usd": 0.0595
+  },
+  {
+   "date": "2027-01-02",
+   "time": "2027-01-02T10:15:06+00:00",
+   "batch": "2027-01-02 17:00",
+   "celebrity": "Julia Roberts",
+   "article": "2027-01-02-17-00-julia-roberts.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 3666,
+   "cache_read_tokens": 93422,
+   "cache_write_tokens": 29409,
+   "turns": 3,
+   "seconds": 20,
+   "cost_usd": 0.1658
   }
  ]
 }
