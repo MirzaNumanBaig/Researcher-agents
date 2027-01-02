@@ -1,6 +1,30 @@
 {
- "updated": "2027-01-02T00:28:03+00:00",
+ "updated": "2027-01-02T01:18:53+00:00",
  "terms": [
+  {
+   "term": "world news",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 20000,
+   "news": [
+    {
+     "title": "World Darts Championship results: Smith dominates Anderson to face Joyce in semis",
+     "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o",
+     "source": "BBC"
+    },
+    {
+     "title": "Ross Smith, Ryan Joyce and Luke Humphries book PDC world darts semi-final spots",
+     "url": "https://www.theguardian.com/sport/2027/jan/01/darts-pdc-world-championships-luke-humphries-littler-rob-cross-ross-smith-ryan-joyce",
+     "source": "The Guardian"
+    },
+    {
+     "title": "World Darts Championship: Ross Smith hammers Gary Anderson as Ryan Joyce defeats Alan Soutar to reach semi-finals",
+     "url": "https://www.skysports.com/darts/news/13629061/world-darts-championship-ross-smith-hammers-gary-anderson-as-ryan-joyce-defeats-alan-soutar-to-reach-semi-finals",
+     "source": "Sky Sports"
+    }
+   ]
+  },
   {
    "term": "leeds mot everton",
    "countries": [
@@ -26,26 +50,26 @@
    ]
   },
   {
-   "term": "sky news",
+   "term": "news",
    "countries": [
     "UK"
    ],
    "traffic": 2000,
    "news": [
     {
-     "title": "‘The Scottish song’: Sky News presenter sparks fury over Auld Lang Syne comments",
-     "url": "https://www.thenational.scot/news/26859455.sky-news-presenter-sparks-fury-auld-lang-syne-comments/",
-     "source": "The National Scot"
-    },
-    {
-     "title": "‘The Scottish song’: Sky News presenter sparks fury over Auld Lang Syne comments",
-     "url": "https://www.inkl.com/news/that-scottish-song-sky-news-presenter-sparks-fury-over-auld-lang-syne-comments",
-     "source": "inkl"
-    },
-    {
-     "title": "US and Israel launch strikes on Iran with explosions heard in Tehran and across country",
-     "url": "https://www.bbc.co.uk/news/live/cm9wwgg2vnk9t",
+     "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
      "source": "BBC"
+    },
+    {
+     "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+     "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+     "source": "The Guardian"
+    },
+    {
+     "title": "PM call with President Trump of the United States: 1 January 2027",
+     "url": "https://www.gov.uk/government/news/pm-call-with-president-trump-of-the-united-states-1-january-2027",
+     "source": "GOV.UK"
     }
    ]
   },
@@ -62,14 +86,14 @@
      "source": "BBC"
     },
     {
+     "title": "Extended HLs: Leeds United v. Everton Matchweek 19",
+     "url": "https://www.nbcsports.com/watch/watch/premier-league/premier-league-extended-highlights-leeds-united-v-everton-matchweek-19",
+     "source": "NBC Sports"
+    },
+    {
      "title": "‘Late calls to be made’ admits Daniel Farke ahead of Everton clash",
      "url": "https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash",
      "source": "Leeds United | Official Website"
-    },
-    {
-     "title": "Leeds 3-1 Everton (Jan 1, 2027) Game Analysis",
-     "url": "https://www.espn.com/soccer/report/_/gameId/401879182",
-     "source": "ESPN"
     }
    ]
   },
@@ -81,19 +105,19 @@
    "traffic": 2000,
    "news": [
     {
-     "title": "MMA Mania’s 2026 BJJ Awards: Best submissions of the year",
-     "url": "https://sports.yahoo.com/mma/articles/mma-mania-2026-bjj-awards-000000280.html",
+     "title": "UFC champions in 2027? Bookies double down on Khamzat Chimaev becoming a two-division champion",
+     "url": "https://www.mmamania.com/ufc-odds/494440/ufc-champions-in-2027-bookies-double-down-on-khamzat-chimaev-becoming-a-two-division-champion",
+     "source": "MMA Mania"
+    },
+    {
+     "title": "UFC's Megan Olivi makes five MMA wishes for 2027",
+     "url": "https://sports.yahoo.com/mma/articles/ufcs-megan-olivi-makes-five-020037304.html",
      "source": "Yahoo Sports"
     },
     {
-     "title": "Luke Griffith's Comeback Named Match Of The Year",
-     "url": "https://www.yardbarker.com/mma/articles/luke_griffiths_comeback_named_match_of_the_year/s1_17349_44784540",
-     "source": "Yardbarker"
-    },
-    {
-     "title": "MMA Mania’s 2026 BJJ Awards: Best matches and events of the year",
-     "url": "https://sports.yahoo.com/mma/articles/mma-mania-2026-bjj-awards-010000136.html",
-     "source": "Yahoo Sports"
+     "title": "5 Biggest UFC Fights Coming Up in January 2027",
+     "url": "https://mmasucka.com/opinion/5-biggest-ufc-fights-coming-up-in-january-2027/",
+     "source": "MMA Sucka"
     }
    ]
   },
@@ -105,115 +129,140 @@
    "traffic": 2000,
    "news": [
     {
-     "title": "Marcin Różalski: Polish musicians pay tribute to fighter",
-     "url": "https://karlobag.eu/en/music/death-of-marcin-rozalski-shakes-polish-music-scene-as-peja-zurom-and-bonus-rpk-p-fkb7m/",
-     "source": "KarloBag.eu"
+     "title": "Alexander Volkanovski Makes Surprising Career Move",
+     "url": "https://sports.yahoo.com/mma/articles/alexander-volkanovski-makes-surprising-career-234720111.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "Former MMA Champion Found Dead at Home at 48",
-     "url": "https://www.wideopencountry.com/former-mma-champion-found-dead-at-home-at-48/",
-     "source": "Wide Open Country"
+     "title": "Alexander Volkanovski cuts ties with Joe Lopez, longtime gym Freestyle MMA",
+     "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2027/01/01/ufc-alexander-volkanovski-leaves-freestyle-mma-gym-australia-joe-lopez-coach/93446235007/",
+     "source": "MMA Junkie"
     },
     {
-     "title": "MMA World Mourns the Death of Former Heavyweight Champion",
-     "url": "https://www.yardbarker.com/general_sports/articles/mma_world_mourns_the_death_of_former_heavyweight_champion/s1_17615_44785644",
-     "source": "Yardbarker"
+     "title": "Alexander Volkanovski reportedly splits with longtime coach after 16 years together",
+     "url": "https://bloodyelbow.com/2027/01/01/alexander-volkanovski-reportedly-splits-with-longtime-coach-after-16-years-together/",
+     "source": "Bloody Elbow"
     }
    ]
   },
   {
-   "term": "prinsesse benedikte",
+   "term": "dwts val chmerkovskiy",
    "countries": [
-    "Denmark"
+    "Canada"
    ],
    "traffic": 2000,
    "news": [
     {
-     "title": "Hov, det har vi vist ikke set før: Prinsesse Benedikte vakte opsigt i yderst raffineret nytårslook",
-     "url": "https://www.billedbladet.dk/kongelige/danmark/hov-det-har-vi-vist-ikke-set-foer-prinsesse-benedikte-vakte-opsigt-i-yderst",
-     "source": "BILLED-BLADET"
+     "title": "Val Chmerkovskiy Shares How He Chased 2 Home Intruders While Naked",
+     "url": "https://people.com/val-chmerkovskiy-reveals-chased-home-intruders-while-naked-12436756",
+     "source": "People.com"
     },
     {
-     "title": "Dronning Margrethe indtager topplacering i ny måling",
-     "url": "https://www.dr.dk/nyheder/indland/dronning-margrethe-indtager-topplacering-i-ny-maaling",
-     "source": "dr.dk"
+     "title": "Naked Val Chmerkovskiy Chases 2 Intruders With a Gun in Harrowing Footage",
+     "url": "https://www.tmz.com/2027/01/01/naked-val-chmerkovskiy-chases-intruders-with-gun/",
+     "source": "TMZ"
     },
     {
-     "title": "Her er det mest populære medlem af kongefamilien",
-     "url": "https://www.tvsyd.dk/syd-og-soenderjylland/her-er-det-mest-populaere-medlem-af-kongefamilien-a43af",
-     "source": "tvSyd"
+     "title": "Shocking moment ‘DWTS’ pro Val Chmerkovskiy chases down home intruders while totally naked",
+     "url": "https://pagesix.com/2027/01/01/celebrity-news/shocking-moment-dwts-star-val-chmerkovskiy-chases-down-home-intruders-while-naked/",
+     "source": "Page Six"
     }
    ]
   },
   {
-   "term": "usman khawaja",
+   "term": "fort lauderdale-hollywood international airport",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "JetBlue flight lands with front landing gear up at Fort Lauderdale airport",
+     "url": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale",
+     "source": "CNN"
+    },
+    {
+     "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+     "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "JetBlue flight lands in Florida with nose gear up",
+     "url": "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
+     "source": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "2027 united cup live updates",
    "countries": [
     "Australia"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "Gillespie: How ‘sinister’ Sabr timing has taken a toll on Aussies",
-     "url": "https://www.codesports.com.au/cricket/jason-gillespie-how-sinister-usman-khawaja-book-release-timing-has-taken-a-toll-on-australian-test-cricket-squad/news-story/a5cdfe827a529aba722816005219f2e1",
-     "source": "CODE Sports"
+     "title": "Poland Switzerland United Cup 2027 Friday | United Cup | Tennis",
+     "url": "https://www.unitedcup.com/en/media/news/poland-switzerland-united-cup-2027-friday",
+     "source": "United Cup"
     },
     {
-     "title": "Sportstar Wrap 2026: Your Rewind Button — Sandpapergate",
-     "url": "https://sportstar.thehindu.com/cricket/sportstar-wrap-2026-your-rewind-button-sandpapergate/article71872133.ece",
-     "source": "Sportstar"
+     "title": "Tennis live RECAP: Switzerland take shock victory to keep hopes alive",
+     "url": "https://www.nine.com.au/sport/tennis/united-cup-live-results-croatia-kazakhstan-poland-switzerland-brisbane-international-20270101-p61pn0.html",
+     "source": "Nine.com.au"
     },
     {
-     "title": "‘Sinister’ Usman Khawaja move called out",
-     "url": "https://www.adelaidenow.com.au/sport/cricket/sinister-usman-khawaja-book-release-called-out-as-huge-toll-on-australian-test-cricket-squad-revealed/news-story/93f6d3318d897a2309db601aefefaca3",
-     "source": "Adelaide Now"
+     "title": "Switzerland, Croatia kickstart United Cup with wins",
+     "url": "https://www.canberratimes.com.au/story/9416255/switzerland-croatia-kickstart-united-cup-with-wins/",
+     "source": "The Canberra Times"
     }
    ]
   },
   {
-   "term": "byu football",
+   "term": "samsung galaxy s27 ultra",
    "countries": [
-    "UK"
+    "Australia"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "College Football Playoff: Live updates, schedule, scores for the quarterfinals",
-     "url": "https://www.ncaa.com/live-updates/football/fbs/college-football-playoff-live-updates-schedule-scores-quarterfinals",
-     "source": "NCAA.com"
+     "title": "Galaxy S27 Ultra's 3x zoom photos tipped to be worse than its predecessor's - GSMArena.com news",
+     "url": "https://www.gsmarena.com/galaxy_s27_ultras_3x_zoom_photos_tipped_to_be_worse_than_its_predecessors-news-76089.php",
+     "source": "GSMArena.com"
     },
     {
-     "title": "How to watch Georgia vs BYU: Live stream Peach Bowl from anywhere",
-     "url": "https://www.techradar.com/entertainment/american-football/georgia-vs-byu-peach-bowl-college-football-playoffs-2026-27-quarter-final",
+     "title": "The Samsung Galaxy S27 Ultra should steal these 5 features from its Apple, Google, and Chinese rivals",
+     "url": "https://www.techradar.com/phones/samsung-phones/5-features-the-samsung-galaxy-s27-ultra-needs-to-steal-from-the-competition",
      "source": "TechRadar"
     },
     {
-     "title": "Blocked punt gives Georgia early lead against BYU in CFP quarterfinal",
-     "url": "https://uk.sports.yahoo.com/news/blocked-punt-gives-georgia-early-221758535.html",
-     "source": "Yahoo"
+     "title": "Galaxy S27 Ultra vs Galaxy S26 Ultra: Should You Upgrade?",
+     "url": "https://sammyguru.com/galaxy-s27-ultra-vs-galaxy-s26-ultra/",
+     "source": "SammyGuru"
     }
    ]
   },
   {
-   "term": "russland",
+   "term": "iran",
    "countries": [
-    "Norway"
+    "Norway",
+    "Denmark"
    ],
    "traffic": 1000,
    "news": [
     {
-     "title": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html",
-     "source": "tagesschau.de"
+     "title": "US and Israel launch renewed airstrikes against Iran: Live updates",
+     "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+     "source": "CNN"
     },
     {
-     "title": "Russland: Rückkehr von 350 Militärs aus der Gefangenschaft und Waffenruhe in der Region der speziellen Militäroperation",
-     "url": "https://www.saba.ye/de/news3873939.htm",
-     "source": "وكالة سبأ"
+     "title": "US and Israel launch strikes on Iran with explosions heard in Tehran and across country",
+     "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t",
+     "source": "BBC"
     },
     {
-     "title": "Ukraine: Gefangenenaustausch und Waffenruhe zum Jahreswechsel",
-     "url": "https://www.vaticannews.va/de/welt/news/2026-12/ukraine-russland-waffenruhe-jahreswechsel-gefangenenaustausch.html",
-     "source": "Vatican News"
+     "title": "Iran war updates: Explosions heard in Tehran and Mashhad",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+     "source": "Al Jazeera"
     }
    ]
   },
@@ -225,11 +274,6 @@
    "traffic": 1000,
    "news": [
     {
-     "title": "PDC world darts quarter-finals: Littler outfights Cross to set up semi-final clash with Humphries – as it happened",
-     "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-     "source": "The Guardian"
-    },
-    {
      "title": "'We threw everything at each other' - Littler overcomes Cross in quality quarter-final",
      "url": "https://www.bbc.com/sport/darts/live/cjvg2v5dypyxt",
      "source": "BBC"
@@ -238,6 +282,11 @@
      "title": "World Darts Championship: Why Luke Littler vs Luke Humphries semi-final at Alexandra Palace will be 'absolute belter'",
      "url": "https://www.skysports.com/darts/live-blog/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace",
      "source": "Sky Sports"
+    },
+    {
+     "title": "PDC world darts quarter-finals: Littler outfights Cross to set up semi-final clash with Humphries – as it happened",
+     "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+     "source": "The Guardian"
     }
    ]
   },
@@ -254,8 +303,8 @@
      "source": "BBC"
     },
     {
-     "title": "Leeds 3-1 Everton: Dominic Calvert-Lewin shines and Jordan Pickford has difficult night as Daniel Farke's side move fourth",
-     "url": "https://www.skysports.com/football/news/13626788/leeds-3-1-everton-dominic-calvert-lewin-shines-and-jordan-pickford-has-difficult-night-as-daniel-farkes-move-fourth",
+     "title": "Leeds 3-1 Everton highlights and commentary",
+     "url": "https://www.skysports.com/football/live-blog/13610873/leeds-vs-everton-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
      "source": "Sky Sports"
     },
     {
@@ -266,9 +315,82 @@
    ]
   },
   {
-   "term": "emma raducanu",
+   "term": "téhéran",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Iran : des explosions entendues à Téhéran et à Machhad",
+     "url": "https://ici.radio-canada.ca/info/en-direct/1014774/iran-explosions-teheran-machhad-trump",
+     "source": "Radio-Canada"
+    },
+    {
+     "title": "Conflit au Moyen-Orient | Les États-Unis et Israël lancent de nouvelles frappes contre l’Iran",
+     "url": "https://www.lapresse.ca/international/moyen-orient/2027-01-01/conflit-au-moyen-orient/les-etats-unis-et-israel-lancent-de-nouvelles-frappes-contre-l-iran.php",
+     "source": "La Presse"
+    },
+    {
+     "title": "EN DIRECT | Trump confirme que les États-Unis ont frappé l'Iran dans une attaque «rarement vue dans l'ère militaire moderne",
+     "url": "https://www.tvanouvelles.ca/2027/01/01/explosions-a-teheran-et-dans-plusieurs-autres-villes-diran",
+     "source": "TVA Nouvelles"
+    }
+   ]
+  },
+  {
+   "term": "bucks vs 76ers",
    "countries": [
     "Australia",
+    "UK"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "76ers at Bucks: New Year's Day Game Preview and Injury Report",
+     "url": "https://sixers.com/news/sixers-at-bucks-game-preview-injury-report-and-how-to-watch-01-01-27",
+     "source": "NBA.com"
+    },
+    {
+     "title": "Bucks vs. 76ers, LeBron James to play in Milwaukee for first time since 2022",
+     "url": "https://sports.yahoo.com/nba/articles/bucks-vs-76ers-lebron-james-001452672.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Edgeceombe out for Sixers-Bucks following Booker's flagrant foul",
+     "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/vj-edgecombe-injury-update-devin-booker-flagrant-foul-sixers-vs-bucks/777981/",
+     "source": "NBC Sports Philadelphia"
+    }
+   ]
+  },
+  {
+   "term": "raptors vs clippers",
+   "countries": [
+    "Australia",
+    "UK"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Tari Eason (thigh) upgraded to available Friday",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2027-01-01/tari-eason-thigh-upgraded-to-available-friday",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs Raptors",
+     "url": "https://clippers.com/news/clippers-vs-raptors-preview-2027-01-01",
+     "source": "NBA.com"
+    },
+    {
+     "title": "Darius Garland (ankle) ruled out Friday",
+     "url": "https://www.fantasypros.com/nba/news/630387/darius-garland-ankle-ruled-out-friday.php",
+     "source": "FantasyPros"
+    }
+   ]
+  },
+  {
+   "term": "emma raducanu",
+   "countries": [
     "UK"
    ],
    "traffic": 500,
@@ -279,39 +401,14 @@
      "source": "The Guardian"
     },
     {
-     "title": "‘Really difficult’ – Raducanu reflects on injury struggles ahead of return",
-     "url": "https://www.news.com.au/sport/really-difficult-raducanu-reflects-on-injury-struggles-ahead-of-return/video/35be59ad4ed6e886f1c3861e59a061f7",
-     "source": "News.com.au"
-    },
-    {
-     "title": "Raducanu had to quit gym while injured… as she was 'getting too stacked'",
-     "url": "https://www.thesun.co.uk/sport/41583271/emma-raducanu-swimming-gym-injury/",
-     "source": "The Sun"
-    }
-   ]
-  },
-  {
-   "term": "iran",
-   "countries": [
-    "Norway",
-    "Denmark"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "US and Israel launch strikes on Iran with explosions heard in Tehran and across country",
-     "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t",
+     "title": "Emma Raducanu 'confident' but expects 'hiccups' before return from injury at United Cup",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do",
      "source": "BBC"
     },
     {
-     "title": "Live updates: Explosions heard in Tehran and elsewhere, according to Iranian media",
-     "url": "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
-     "source": "CNN"
-    },
-    {
-     "title": "Iran war updates: Explosions heard in Tehran and Mashhad",
-     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
-     "source": "Al Jazeera"
+     "title": "Emma Raducanu vs Diane Parry live: Score and latest United Cup updates",
+     "url": "https://www.telegraph.co.uk/tennis/2027/01/01/raducanu-vs-parry-live-score-latest-united-cup-updates-gb/",
+     "source": "The Telegraph"
     }
    ]
   },
@@ -323,19 +420,19 @@
    "traffic": 500,
    "news": [
     {
-     "title": "8 resorts we'd book for golf trips in 2027 | Travel",
-     "url": "https://golf.com/travel/8-resorts-book-golf-trips-2027/",
-     "source": "GOLF.com"
+     "title": "Board advances four of Trump's controversial DC renovation projects",
+     "url": "https://www.bbc.com/news/articles/c9p88knenvzeo",
+     "source": "BBC"
     },
     {
-     "title": "Our favorite golf resorts we visited in 2026",
-     "url": "https://travel.yahoo.com/guides/articles/favorite-golf-resorts-visited-2026-175524740.html",
-     "source": "Yahoo"
+     "title": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+     "source": "The New York Times"
     },
     {
-     "title": "10 Bucket-List Golf Vacations Worth Planning Now",
-     "url": "https://www.kiplinger.com/personal-finance/golf/10-bucket-list-golf-vacations-worth-planning-now",
-     "source": "Kiplinger"
+     "title": "White House lawyer seeks to rewrite panel rules to keep Trump’s projects moving",
+     "url": "https://www.washingtonpost.com/politics/2026/12/31/white-house-lawyer-seeks-rewrite-panel-rules-keep-trumps-projects-moving/",
+     "source": "The Washington Post"
     }
    ]
   },
@@ -388,196 +485,171 @@
    ]
   },
   {
-   "term": "trump cuban military base strike",
+   "term": "mavericks vs rockets",
    "countries": [
     "Canada"
    ],
    "traffic": 500,
    "news": [
     {
-     "title": "Ottawa not offering flights for Canadians in Cuba after U.S. strikes",
-     "url": "https://globalnews.ca/news/12211243/us-strikes-cuba-canada-flights/",
-     "source": "Global News"
+     "title": "Mavericks Face Rockets Test As Flagg Injury Looms",
+     "url": "https://ca.sports.yahoo.com/news/mavericks-face-rockets-test-flagg-171912093.html",
+     "source": "Yahoo"
     },
     {
-     "title": "A tour of the Cuban military base attacked by Trump suggests US had little to fear",
-     "url": "https://www.theguardian.com/world/2027/jan/01/tour-cuba-military-base-drones",
+     "title": "Dallas Mavericks at Houston Rockets odds, picks and predictions",
+     "url": "https://sportsbookwire.usatoday.com/story/sports/nba/2027/01/01/mavericks-at-rockets-odds-picks-and-predictions/93447735007/",
+     "source": "Sportsbook Wire"
+    },
+    {
+     "title": "Mavs have Flagg on Injury Report as they visit Durant, Rockets: Preview, Starters, How to Watch",
+     "url": "https://www.si.com/nba/rockets/onsi/mavs-have-flagg-on-injury-report-as-they-visit-durant-rockets-preview-starters-how-to-watch-01mb9t1yfgnt",
+     "source": "Sports Illustrated"
+    }
+   ]
+  },
+  {
+   "term": "uk generational tobacco ban",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "UK enacts groundbreaking law to create smoke-free generation",
+     "url": "https://www.abc.net.au/news/2027-01-02/uk-generational-tobacco-cigarette-smoking-ban-explained/107551084",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+     "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
      "source": "The Guardian"
     },
     {
-     "title": "Canada's Cuba conundrum: Join Havana and call out U.S. aggression — or hold back to avoid 'triggering' Trump?",
-     "url": "https://www.cbc.ca/news/canada/canada-cuba-us-relations-9.7477717",
-     "source": "CBC"
+     "title": "UK law bans sale of cigarettes and tobacco to under-18s from today",
+     "url": "https://www.bbc.com/news/articles/cvy0ee88rwpxo",
+     "source": "BBC"
     }
    ]
   },
   {
-   "term": "raptors vs clippers",
+   "term": "rockets vs mavericks",
    "countries": [
     "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs Raptors",
-     "url": "https://clippers.com/news/clippers-vs-raptors-preview-2027-01-01",
-     "source": "NBA.com"
+     "title": "Mavericks vs. Rockets Preview: Dallas visits a sliding Houston",
+     "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/65148/mavericks-vs-rockets-preview-dallas-visits-a-sliding-houston",
+     "source": "Mavs Moneyball"
     },
     {
-     "title": "Toronto takes home win streak into matchup with Los Angeles",
-     "url": "https://abcnews.com/Sports/wireStory/toronto-takes-home-win-streak-matchup-los-angeles-139295902",
-     "source": "ABC News - Breaking News, Latest News and Videos"
+     "title": "NBA Betting: Houston Rockets Season Long Handicapping 1/1/2027 vs Dallas Mavericks",
+     "url": "https://www.docsports.com/2027/nba-betting-houston-rockets-season-long-handicapping-1-1-2027-vs-dallas-mavericks.html",
+     "source": "Doc's Sports"
     },
     {
-     "title": "NBA Prop Bets: Clippers at Raptors Best Bets for Friday 1/1/27",
-     "url": "https://dknetwork.draftkings.com/2027/01/01/nba-prop-bets-clippers-at-raptors-best-bets-for-friday-1-1-27/",
-     "source": "DraftKings Network"
+     "title": "Mavs have Flagg on Injury Report as they visit Durant, Rockets: Preview, Starters, How to Watch",
+     "url": "https://www.si.com/nba/rockets/onsi/mavs-have-flagg-on-injury-report-as-they-visit-durant-rockets-preview-starters-how-to-watch-01mb9t1yfgnt",
+     "source": "Sports Illustrated"
     }
    ]
   },
   {
-   "term": "bucks vs 76ers",
+   "term": "pistons vs magic",
    "countries": [
     "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "76ers at Bucks: New Year's Day Game Preview and Injury Report",
-     "url": "https://sixers.com/news/sixers-at-bucks-game-preview-injury-report-and-how-to-watch-01-01-27",
-     "source": "NBA.com"
+     "title": "(LIVESTREAMs!FREE)! Los Angeles Clippers vs Toronto Raptors Live Free Coverage 2027",
+     "url": "https://buttondown.com/directtv/archive/livestreamsfree-los-angeles-clippers-vs-toronto/",
+     "source": "Buttondown"
     },
     {
-     "title": "Sixers look to complete successful road trip in Milwaukee",
-     "url": "https://www.libertyballers.com/76ers-game-previews/104876/philadelphia-76ers-sixers-look-finish-off-successful-road-trip-milwaukee-bucks-nba",
-     "source": "Liberty Ballers"
+     "title": "Detroit Pistons Vs. Orlando Magic Injury Report: Duren In, Cunningham Out",
+     "url": "https://sports.yahoo.com/nba/articles/detroit-pistons-vs-orlando-magic-200034691.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "Milwaukee plays Philadelphia on 4-game home skid",
-     "url": "https://www.foxsports.com/articles/nba/milwaukee-plays-philadelphia-on-4game-home-skid",
-     "source": "FOX Sports"
+     "title": "BetMGM Promo Code WCP150: Get Up to $1,500 for Magic vs. Pistons (Jan. 1)",
+     "url": "https://washingtoncitypaper.com/article/801264/betmgm-promo-code-wcp150-1500-magic-vs-pistons-january-1-2027/",
+     "source": "Washington City Paper"
     }
    ]
   },
   {
-   "term": "oil price",
+   "term": "diane parry",
    "countries": [
-    "Australia",
-    "UK"
+    "Australia"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
-     "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+     "title": "January 1, 2027: Ayla Aksu vs Caroline Dolehide Tennis Prediction Market",
+     "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/02f05809-96f9-4198-ad50-aa70dce3d347/",
+     "source": "Robinhood"
+    },
+    {
+     "title": "January 1, 2027: Yunchaokete Bu vs Cruz Hewitt Prediction Market",
+     "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/ef1b70d9-ea46-4fe4-b652-eb155dd1570d/",
+     "source": "Robinhood"
+    },
+    {
+     "title": "January 1, 2027: Max Purcell vs Marco Trungelliti Prediction Market",
+     "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/3c280b8d-3566-44f4-97f5-c9323fed128c/",
+     "source": "Robinhood"
+    }
+   ]
+  },
+  {
+   "term": "flightradar24",
+   "countries": [
+    "UK",
+    "Canada"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Aviation bill stemming from 2025 midair crash over Potomac River signed into law",
+     "url": "https://www.espn.com/olympics/story/_/id/50929328/aviation-bill-stemming-25-potomac-crash-becomes-law",
+     "source": "ESPN"
+    },
+    {
+     "title": "ROTOR Act becomes law",
+     "url": "https://www.flightradar24.com/blog/aviation-news/aviation-safety/rotor-act-becomes-law/",
+     "source": "Flightradar24"
+    },
+    {
+     "title": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation",
      "source": "The Guardian"
-    },
-    {
-     "title": "President Trump orders major new round of US airstrikes on Iran",
-     "url": "https://www.dailytelegraph.com.au/news/world/donald-trump-orders-fresh-us-airstrikes-on-iran-ahead-of-congress-power-shift/live-coverage/1037fd52ac7a2b7be3f92c9826b7195e",
-     "source": "The Daily Telegraph"
-    },
-    {
-     "title": "Iran war updates: Araghchi warns any US attack threatens the entire region",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
-     "source": "Al Jazeera"
     }
    ]
   },
   {
-   "term": "cnn",
-   "countries": [
-    "Australia",
-    "Denmark"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Andy Cohen and Anderson Cooper Host New Year’s Eve Live in N.Y.C., Plus Hailey Bieber and More",
-     "url": "https://people.com/star-tracks-friday-january-1-2027-new-celebrity-photos-updated-daily-12436882",
-     "source": "People.com"
-    },
-    {
-     "title": "Ringing in the New Year with Andy Cohen and Anderson Cooper",
-     "url": "https://www.cnn.com/2027/01/01/us/video/ringing-in-the-new-year-with-andy-cohen-and-anderson-cooper-digvid",
-     "source": "CNN"
-    },
-    {
-     "title": "What Time Is CNN’s ‘New Year’s Eve Live’ 2027? How To Watch Andy And Anderson’s Boozy Special",
-     "url": "https://www.forbes.com/sites/monicamercuri/2026/12/31/what-time-is-cnns-new-years-eve-live-how-to-watch-andy-and-andersons-boozy-special/",
-     "source": "Forbes"
-    }
-   ]
-  },
-  {
-   "term": "the rookie",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Popular \"cosy crime\" drama High Potential confirms season 3 release date - and fans don't have long to wait",
-     "url": "https://www.digitalspy.com/tv/ustv/a74819636/high-potential-season-3-release-date/",
-     "source": "Digital Spy"
-    },
-    {
-     "title": "High Potential season 3 release date explained as fans prepare for heartbreak",
-     "url": "https://www.express.co.uk/showbiz/tv-radio/2277946/high-potential-season-3-release-date-confirmed-nick-wagner-s-fate-revealed",
-     "source": "Daily Express"
-    },
-    {
-     "title": "High Potential, The Rookie, The Rookie: North Get Disney+ Spotlight",
-     "url": "https://bleedingcool.com/tv/high-potential-the-rookie-the-rookie-north-get-disney-spotlight/",
-     "source": "Bleeding Cool News"
-    }
-   ]
-  },
-  {
-   "term": "dubai news",
+   "term": "qatar airways",
    "countries": [
     "UK"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "How agentic AI is taking command of Dubai's New Year's Eve crowds to help ring in 2027 safely",
-     "url": "https://www.thenationalnews.com/news/uae/2026/12/28/how-agentic-ai-is-taking-command-of-dubais-new-years-eve-crowds-to-help-ring-in-2027-safely/",
-     "source": "The National"
+     "title": "Qatar Airways Sends Its A380 A7-APC to Storage in Tarbes",
+     "url": "https://migflug.com/afterburner/qatar-airways-a380-a7-apc-tarbes-storage-tarmac-aerosave-2026/",
+     "source": "MiGFlug"
     },
     {
-     "title": "New Year 2027 in Dubai: Revised park hours and beach entry restrictions for two days explained",
-     "url": "https://gulfnews.com/uae/new-year-2027-in-dubai-revised-park-hours-and-beach-entry-restrictions-for-two-days-explained-1.500801425",
-     "source": "Gulf News"
+     "title": "Qatar Airways Retires Its Oldest Airbus A380",
+     "url": "https://djsaviation.net/qatar-airways-retires-its-oldest-airbus-a380/",
+     "source": "Dj's Aviation"
     },
     {
-     "title": "Dubai's JBR to become car-free zone from 4pm on New Year's Eve, RTA announces",
-     "url": "https://www.khaleejtimes.com/uae/dubai-jbr-car-free-4pm-new-years-eve-rta",
-     "source": "Khaleej Times"
-    }
-   ]
-  },
-  {
-   "term": "uae",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "UAE welcomes new year in style as President Sheikh Mohamed hopes for peace and stability",
-     "url": "https://www.thenationalnews.com/news/uae/2026/12/31/president-sheikh-mohamed-sends-new-year-best-wishes-to-world-leaders/",
-     "source": "The National"
-    },
-    {
-     "title": "Dubai launches Strategy of Resilience 2027 to strengthen immigration and border services",
-     "url": "https://gulfnews.com/uae/government/dubai-launches-strategy-of-resilience-2027-to-strengthen-immigration-and-border-services-1.500802394",
-     "source": "Gulf News"
-    },
-    {
-     "title": "Sheikh Hamdan visits Al Dhafra Air Base, extends New Year greetings to Armed Forces personnel",
-     "url": "https://www.gulftoday.ae/news/2026/12/31/sheikh-hamdan-visits-al-dhafra-air-base-extends-new-year-greetings-to-armed-forces-personnel",
-     "source": "Gulf Today"
+     "title": "Qatar Airways Returns Airbus A380 Superjumbo to Storage As It Hasn't Carried Any Passengers Since February",
+     "url": "https://www.paddleyourownkanoo.com/2026/12/30/qatar-airways-returns-airbus-a380-superjumbo-to-storage-as-it-hasnt-carried-any-passengers-since-february/",
+     "source": "PYOK"
     }
    ]
   },
@@ -606,26 +678,27 @@
    ]
   },
   {
-   "term": "jetblue",
+   "term": "cnn",
    "countries": [
-    "UK"
+    "Norway",
+    "Denmark"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "JetBlue flight lands with front landing gear up at Fort Lauderdale airport",
-     "url": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale",
+     "title": "Andy Cohen and Anderson Cooper Host New Year’s Eve Live in N.Y.C., Plus Hailey Bieber and More",
+     "url": "https://people.com/star-tracks-friday-january-1-2027-new-celebrity-photos-updated-daily-12436882",
+     "source": "People.com"
+    },
+    {
+     "title": "Ringing in the New Year with Andy Cohen and Anderson Cooper",
+     "url": "https://www.cnn.com/2027/01/01/us/video/ringing-in-the-new-year-with-andy-cohen-and-anderson-cooper-digvid",
      "source": "CNN"
     },
     {
-     "title": "JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport",
-     "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "FAA issues ground stop at FLL after JetBlue flight’s landing gear collapsed on runway",
-     "url": "https://wsvn.com/news/local/broward/jetblue-landing-gear-collapse-fll/",
-     "source": "WSVN"
+     "title": "Where to Watch 'New Year's Eve Live' 2027 With Anderson Cooper and Andy Cohen Online",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-new-years-eve-anderson-cooper-andy-cohen-2027-free-cnn-1236787445/",
+     "source": "The Hollywood Reporter"
     }
    ]
   },
@@ -645,6 +718,30 @@
      "title": "Geir Amundsen er død. Han var stemmen bak Gullars.",
      "url": "https://www.bt.no/kultur/i/Br3A7v/geir-amundsen-er-doed-han-var-stemmen-bak-gullars",
      "source": "Bergens Tidende"
+    }
+   ]
+  },
+  {
+   "term": "mma fighter",
+   "countries": [
+    "Norway"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Marcin Różalski: Polish musicians pay tribute to fighter",
+     "url": "https://karlobag.eu/en/music/death-of-marcin-rozalski-shakes-polish-music-scene-as-peja-zurom-and-bonus-rpk-p-fkb7m/",
+     "source": "KarloBag.eu"
+    },
+    {
+     "title": "Former MMA Champion Found Dead at Home at 48",
+     "url": "https://www.wideopencountry.com/former-mma-champion-found-dead-at-home-at-48/",
+     "source": "Wide Open Country"
+    },
+    {
+     "title": "MMA World Mourns the Death of Former Heavyweight Champion",
+     "url": "https://www.yardbarker.com/general_sports/articles/mma_world_mourns_the_death_of_former_heavyweight_champion/s1_17615_44785644",
+     "source": "Yardbarker"
     }
    ]
   },
@@ -673,226 +770,194 @@
    ]
   },
   {
-   "term": "76ers vs bucks",
+   "term": "dronning mary",
    "countries": [
-    "Canada"
+    "Denmark"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Philadelphia 76ers vs Milwaukee Bucks Prediction, Picks & Odds | NBA Friday",
-     "url": "https://www.sportsgambler.com/betting-tips/basketball/philadelphia-76ers-vs-milwaukee-bucks-prediction-odds-6020082/",
-     "source": "Sportsgambler"
+     "title": "Dronning Mary i chokoladebrun drøm: Skærf i taljen blev på forunderlig vis til et slæb",
+     "url": "https://www.billedbladet.dk/kongelige/danmark/dronning-mary-i-chokoladebrun-droem-skaerf-i-taljen-blev-paa-forunderlig-vis-til",
+     "source": "BILLED-BLADET"
     },
     {
-     "title": "76ers at Bucks: New Year's Day Game Preview and Injury Report",
-     "url": "https://sixers.com/news/sixers-at-bucks-game-preview-injury-report-and-how-to-watch-01-01-27",
-     "source": "NBA.com"
+     "title": "Disse tre detaljer gør dronning Marys nytårskjole enestående: Glamourøst og moderne look",
+     "url": "https://www.billedbladet.dk/kongelige/danmark/disse-tre-detaljer-goer-dronning-marys-nytaarskjole-enestaaende-glamouroest-og",
+     "source": "BILLED-BLADET"
     },
     {
-     "title": "Rollins, Jaquez & Edgecombe's status for Bucks-76ers: Injuries, Odds, How to Watch & Starters",
-     "url": "https://www.si.com/nba/bucks/onsi/rollins-jaquez-edgecombe-s-status-for-bucks-76ers-injuries-odds-how-to-watch-starters-01mb9sf926p2",
-     "source": "Sports Illustrated"
+     "title": "Hov, det har vi vist ikke set før: Prinsesse Benedikte vakte opsigt i yderst raffineret nytårslook",
+     "url": "https://www.billedbladet.dk/kongelige/danmark/hov-det-har-vi-vist-ikke-set-foer-prinsesse-benedikte-vakte-opsigt-i-yderst",
+     "source": "BILLED-BLADET"
     }
    ]
   },
   {
-   "term": "highway 1 closure near chaplin",
+   "term": "aaron gordon",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Freezing rain warning in place for parts of Saskatchewan",
-     "url": "https://www.ctvnews.ca/regina/article/freezing-rain-warning-in-place-for-parts-of-saskatchewan/",
-     "source": "CTV News"
-    },
-    {
-     "title": "UPDATE: Highway 1 closed in both directions near Chaplin following collision",
-     "url": "https://discovermoosejaw.com/articles/highway-1-closed-in-both-directions-near-chaplin-following-collision",
-     "source": "DiscoverMooseJaw"
-    },
-    {
-     "title": "Remnants of California storm target the Prairies this weekend",
-     "url": "https://ca.news.yahoo.com/remnants-california-storm-target-prairies-172837811.html",
-     "source": "Yahoo News Canada"
-    }
-   ]
-  },
-  {
-   "term": "magic vs pistons",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Magic vs Pistons Preview: TV Info, Injury Reports and More",
-     "url": "https://ca.sports.yahoo.com/news/magic-vs-pistons-preview-tv-010033687.html",
+     "title": "Three Potential Destinations for Aaron Gordon Amid Clippers Trade Rumors",
+     "url": "https://ca.sports.yahoo.com/news/three-potential-destinations-aaron-gordon-140033378.html",
      "source": "Yahoo"
     },
     {
-     "title": "Duren & Collins' status for Magic-Pistons: Injuries, Odds, How to Watch & Starters",
-     "url": "https://www.si.com/nba/magic/onsi/duren-collins-status-for-magic-pistons-injuries-odds-how-to-watch-starters-01mb9ggf0481",
+     "title": "New Clipper Aaron Gordon Wants to Be Traded Again, But That's Not Happening",
+     "url": "https://www.si.com/nba/clippers/onsi/new-clipper-aaron-gordon-wants-traded-again-happening-01mb4jd57731",
      "source": "Sports Illustrated"
     },
     {
-     "title": "Magic vs Pistons Prediction 1/1/2027 NBA Picks Today",
-     "url": "https://pickdawgz.com/nba-picks/magic-vs-pistons-prediction-1-1-2027-nba-picks-today/",
-     "source": "PickDawgz"
+     "title": "Aaron Gordon's Stance on New Trade After Surprise Clippers-Nuggets Deal Revealed in NBA Rumors",
+     "url": "https://bleacherreport.com/articles/25550117-aaron-gordons-stance-new-trade-after-surprise-clippers-nuggets-deal-revealed-nba-rumors",
+     "source": "Bleacher Report"
     }
    ]
   },
   {
-   "term": "ramadan 2027",
+   "term": "quinn hughes",
    "countries": [
     "Canada"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Islamic calendar 2027: What are the key Hijri 1448–1449 dates?",
-     "url": "https://islamchannel.tv/islamic-calendar-2027-what-are-the-key-hijri-1448-1449-dates/",
-     "source": "Islam Channel"
+     "title": "MN Wild Teammates Still Strongly in Quinn Hughes’ Corner",
+     "url": "https://sports.yahoo.com/nhl/articles/mn-wild-teammates-still-strongly-181147496.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "Less Than 50 Days Until Ramadan 1448AH: Countdown Begins",
-     "url": "https://ummid.com/news/2026/12/23/less-than-50-days-until-ramadan-1448ah-countdown-begins.html",
-     "source": "ummid.com"
-    },
-    {
-     "title": "Ramadan 2027 Dates and Muslim Holidays Calendar for Brands",
-     "url": "https://everything-pr.com/ramadan-dates-muslim-holidays",
-     "source": "Everything-PR"
-    }
-   ]
-  },
-  {
-   "term": "tank",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "NATO’s Most Powerful Tank Force on Russia’s Borders Begins Teaming with Integrated Recon Drones",
-     "url": "https://militarywatchmagazine.com/article/nato-most-powerful-tank-force-russia-borders-teaming-recon-drones",
-     "source": "Military Watch Magazine"
-    },
-    {
-     "title": "Poland Starts Delivering FlyEye Recon Drones to K2 Tank Battalions",
-     "url": "https://thedefensepost.com/2026/12/31/poland-starts-delivering-flyeye-recon-drones-to-k2-tank-battalions/",
-     "source": "The Defense Post"
-    },
-    {
-     "title": "Poland begins delivering FlyEye drones to K2 tank battalions",
-     "url": "https://tvpworld.com/97294727/poland-begins-taking-delivery-of-flyeye-drones-for-k2-tanks",
-     "source": "TVP World"
-    }
-   ]
-  },
-  {
-   "term": "fox news",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Watching one TV network isn't enough to understand issues | Opinion",
-     "url": "https://www.hutchnews.com/story/opinion/columns/2027/01/01/why-cnn-fox-news-and-newsnation-all-have-a-place-in-2027-opinion/93397999007/",
-     "source": "The Hutchinson News"
-    },
-    {
-     "title": "Live: Explosions heard in Iran as Trump reportedly weighs strike",
-     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-    },
-    {
-     "title": "Middle East crisis live: multiple explosions reported in multiple Iranian cities, says state media",
-     "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-     "source": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "fiji airways",
-   "countries": [
-    "Australia"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Fiji Airways warns of flight disruptions over the next few days",
-     "url": "https://www.fijitimes.com.fj/fiji-airways-warns-of-flight-disruptions-over-the-next-few-days/",
-     "source": "The Fiji Times"
-    },
-    {
-     "title": "Fiji Airways Cancels Vancouver to Nadi Flight and Warns of Further Delays",
-     "url": "https://www.rustourismnews.com/2026/12/31/fiji-airways-cancels-vancouver-to-nadi-flight-and-warns-of-further-delays/",
-     "source": "Rus Tourism News"
-    },
-    {
-     "title": "Fiji Airways Warns Passengers of Flight Delays Across Network",
-     "url": "https://www.suaralandak.co.id/en/fiji-airways-flight-disruption-warning",
-     "source": "www.suaralandak.co.id"
-    }
-   ]
-  },
-  {
-   "term": "dcl",
-   "countries": [
-    "UK"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Gabi's apology, new contract, new hero and 'Air DCL' - Leeds United's best images of 2026",
-     "url": "https://www.leedsunited.com/en/news/gabis-apology-new-contract-new-hero-and-air-dcl-leeds-uniteds-best-images-of-2026",
-     "source": "Leeds United | Official Website"
-    },
-    {
-     "title": "Leeds United’s 2026: Unstoppable Calvert-Lewin, Old Trafford curse and European dreams - The Athletic",
-     "url": "https://www.nytimes.com/athletic/7865849/2026/12/31/leeds-united-2026-review/",
+     "title": "Quinn Hughes on his hockey inspirations, brother Luke and a message to Wild fans",
+     "url": "https://www.nytimes.com/athletic/7896909/2026/12/30/wild-quinn-hughes-luke-contract/",
      "source": "The New York Times"
     },
     {
-     "title": "'Everyone wants the sky from Leeds, and we're prepared to do our best to give it to them'",
-     "url": "https://www.yorkshirepost.co.uk/sport/football/leeds-united/james-justin-on-leeds-uniteds-2026-and-what-2027-has-in-store-everyone-wants-the-sky-from-leeds-and-well-do-our-best-to-give-it-to-them-9524196",
-     "source": "Yorkshire Post"
+     "title": "Quinn Hughes provides even more uncertainty for his future in Minnesota with latest quotes",
+     "url": "https://pucksandpitchforks.com/quinn-hughes-provides-even-more-uncertainty-for-his-future-in-minnesota-with-latest-quotes-01mb50m95fmy",
+     "source": "Pucks and Pitchforks"
     }
    ]
   },
   {
-   "term": "bbc persian",
+   "term": "jon cryer",
    "countries": [
-    "UK"
+    "Canada"
    ],
-   "traffic": 100,
-   "news": []
+   "traffic": 200,
+   "news": [
+    {
+     "title": "‘Two and A Half Men’ Star Officially Returns to CBS for First Role in 10 Years",
+     "url": "https://collider.com/cupertino-cast-jon-cryer-cast-cbs-2027/",
+     "source": "Collider"
+    },
+    {
+     "title": "Jon Cryer returns to CBS as a judge in Cupertino",
+     "url": "https://tbreak.com/jon-cryer-cupertino-cbs-judge/",
+     "source": "Tbreak UAE"
+    },
+    {
+     "title": "Will the stars of \"Two and a Half Men\" reunite? Charlie Sheen talks about his relationship with Jon Cryer",
+     "url": "https://unn.ua/en/news/will-the-stars-of-two-and-a-half-men-reunite-charlie-sheen-talks-about-his-relationship-with-jon-cryer",
+     "source": "Українські Національні Новини (УНН)"
+    }
+   ]
   },
   {
-   "term": "david attenborough",
+   "term": "robert downey jr.",
    "countries": [
-    "Norway"
+    "Australia"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "London offers ‘message of togetherness’ as world welcomes in new year",
-     "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-     "source": "The Guardian"
+     "title": "‘Avengers: Secret Wars’ Has a Little Holiday Tease For You",
+     "url": "https://gizmodo.com/avengers-secret-wars-has-a-little-holiday-tease-for-you-2000856721",
+     "source": "Gizmodo"
     },
     {
-     "title": "New Year's Day parade brings colour to London",
-     "url": "https://www.bbc.com/news/articles/c3dxxkr5780ro",
+     "title": "RDJ's Secret Wars Tease Reveals Over 75 Heroes That Could Appear in the Avengers: Doomsday Sequel",
+     "url": "https://comicbook.com/movies/news/rdjs-secret-wars-tease-reveals-over-75-heroes-that-could-appear-in-the-avengers-doomsday-sequel/",
+     "source": "ComicBook.com"
+    },
+    {
+     "title": "Marvel Hints at Live Action Miles Morales Debut in ‘Avengers: Secret Wars’ After ‘Beyond the Spider-Verse’",
+     "url": "https://collider.com/avengers-secret-wars-miles-morales-live-action-robert-downey-jr/",
+     "source": "Collider"
+    }
+   ]
+  },
+  {
+   "term": "max verstappen",
+   "countries": [
+    "Australia"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "The dream Max Verstappen shared with Dietrich Mateschitz and why he may never drive for Ferrari",
+     "url": "https://au.motorsport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885791/",
+     "source": "Motorsport.com"
+    },
+    {
+     "title": "Max Verstappen reveals what got him 'hooked' again in extraordinary F1 retirement admission",
+     "url": "https://www.motorsportweek.com/2026/12/31/max-verstappen-f1-quit-admission/",
+     "source": "Motorsport Week"
+    },
+    {
+     "title": "Verstappen says Nordschleife racing helped keep him in Formula 1",
+     "url": "https://www.grandprix.com/news/verstappen-says-nordschleife-racing-helped-keep-him-in-formula-1.html",
+     "source": "Grandprix.com"
+    }
+   ]
+  },
+  {
+   "term": "aljazeera",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Al Jazeera network banned from operating in Pakistan",
+     "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
      "source": "BBC"
     },
     {
-     "title": "Khan features burning Earth in ‘hypocritical’ fireworks display",
-     "url": "https://www.telegraph.co.uk/politics/2027/01/01/sadiq-khan-burning-earth-new-year-fireworks-hypocrisy/",
-     "source": "The Telegraph"
+     "title": "Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal",
+     "url": "https://network.aljazeera.net/en/press-releases/al-jazeera-condemns-closure-its-bureau-pakistan-and-calls-immediate-reversal",
+     "source": "Al Jazeera Media Network"
+    },
+    {
+     "title": "Pakistan’s escalating press crackdown",
+     "url": "https://mondediplo.com/outsidein/pakistan-media-crackdown",
+     "source": "Le Monde diplomatique - English edition"
+    }
+   ]
+  },
+  {
+   "term": "oil price",
+   "countries": [
+    "UK"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
+     "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html",
+     "source": "Crude Oil Prices Today | OilPrice.com"
+    },
+    {
+     "title": "Daily headlines: Mexico's mixed power plan gets a third shot",
+     "url": "https://www.bnamericas.com/en/news/daily-headlines-mexicos-mixed-power-plan-gets-a-third-shot",
+     "source": "BNamericas"
+    },
+    {
+     "title": "CFE Attracts Private Investment in Renewables",
+     "url": "https://mexico-now.com/cfe-attracts-private-investment-in-renewables/",
+     "source": "MEXICONOW"
     }
    ]
   },
@@ -904,19 +969,19 @@
    "traffic": 100,
    "news": [
     {
-     "title": "My family received death threats - Calvert-Lewin",
-     "url": "https://www.bbc.com/sport/football/articles/crgqq3ny2q4no",
-     "source": "BBC"
+     "title": "The Traitors review – the nation’s favourite bloodsport is back ... and someone’s dropped a Richard E Grant",
+     "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-traitors-review-bbc-season-5",
+     "source": "The Guardian"
     },
     {
-     "title": "Keith Hackett rips into VAR after Vitalii Mykolenko controversy in Everton defeat vs Leeds United",
-     "url": "https://www.goodisonnews.com/match/keith-hackett-rips-into-var-after-vitalii-mykolenko-controversy-in-everton-defeat-vs-leeds-united",
-     "source": "Goodison News"
+     "title": "‘The Traitors UK’ Season 5 Cast Photos: Meet Civilian Contestants & Episode Release Guide For BBC Competition",
+     "url": "https://deadline.com/gallery/the-traitors-uk-season-5-cast-photos-bbc/",
+     "source": "Deadline"
     },
     {
-     "title": "Leeds hero Dominic Calvert-Lewin reveals wife subjected to vile death threats from sick trolls after Everton exit",
-     "url": "https://www.thesun.co.uk/sport/41591851/dominic-calvert-lewin-wife-sandra-death-threats-everton-exit/",
-     "source": "The Sun"
+     "title": "Traitors exec highlights ‘boldness’ of the murder-in-plain-sight cliffhanger",
+     "url": "https://www.eastrennews.co.uk/leisure/national/26860021.traitors-exec-highlights-boldness-murder-in-plain-sight-cliffhanger/",
+     "source": "East Renfrewshire News"
     }
    ]
   },
@@ -952,6 +1017,16 @@
    "traffic": 100,
    "news": [
     {
+     "title": "Jennifer Connelly's $1.5B Action Thriller Surges on Streaming Worldwide Ahead of Sequel",
+     "url": "https://www.cbr.com/top-gun-maverick-action-paramount-plus-success-december-2026/",
+     "source": "Comic Book Resources"
+    },
+    {
+     "title": "On Netflix, this 2022 Tom Cruise action sequel is among the best movies to stream",
+     "url": "https://3dvf.com/en/on-netflix-this-2022-tom-cruise-action-sequel-is-among-the-best-movies-to-stream/",
+     "source": "3DVF"
+    },
+    {
      "title": "Jennifer Connelly’s (Very) R-Rated 130-Minute Thriller Is Officially Coming to Free Streaming 36 Years Later",
      "url": "https://collider.com/the-hot-spot-free-streaming-plex-january-2027/",
      "source": "Collider"
@@ -959,117 +1034,40 @@
    ]
   },
   {
-   "term": "aljazeera",
+   "term": "gas prices tomorrow",
    "countries": [
     "Canada"
    ],
    "traffic": 100,
    "news": [
     {
-     "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-     "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-     "source": "The New York Times"
+     "title": "Fuel prices drop from tomorrow, but gas prices to increase",
+     "url": "https://www.fijivillage.com/new/fuel-prices-drop-from-tomorrow-but-gas-prices-to-increase-fb6e97/",
+     "source": "Fijivillage"
+    }
+   ]
+  },
+  {
+   "term": "إيران",
+   "countries": [
+    "Canada"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "إيران.. أمريكا وإسرائيل تستأنفان الحرب وأنباء عن استهداف المرشد وطهران ترد بقصف تل أبيب والقدس",
+     "url": "https://www.aljazeera.net/news/liveblog/2027/1/2/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%AA%D8%B1%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF",
+     "source": "الجزيرة نت"
     },
     {
-     "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Al Jazeera network banned from operating in Pakistan",
-     "url": "https://www.bbc.com/news/articles/cqz00rxr929lo",
+     "title": "الولايات المتحدة وإسرائيل تعلنان ضرب إيران، وآكسيوس تقول إن إسرائيل حاولت اغتيال مجتبى خامنئي",
+     "url": "https://www.bbc.com/arabic/articles/cxddd23ygv5vo",
      "source": "BBC"
-    }
-   ]
-  },
-  {
-   "term": "boeing 737",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Touchdown scare forces nearly 200 off Boeing 737 after landing gear gives way",
-     "url": "https://www.foxnews.com/travel/touchdown-scare-forces-nearly-200-off-boeing-737-landing-gear-gives-way",
-     "source": "Fox News"
     },
     {
-     "title": "Emergency responders tend to disabled passenger plane sitting on the airfield",
-     "url": "https://www.yahoo.com/news/videos/emergency-responders-tend-disabled-passenger-205427095.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Pobeda 737-800 suffers apparent gear collapse at Kaliningrad",
-     "url": "https://www.flightglobal.com/ops-safety/2026/12/pobeda-737-800-suffers-apparent-gear-collapse-at-kaliningrad/",
-     "source": "FlightGlobal"
-    }
-   ]
-  },
-  {
-   "term": "jen affleck",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Jen Affleck Admits She ‘Hit Rock Bottom’ amid Divorce from Husband Zac and Birth of Her 4th Child",
-     "url": "https://people.com/jen-affleck-rock-bottom-new-years-birth-divorce-12407140",
-     "source": "People.com"
-    },
-    {
-     "title": "Zac Affleck Reveals What He’s Grateful For Amid Split From Jen Affleck, Talks Co-Parenting While Navigating Their ‘Next Chapter’",
-     "url": "https://www.yahoo.com/entertainment/celebrity/articles/zac-affleck-reveals-grateful-amid-200937197.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Mormon Wives’ Zac Affleck Reveals New Year’s Resolution Amid Jen Divorce, Shares Update on Coparenting",
-     "url": "https://www.usmagazine.com/celebrity-news/news/zac-affleck-reveals-new-years-resolution-amid-jen-divorce/",
-     "source": "Us Weekly"
-    }
-   ]
-  },
-  {
-   "term": "colombia",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "29 dead or wounded as Colombia strikes ‘narco-terrorist’ targets, president says",
-     "url": "https://www.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl",
-     "source": "CNN"
-    },
-    {
-     "title": "At least 29 members of Colombian armed group killed in bombing, president says",
-     "url": "https://www.reuters.com/world/americas/least-29-members-colombia-armed-group-killed-bombing-president-says-2027-01-01/",
-     "source": "Reuters"
-    },
-    {
-     "title": "At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries",
-     "url": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
-     "source": "The New York Times"
-    }
-   ]
-  },
-  {
-   "term": "ja'kobi gillespie",
-   "countries": [
-    "Canada"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "SAS: Gillespie, Harper, Vassell, Bryant, Wemby",
-     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2027-01-01/sas-gillespie-harper-vassell-bryant-wemby",
-     "source": "NBC Sports"
-    },
-    {
-     "title": "Spurs' Ja'Kobi Gillespie: Starting Friday in Washington",
-     "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-jakobi-gillespie-starting-friday-in-washington/",
-     "source": "CBS Sports"
+     "title": "هجمات أمريكية إسرائيلية واسعة على إيران وطهران تعلن بدء الرد",
+     "url": "https://www.alquds.co.uk/%D8%B3%D9%85%D8%A7%D8%B9-%D8%AF%D9%88%D9%8A-3-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%85%D8%B4%D9%87%D8%AF-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7/",
+     "source": "القدس العربي"
     }
    ]
   }
