@@ -1,9 +1,9 @@
 [
   {
     "path": "articles/2027-01-02-17-00-julia-roberts.md",
-    "title": "Julia Roberts' Friends role came with two conditions",
+    "title": "Julia Roberts' Friends cameo hinged on a quantum physics paper",
     "description": "Julia Roberts agreed to guest star on Friends only if she joined Matthew Perry's storyline and he explained quantum physics to her.",
-    "status": "rewrite",
+    "status": "approved",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2027-01-02 17:00",
@@ -11,7 +11,7 @@
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'He took it seriously. The next day he sent her a paper covering wave-p'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "rewrite_note": "",
     "image": "",
     "categories": [
       "TV & Dramas",
@@ -40,6 +40,26 @@
     "slug": "heath-ledger-will-matilda"
   },
   {
+    "path": "articles/2027-01-02-12-00-julia-roberts.md",
+    "title": "Julia Roberts and George Clooney's friendship draws new claims",
+    "description": "New Idea's insider says Amal Clooney feels shut out of the 25-year Julia Roberts and George Clooney friendship. Here is what is confirmed and what isn't.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2027-01-02 12:00",
+    "celebrity": "Julia Roberts",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'They have since made five more films together, the magazine says. It a'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Actors"
+    ],
+    "slug": "julia-roberts-george-clooney"
+  },
+  {
     "path": "articles/2027-01-02-08-00-anne-hathaway.md",
     "title": "Anne Hathaway says she'd be 'so down' to work with Taylor Swift",
     "description": "Anne Hathaway told Variety she would jump at any Taylor Swift project, and gave a timing clue on The Devil Wears Prada 3, which isn't green-lit.",
@@ -61,23 +81,15 @@
   },
   {
     "path": "articles/2027-01-02-05-00-ben-affleck.md",
-    "title": "Jennifer Lopez Tell-All on Ben Affleck Split Reportedly Due in 2027",
-    "description": "A source tells Star that Jennifer Lopez is planning a 2027 book or documentary about her split from Ben Affleck. The claim is unconfirmed.",
-    "status": "rewrite",
+    "title": "Jennifer Lopez Tell-All on Ben Affleck Split Reportedly Planned",
+    "status": "skipped",
     "wp_status": "publish",
-    "wp_synced": "",
     "batch": "2027-01-02 05:00",
     "celebrity": "Ben Affleck",
-    "wp_link": "",
-    "wp_id": null,
-    "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: 1 independent source(s) (minimum 2). Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "skip_reason": "publish gate rule 6: a figure or quote has no source link in its paragraph: 'Those two appearances are the only on-the-record remarks in the covera'",
     "image": "",
-    "categories": [
-      "Celebrities",
-      "Actors"
-    ],
-    "slug": "jennifer-lopez-tell-all"
+    "description": "",
+    "categories": []
   },
   {
     "path": "articles/2027-01-02-05-00-evangeline-lilly.md",
