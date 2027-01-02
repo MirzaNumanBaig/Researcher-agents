@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-28",
-   "time": "2026-11-28T03:16:03+00:00",
-   "batch": "2026-11-28 14:00",
-   "celebrity": "Callina Liang",
-   "article": "2026-11-28-14-00-callina-liang.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 911,
-   "cache_read_tokens": 80095,
-   "cache_write_tokens": 20520,
-   "turns": 6,
-   "seconds": 9,
-   "cost_usd": 0.0994
-  },
-  {
-   "date": "2026-11-28",
    "time": "2026-11-28T03:17:28+00:00",
    "batch": "2026-11-28 14:00",
    "celebrity": "Callum Turner",
@@ -23999,6 +23983,22 @@
    "turns": 1,
    "seconds": 5,
    "cost_usd": 0.0124
+  },
+  {
+   "date": "2027-01-02",
+   "time": "2027-01-02T07:36:46+00:00",
+   "batch": "2027-01-02 05:00",
+   "celebrity": "Evangeline Lilly",
+   "article": "2027-01-02-05-00-evangeline-lilly.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 8319,
+   "cache_read_tokens": 168761,
+   "cache_write_tokens": 74433,
+   "turns": 3,
+   "seconds": 43,
+   "cost_usd": 0.4033
   }
  ]
 }
