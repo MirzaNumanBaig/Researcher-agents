@@ -1,0 +1,49 @@
+{
+  "batch": "2027-01-02 17:00",
+  "celebrity": "Josh Hartnett",
+  "stories": [
+    {
+      "title": "10 Things You Must Know About Josh Hartnett",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tSVYzUlpTYVBrSTVabUNuc3ZFdl9SendVRi02aDZ6TUJOMFFzbF9LOXNveTIzaDY4ZV9mbzlYSmFLZFdDRXYweTV1QjJsUTRTV2JCMXVNaXRseU56UnZzMml3?oc=5",
+      "published": "2027-01-02T05:17:48+00:00",
+      "outlets": [
+        {
+          "source": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tSVYzUlpTYVBrSTVabUNuc3ZFdl9SendVRi02aDZ6TUJOMFFzbF9LOXNveTIzaDY4ZV9mbzlYSmFLZFdDRXYweTV1QjJsUTRTV2JCMXVNaXRseU56UnZzMml3?oc=5",
+          "article_url": "https://news.jkn.co.kr/editions/english/post/1222421",
+          "image": "https://images.jkn.co.kr/data/images/full/119/92/1199293.png?v=1798867068"
+        }
+      ],
+      "image": "https://images.jkn.co.kr/data/images/full/119/92/1199293.png?v=1798867068",
+      "image_source": "https://news.jkn.co.kr/editions/english/post/1222421"
+    }
+  ],
+  "film_facts": [
+    {
+      "title": "Verity",
+      "release": "2026-10-01",
+      "director": [
+        "Michael Showalter"
+      ],
+      "cast": [
+        "Anne Hathaway",
+        "Josh Hartnett",
+        "Ismaël Cruz Córdova",
+        "Irina Dvorovenko"
+      ],
+      "budget_usd": 40000000,
+      "box_office_usd": 182000000,
+      "scope": "Mid-budget",
+      "verdict": "Hit",
+      "gross_vs_budget": 4.55,
+      "rotten_tomatoes": "31%",
+      "metacritic": "44/100 from 35 critics",
+      "critics_consensus": "Possessing all the ingredients for a guilty pleasure, Verity leans more towards guilty than pleasurable due to plot twists that are more deflating than intriguing.",
+      "critics_overview": "Ivan-Zadeh highlighted Johnson's return to the sensual thriller style associated with Fifty Shades of Grey, as well as Showalter's ability to balance the film's darker subject matter with a playful, self-aware tone. She also praised the performances and described the film as a \"wild and fun ride\", while criticizing its excessive twists and lengthy reveal.",
+      "sources": {
+        "wikidata": "https://www.wikidata.org/wiki/Q131523413",
+        "wikipedia": "https://en.wikipedia.org/wiki/Verity_(film)"
+      }
+    }
+  ]
+}
