@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-28",
-   "time": "2026-11-28T00:06:26+00:00",
-   "batch": "2026-11-27 06:00",
-   "celebrity": "Sam Rockwell",
-   "article": "2026-11-27-06-00-sam-rockwell.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 1252,
-   "cache_read_tokens": 82095,
-   "cache_write_tokens": 22856,
-   "turns": 6,
-   "seconds": 10,
-   "cost_usd": 0.1123
-  },
-  {
-   "date": "2026-11-28",
    "time": "2026-11-28T00:07:10+00:00",
    "batch": "2026-11-24 04:00",
    "celebrity": "Renate Reinsve",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 32,
    "cost_usd": 0.2355
+  },
+  {
+   "date": "2027-01-02",
+   "time": "2027-01-02T03:59:44+00:00",
+   "batch": "2027-01-01 17:00",
+   "celebrity": "Druski",
+   "article": "2027-01-01-17-00-druski.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 4909,
+   "cache_read_tokens": 99399,
+   "cache_write_tokens": 33668,
+   "turns": 3,
+   "seconds": 28,
+   "cost_usd": 0.1961
   }
  ]
 }
