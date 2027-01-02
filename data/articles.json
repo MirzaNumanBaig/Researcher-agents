@@ -1,9 +1,29 @@
 [
   {
+    "path": "articles/2027-01-02-17-00-julia-roberts.md",
+    "title": "Julia Roberts' Friends role came with two conditions",
+    "description": "Julia Roberts agreed to guest star on Friends only if she joined Matthew Perry's storyline and he explained quantum physics to her.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2027-01-02 17:00",
+    "celebrity": "Julia Roberts",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'He took it seriously. The next day he sent her a paper covering wave-p'. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "TV & Dramas",
+      "Celebrities"
+    ],
+    "slug": "julia-roberts-friends-guest-star"
+  },
+  {
     "path": "articles/2027-01-02-12-00-heath-ledger.md",
     "title": "Heath Ledger's 2003 Will Left Daughter Matilda Out, Reports Say",
     "description": "Heath Ledger signed his will on 12 April 2003, before daughter Matilda was born. Here is what happened to the estate and how the family stepped in.",
-    "status": "rewrite",
+    "status": "approved",
     "wp_status": "publish",
     "wp_synced": "",
     "batch": "2027-01-02 12:00",
@@ -11,7 +31,7 @@
     "wp_link": "",
     "wp_id": null,
     "skip_reason": "",
-    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'His daughter was born on 28 October 2005. He died on 22 January 2008, '. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "rewrite_note": "",
     "image": "",
     "categories": [
       "Celebrities",
@@ -38,6 +58,26 @@
       "Movies"
     ],
     "slug": "anne-hathaway-taylor-swift"
+  },
+  {
+    "path": "articles/2027-01-02-05-00-ben-affleck.md",
+    "title": "Jennifer Lopez Tell-All on Ben Affleck Split Reportedly Due in 2027",
+    "description": "A source tells Star that Jennifer Lopez is planning a 2027 book or documentary about her split from Ben Affleck. The claim is unconfirmed.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2027-01-02 05:00",
+    "celebrity": "Ben Affleck",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: 1 independent source(s) (minimum 2). Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Actors"
+    ],
+    "slug": "jennifer-lopez-tell-all"
   },
   {
     "path": "articles/2027-01-02-05-00-evangeline-lilly.md",
