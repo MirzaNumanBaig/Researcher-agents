@@ -26,8 +26,8 @@ sources:
   - "https://www.dukagjini.com/en/2027/1/evangeline-lilly-says-split-from-norman-kali-after-16-years-was-maddeningly/"
 outlets_n: 13
 image: "images/2027-01-02-05-00-evangeline-lilly.webp"
-image_alt: "Evangeline Lilly: I swear that's Evangeline Lilly"
-image_credit: "Photo: <a href=\"https://www.flickr.com/photos/41132143@N00/4188891059\" rel=\"noopener\">danoxster</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/41132143@N00/4188891059\" rel=\"noopener\">Flickr</a> (cropped)"
+image_alt: "Evangeline Lilly: Evangeline Lilly"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/14798760512\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/14798760512\" rel=\"noopener\">Flickr</a> (cropped)"
 ---
 
 **Quick summary**
