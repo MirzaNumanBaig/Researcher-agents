@@ -23,20 +23,19 @@ sources:
   - "https://bleedingcool.com/tv/bob-iger-done-with-disney-quotes-paul-mccartney-on-his-way-out/"
   - "https://www.newsbreak.com/inquisitr-news-522568/5101319621154-bob-iger-ends-52-year-disney-run-with-a-paul-mccartney-lyric"
   - "https://americansongwriter.com/56-years-ago-today-paul-mccartney-sued-his-3-beatles-bandmates-in-an-effort-to-save-the-bands-legacy/"
-outlets_n: 8
-image: "images/2027-01-01-08-00-paul-mccartney.webp"
-image_alt: "Paul McCartney: Paul McCartney"
-image_credit: "Photo: <a href=\"https://www.flickr.com/photos/40438341@N04/4713286870\" rel=\"noopener\">oliver.gill</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/40438341@N04/4713286870\" rel=\"noopener\">Flickr</a> (cropped)"
-wp_media_id: 6280
-wp_image: "https://moduscarry.com/wp-content/uploads/2027/01/2027-01-01-08-00-paul-mccartney-768x432.webp"
+outlets_n: 9
 wp_id: 6281
 wp_link: "https://moduscarry.com/paul-mccartney-days-we-left-behind/"
 wp_synced: publish
+wp_media_id: 6280
+wp_image: "https://moduscarry.com/wp-content/uploads/2027/01/2027-01-01-08-00-paul-mccartney-768x432.webp"
+image: "images/2027-01-01-08-00-paul-mccartney.webp"
+image_alt: "Paul McCartney: Paul McCartney"
+image_credit: "Photo: <a href=\"https://www.flickr.com/photos/40438341@N04/4713286870\" rel=\"noopener\">oliver.gill</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/40438341@N04/4713286870\" rel=\"noopener\">Flickr</a> (cropped)"
 embed_checked: 1
-update_pending: 0
-updates: 1
-updated_at: 2027-01-01T23:09:21Z
-seo_synced: 1
+updates: 2
+update_pending: 1
+updated_at: 2027-01-02T00:34:03Z
 ---
 
 **Quick summary**
@@ -46,7 +45,7 @@ seo_synced: 1
 - Successor Josh D'Amaro replied "From all of us, thank you Bob!", [per Deadline](https://deadline.com/2026/12/disney-bob-iger-era-ends-1237260913/).
 - Iger's next move is a US$12.5 billion Los Angeles Lakers deal, with an NBA vote expected in early 2027, [ESPN reported via NewsBreak](https://www.newsbreak.com/inquisitr-news-522568/5101319621154-bob-iger-ends-52-year-disney-run-with-a-paul-mccartney-lyric).
 
-*Updated 1 January 2027: more detail on the Lakers deal and Disney succession, Iger's past remarks on Marvel output, and how the date echoes McCartney's 1970 lawsuit.*
+*Updated 2 January 2027: Disney chair James Gorman's comments on the succession, the acquisitions that defined Iger's tenure, and the Lakers sale's effect on the Buss family lawsuits.*
 
 Bob Iger ended his time at Disney on New Year's Eve with a line borrowed from [Paul McCartney](https://en.wikipedia.org/wiki/Paul_McCartney). Leaving the board on 31 December, Iger closed his Instagram goodbye with lyrics from "Days We Left Behind", a track from McCartney's 2026 album, [according to Deadline](https://deadline.com/2026/12/disney-bob-iger-era-ends-1237260913/). It is the last formal tie between Iger and the company he first joined through ABC.
 
@@ -73,9 +72,11 @@ Iger's exits have been described differently by different outlets, so the dates 
 
 [Deadline](https://deadline.com/2026/12/disney-bob-iger-era-ends-1237260913/) puts the return three years after the 2020 exit, which is looser than ScreenRant's dates. [Bleeding Cool](https://bleedingcool.com/tv/bob-iger-done-with-disney-quotes-paul-mccartney-on-his-way-out/) says he left at the end of 2021 and came back about 11 months later. Read together, the fuller accounts fit: a February 2020 handover to Chapek, a full departure at the end of 2021 and a return 11 months later after a board with doubts about Chapek urged him back, [as NewsBreak's report lays out](https://www.newsbreak.com/inquisitr-news-522568/5101319621154-bob-iger-ends-52-year-disney-run-with-a-paul-mccartney-lyric).
 
-D'Amaro took over as CEO in March 2026 after a search run by the board, now led by James Gorman, and Iger agreed to keep his board seat through the end of that year, [per the same NewsBreak report](https://www.newsbreak.com/inquisitr-news-522568/5101319621154-bob-iger-ends-52-year-disney-run-with-a-paul-mccartney-lyric).
+D'Amaro took over as CEO in March 2026 after a search run by the board, now led by James Gorman, and Iger agreed to keep his board seat through the end of that year, [per the same NewsBreak report](https://www.newsbreak.com/inquisitr-news-522568/5101319621154-bob-iger-ends-52-year-disney-run-with-a-paul-mccartney-lyric). Gorman told The Hollywood Reporter that succession is arguably "the most important thing" boards do, the same report said.
 
 ## The legacy question: Marvel and streaming
+
+NewsBreak's report notes that Iger's tenure began at ABC, before Disney bought the network, and that his deals brought Pixar, Marvel, Lucasfilm and Fox into the company, [it said](https://www.newsbreak.com/inquisitr-news-522568/5101319621154-bob-iger-ends-52-year-disney-run-with-a-paul-mccartney-lyric).
 
 Bleeding Cool used the exit to look back at Iger's cost-cutting. In July 2023 he [told CNBC](https://bleedingcool.com/tv/bob-iger-done-with-disney-quotes-paul-mccartney-on-his-way-out/) the company was "making less". A year later he said Marvel would slow to about two TV series a year instead of four, and to two or at most three films instead of about four, according to the same Bleeding Cool piece. Iger blamed a streaming-driven rush to grow content that "diluted focus", the outlet reported.
 
@@ -85,7 +86,7 @@ That is Bleeding Cool's editorial view of the record. Deadline's readers, in the
 
 Iger isn't retiring quietly. [Deadline reported](https://deadline.com/2026/12/disney-bob-iger-era-ends-1237260913/) that he and Thrive Capital's Josh Kushner assembled a bid for the NBA's Los Angeles Lakers, valuing the team at a record US$12.5 billion. Deadline also says he has another book due out in 2027.
 
-On Thursday, sources told ESPN that Mark Walter had signed a definitive agreement to sell the team, [per NewsBreak's summary](https://www.newsbreak.com/inquisitr-news-522568/5101319621154-bob-iger-ends-52-year-disney-run-with-a-paul-mccartney-lyric). Iger would run day-to-day operations and serve as an alternate governor, while Kushner would be governor. Current governor Jeanie Buss is expected to return as a minority owner, and due diligence is being handled by an NBA subcommittee, the same report said.
+On Thursday, sources told ESPN that Mark Walter had signed a definitive agreement to sell the team, [per NewsBreak's summary](https://www.newsbreak.com/inquisitr-news-522568/5101319621154-bob-iger-ends-52-year-disney-run-with-a-paul-mccartney-lyric). Iger would run day-to-day operations and serve as an alternate governor, while Kushner would be governor. Current governor Jeanie Buss is expected to return as a minority owner, and due diligence is being handled by an NBA subcommittee, the same report said. A related NewsBreak item adds that the Buss siblings' lawsuits will be dropped once the NBA approves the sale and it closes.
 
 ## An apt date for a McCartney line
 
