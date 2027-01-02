@@ -1,5 +1,25 @@
 [
   {
+    "path": "articles/2027-01-02-12-00-heath-ledger.md",
+    "title": "Heath Ledger's 2003 Will Left Daughter Matilda Out, Reports Say",
+    "description": "Heath Ledger signed his will on 12 April 2003, before daughter Matilda was born. Here is what happened to the estate and how the family stepped in.",
+    "status": "rewrite",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2027-01-02 12:00",
+    "celebrity": "Heath Ledger",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "The publisher refused this article: a figure or quote has no source link in its paragraph: 'His daughter was born on 28 October 2005. He died on 22 January 2008, '. Keep the story, and put a markdown link to the source inside every paragraph and bullet that has a number, money, a percentage or a quotation. Remove any figure that no source states.",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Actors"
+    ],
+    "slug": "heath-ledger-will-matilda"
+  },
+  {
     "path": "articles/2027-01-02-08-00-anne-hathaway.md",
     "title": "Anne Hathaway says she'd be 'so down' to work with Taylor Swift",
     "description": "Anne Hathaway told Variety she would jump at any Taylor Swift project, and gave a timing clue on The Devil Wears Prada 3, which isn't green-lit.",
@@ -23,16 +43,16 @@
     "path": "articles/2027-01-02-05-00-evangeline-lilly.md",
     "title": "Evangeline Lilly divorce: 'maddeningly harder' after 16 years",
     "description": "Evangeline Lilly has confirmed her divorce from Norman Kali on Substack, saying they parted while kindness remained. Here is the timeline so far.",
-    "status": "approved",
+    "status": "sent",
     "wp_status": "publish",
-    "wp_synced": "",
+    "wp_synced": "publish",
     "batch": "2027-01-02 05:00",
     "celebrity": "Evangeline Lilly",
-    "wp_link": "",
-    "wp_id": null,
+    "wp_link": "https://moduscarry.com/evangeline-lilly-divorce/",
+    "wp_id": 6293,
     "skip_reason": "",
     "rewrite_note": "",
-    "image": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2027/01/2027-01-02-05-00-evangeline-lilly-768x432.webp",
     "categories": [
       "Celebrities",
       "Actors"
