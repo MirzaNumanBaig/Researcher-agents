@@ -1,9 +1,8 @@
-# Publish report 2027-01-02 03:08 UTC
+# Publish report 2027-01-02 03:56 UTC
 
-Published 1, rejected 2.
+Published 0, rejected 2.
 
 ## Published
-- Druski hosts Chicago for New Year's Rockin' Eve on ABC (WordPress #6289)
 
 ## Rejected
 - Evangeline Lilly divorce: 'maddeningly harder' after 16 years: rule 8, the 3:00 UTC slot already has its post; retried in the next slot
