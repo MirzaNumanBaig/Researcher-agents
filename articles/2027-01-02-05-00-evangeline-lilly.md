@@ -38,12 +38,12 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2027/01/2027-01-02-05-00-ev
 wp_id: 6293
 wp_link: "https://moduscarry.com/evangeline-lilly-divorce/"
 wp_synced: publish
-update_pending: 0
-updates: 2
-updated_at: 2027-01-02T10:13:15Z
+update_pending: 1
+updates: 3
+updated_at: 2027-01-02T11:08:05Z
 embed_checked: 1
 
-seo_synced: 1
+
 ---
 
 **Quick summary**
