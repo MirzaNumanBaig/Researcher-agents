@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-28",
-   "time": "2026-11-28T00:04:07+00:00",
-   "batch": "2026-11-28 07:00",
-   "celebrity": "Zara Larsson",
-   "article": "2026-11-28-07-00-zara-larsson.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 6,
-   "output_tokens": 892,
-   "cache_read_tokens": 80866,
-   "cache_write_tokens": 21339,
-   "turns": 6,
-   "seconds": 8,
-   "cost_usd": 0.1025
-  },
-  {
-   "date": "2026-11-28",
    "time": "2026-11-28T00:06:26+00:00",
    "batch": "2026-11-27 06:00",
    "celebrity": "Sam Rockwell",
@@ -23999,6 +23983,22 @@
    "turns": 1,
    "seconds": 5,
    "cost_usd": 0.1832
+  },
+  {
+   "date": "2027-01-02",
+   "time": "2027-01-02T03:08:30+00:00",
+   "batch": "2027-01-02 08:00",
+   "celebrity": "Anne Hathaway",
+   "article": "2027-01-02-08-00-anne-hathaway.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 5170,
+   "cache_read_tokens": 62304,
+   "cache_write_tokens": 43589,
+   "turns": 2,
+   "seconds": 32,
+   "cost_usd": 0.2355
   }
  ]
 }
