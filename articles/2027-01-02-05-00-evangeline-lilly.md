@@ -29,7 +29,7 @@ sources:
   - "https://www.thenews.com.pk/latest/1429944-marvel-star-evangeline-lilly-confirms-split-from-partner-norman-kali"
   - "https://www.justjared.com/2027/01/01/evangeline-lilly-announces-divorce-from-partner-norman-kali-after-16-years-together/"
   - "https://cwibc.co.id/en/evangeline-lilly-norman-kali-divorce"
-outlets_n: 24
+outlets_n: 28
 image: "images/2027-01-02-05-00-evangeline-lilly.webp"
 image_alt: "Evangeline Lilly: Evangeline Lilly"
 image_credit: "Photo: <a href=\"https://www.flickr.com/photos/22007612@N05/14798760512\" rel=\"noopener\">Gage Skidmore</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener\">CC BY-SA 2.0</a>, via <a href=\"https://www.flickr.com/photos/22007612@N05/14798760512\" rel=\"noopener\">Flickr</a> (cropped)"
@@ -38,11 +38,11 @@ wp_image: "https://moduscarry.com/wp-content/uploads/2027/01/2027-01-02-05-00-ev
 wp_id: 6293
 wp_link: "https://moduscarry.com/evangeline-lilly-divorce/"
 wp_synced: publish
-update_pending: 0
-updates: 1
-updated_at: 2027-01-02T07:36:46Z
+update_pending: 1
+updates: 2
+updated_at: 2027-01-02T10:13:15Z
 embed_checked: 1
-seo_synced: 1
+
 ---
 
 **Quick summary**
