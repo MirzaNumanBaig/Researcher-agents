@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-28",
-   "time": "2026-11-28T03:27:28+00:00",
-   "batch": "2026-11-28 14:00",
-   "celebrity": "Katy Perry",
-   "article": "2026-11-28-14-00-katy-perry.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 4588,
-   "cache_read_tokens": 134705,
-   "cache_write_tokens": 34510,
-   "turns": 7,
-   "seconds": 32,
-   "cost_usd": 0.1976
-  },
-  {
-   "date": "2026-11-28",
    "time": "2026-11-28T03:29:32+00:00",
    "batch": "2026-11-28 14:00",
    "celebrity": "Keira Knightley",
@@ -23999,6 +23983,22 @@
    "turns": 3,
    "seconds": 20,
    "cost_usd": 0.1658
+  },
+  {
+   "date": "2027-01-02",
+   "time": "2027-01-02T10:17:20+00:00",
+   "batch": "2027-01-02 05:00",
+   "celebrity": "Ben Affleck",
+   "article": "2027-01-02-05-00-ben-affleck.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4036,
+   "cache_read_tokens": 54025,
+   "cache_write_tokens": 30447,
+   "turns": 2,
+   "seconds": 25,
+   "cost_usd": 0.1698
   }
  ]
 }
