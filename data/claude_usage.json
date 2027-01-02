@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-28",
-   "time": "2026-11-28T03:12:42+00:00",
-   "batch": "2026-11-28 14:00",
-   "celebrity": "Anders Danielsen Lie",
-   "article": "2026-11-28-14-00-anders-danielsen-lie.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 12,
-   "output_tokens": 3966,
-   "cache_read_tokens": 199953,
-   "cache_write_tokens": 28800,
-   "turns": 9,
-   "seconds": 29,
-   "cost_usd": 0.175
-  },
-  {
-   "date": "2026-11-28",
    "time": "2026-11-28T03:15:27+00:00",
    "batch": "2026-11-28 14:00",
    "celebrity": "Brave New Love",
@@ -23999,6 +23983,22 @@
    "turns": 3,
    "seconds": 29,
    "cost_usd": 0.2302
+  },
+  {
+   "date": "2027-01-02",
+   "time": "2027-01-02T07:10:22+00:00",
+   "batch": "2027-01-02 12:00",
+   "celebrity": "Heath Ledger",
+   "article": "2027-01-02-12-00-heath-ledger.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 4,
+   "output_tokens": 4837,
+   "cache_read_tokens": 63744,
+   "cache_write_tokens": 40902,
+   "turns": 2,
+   "seconds": 29,
+   "cost_usd": 0.2215
   }
  ]
 }
