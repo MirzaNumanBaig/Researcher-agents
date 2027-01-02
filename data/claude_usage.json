@@ -2,22 +2,6 @@
  "records": [
   {
    "date": "2026-11-28",
-   "time": "2026-11-28T03:32:54+00:00",
-   "batch": "2026-11-28 14:00",
-   "celebrity": "Martin Short",
-   "article": "2026-11-28-14-00-martin-short.md",
-   "writer": "claude1",
-   "ok": true,
-   "input_tokens": 8,
-   "output_tokens": 1125,
-   "cache_read_tokens": 117760,
-   "cache_write_tokens": 21785,
-   "turns": 7,
-   "seconds": 11,
-   "cost_usd": 0.1103
-  },
-  {
-   "date": "2026-11-28",
    "time": "2026-11-28T03:34:53+00:00",
    "batch": "2026-11-28 14:00",
    "celebrity": "Robert Pattinson",
@@ -23999,6 +23983,22 @@
    "turns": 2,
    "seconds": 5,
    "cost_usd": 0.0593
+  },
+  {
+   "date": "2027-01-02",
+   "time": "2027-01-02T11:09:49+00:00",
+   "batch": "2027-01-02 12:00",
+   "celebrity": "Julia Roberts",
+   "article": "2027-01-02-12-00-julia-roberts.md",
+   "writer": "claude1",
+   "ok": true,
+   "input_tokens": 6,
+   "output_tokens": 3458,
+   "cache_read_tokens": 102481,
+   "cache_write_tokens": 33928,
+   "turns": 3,
+   "seconds": 19,
+   "cost_usd": 0.1831
   }
  ]
 }
