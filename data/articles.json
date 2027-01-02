@@ -1,5 +1,25 @@
 [
   {
+    "path": "articles/2027-01-02-08-00-anne-hathaway.md",
+    "title": "Anne Hathaway says she'd be 'so down' to work with Taylor Swift",
+    "description": "Anne Hathaway told Variety she would jump at any Taylor Swift project, and gave a timing clue on The Devil Wears Prada 3, which isn't green-lit.",
+    "status": "approved",
+    "wp_status": "publish",
+    "wp_synced": "",
+    "batch": "2027-01-02 08:00",
+    "celebrity": "Anne Hathaway",
+    "wp_link": "",
+    "wp_id": null,
+    "skip_reason": "",
+    "rewrite_note": "",
+    "image": "",
+    "categories": [
+      "Celebrities",
+      "Movies"
+    ],
+    "slug": "anne-hathaway-taylor-swift"
+  },
+  {
     "path": "articles/2027-01-02-05-00-evangeline-lilly.md",
     "title": "Evangeline Lilly divorce: 'maddeningly harder' after 16 years",
     "description": "Evangeline Lilly has confirmed her divorce from Norman Kali on Substack, saying they parted while kindness remained. Here is the timeline so far.",
@@ -23,16 +43,16 @@
     "path": "articles/2027-01-01-17-00-druski.md",
     "title": "Druski hosts Chicago for New Year's Rockin' Eve on ABC",
     "description": "Comedian Druski took charge of the Chicago countdown on Dick Clark's New Year's Rockin' Eve, alongside Ryan Seacrest. Here is who he is and what's next.",
-    "status": "approved",
+    "status": "sent",
     "wp_status": "publish",
-    "wp_synced": "",
+    "wp_synced": "publish",
     "batch": "2027-01-01 17:00",
     "celebrity": "Druski",
-    "wp_link": "",
-    "wp_id": null,
+    "wp_link": "https://moduscarry.com/druski-new-years-rockin-eve/",
+    "wp_id": 6289,
     "skip_reason": "",
     "rewrite_note": "",
-    "image": "",
+    "image": "https://moduscarry.com/wp-content/uploads/2027/01/2027-01-01-17-00-druski-768x432.webp",
     "categories": [
       "Celebrities",
       "TV & Dramas"
